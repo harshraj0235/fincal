@@ -25,10 +25,10 @@ const TOOLS = [
 ];
 
 const GUIDES = [
-  { href: '/learn/taxation-compliance/section-80c-deductions-ppf-elss-insurance-tax-saving-1-5-lakh-india/', name: 'Section 80C deductions explained' },
-  { href: '/learn/taxation-compliance/advance-tax-payment-due-dates-calculation-penalty-india/', name: 'Advance tax: due dates and interest' },
-  { href: '/learn/taxation-compliance/tds-tax-deducted-at-source-certificate-claim-refund-india/', name: 'TDS: certificates and refunds' },
-  { href: '/learn/taxation-compliance/capital-gains-tax-ltcg-stcg-equity-debt-property-india-2025/', name: 'Capital gains tax on equity, debt and property' },
+  { href: '/learn/taxation/section80cguide/', name: 'Section 80C deductions explained' },
+  { href: '/learn/taxation/advance-tax-guide/', name: 'Advance tax: due dates and interest' },
+  { href: '/learn/taxation/tdsexplained/', name: 'TDS: certificates and refunds' },
+  { href: '/learn/taxation/capital-gains-tax/', name: 'Capital gains tax on equity, debt and property' },
   { href: '/blog/form-26as-annual-tax-statement/', name: 'Form 26AS: your annual tax statement' },
   { href: '/blog/avoid-common-mistakes-filing-income-tax-online-india/', name: 'Common ITR filing mistakes' },
 ];

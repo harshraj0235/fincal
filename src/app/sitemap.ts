@@ -9,6 +9,7 @@ import { loadAllBlogData } from '@/data/lazyBlogData';
 import { SCENARIO_LAKHS, scenarioSlug } from '@/lib/tax/salaryScenarios';
 import { CTC_LAKHS, ctcSlug } from '@/lib/salary/ctcScenarios';
 import { allLoanPages } from '@/lib/finance/loanScenarios';
+import { allMfPages } from '@/lib/finance/mfScenarios';
 
 const BASE_URL = 'https://moneycal.in';
 
@@ -63,6 +64,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   add('/loans', SITE_REVIEWED, 'monthly', 0.9);
   allLoanPages().forEach((p) => add(`/loans/${p.slug}`, SITE_REVIEWED, 'monthly', 0.7));
+
+  add('/mutual-funds', SITE_REVIEWED, 'monthly', 0.9);
+  allMfPages().forEach((p) => add(`/mutual-funds/${p.slug}`, SITE_REVIEWED, 'monthly', 0.7));
 
   // Editor-approved guides from the growth engine
   guides.forEach((g) => add(`/guides/${g.slug}`, toDate(g.updated_at), 'monthly', 0.8));

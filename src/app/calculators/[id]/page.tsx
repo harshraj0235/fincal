@@ -23,6 +23,11 @@ const CLUSTER: Record<string, { href: string; label: string; loan?: LoanKind }> 
   'salary-calculator': { href: '/salary/', label: 'In-hand salary by CTC' },
   'gratuity-calculator': { href: '/salary/', label: 'Salary calculators and in-hand pay by CTC' },
   'epf-calculator': { href: '/salary/', label: 'Salary calculators and in-hand pay by CTC' },
+  'sip-calculator': { href: '/mutual-funds/', label: 'SIP growth tables from ₹500 to ₹50,000 a month' },
+  'step-up-sip-calculator': { href: '/mutual-funds/', label: 'SIP and step-up SIP growth tables' },
+  'swp-calculator': { href: '/mutual-funds/', label: 'SIP and lump sum growth tables' },
+  'inflation-adjusted-sip-calculator': { href: '/mutual-funds/', label: 'SIP growth tables with inflation-adjusted values' },
+  'mutual-fund-returns-calculator': { href: '/mutual-funds/', label: 'SIP and lump sum growth tables' },
 };
 
 export async function generateStaticParams() {
