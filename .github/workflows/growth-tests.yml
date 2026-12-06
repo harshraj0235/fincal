@@ -25,5 +25,7 @@ jobs:
       - run: npm test --prefix growth
       - name: Legacy redirects are up to date and point at served pages
         run: node growth/redirects.mjs --check
+      - name: public/_redirects (Cloudflare Pages) is up to date and within limits
+        run: node growth/pages-redirects.mjs --check
       - name: Show which drafts would publish
         run: node growth/publish.mjs --check

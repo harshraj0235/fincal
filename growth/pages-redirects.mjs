@@ -6,8 +6,9 @@
 //   node growth/pages-redirects.mjs --check   fail if public/_redirects is out of date or over the limits
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
-const OUT = 'public/_redirects';
-const load = (f) => JSON.parse(readFileSync(`src/data/redirects/${f}`, 'utf8'));
+const root = new URL('../', import.meta.url);
+const OUT = new URL('public/_redirects', root);
+const load = (f) => JSON.parse(readFileSync(new URL(`src/data/redirects/${f}`, root), 'utf8'));
 const slash = (p) => (p.endsWith('/') || p.endsWith('*') ? p : `${p}/`);
 
 export function buildPagesRedirects() {
@@ -35,10 +36,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const { text, exact, dynamic } = buildPagesRedirects();
   if (exact > 2000 || dynamic > 100) { console.error(`over Cloudflare limits: ${exact} static, ${dynamic} dynamic`); process.exit(1); }
   if (process.argv.includes('--check')) {
-    if (!existsSync(OUT) || readFileSync(OUT, 'utf8') !== text) { console.error(`${OUT} is out of date: run node growth/pages-redirects.mjs`); process.exit(1); }
+    if (!existsSync(OUT) || readFileSync(OUT, 'utf8') !== text) { console.error(`public/_redirects is out of date: run node growth/pages-redirects.mjs`); process.exit(1); }
     console.log(`ok: ${exact} static + ${dynamic} dynamic redirects`);
   } else {
     writeFileSync(OUT, text);
-    console.log(`wrote ${OUT}: ${exact} static + ${dynamic} dynamic`);
+    console.log(`wrote public/_redirects: ${exact} static + ${dynamic} dynamic`);
   }
 }
