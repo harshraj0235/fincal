@@ -4,6 +4,26 @@ import { getCalculatorById, calculatorCategories } from '@/data/calculatorData';
 import ClientCalculatorDispatcher from './ClientCalculatorDispatcher';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import { amountText, LOAN_KINDS, loanSlug, type LoanKind } from '@/lib/finance/loanScenarios';
+
+// Calculators that belong to a topic cluster link to its hub (and, for loans, to that loan type's EMI pages).
+const CLUSTER: Record<string, { href: string; label: string; loan?: LoanKind }> = {
+  'emi-calculator': { href: '/loans/', label: 'EMI tables for home, personal and car loans' },
+  'home-loan-calculator': { href: '/loans/', label: 'Home loan EMI tables', loan: 'home' },
+  'personal-loan-calculator': { href: '/loans/', label: 'Personal loan EMI tables', loan: 'personal' },
+  'car-loan-calculator': { href: '/loans/', label: 'Car loan EMI tables', loan: 'car' },
+  'prepayment-calculator': { href: '/loans/', label: 'Loan EMI tables and prepayment examples', loan: 'home' },
+  'loan-affordability-calculator': { href: '/loans/', label: 'Loan EMI tables' },
+  'income-tax-regime-comparison-calculator': { href: '/income-tax/', label: 'Income tax by salary, both regimes' },
+  'hra-exemption-calculator': { href: '/income-tax/', label: 'Income tax slabs and calculators' },
+  'section-80c-calculator': { href: '/income-tax/', label: 'Income tax slabs and calculators' },
+  'advance-tax-calculator': { href: '/income-tax/', label: 'Income tax slabs and calculators' },
+  'tds-calculator': { href: '/income-tax/', label: 'Income tax slabs and calculators' },
+  'ctc-calculator': { href: '/salary/', label: 'In-hand salary by CTC' },
+  'salary-calculator': { href: '/salary/', label: 'In-hand salary by CTC' },
+  'gratuity-calculator': { href: '/salary/', label: 'Salary calculators and in-hand pay by CTC' },
+  'epf-calculator': { href: '/salary/', label: 'Salary calculators and in-hand pay by CTC' },
+};
 
 export async function generateStaticParams() {
   const ids: { id: string }[] = [];
@@ -143,6 +163,19 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
       
       {/* Client Component mounting the actual React tool */}
       <ClientCalculatorDispatcher calculatorId={resolvedParams.id} />
+      {CLUSTER[calculator.id] && (
+        <section aria-labelledby="worked-examples" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+          <h2 id="worked-examples" className="text-xl font-bold text-gray-900 mb-2">Worked examples</h2>
+          <p className="mb-3"><Link href={CLUSTER[calculator.id].href} className="text-blue-700 underline">{CLUSTER[calculator.id].label}</Link></p>
+          {CLUSTER[calculator.id].loan && (
+            <ul className="flex flex-wrap gap-2">
+              {LOAN_KINDS[CLUSTER[calculator.id].loan!].lakhs.map((l) => (
+                <li key={l}><Link href={`/loans/${loanSlug(CLUSTER[calculator.id].loan!, l)}/`} className="block px-3 py-1 rounded-full border border-gray-300 text-sm hover:bg-gray-100">EMI on {amountText(l)}</Link></li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
       {related.length > 0 && (
         <section aria-labelledby="related-calculators" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
           <h2 id="related-calculators" className="text-xl font-bold text-gray-900 mb-4">
