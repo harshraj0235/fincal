@@ -2,10 +2,10 @@ name: Growth engine tests
 
 on:
   pull_request:
-    paths: ["growth/**", "content/drafts/**", "src/lib/tax/**", "src/data/redirects/**", "live-urls.json", ".github/workflows/growth-*.yml"]
+    paths: ["growth/**", "content/drafts/**", "src/lib/**", "src/app/**", "src/data/redirects/**", "live-urls.json", ".github/workflows/growth-*.yml"]
   push:
     branches: [main]
-    paths: ["growth/**", "src/lib/tax/**", "src/data/redirects/**", "live-urls.json"]
+    paths: ["growth/**", "src/lib/**", "src/app/**", "src/data/redirects/**", "live-urls.json"]
 
 permissions:
   contents: read

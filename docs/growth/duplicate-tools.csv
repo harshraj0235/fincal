@@ -1,0 +1,205 @@
+group,route,indexed,component,similarity,action,target
+chequebouncechargescalculator,/calculators/cheque-bounce-charges-calculator/,yes,src/app/calculators/cheque-bounce-charges-calculator/ChequeBounceChargesCalculatorClient.tsx,1.00,keep,
+chequebouncechargescalculator,/cheque-bounce-charges-calculator/,no,src/app/cheque-bounce-charges-calculator/ChequeBounceChargesCalculatorClient.tsx,0.92,redirect,/calculators/cheque-bounce-charges-calculator/
+breakevencalculator,/corporate/break-even-calculator/,no,src/app/corporate/break-even-calculator/BreakEvenCalculatorClient.tsx,0.94,redirect,/corporate-finance/break-even-calculator/
+breakevencalculator,/corporate-finance/break-even-calculator/,yes,src/app/corporate-finance/break-even-calculator/BreakEvenCalculatorClient.tsx,1.00,keep,
+breakevencalculator,/calculators/break-even-calculator/,no,calculators/[id] dispatcher,,review,/corporate-finance/break-even-calculator/
+businessvaluationcalculator,/corporate/business-valuation-calculator/,no,src/app/corporate/business-valuation-calculator/BusinessValuationCalculatorClient.tsx,0.93,redirect,/corporate-finance/business-valuation-calculator/
+businessvaluationcalculator,/corporate-finance/business-valuation-calculator/,yes,src/app/corporate-finance/business-valuation-calculator/BusinessValuationCalculatorClient.tsx,1.00,keep,
+capitalstructureanalyzer,/corporate/capital-structure-analyzer/,no,src/app/corporate/capital-structure-analyzer/CapitalStructureAnalyzerClient.tsx,0.94,redirect,/corporate-finance/capital-structure-analyzer/
+capitalstructureanalyzer,/corporate-finance/capital-structure-analyzer/,yes,src/app/corporate-finance/capital-structure-analyzer/CapitalStructureAnalyzerClient.tsx,1.00,keep,
+costofcapitalbenchmarking,/corporate/cost-of-capital-benchmarking/,no,src/app/corporate/cost-of-capital-benchmarking/CostOfCapitalBenchmarkingClient.tsx,0.98,redirect,/corporate-finance/cost-of-capital-benchmarking/
+costofcapitalbenchmarking,/corporate-finance/cost-of-capital-benchmarking/,no,src/app/corporate-finance/cost-of-capital-benchmarking/CostOfCapitalBenchmarking.tsx,1.00,keep,
+dividendpolicyimpacttool,/corporate/dividend-policy-impact-tool/,no,src/app/corporate/dividend-policy-impact-tool/DividendPolicyImpactToolClient.tsx,0.94,redirect,/corporate-finance/dividend-policy-impact-tool/
+dividendpolicyimpacttool,/corporate-finance/dividend-policy-impact-tool/,yes,src/app/corporate-finance/dividend-policy-impact-tool/DividendPolicyImpactToolClient.tsx,1.00,keep,
+fxexposureriskcalculator,/corporate/fxexposure-risk-calculator/,no,src/app/corporate/fxexposure-risk-calculator/FXExposureRiskCalculatorClient.tsx,0.94,redirect,/corporate-finance/fx-exposure-risk-calculator/
+fxexposureriskcalculator,/corporate-finance/f-x-exposure-risk-calculator/,no,src/app/corporate-finance/f-x-exposure-risk-calculator/FXExposureRiskCalculator.tsx,0.95,redirect,/corporate-finance/fx-exposure-risk-calculator/
+fxexposureriskcalculator,/corporate-finance/fx-exposure-risk-calculator/,yes,src/app/corporate-finance/fx-exposure-risk-calculator/FXExposureRiskCalculatorClient.tsx,1.00,keep,
+loanamortizationgenerator,/corporate/loan-amortization-generator/,no,src/app/corporate/loan-amortization-generator/LoanAmortizationGeneratorClient.tsx,0.97,redirect,/corporate-finance/loan-amortization-generator/
+loanamortizationgenerator,/corporate-finance/loan-amortization-generator/,yes,src/app/corporate-finance/loan-amortization-generator/LoanAmortizationGeneratorClient.tsx,1.00,keep,
+masynergyestimator,/corporate/masynergy-estimator/,no,src/app/corporate/masynergy-estimator/MASynergyEstimatorClient.tsx,0.92,redirect,/corporate-finance/ma-synergy-estimator/
+masynergyestimator,/corporate-finance/m-a-synergy-estimator/,no,src/app/corporate-finance/m-a-synergy-estimator/MASynergyEstimator.tsx,0.94,redirect,/corporate-finance/ma-synergy-estimator/
+masynergyestimator,/corporate-finance/ma-synergy-estimator/,yes,src/app/corporate-finance/ma-synergy-estimator/MASynergyEstimatorClient.tsx,1.00,keep,
+scenarioanalysissimulator,/corporate/scenario-analysis-simulator/,no,src/app/corporate/scenario-analysis-simulator/ScenarioAnalysisSimulatorClient.tsx,0.92,redirect,/corporate-finance/scenario-analysis-simulator/
+scenarioanalysissimulator,/corporate-finance/scenario-analysis-simulator/,yes,src/app/corporate-finance/scenario-analysis-simulator/ScenarioAnalysisSimulatorClient.tsx,1.00,keep,
+workingcapitaloptimizer,/corporate/working-capital-optimizer/,no,src/app/corporate/working-capital-optimizer/WorkingCapitalOptimizerClient.tsx,0.93,redirect,/corporate-finance/working-capital-optimizer/
+workingcapitaloptimizer,/corporate-finance/working-capital-optimizer/,yes,src/app/corporate-finance/working-capital-optimizer/WorkingCapitalOptimizerClient.tsx,1.00,keep,
+debtpayoffcalculator,/debt-payoff-calculator/,no,src/app/debt-payoff-calculator/DebtPayoffCalculatorClient.tsx,0.06,review,/tools/debt-payoff-calculator/
+debtpayoffcalculator,/tools/debt-payoff-calculator/,yes,src/app/tools/debt-payoff-calculator/DebtPayoffCalculatorClient.tsx,1.00,keep,
+nakshatrafestival,/festival/nakshatra-festival/,no,src/app/festival/nakshatra-festival/NakshatraFestivalClient.tsx,0.17,review,/festival-tools/nakshatra-festival/
+nakshatrafestival,/festival-tools/nakshatra-festival/,no,src/app/festival-tools/nakshatra-festival/NakshatraFestival.tsx,1.00,keep,
+shubhmuhuratreminder,/festival/shubh-muhurat-reminder/,no,src/app/festival/shubh-muhurat-reminder/ShubhMuhuratReminderClient.tsx,0.18,review,/festival-tools/shubh-muhurat-reminder/
+shubhmuhuratreminder,/festival-tools/shubh-muhurat-reminder/,no,src/app/festival-tools/shubh-muhurat-reminder/ShubhMuhuratReminder.tsx,1.00,keep,
+mutualfundoverlapchecker,/finance-tools/mutual-fund-overlap-checker/,no,src/app/finance-tools/mutual-fund-overlap-checker/MutualFundOverlapCheckerClient.tsx,,review,/calculators/mutual-fund-overlap-checker/
+mutualfundoverlapchecker,/calculators/mutual-fund-overlap-checker/,no,calculators/[id] dispatcher,1.00,keep,
+xirrcalculator,/finance-tools/xirrcalculator/,no,src/app/finance-tools/xirrcalculator/XIRRCalculatorClient.tsx,1.00,keep,
+xirrcalculator,/xirrcalculator/,no,src/app/xirrcalculator/XIRRCalculatorClient.tsx,0.26,review,/finance-tools/xirrcalculator/
+governmentschemes,/government-schemes/,yes,src/app/government-schemes/GovernmentSchemesClient.tsx,1.00,keep,
+governmentschemes,/learn/business-loans/government-schemes/,yes,src/app/learn/business-loans/government-schemes/GovernmentSchemesClient.tsx,0.09,review,/government-schemes/
+gstcalculator,/gst-tools/gst-calculator/,yes,src/app/gst-tools/gst-calculator/GSTCalculatorClient.tsx,,review,/calculators/gst-calculator/
+gstcalculator,/calculators/gst-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+carinsurancecalculator,/insurance/car-insurance-calculator/,no,src/app/insurance/car-insurance-calculator/CarInsuranceCalculatorClient.tsx,0.99,redirect,/insurance-tools/car-insurance-calculator/
+carinsurancecalculator,/insurance-tools/car-insurance-calculator/,yes,src/app/insurance-tools/car-insurance-calculator/CarInsuranceCalculator.tsx,1.00,keep,
+comparisonguide,/insurance/comparison-guide/,no,src/app/insurance/comparison-guide/ComparisonGuideClient.tsx,1.00,redirect,/insurance-tools/comparison-guide/
+comparisonguide,/insurance-tools/comparison-guide/,no,src/app/insurance-tools/comparison-guide/ComparisonGuide.tsx,1.00,keep,
+criticalillnesscalculator,/insurance/critical-illness-calculator/,no,src/app/insurance/critical-illness-calculator/CriticalIllnessCalculatorClient.tsx,0.99,redirect,/insurance-tools/critical-illness-calculator/
+criticalillnesscalculator,/insurance-tools/critical-illness-calculator/,yes,src/app/insurance-tools/critical-illness-calculator/CriticalIllnessCalculator.tsx,1.00,keep,
+healthinsuranceestimator,/insurance/health-insurance-estimator/,no,src/app/insurance/health-insurance-estimator/HealthInsuranceEstimatorClient.tsx,0.99,redirect,/insurance-tools/health-insurance-estimator/
+healthinsuranceestimator,/insurance-tools/health-insurance-estimator/,yes,src/app/insurance-tools/health-insurance-estimator/HealthInsuranceEstimator.tsx,1.00,keep,
+homeinsuranceestimator,/insurance/home-insurance-estimator/,no,src/app/insurance/home-insurance-estimator/HomeInsuranceEstimatorClient.tsx,0.99,redirect,/insurance-tools/home-insurance-estimator/
+homeinsuranceestimator,/insurance-tools/home-insurance-estimator/,yes,src/app/insurance-tools/home-insurance-estimator/HomeInsuranceEstimator.tsx,1.00,keep,
+lifeinsurancecalculator,/insurance/life-insurance-calculator/,no,src/app/insurance/life-insurance-calculator/LifeInsuranceCalculatorClient.tsx,,review,/calculators/life-insurance-calculator/
+lifeinsurancecalculator,/insurance-tools/life-insurance-calculator/,yes,src/app/insurance-tools/life-insurance-calculator/LifeInsuranceCalculator.tsx,,review,/calculators/life-insurance-calculator/
+lifeinsurancecalculator,/calculators/life-insurance-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+insurance,/insurance/,no,,0.09,review,/learn/insurance/
+insurance,/learn/insurance/,yes,,1.00,keep,
+portfoliodashboard,/insurance/portfolio-dashboard/,no,src/app/insurance/portfolio-dashboard/PortfolioDashboardClient.tsx,0.99,redirect,/insurance-tools/portfolio-dashboard/
+portfoliodashboard,/insurance-tools/portfolio-dashboard/,yes,src/app/insurance-tools/portfolio-dashboard/PortfolioDashboard.tsx,1.00,keep,
+terminsuranceplanner,/insurance/term-insurance-planner/,no,src/app/insurance/term-insurance-planner/TermInsurancePlannerClient.tsx,0.99,redirect,/insurance-tools/term-insurance-planner/
+terminsuranceplanner,/insurance-tools/term-insurance-planner/,yes,src/app/insurance-tools/term-insurance-planner/TermInsurancePlanner.tsx,1.00,keep,
+travelinsuranceselector,/insurance/travel-insurance-selector/,no,src/app/insurance/travel-insurance-selector/TravelInsuranceSelectorClient.tsx,0.99,redirect,/insurance-tools/travel-insurance-selector/
+travelinsuranceselector,/insurance-tools/travel-insurance-selector/,yes,src/app/insurance-tools/travel-insurance-selector/TravelInsuranceSelector.tsx,1.00,keep,
+twowheelertracker,/insurance/two-wheeler-tracker/,no,src/app/insurance/two-wheeler-tracker/TwoWheelerTrackerClient.tsx,0.99,redirect,/insurance-tools/two-wheeler-tracker/
+twowheelertracker,/insurance-tools/two-wheeler-tracker/,yes,src/app/insurance-tools/two-wheeler-tracker/TwoWheelerTracker.tsx,1.00,keep,
+ulipcalculator,/insurance/ulipcalculator/,no,src/app/insurance/ulipcalculator/ULIPCalculatorClient.tsx,1.00,keep,
+ulipcalculator,/insurance-tools/u-l-i-p-calculator/,no,src/app/insurance-tools/u-l-i-p-calculator/ULIPCalculator.tsx,0.99,redirect,/insurance/ulipcalculator/
+clientpaymentbehaviorscoretool,/invoice-generator-business/client-payment-behavior-score-tool/,no,src/app/invoice-generator-business/client-payment-behavior-score-tool/ClientPaymentBehaviorScoreTool.tsx,0.88,redirect,/invoicing-tools/client-payment-behavior-score-tool/
+clientpaymentbehaviorscoretool,/invoicing-tools/client-payment-behavior-score-tool/,yes,src/app/invoicing-tools/client-payment-behavior-score-tool/ClientPaymentBehaviorScoreToolClient.tsx,1.00,keep,
+clientwiseinvoicehistoryvisualizer,/invoice-generator-business/client-wise-invoice-history-visualizer/,no,src/app/invoice-generator-business/client-wise-invoice-history-visualizer/ClientWiseInvoiceHistoryVisualizer.tsx,0.87,redirect,/invoicing-tools/client-wise-invoice-history-visualizer/
+clientwiseinvoicehistoryvisualizer,/invoicing-tools/client-wise-invoice-history-visualizer/,yes,src/app/invoicing-tools/client-wise-invoice-history-visualizer/ClientWiseInvoiceHistoryVisualizerClient.tsx,1.00,keep,
+custominvoicegenerator,/invoice-generator-business/custom-invoice-generator/,no,src/app/invoice-generator-business/custom-invoice-generator/CustomInvoiceGenerator.tsx,0.97,redirect,/invoicing-tools/custom-invoice-generator/
+custominvoicegenerator,/invoicing-tools/custom-invoice-generator/,yes,src/app/invoicing-tools/custom-invoice-generator/CustomInvoiceGeneratorClient.tsx,1.00,keep,
+custominvoicethemecreator,/invoice-generator-business/custom-invoice-theme-creator/,no,src/app/invoice-generator-business/custom-invoice-theme-creator/CustomInvoiceThemeCreator.tsx,0.86,redirect,/invoicing-tools/custom-invoice-theme-creator/
+custominvoicethemecreator,/invoicing-tools/custom-invoice-theme-creator/,yes,src/app/invoicing-tools/custom-invoice-theme-creator/CustomInvoiceThemeCreatorClient.tsx,1.00,keep,
+gstinclusiveinvoicebuilder,/invoice-generator-business/g-s-t-inclusive-invoice-builder/,no,src/app/invoice-generator-business/g-s-t-inclusive-invoice-builder/GSTInclusiveInvoiceBuilder.tsx,0.87,redirect,/invoicing-tools/gst-inclusive-invoice-builder/
+gstinclusiveinvoicebuilder,/invoicing-tools/gst-inclusive-invoice-builder/,yes,src/app/invoicing-tools/gst-inclusive-invoice-builder/GSTInclusiveInvoiceBuilderClient.tsx,1.00,keep,
+gstinclusiveinvoicebuilder,/invoicing-tools/gstinclusive-invoice-builder/,no,src/app/invoicing-tools/gstinclusive-invoice-builder/GSTInclusiveInvoiceBuilderClient.tsx,0.87,redirect,/invoicing-tools/gst-inclusive-invoice-builder/
+gsttaxautofillinvoicetool,/invoice-generator-business/g-s-t-tax-auto-fill-invoice-tool/,no,src/app/invoice-generator-business/g-s-t-tax-auto-fill-invoice-tool/GSTTaxAutoFillInvoiceTool.tsx,0.85,redirect,/invoicing-tools/gst-tax-auto-fill-invoice-tool/
+gsttaxautofillinvoicetool,/invoicing-tools/gst-tax-auto-fill-invoice-tool/,yes,src/app/invoicing-tools/gst-tax-auto-fill-invoice-tool/GSTTaxAutoFillInvoiceToolClient.tsx,1.00,keep,
+gsttaxautofillinvoicetool,/invoicing-tools/gsttax-auto-fill-invoice-tool/,no,src/app/invoicing-tools/gsttax-auto-fill-invoice-tool/GSTTaxAutoFillInvoiceToolClient.tsx,0.85,redirect,/invoicing-tools/gst-tax-auto-fill-invoice-tool/
+invoiceageingreportvisualizer,/invoice-generator-business/invoice-ageing-report-visualizer/,no,src/app/invoice-generator-business/invoice-ageing-report-visualizer/InvoiceAgeingReportVisualizer.tsx,0.96,redirect,/invoicing-tools/invoice-ageing-report-visualizer/
+invoiceageingreportvisualizer,/invoicing-tools/invoice-ageing-report-visualizer/,yes,src/app/invoicing-tools/invoice-ageing-report-visualizer/InvoiceAgeingReportVisualizerClient.tsx,1.00,keep,
+invoicedisputetracker,/invoice-generator-business/invoice-dispute-tracker/,no,src/app/invoice-generator-business/invoice-dispute-tracker/InvoiceDisputeTracker.tsx,0.86,redirect,/invoicing-tools/invoice-dispute-tracker/
+invoicedisputetracker,/invoicing-tools/invoice-dispute-tracker/,yes,src/app/invoicing-tools/invoice-dispute-tracker/InvoiceDisputeTrackerClient.tsx,1.00,keep,
+invoiceduedatetracker,/invoice-generator-business/invoice-due-date-tracker/,no,src/app/invoice-generator-business/invoice-due-date-tracker/InvoiceDueDateTracker.tsx,0.96,redirect,/invoicing-tools/invoice-due-date-tracker/
+invoiceduedatetracker,/invoicing-tools/invoice-due-date-tracker/,yes,src/app/invoicing-tools/invoice-due-date-tracker/InvoiceDueDateTrackerClient.tsx,1.00,keep,
+invoiceemailtracker,/invoice-generator-business/invoice-email-tracker/,no,src/app/invoice-generator-business/invoice-email-tracker/InvoiceEmailTracker.tsx,0.85,redirect,/invoicing-tools/invoice-email-tracker/
+invoiceemailtracker,/invoicing-tools/invoice-email-tracker/,yes,src/app/invoicing-tools/invoice-email-tracker/InvoiceEmailTrackerClient.tsx,1.00,keep,
+invoiceitemlibrary,/invoice-generator-business/invoice-item-library/,no,src/app/invoice-generator-business/invoice-item-library/InvoiceItemLibrary.tsx,1.00,redirect,/invoicing-tools/invoice-item-library/
+invoiceitemlibrary,/invoicing-tools/invoice-item-library/,no,src/app/invoicing-tools/invoice-item-library/InvoiceItemLibraryClient.tsx,1.00,keep,
+invoicetermsexplainer,/invoice-generator-business/invoice-terms-explainer/,no,src/app/invoice-generator-business/invoice-terms-explainer/InvoiceTermsExplainer.tsx,0.87,redirect,/invoicing-tools/invoice-terms-explainer/
+invoicetermsexplainer,/invoicing-tools/invoice-terms-explainer/,yes,src/app/invoicing-tools/invoice-terms-explainer/InvoiceTermsExplainerClient.tsx,1.00,keep,
+invoicetocashcycletracker,/invoice-generator-business/invoice-to-cash-cycle-tracker/,no,src/app/invoice-generator-business/invoice-to-cash-cycle-tracker/InvoiceToCashCycleTracker.tsx,0.85,redirect,/invoicing-tools/invoice-to-cash-cycle-tracker/
+invoicetocashcycletracker,/invoicing-tools/invoice-to-cash-cycle-tracker/,yes,src/app/invoicing-tools/invoice-to-cash-cycle-tracker/InvoiceToCashCycleTrackerClient.tsx,1.00,keep,
+multicurrencyinvoicegenerator,/invoice-generator-business/multi-currency-invoice-generator/,no,src/app/invoice-generator-business/multi-currency-invoice-generator/MultiCurrencyInvoiceGenerator.tsx,0.88,redirect,/invoicing-tools/multi-currency-invoice-generator/
+multicurrencyinvoicegenerator,/invoicing-tools/multi-currency-invoice-generator/,yes,src/app/invoicing-tools/multi-currency-invoice-generator/MultiCurrencyInvoiceGeneratorClient.tsx,1.00,keep,
+outstandingreceivableheatmap,/invoice-generator-business/outstanding-receivable-heatmap/,no,src/app/invoice-generator-business/outstanding-receivable-heatmap/OutstandingReceivableHeatmap.tsx,0.88,redirect,/invoicing-tools/outstanding-receivable-heatmap/
+outstandingreceivableheatmap,/invoicing-tools/outstanding-receivable-heatmap/,yes,src/app/invoicing-tools/outstanding-receivable-heatmap/OutstandingReceivableHeatmapClient.tsx,1.00,keep,
+potoinvoiceconverter,/invoice-generator-business/p-o-to-invoice-converter/,no,src/app/invoice-generator-business/p-o-to-invoice-converter/POToInvoiceConverter.tsx,0.87,redirect,/invoicing-tools/po-to-invoice-converter/
+potoinvoiceconverter,/invoicing-tools/po-to-invoice-converter/,yes,src/app/invoicing-tools/po-to-invoice-converter/POToInvoiceConverterClient.tsx,1.00,keep,
+potoinvoiceconverter,/invoicing-tools/poto-invoice-converter/,no,src/app/invoicing-tools/poto-invoice-converter/POToInvoiceConverterClient.tsx,0.87,redirect,/invoicing-tools/po-to-invoice-converter/
+partialpaymentinvoicetracker,/invoice-generator-business/partial-payment-invoice-tracker/,no,src/app/invoice-generator-business/partial-payment-invoice-tracker/PartialPaymentInvoiceTracker.tsx,0.87,redirect,/invoicing-tools/partial-payment-invoice-tracker/
+partialpaymentinvoicetracker,/invoicing-tools/partial-payment-invoice-tracker/,yes,src/app/invoicing-tools/partial-payment-invoice-tracker/PartialPaymentInvoiceTrackerClient.tsx,1.00,keep,
+paymentremindertool,/invoice-generator-business/payment-reminder-tool/,no,src/app/invoice-generator-business/payment-reminder-tool/PaymentReminderTool.tsx,0.86,redirect,/invoicing-tools/payment-reminder-tool/
+paymentremindertool,/invoicing-tools/payment-reminder-tool/,yes,src/app/invoicing-tools/payment-reminder-tool/PaymentReminderToolClient.tsx,1.00,keep,
+receivablesvspayablesdashboard,/invoice-generator-business/receivables-vs-payables-dashboard/,no,src/app/invoice-generator-business/receivables-vs-payables-dashboard/ReceivablesVsPayablesDashboard.tsx,0.88,redirect,/invoicing-tools/receivables-vs-payables-dashboard/
+receivablesvspayablesdashboard,/invoicing-tools/receivables-vs-payables-dashboard/,yes,src/app/invoicing-tools/receivables-vs-payables-dashboard/ReceivablesVsPayablesDashboardClient.tsx,1.00,keep,
+recurringinvoicescheduler,/invoice-generator-business/recurring-invoice-scheduler/,no,src/app/invoice-generator-business/recurring-invoice-scheduler/RecurringInvoiceScheduler.tsx,0.97,redirect,/invoicing-tools/recurring-invoice-scheduler/
+recurringinvoicescheduler,/invoicing-tools/recurring-invoice-scheduler/,yes,src/app/invoicing-tools/recurring-invoice-scheduler/RecurringInvoiceSchedulerClient.tsx,1.00,keep,
+timevsbillablehoursgraph,/invoice-generator-business/time-vs-billable-hours-graph/,no,src/app/invoice-generator-business/time-vs-billable-hours-graph/TimeVsBillableHoursGraph.tsx,0.86,redirect,/invoicing-tools/time-vs-billable-hours-graph/
+timevsbillablehoursgraph,/invoicing-tools/time-vs-billable-hours-graph/,yes,src/app/invoicing-tools/time-vs-billable-hours-graph/TimeVsBillableHoursGraphClient.tsx,1.00,keep,
+emicalculator,/learn/business-loans/emicalculator/,no,src/app/learn/business-loans/emicalculator/EMICalculatorClient.tsx,,review,/calculators/emi-calculator/
+emicalculator,/learn/education-loans/emicalculator/,no,src/app/learn/education-loans/emicalculator/EMICalculatorClient.tsx,,review,/calculators/emi-calculator/
+emicalculator,/learn/vehicle-loans/emicalculator/,no,src/app/learn/vehicle-loans/emicalculator/EMICalculatorClient.tsx,,review,/calculators/emi-calculator/
+emicalculator,/loan-tools/e-m-i-calculator/,no,src/app/loan-tools/e-m-i-calculator/EMICalculator.tsx,,review,/calculators/emi-calculator/
+emicalculator,/loan-tools/emicalculator/,no,src/app/loan-tools/emicalculator/EMICalculatorClient.tsx,,review,/calculators/emi-calculator/
+emicalculator,/calculators/emi-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+assetallocation,/learn/investing/asset-allocation/,no,src/app/learn/investing/asset-allocation/AssetAllocationClient.tsx,0.15,review,/tools/asset-allocation/
+assetallocation,/tools/asset-allocation/,yes,src/app/tools/asset-allocation/AssetAllocationClient.tsx,1.00,keep,
+stockmarketbasics,/learn/investing/stock-market-basics/,no,src/app/learn/investing/stock-market-basics/StockMarketBasicsClient.tsx,0.13,review,/stock-market-basics/
+stockmarketbasics,/stock-market-basics/,no,src/app/stock-market-basics/StockMarketBasicsClient.tsx,1.00,keep,
+loanaffordabilitycalculator,/loan-tools/loan-affordability-calculator/,no,src/app/loan-tools/loan-affordability-calculator/LoanAffordabilityCalculator.tsx,,review,/calculators/loan-affordability-calculator/
+loanaffordabilitycalculator,/calculators/loan-affordability-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+prepaymentcalculator,/loan-tools/prepayment-calculator/,yes,src/app/loan-tools/prepayment-calculator/PrepaymentCalculator.tsx,,review,/calculators/prepayment-calculator/
+prepaymentcalculator,/calculators/prepayment-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+monthlybudgetplanner,/monthly-budget-planner/,no,src/app/monthly-budget-planner/MonthlyBudgetPlannerClient.tsx,0.25,review,/tools/monthly-budget-planner/
+monthlybudgetplanner,/tools/monthly-budget-planner/,yes,src/app/tools/monthly-budget-planner/MonthlyBudgetPlannerClient.tsx,1.00,keep,
+networthcalculator,/net-worth-calculator/,no,src/app/net-worth-calculator/NetWorthCalculatorClient.tsx,,review,/calculators/net-worth-calculator/
+networthcalculator,/tools/net-worth-calculator/,yes,src/app/tools/net-worth-calculator/NetWorthCalculatorClient.tsx,,review,/calculators/net-worth-calculator/
+networthcalculator,/calculators/net-worth-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+personalfinance,/personal-finance/,no,,,review,/calculators/personal-finance/
+personalfinance,/calculators/personal-finance/,yes,calculators/[id] dispatcher,1.00,keep,
+schemesfinder,/schemes-finder/,yes,src/app/schemes-finder/SchemesFinderClient.tsx,,review,/calculators/schemes-finder/
+schemesfinder,/calculators/schemes-finder/,yes,calculators/[id] dispatcher,1.00,keep,
+80cdeductionbucketvisualizer,/tax-tools/80-c-deduction-bucket-visualizer/,no,src/app/tax-tools/80-c-deduction-bucket-visualizer/80CDeductionBucketVisualizer.tsx,1.00,redirect,/tax-tools/80cdeduction-bucket-visualizer/
+80cdeductionbucketvisualizer,/tax-tools/80cdeduction-bucket-visualizer/,no,src/app/tax-tools/80cdeduction-bucket-visualizer/80CDeductionBucketVisualizerClient.tsx,1.00,keep,
+csvtotaxsummarytool,/tax-tools/c-s-v-to-tax-summary-tool/,no,src/app/tax-tools/c-s-v-to-tax-summary-tool/CSVToTaxSummaryTool.tsx,1.00,redirect,/tax-tools/csvto-tax-summary-tool/
+csvtotaxsummarytool,/tax-tools/csvto-tax-summary-tool/,no,src/app/tax-tools/csvto-tax-summary-tool/CSVToTaxSummaryToolClient.tsx,1.00,keep,
+elsslockinvstaxbenefitvisualizer,/tax-tools/e-l-s-s-lockin-vs-tax-benefit-visualizer/,no,src/app/tax-tools/e-l-s-s-lockin-vs-tax-benefit-visualizer/ELSSLockinVsTaxBenefitVisualizer.tsx,1.00,redirect,/tax-tools/elsslockin-vs-tax-benefit-visualizer/
+elsslockinvstaxbenefitvisualizer,/tax-tools/elsslockin-vs-tax-benefit-visualizer/,no,src/app/tax-tools/elsslockin-vs-tax-benefit-visualizer/ELSSLockinVsTaxBenefitVisualizerClient.tsx,1.00,keep,
+hravsltataxcomparisontool,/tax-tools/h-r-avs-l-t-a-tax-comparison-tool/,no,src/app/tax-tools/h-r-avs-l-t-a-tax-comparison-tool/HRAvsLTATaxComparisonTool.tsx,0.99,redirect,/tax-tools/hravs-ltatax-comparison-tool/
+hravsltataxcomparisontool,/tax-tools/hravs-ltatax-comparison-tool/,no,src/app/tax-tools/hravs-ltatax-comparison-tool/HRAvsLTATaxComparisonToolClient.tsx,1.00,keep,
+itrformtypehelper,/tax-tools/i-t-r-form-type-helper/,no,src/app/tax-tools/i-t-r-form-type-helper/ITRFormTypeHelper.tsx,1.00,redirect,/tax-tools/itrform-type-helper/
+itrformtypehelper,/tax-tools/itrform-type-helper/,no,src/app/tax-tools/itrform-type-helper/ITRFormTypeHelperClient.tsx,1.00,keep,
+npstaxbenefitvsgrowthestimator,/tax-tools/n-p-s-tax-benefit-vs-growth-estimator/,no,src/app/tax-tools/n-p-s-tax-benefit-vs-growth-estimator/NPSTaxBenefitVsGrowthEstimator.tsx,1.00,redirect,/tax-tools/npstax-benefit-vs-growth-estimator/
+npstaxbenefitvsgrowthestimator,/tax-tools/npstax-benefit-vs-growth-estimator/,no,src/app/tax-tools/npstax-benefit-vs-growth-estimator/NPSTaxBenefitVsGrowthEstimatorClient.tsx,1.00,keep,
+offsetltcgwithannualexemptionstool,/tax-tools/offset-l-t-c-g-with-annual-exemptions-tool/,no,src/app/tax-tools/offset-l-t-c-g-with-annual-exemptions-tool/OffsetLTCGWithAnnualExemptionsTool.tsx,1.00,redirect,/tax-tools/offset-ltcgwith-annual-exemptions-tool/
+offsetltcgwithannualexemptionstool,/tax-tools/offset-ltcgwith-annual-exemptions-tool/,no,src/app/tax-tools/offset-ltcgwith-annual-exemptions-tool/OffsetLTCGWithAnnualExemptionsToolClient.tsx,1.00,keep,
+pfwithdrawaltaxpreview,/tax-tools/p-f-withdrawal-tax-preview/,no,src/app/tax-tools/p-f-withdrawal-tax-preview/PFWithdrawalTaxPreview.tsx,1.00,redirect,/tax-tools/pfwithdrawal-tax-preview/
+pfwithdrawaltaxpreview,/tax-tools/pfwithdrawal-tax-preview/,no,src/app/tax-tools/pfwithdrawal-tax-preview/PFWithdrawalTaxPreviewClient.tsx,1.00,keep,
+pfvsnpstaxgrowthcomparison,/tax-tools/p-fvs-n-p-s-tax-growth-comparison/,no,src/app/tax-tools/p-fvs-n-p-s-tax-growth-comparison/PFvsNPSTaxGrowthComparison.tsx,1.00,redirect,/tax-tools/pfvs-npstax-growth-comparison/
+pfvsnpstaxgrowthcomparison,/tax-tools/pfvs-npstax-growth-comparison/,no,src/app/tax-tools/pfvs-npstax-growth-comparison/PFvsNPSTaxGrowthComparisonClient.tsx,1.00,keep,
+stcgltcgclassifier,/tax-tools/s-t-c-g-l-t-c-g-classifier/,no,src/app/tax-tools/s-t-c-g-l-t-c-g-classifier/STCGLTCGClassifier.tsx,1.00,redirect,/tax-tools/stcgltcgclassifier/
+stcgltcgclassifier,/tax-tools/stcgltcgclassifier/,no,src/app/tax-tools/stcgltcgclassifier/STCGLTCGClassifierClient.tsx,1.00,keep,
+section80ctallyanalyzer,/tax-tools/section80-c-tally-analyzer/,no,src/app/tax-tools/section80-c-tally-analyzer/Section80CTallyAnalyzer.tsx,1.00,redirect,/tax-tools/section80ctally-analyzer/
+section80ctallyanalyzer,/tax-tools/section80ctally-analyzer/,no,src/app/tax-tools/section80ctally-analyzer/Section80CTallyAnalyzerClient.tsx,1.00,keep,
+switchmftaxcalculator,/tax-tools/switch-m-f-tax-calculator/,no,src/app/tax-tools/switch-m-f-tax-calculator/SwitchMFTaxCalculator.tsx,1.00,redirect,/tax-tools/switch-mftax-calculator/
+switchmftaxcalculator,/tax-tools/switch-mftax-calculator/,no,src/app/tax-tools/switch-mftax-calculator/SwitchMFTaxCalculatorClient.tsx,1.00,keep,
+tdsimpactvisualizerongains,/tax-tools/t-d-s-impact-visualizer-on-gains/,no,src/app/tax-tools/t-d-s-impact-visualizer-on-gains/TDSImpactVisualizerOnGains.tsx,1.00,redirect,/tax-tools/tdsimpact-visualizer-on-gains/
+tdsimpactvisualizerongains,/tax-tools/tdsimpact-visualizer-on-gains/,no,src/app/tax-tools/tdsimpact-visualizer-on-gains/TDSImpactVisualizerOnGainsClient.tsx,1.00,keep,
+taxsavingswithsection54ec54f,/tax-tools/tax-savings-with-section54-e-c54-f/,no,src/app/tax-tools/tax-savings-with-section54-e-c54-f/TaxSavingsWithSection54EC54F.tsx,1.00,redirect,/tax-tools/tax-savings-with-section54ec54f/
+taxsavingswithsection54ec54f,/tax-tools/tax-savings-with-section54ec54f/,no,src/app/tax-tools/tax-savings-with-section54ec54f/TaxSavingsWithSection54EC54FClient.tsx,1.00,keep,
+traderturnoverestimatoritr,/tax-tools/trader-turnover-estimator-i-t-r/,no,src/app/tax-tools/trader-turnover-estimator-i-t-r/TraderTurnoverEstimatorITR.tsx,1.00,redirect,/tax-tools/trader-turnover-estimator-itr/
+traderturnoverestimatoritr,/tax-tools/trader-turnover-estimator-itr/,yes,src/app/tax-tools/trader-turnover-estimator-itr/TraderTurnoverEstimatorITRClient.tsx,1.00,keep,
+turnovercalculatoritr,/tax-tools/turnover-calculator-i-t-r/,no,src/app/tax-tools/turnover-calculator-i-t-r/TurnoverCalculatorITR.tsx,1.00,redirect,/tax-tools/turnover-calculator-itr/
+turnovercalculatoritr,/tax-tools/turnover-calculator-itr/,yes,src/app/tax-tools/turnover-calculator-itr/TurnoverCalculatorITRClient.tsx,1.00,keep,
+budgetcalculator,/tools/budget-calculator/,yes,src/app/tools/budget-calculator/BudgetCalculatorClient.tsx,1.00,keep,
+budgetcalculator,/calculators/budget-calculator/,no,calculators/[id] dispatcher,,review,/tools/budget-calculator/
+compoundinterestcalculator,/tools/compound-interest-calculator/,yes,src/app/tools/compound-interest-calculator/CompoundInterestCalculatorClient.tsx,,review,/calculators/compound-interest-calculator/
+compoundinterestcalculator,/calculators/compound-interest-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+emergencyfundcalculator,/tools/emergency-fund-calculator/,yes,src/app/tools/emergency-fund-calculator/EmergencyFundCalculatorClient.tsx,,review,/calculators/emergency-fund-calculator/
+emergencyfundcalculator,/calculators/emergency-fund-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+homeloancalculator,/tools/home-loan-calculator/,yes,src/app/tools/home-loan-calculator/HomeLoanCalculatorClient.tsx,,review,/calculators/home-loan-calculator/
+homeloancalculator,/calculators/home-loan-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+incometaxcalculator,/tools/income-tax-calculator/,yes,src/app/tools/income-tax-calculator/IncomeTaxCalculatorClient.tsx,1.00,keep,
+incometaxcalculator,/calculators/income-tax-calculator/,no,calculators/[id] dispatcher,,review,/tools/income-tax-calculator/
+liquidfundcalculator,/tools/liquid-fund-calculator/,no,src/app/tools/liquid-fund-calculator/LiquidFundCalculatorClient.tsx,,review,/calculators/liquid-fund-calculator/
+liquidfundcalculator,/calculators/liquid-fund-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+educationcostvisualizer,/tools/marketing/education-cost-visualizer/,yes,src/app/tools/marketing/education-cost-visualizer/EducationCostVisualizerClient.tsx,,review,/calculators/education-cost-visualizer/
+educationcostvisualizer,/calculators/education-cost-visualizer/,yes,calculators/[id] dispatcher,1.00,keep,
+emailsignaturegenerator,/tools/marketing/email-signature-generator/,yes,src/app/tools/marketing/email-signature-generator/EmailSignatureGeneratorClient.tsx,,review,/calculators/email-signature-generator/
+emailsignaturegenerator,/calculators/email-signature-generator/,yes,calculators/[id] dispatcher,1.00,keep,
+investmentriskprofiler,/tools/marketing/investment-risk-profiler/,yes,src/app/tools/marketing/investment-risk-profiler/InvestmentRiskProfilerClient.tsx,,review,/calculators/investment-risk-profiler/
+investmentriskprofiler,/calculators/investment-risk-profiler/,yes,calculators/[id] dispatcher,1.00,keep,
+loansavingsvisualizer,/tools/marketing/loan-savings-visualizer/,yes,src/app/tools/marketing/loan-savings-visualizer/LoanSavingsVisualizerClient.tsx,,review,/calculators/loan-savings-visualizer/
+loansavingsvisualizer,/calculators/loan-savings-visualizer/,yes,calculators/[id] dispatcher,1.00,keep,
+postermaker,/tools/marketing/poster-maker/,yes,src/app/tools/marketing/poster-maker/PosterMakerClient.tsx,,review,/calculators/poster-maker/
+postermaker,/calculators/poster-maker/,yes,calculators/[id] dispatcher,1.00,keep,
+referralmessagebuilder,/tools/marketing/referral-message-builder/,yes,src/app/tools/marketing/referral-message-builder/ReferralMessageBuilderClient.tsx,,review,/calculators/referral-message-builder/
+referralmessagebuilder,/calculators/referral-message-builder/,yes,calculators/[id] dispatcher,1.00,keep,
+retirementscorecard,/tools/marketing/retirement-scorecard/,yes,src/app/tools/marketing/retirement-scorecard/RetirementScorecardClient.tsx,,review,/calculators/retirement-scorecard/
+retirementscorecard,/calculators/retirement-scorecard/,yes,calculators/[id] dispatcher,1.00,keep,
+roicomparisondesigner,/tools/marketing/roicomparison-designer/,no,src/app/tools/marketing/roicomparison-designer/ROIComparisonDesignerClient.tsx,,review,/calculators/roi-comparison-designer/
+roicomparisondesigner,/calculators/roi-comparison-designer/,yes,calculators/[id] dispatcher,1.00,keep,
+sipdelayvisualizer,/tools/marketing/sipdelay-visualizer/,no,src/app/tools/marketing/sipdelay-visualizer/SIPDelayVisualizerClient.tsx,,review,/calculators/sip-delay-visualizer/
+sipdelayvisualizer,/calculators/sip-delay-visualizer/,yes,calculators/[id] dispatcher,1.00,keep,
+taxbucketvisualizer,/tools/marketing/tax-bucket-visualizer/,yes,src/app/tools/marketing/tax-bucket-visualizer/TaxBucketVisualizerClient.tsx,,review,/calculators/tax-bucket-visualizer/
+taxbucketvisualizer,/calculators/tax-bucket-visualizer/,yes,calculators/[id] dispatcher,1.00,keep,
+personalloancalculator,/tools/personal-loan-calculator/,yes,src/app/tools/personal-loan-calculator/PersonalLoanCalculatorClient.tsx,,review,/calculators/personal-loan-calculator/
+personalloancalculator,/calculators/personal-loan-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+promodesigner,/tools/promo-designer/,yes,src/app/tools/promo-designer/PromoDesignerClient.tsx,1.00,keep,
+promodesigner,/calculators/promo-designer/,no,calculators/[id] dispatcher,,review,/tools/promo-designer/
+retirementcalculator,/tools/retirement-calculator/,yes,src/app/tools/retirement-calculator/RetirementCalculatorClient.tsx,,review,/calculators/retirement-calculator/
+retirementcalculator,/calculators/retirement-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
+sipcalculator,/tools/sipcalculator/,no,src/app/tools/sipcalculator/SIPCalculatorClient.tsx,,review,/calculators/sip-calculator/
+sipcalculator,/calculators/sip-calculator/,no,calculators/[id] dispatcher,1.00,keep,
