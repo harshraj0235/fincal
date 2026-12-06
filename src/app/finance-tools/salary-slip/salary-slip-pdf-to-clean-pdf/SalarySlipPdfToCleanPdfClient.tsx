@@ -1,8 +1,6 @@
 "use client";
 import React, { useEffect, useRef, useState } from 'react';
 
-import html2canvas from 'html2canvas';
-import jsPDF from 'jspdf';
 
 const SalarySlipPdfToCleanPdf: React.FC = () => {
   const [fields, setFields] = useState<Record<string, string>>({
@@ -26,9 +24,9 @@ const SalarySlipPdfToCleanPdf: React.FC = () => {
 
   const generatePDF = async () => {
     if (!ref.current) return;
-    const canvas = await html2canvas(ref.current, { scale: 2, useCORS: true, allowTaint: true });
+    const canvas = await (await import('html2canvas')).default(ref.current, { scale: 2, useCORS: true, allowTaint: true });
     const imgData = canvas.toDataURL('image/png');
-    const pdf = new jsPDF('p', 'mm', 'a4');
+    const pdf = new (await import('jspdf')).default('p', 'mm', 'a4');
     const imgWidth = 210; const pageHeight = 295; const imgHeight = (canvas.height * imgWidth) / canvas.width;
     let heightLeft = imgHeight; let position = 0;
     pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);
@@ -59,7 +57,7 @@ const SalarySlipPdfToCleanPdf: React.FC = () => {
   };
   const downloadPNG = async () => {
     if (!ref.current) return;
-    const canvas = await html2canvas(ref.current, { scale: 2, useCORS: true, allowTaint: true });
+    const canvas = await (await import('html2canvas')).default(ref.current, { scale: 2, useCORS: true, allowTaint: true });
     const link = document.createElement('a');
     link.href = canvas.toDataURL('image/png');
     link.download = 'clean-payslip.png';

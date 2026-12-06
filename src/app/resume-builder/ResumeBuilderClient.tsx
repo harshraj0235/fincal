@@ -7,8 +7,6 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Download, Mail, Phone, MapPin, Globe,  User, Code, Award, FileText, GraduationCap, Plus, Trash2, Minus, Briefcase } from "lucide-react";
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 
 // Types
 interface PersonalInfo {
@@ -69,7 +67,7 @@ const generatePDF = async (resumeData: ResumeData) => {
 
     await new Promise(resolve => setTimeout(resolve, 500));
 
-    const canvas = await html2canvas(element, {
+    const canvas = await (await import('html2canvas')).default(element, {
       scale: 2,
       useCORS: true,
       allowTaint: true,
@@ -91,7 +89,7 @@ const generatePDF = async (resumeData: ResumeData) => {
 
     const imgData = canvas.toDataURL('image/png', 1.0);
     
-    const pdf = new jsPDF({
+    const pdf = new (await import('jspdf')).default({
       orientation: 'portrait',
       unit: 'mm',
       format: 'a4',

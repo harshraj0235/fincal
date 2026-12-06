@@ -1,7 +1,11 @@
 "use client";
 import React, { useState, useMemo, useEffect } from 'react';
 
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip as RechartsTooltip, ResponsiveContainer, Cell, PieChart, Pie, Sector } from 'recharts';
+import dynamic from 'next/dynamic';
+
+// Charts are display-only; recharts loads after the calculator so the form is usable sooner.
+const TaxComparisonBar = dynamic(() => import('./TaxCharts').then((m) => m.TaxComparisonBar), { ssr: false });
+const IncomeBreakdownPie = dynamic(() => import('./TaxCharts').then((m) => m.IncomeBreakdownPie), { ssr: false });
 
 import { CalculatorContentWrapper } from '@/components/CalculatorContentWrapper';
 import { computeIncomeTax, DEFAULT_TAX_YEAR, TAX_YEARS, type AgeBand, type TaxYear } from '@/lib/tax/incomeTax';
@@ -254,34 +258,14 @@ export default function IncomeTaxCalculator() {
 
               {/* Charts */}
               <div className="h-64 mt-4 relative">
-                <ResponsiveContainer width="100%" height="100%">
-                  <BarChart data={comparisonData} margin={{ top: 20, right: 30, left: 20, bottom: 5 }}>
-                    <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#f1f5f9" />
-                    <XAxis dataKey="name" axisLine={false} tickLine={false} tick={{ fontSize: 12, fontWeight: 700, fill: '#64748b' }} dy={10} />
-                    <RechartsTooltip cursor={{ fill: 'transparent' }} contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 25px rgba(0,0,0,0.1)', fontWeight: 700 }} formatter={(val: any) => `₹${val.toLocaleString('en-IN')}`} />
-                    <Bar dataKey="tax" radius={[6, 6, 0, 0]}>
-                      {comparisonData.map((entry, index) => (
-                        <Cell key={`cell-${index}`} fill={entry.name.includes('New') ? '#10b981' : '#3b82f6'} />
-                      ))}
-                    </Bar>
-                  </BarChart>
-                </ResponsiveContainer>
+                <TaxComparisonBar data={comparisonData} />
               </div>
             </div>
 
             <div className="tax-glass p-8 text-center flex flex-col items-center justify-center">
                 <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">Income Breakdown</h3>
                 <div className="h-48 w-full max-w-xs">
-                  <ResponsiveContainer width="100%" height="100%">
-                    <PieChart>
-                      <Pie data={pieData} cx="50%" cy="50%" innerRadius={60} outerRadius={80} paddingAngle={5} dataKey="value" stroke="none">
-                        {pieData.map((entry, index) => (
-                          <Cell key={`cell-${index}`} fill={entry.color} />
-                        ))}
-                      </Pie>
-                      <RechartsTooltip formatter={(val: any) => `₹${val.toLocaleString('en-IN')}`} contentStyle={{ borderRadius: '8px', border: 'none', boxShadow: '0 4px 12px rgba(0,0,0,0.1)' }} />
-                    </PieChart>
-                  </ResponsiveContainer>
+                  <IncomeBreakdownPie data={pieData} />
                 </div>
                 <div className="flex gap-6 mt-4">
                   <div className="flex items-center gap-2 text-xs font-bold text-slate-600"><span className="w-3 h-3 rounded-full bg-emerald-500"></span> Net Income</div>

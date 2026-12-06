@@ -34,6 +34,10 @@ const nextConfig: NextConfig = {
       })),
       // The take-home salary page had no calculator; the CTC to in-hand calculator now computes TDS itself.
       { source: "/calculators/take-home-salary-calculator", destination: "/calculators/ctc-calculator/", permanent: true },
+      // Component folders that were exposed as empty pages; the IPO dashboard is the real page.
+      { source: "/ipo/ipo-hub", destination: "/ipo/", permanent: true },
+      { source: "/ipo/ipo-detail", destination: "/ipo/", permanent: true },
+      { source: "/ipo/ipo-target-page", destination: "/ipo/", permanent: true },
       // Fallbacks for legacy URLs not in live-urls.json.
       // Pattern rules; growth/redirects.mjs leaves out entries these already cover.
       { source: "/hi/news/:category/:slug", destination: "/news/:slug", permanent: true },

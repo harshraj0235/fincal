@@ -1,7 +1,6 @@
 "use client";
 import Link from 'next/link';
 import React, { useMemo, useEffect, useState } from 'react';
-import jsPDF from 'jspdf';
 import { useRouter } from 'next/navigation';
 import { ChevronRight, ChevronUp } from 'lucide-react';
 import { loadGovSchemesData } from '@/data/lazyGovSchemesData';
@@ -513,8 +512,8 @@ function KishorEMIPanel({ amount, tenure, rate }: { amount: number; tenure: numb
       <div className="mt-4">
         <button
           className="px-4 py-2 rounded bg-green-600 hover:bg-green-700 text-white text-sm"
-          onClick={() => {
-            const doc = new jsPDF();
+          onClick={async () => {
+            const doc = new (await import('jspdf')).default();
             doc.setFontSize(14);
             doc.text('MUDRA Kishor Loan EMI Summary', 14, 18);
             doc.setFontSize(11);
@@ -574,8 +573,8 @@ function MahilaCalculator() {
       <div>
         <button
           className="px-4 py-2 rounded bg-pink-600 hover:bg-pink-700 text-white text-sm"
-          onClick={() => {
-            const doc = new jsPDF();
+          onClick={async () => {
+            const doc = new (await import('jspdf')).default();
             doc.setFontSize(14);
             doc.text('Mahila Samman Savings Maturity Summary', 14, 18);
             doc.setFontSize(11);
@@ -594,4 +593,4 @@ function MahilaCalculator() {
   );
 }
 
-export default GovernmentSchemePost;
+export default GovernmentSchemePost;

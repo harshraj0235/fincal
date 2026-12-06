@@ -1050,3 +1050,9 @@ input[type="radio"] {
 .animate-slide-in-left {
   animation: slide-in-left 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
+/* Lightweight menu animations (replaces framer-motion in the header) */
+@keyframes mc-fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes mc-slide-in { from { transform: translateX(-100%); } to { transform: none; } }
+.mc-fade { animation: mc-fade-in 0.15s ease-out; }
+.mc-slide { animation: mc-slide-in 0.25s ease-out; }
+@media (prefers-reduced-motion: reduce) { .mc-fade, .mc-slide { animation: none; } }

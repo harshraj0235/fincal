@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import ClientComponent from './ipo-hub/IpoHubClient';
+import { ipoHubData } from './ipoSummaries';
 
 export const metadata: Metadata = {
   title: 'IPO Dashboard 2026 - Upcoming IPOs, GMP, Allotment Status | MoneyCal',
@@ -10,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <ClientComponent />;
+  return <ClientComponent initialData={ipoHubData()} />;
 }

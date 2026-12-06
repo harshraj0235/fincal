@@ -2,7 +2,6 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { IndianRupee, TrendingUp, HelpCircle, Lightbulb, AlertTriangle, ArrowRight, Newspaper } from 'lucide-react';
-import { contentRegistry } from '@/cms-content/contentRegistry';
 import { getNewsCategoryForCalculator } from '@/utils/siloMapper';
 import { BannerAd } from './BannerAd';
 
@@ -52,9 +51,16 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
   calculatorId
 }) => {
   const newsCategory = calculatorId ? getNewsCategoryForCalculator(calculatorId) : undefined;
-  const relatedNews = newsCategory 
-    ? contentRegistry.filter(a => a.category === newsCategory).slice(0, 3)
-    : [];
+  // The news registry is large, so related stories load after the calculator is interactive.
+  const [relatedNews, setRelatedNews] = useState<{ slug: string; title: string; category: string; [key: string]: any }[]>([]);
+  useEffect(() => {
+    if (!newsCategory) return;
+    let mounted = true;
+    import('@/cms-content/contentRegistry').then(({ contentRegistry }) => {
+      if (mounted) setRelatedNews(contentRegistry.filter((a) => a.category === newsCategory).slice(0, 3));
+    });
+    return () => { mounted = false; };
+  }, [newsCategory]);
 
   const [adPositionVariant, setAdPositionVariant] = useState<number>(1);
   useEffect(() => {
@@ -262,7 +268,7 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
             {relatedNews.map((article) => (
               <Link
                 key={article.id}
-                href={`/news/${article.category}/${article.slug}`}
+                href={`/news/${article.slug}/`}
                 className="group flex flex-col bg-slate-50 rounded-2xl overflow-hidden hover:bg-white hover:shadow-lg transition-all border border-transparent hover:border-blue-100"
               >
                 <div className="h-32 overflow-hidden">

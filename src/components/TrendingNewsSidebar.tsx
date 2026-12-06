@@ -78,7 +78,7 @@ export const TrendingNewsSidebar: React.FC<TrendingNewsSidebarProps> = ({ curren
           return (
             <Link
               key={article.id}
-              href={`/news/${article.category}/${article.slug}`}
+              href={`/news/${article.slug}/`}
               className="block p-4 hover:bg-neutral-50 transition-colors group"
             >
               <div className="flex gap-3">

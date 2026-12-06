@@ -8,8 +8,6 @@ import WhatsAppBanner from '@/components/WhatsAppBanner';
 
 import { findGoldTool } from '@/data/goldTools';
 import { ArrowLeft, Download, Link as LinkIcon } from 'lucide-react';
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 import { BarChart } from '@/components/BarChart';
 import { ResultChart } from '@/components/ResultChart';
 import ToolArticle from '@/components/ToolArticle';
@@ -620,9 +618,9 @@ const GoldToolPage: React.FC = () => {
 
   const downloadPDF = async () => {
     if (!resultsRef.current) return;
-    const canvas = await html2canvas(resultsRef.current, { scale: 2, useCORS: true, allowTaint: true });
+    const canvas = await (await import('html2canvas')).default(resultsRef.current, { scale: 2, useCORS: true, allowTaint: true });
     const imgData = canvas.toDataURL('image/png');
-    const pdf = new jsPDF('p', 'mm', 'a4');
+    const pdf = new (await import('jspdf')).default('p', 'mm', 'a4');
     const imgWidth = 210; const pageHeight = 295; const imgHeight = (canvas.height * imgWidth) / canvas.width;
     let heightLeft = imgHeight; let position = 0;
     pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);

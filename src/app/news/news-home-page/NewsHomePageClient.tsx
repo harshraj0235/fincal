@@ -204,7 +204,7 @@ const NewsHomePage: React.FC = () => {
               {/* Main Feature */}
               <div className="lg:col-span-8 h-full">
                 <Link
-                  href={`/news/${featuredArticle.category}/${featuredArticle.slug}`}
+                  href={`/news/${featuredArticle.slug}/`}
                   className="group relative flex flex-col h-full bg-slate-900 rounded-[2.5rem] overflow-hidden shadow-2xl"
                 >
                   <img
@@ -244,7 +244,7 @@ const NewsHomePage: React.FC = () => {
                 {trendingArticles.map((art) => (
                   <Link
                     key={art.id}
-                    href={`/news/${art.category}/${art.slug}`}
+                    href={`/news/${art.slug}/`}
                     className="flex gap-4 group p-2 hover:bg-white hover:shadow-xl hover:shadow-slate-200/50 rounded-2xl transition-all"
                   >
                     <div className="w-24 h-24 flex-shrink-0 rounded-2xl overflow-hidden bg-slate-200">
@@ -304,7 +304,7 @@ const NewsHomePage: React.FC = () => {
                     transition={{ duration: 0.3, delay: index * 0.05 }}
                   >
                     <Link
-                      href={`/news/${article.category}/${article.slug}`}
+                      href={`/news/${article.slug}/`}
                       className="group flex flex-col h-full bg-white rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-2xl hover:shadow-blue-900/5 hover:-translate-y-2 transition-all duration-300"
                     >
                       <div className="relative aspect-[16/10] overflow-hidden rounded-t-[2rem]">

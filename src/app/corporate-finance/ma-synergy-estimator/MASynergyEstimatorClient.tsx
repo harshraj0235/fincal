@@ -7,8 +7,6 @@ import Link from 'next/link';
 import SEOHelmet from '@/components/SEOHelmet';
 import WhatsAppBanner from '@/components/WhatsAppBanner';
 
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 
 export const MASynergyEstimator: React.FC = () => {
   const router = useRouter();
@@ -215,14 +213,14 @@ export const MASynergyEstimator: React.FC = () => {
     if (!resultsRef.current) return;
 
     try {
-      const canvas = await html2canvas(resultsRef.current, {
+      const canvas = await (await import('html2canvas')).default(resultsRef.current, {
         scale: 2,
         useCORS: true,
         allowTaint: true
       });
       
       const imgData = canvas.toDataURL('image/png');
-      const pdf = new jsPDF('p', 'mm', 'a4');
+      const pdf = new (await import('jspdf')).default('p', 'mm', 'a4');
       
       const imgWidth = 210;
       const pageHeight = 295;

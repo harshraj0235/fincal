@@ -6,8 +6,6 @@ import { ArrowLeft, Zap, TrendingUp, DollarSign, BarChart3, Download, IndianRupe
 
 import WhatsAppBanner from '@/components/WhatsAppBanner';
 
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 
 type ScenarioInputs = {
   baseRevenue: number; // ₹ Cr
@@ -108,9 +106,9 @@ const ScenarioAnalysisSimulator: React.FC = () => {
 
   const downloadPDF = async () => {
     if (!resultsRef.current) return;
-    const canvas = await html2canvas(resultsRef.current, { scale: 2, useCORS: true, allowTaint: true });
+    const canvas = await (await import('html2canvas')).default(resultsRef.current, { scale: 2, useCORS: true, allowTaint: true });
     const imgData = canvas.toDataURL('image/png');
-    const pdf = new jsPDF('p', 'mm', 'a4');
+    const pdf = new (await import('jspdf')).default('p', 'mm', 'a4');
     const imgWidth = 210;
     const pageHeight = 295;
     const imgHeight = (canvas.height * imgWidth) / canvas.width;

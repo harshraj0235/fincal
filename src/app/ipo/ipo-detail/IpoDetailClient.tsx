@@ -1,38 +1,16 @@
-"use client";
+// Server component: the review has no interactive parts, so it ships no component JavaScript.
 import Link from 'next/link';
-import React, { useState, useEffect } from 'react';
-import { useParams } from 'next/navigation';
-import { fetchIpoBySlug, allIpoData } from '@/services/ipoApi';
+import React from 'react';
 import { IpoDetails, IpoFinancial } from '@/types/ipo';
+
+export type RelatedIpo = Pick<IpoDetails, 'id' | 'slug' | 'name' | 'type' | 'expectedGmp'>;
 
 import { ArrowLeft, TrendingUp, TrendingDown, ShieldAlert, BarChart3, AlertCircle, Calendar, CheckCircle, IndianRupee, Info, Target, Users, Building2 } from 'lucide-react';
 import AlsoRead from '@/components/AlsoRead';
+import { FallbackImage } from '@/components/FallbackImage';
 
-const IpoDetail: React.FC = () => {
-    const { slug } = (useParams<{ slug: string }>() || {});
-    const [ipo, setIpo] = useState<IpoDetails | null>(null);
-    const [loading, setLoading] = useState(true);
-
-    useEffect(() => {
-        const loadIpo = async () => {
-            setLoading(true);
-            if (slug) {
-                const data = await fetchIpoBySlug(slug);
-                setIpo(data);
-            }
-            setLoading(false);
-        };
-        loadIpo();
-    }, [slug]);
-
-    if (loading) {
-        return (
-            <div className="min-h-screen flex items-center justify-center bg-[#F8FAFC]">
-                <div className="w-12 h-12 border-4 border-slate-200 border-t-blue-600 rounded-full animate-spin"></div>
-            </div>
-        );
-    }
-
+// Rendered with data from the server so the full review is in the HTML Google crawls.
+const IpoDetail: React.FC<{ ipo: IpoDetails | null; related: RelatedIpo[] }> = ({ ipo, related }) => {
     if (!ipo) {
         return (
             <>
@@ -51,7 +29,6 @@ const IpoDetail: React.FC = () => {
     const isPremium = ipo.expectedGmp > 0;
     const gmpStatus = isPremium ? "पॉजिटिव (Positive)" : "नेगेटिव या फ्लैट (Negative/Flat)";
     const recommendation = ipo.expectedGmpPercentage >= 15 ? "मजबूत लिस्टिंग गेन की संभावना (Strong Listing Gains Expected)" : "सावधानी से निवेश करें (Invest Cautiously)";
-    const today = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 
     return (
         <>
@@ -82,7 +59,7 @@ const IpoDetail: React.FC = () => {
                                 {ipo.status}
                             </span>
                             <span className="px-2.5 py-1 text-xs font-medium text-slate-400 bg-slate-50 rounded-md">
-                                Updated: {today}
+                                Listing: {ipo.listingDate}
                             </span>
                         </div>
 
@@ -128,14 +105,11 @@ const IpoDetail: React.FC = () => {
                 {/* ─── Featured Image ─── */}
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
                     <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-slate-100">
-                        <img
+                        <FallbackImage
                             src={ipo.featuredImage || '/images/ipo-banner-default.png'}
                             alt={`${ipo.name} IPO Analysis and Details`}
                             className="w-full h-full object-cover"
-                            onError={(e) => {
-                                e.currentTarget.onerror = null;
-                                e.currentTarget.src = '/images/ipo-banner-default.png';
-                            }}
+                            fallback="/images/ipo-banner-default.png"
                         />
                         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/60 to-transparent p-6 pt-12">
                             <span className="text-white/90 text-sm font-medium backdrop-blur-md bg-white/10 px-4 py-2 rounded-full border border-white/20">
@@ -584,8 +558,7 @@ const IpoDetail: React.FC = () => {
                         {/* Recommendation Feature: Also Read */}
                         <div className="mt-12">
                             <AlsoRead
-                                items={allIpoData
-                                    .filter(item => item.slug !== slug)
+                                items={related
                                     .slice(0, 3)
                                     .map(relatedIpo => ({
                                         title: `${relatedIpo.name} IPO Review: GMP & Details`,
@@ -602,8 +575,7 @@ const IpoDetail: React.FC = () => {
                                 अन्य महत्वपूर्ण आईपीओ रिव्यू (Related IPO Reviews)
                             </h2>
                             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                                {allIpoData
-                                    .filter(item => item.slug !== slug)
+                                {related
                                     .slice(0, 6)
                                     .map(relatedIpo => (
                                         <Link

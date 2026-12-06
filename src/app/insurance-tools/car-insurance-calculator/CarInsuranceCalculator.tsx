@@ -3,8 +3,6 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { ArrowLeft, Car, IndianRupee, TrendingUp, AlertCircle, Shield, Download, Link as LinkIcon } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 
 import WhatsAppBanner from '@/components/WhatsAppBanner';
 
@@ -138,14 +136,14 @@ export const CarInsuranceCalculator: React.FC = () => {
     if (!resultsRef.current) return;
     
     try {
-      const canvas = await html2canvas(resultsRef.current, {
+      const canvas = await (await import('html2canvas')).default(resultsRef.current, {
         scale: 2,
         useCORS: true,
         allowTaint: true
       });
       
       const imgData = canvas.toDataURL('image/png');
-      const pdf = new jsPDF('p', 'mm', 'a4');
+      const pdf = new (await import('jspdf')).default('p', 'mm', 'a4');
       
       const imgWidth = 210;
       const pageHeight = 295;

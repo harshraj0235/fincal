@@ -54,5 +54,10 @@ export default async function IpoDetailPage({ params }: { params: Promise<{ slug
     notFound();
   }
 
-  return <IpoDetailClient />;
+  const related = allIpoData
+    .filter((item) => item.slug !== ipo.slug)
+    .slice(0, 6)
+    .map(({ id, slug, name, type, expectedGmp }) => ({ id, slug, name, type, expectedGmp }));
+
+  return <IpoDetailClient ipo={ipo} related={related} />;
 }

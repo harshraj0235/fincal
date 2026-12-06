@@ -6,7 +6,6 @@ import {
     CheckCircle, RefreshCcw, TrendingUp, Shield
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import html2canvas from 'html2canvas';
 
 
 /* ─────────────────────────────────────────────────────────────────────────── */
@@ -60,7 +59,7 @@ export const LoanSavingsVisualizer: React.FC = () => {
         if (!bannerRef.current) return;
         setIsExporting(true);
         try {
-            const canvas = await html2canvas(bannerRef.current, { scale: 2, useCORS: true });
+            const canvas = await (await import('html2canvas')).default(bannerRef.current, { scale: 2, useCORS: true });
             const link = document.createElement('a');
             link.download = `moneycal-loan-savings-${Date.now()}.png`;
             link.href = canvas.toDataURL('image/png');

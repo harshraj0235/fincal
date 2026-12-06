@@ -155,7 +155,7 @@ const NewsCategoryPage: React.FC = () => {
             return (
               <Link
                 key={article.id}
-                href={`/news/${article.category}/${article.slug}`}
+                href={`/news/${article.slug}/`}
                 className="group flex flex-col bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg hover:border-blue-200 transition-all"
               >
                 <div className="flex-shrink-0 w-full h-36 sm:h-40 bg-gray-100 overflow-hidden">

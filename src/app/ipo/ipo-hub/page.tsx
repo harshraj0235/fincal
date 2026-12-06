@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import ClientComponent from './IpoHubClient';
+import { ipoHubData } from '../ipoSummaries';
 
 export const metadata: Metadata = {
   title: 'Ipo Hub | MoneyCal India',
@@ -11,5 +12,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <ClientComponent />;
+  return <ClientComponent initialData={ipoHubData()} />;
 }
