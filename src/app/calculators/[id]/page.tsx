@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import { getCalculatorById, calculatorCategories } from '@/data/calculatorData';
 import ClientCalculatorDispatcher from './ClientCalculatorDispatcher';
 import { notFound } from 'next/navigation';
+import Link from 'next/link';
 
 export async function generateStaticParams() {
   const ids: { id: string }[] = [];
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     openGraph: {
       title,
       description,
-      url: `https://moneycal.in/calculators/${resolvedParams.id}`,
+      url: `https://moneycal.in/calculators/${resolvedParams.id}/`,
       siteName: 'MoneyCal India',
       locale: 'en_IN',
       type: 'website',
@@ -102,8 +103,39 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
     };
   }
 
+  // 4. Breadcrumb + related tools: server-rendered links so every calculator connects to its neighbours.
+  const pageUrl = `https://moneycal.in/calculators/${resolvedParams.id}/`;
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://moneycal.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://moneycal.in/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": calculator.name, "item": pageUrl }
+    ]
+  };
+  const category = calculatorCategories.find((c) => c.calculators.some((x) => x.id === calculator.id));
+  const relatedIds = (calculator.relatedCalculators && calculator.relatedCalculators.length > 0)
+    ? calculator.relatedCalculators
+    : (category?.calculators ?? []).map((x) => x.id);
+  const related = relatedIds
+    .filter((id) => id !== calculator.id)
+    .map((id) => getCalculatorById(id))
+    .filter((x): x is NonNullable<typeof x> => Boolean(x))
+    .slice(0, 6);
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <nav aria-label="Breadcrumb" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 text-sm text-gray-500">
+        <ol className="flex flex-wrap items-center gap-1">
+          <li><Link href="/" className="hover:text-blue-700">Home</Link></li>
+          <li aria-hidden="true">›</li>
+          <li><Link href="/calculators/" className="hover:text-blue-700">Calculators</Link></li>
+          <li aria-hidden="true">›</li>
+          <li aria-current="page" className="text-gray-700">{calculator.name}</li>
+        </ol>
+      </nav>
       {/* Inject JSON-LD Schemas */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
@@ -111,6 +143,23 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
       
       {/* Client Component mounting the actual React tool */}
       <ClientCalculatorDispatcher calculatorId={resolvedParams.id} />
+      {related.length > 0 && (
+        <section aria-labelledby="related-calculators" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+          <h2 id="related-calculators" className="text-xl font-bold text-gray-900 mb-4">
+            Related calculators{category ? ` in ${category.name}` : ''}
+          </h2>
+          <ul className="grid sm:grid-cols-2 gap-3">
+            {related.map((r) => (
+              <li key={r.id}>
+                <Link href={`/calculators/${r.id}/`} className="block p-4 bg-white rounded-xl border border-gray-200 hover:border-blue-300">
+                  <span className="font-semibold text-gray-900">{r.name}</span>
+                  <span className="block text-sm text-gray-600 mt-1 line-clamp-2">{r.description}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </>
   );
 }

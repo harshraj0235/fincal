@@ -169,14 +169,7 @@ export const reduceHomeLoanInterestPrepayments2026: BlogPost = {
       "name": "MoneyCal Loan Prepayment Calculator",
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Web Browser",
-      "url": "/calculators/loan-prepayment-calculator",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": 4.9,
-        "reviewCount": 2120,
-        "bestRating": 5,
-        "worstRating": 1
-      }
+      "url": "/calculators/loan-prepayment-calculator"
     },
     {
       "@context": "https://schema.org",

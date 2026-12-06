@@ -87,7 +87,7 @@ export const calculatorCategories: CalculatorCategory[] = [
     name: 'Loan Calculators',
     description: 'Calculate EMIs, compare loans, and plan your borrowing with our comprehensive loan calculators',
     calculators: [
-      { id: 'loan-calculator', name: 'Advanced Loan Calculator', description: 'India\'s most intelligent loan Calculator with EMI calculation, prepayment planning, loan comparison & AI insights. Export to PDF/Excel', keywords: ['loan Calculator india', 'emi calculator', 'loan prepayment calculator', 'loan comparison tool', 'loan emi Calculator with prepayment', 'amortization schedule', 'home loan calculator', 'personal loan calculator'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'home-loan-calculator', 'personal-loan-calculator', 'loan-prepayment-calculator'] },
+      { id: 'loan-calculator', name: 'Advanced Loan Calculator', description: 'Loan calculator with EMI calculation, prepayment planning, loan comparison & AI insights. Export to PDF/Excel', keywords: ['loan Calculator india', 'emi calculator', 'loan prepayment calculator', 'loan comparison tool', 'loan emi Calculator with prepayment', 'amortization schedule', 'home loan calculator', 'personal loan calculator'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'home-loan-calculator', 'personal-loan-calculator', 'loan-prepayment-calculator'] },
       {
         id: 'emi-calculator',
         name: 'EMI Calculator',
@@ -129,7 +129,7 @@ export const calculatorCategories: CalculatorCategory[] = [
         id: 'home-loan-calculator',
         url: '/tools/home-loan-calculator',
         name: 'Home Loan Calculator',
-        description: 'Free Home Loan EMI Calculator India 2025. Calculate monthly EMI for ₹10L to ₹2Cr. Principal, interest, total payable. Amortization schedule. HDFC, SBI, ICICI rates.',
+        description: 'Free home loan EMI calculator for India. Calculate monthly EMI for ₹10L to ₹2Cr. Principal, interest, total payable. Amortization schedule. HDFC, SBI, ICICI rates.',
         keywords: ['home loan emi calculator', 'home loan calculator india', 'housing loan calculator', 'home loan interest calculator', 'emi per lakh home loan', 'amortization schedule home loan', 'hdfc home loan calculator', 'sbi home loan calculator', 'icici home loan calculator', 'mortgage calculator india'],
         category: 'Loan Calculators',
         relatedCalculators: ['emi-calculator', 'loan-affordability-calculator', 'loan-prepayment-calculator', 'stamp-duty-calculator', 'rent-vs-buy-calculator', 'income-tax-calculator'],
@@ -150,7 +150,7 @@ export const calculatorCategories: CalculatorCategory[] = [
         id: 'personal-loan-calculator',
         url: '/tools/personal-loan-calculator',
         name: 'Personal Loan Calculator',
-        description: 'Free Personal Loan EMI Calculator India 2025. Calculate EMI for ₹25K to ₹50L. HDFC, SBI, ICICI rates. Tenure 1-7 years. EMI per lakh, amortization. No signup.',
+        description: 'Free personal loan EMI calculator for India. Calculate EMI for ₹25K to ₹50L. HDFC, SBI, ICICI rates. Tenure 1-7 years. EMI per lakh, amortization. No signup.',
         keywords: ['personal loan emi calculator', 'personal loan calculator india', 'personal loan interest calculator', 'personal loan emi per lakh', 'instant personal loan calculator', 'hdfc personal loan calculator', 'sbi personal loan emi calculator', 'personal loan eligibility india', 'personal loan amortization schedule'],
         category: 'Loan Calculators',
         relatedCalculators: ['emi-calculator', 'loan-affordability-calculator', 'loan-comparison-calculator', 'loan-prepayment-calculator', 'home-loan-calculator', 'credit-card-emi-calculator', 'gold-loan-emi-calculator'],
@@ -398,7 +398,7 @@ export const calculatorCategories: CalculatorCategory[] = [
       {
         id: 'ppf-calculator',
         name: 'PPF Calculator',
-        description: 'Free PPF Calculator India 2025. Calculate PPF maturity, interest earned. ₹500-₹1.5L yearly. 15-50 years. 7.1% rate. EEE tax benefits. SBI, Post Office, banks.',
+        description: 'Free PPF calculator for India. Calculate PPF maturity, interest earned. ₹500-₹1.5L yearly. 15-50 years. 7.1% rate. EEE tax benefits. SBI, Post Office, banks.',
         keywords: ['ppf calculator', 'ppf calculator india', 'public provident fund calculator', 'ppf maturity calculator', 'ppf interest calculator 2025', 'ppf calculator online free', 'ppf calculator sbi', 'ppf 1.5 lakh return calculator', 'ppf tax benefit calculator', 'section 80c ppf calculator', 'ppf extension calculator', 'ppf withdrawal rules'],
         category: 'Investment Calculators',
         relatedCalculators: ['sukanya-samriddhi-calculator', 'nps-calculator', 'sip-calculator', 'fd-calculator', 'tax-saving-investment-calculator', 'compound-interest-calculator', 'income-tax-calculator'],

@@ -190,7 +190,7 @@ export default function Home() {
             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8 mt-8">
               {[
                 { icon: Calculator, label: '200+ Tools' },
-                { icon: Users, label: '10L+ Users' },
+                { icon: Users, label: 'English & Hindi' },
                 { icon: Shield, label: '100% Free' },
                 { icon: Sparkles, label: 'AI Powered' },
               ].map((badge) => (

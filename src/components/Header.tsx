@@ -188,9 +188,9 @@ export const Header: React.FC<HeaderProps> = () => {
               <IndianRupee className="w-5 h-5 text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-bold bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">
+              <span className="block text-xl font-bold bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">
                 MoneyCal
-              </h1>
+              </span>
             </div>
           </Link>
 

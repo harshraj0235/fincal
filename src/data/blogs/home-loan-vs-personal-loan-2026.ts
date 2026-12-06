@@ -187,14 +187,7 @@ export const homeLoanVsPersonalLoan2026: BlogPost = {
       "name": "MoneyCal Loan Comparison Calculator",
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Web Browser",
-      "url": "/calculators/loan-comparison-calculator",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": 4.8,
-        "reviewCount": 1760,
-        "bestRating": 5,
-        "worstRating": 1
-      }
+      "url": "/calculators/loan-comparison-calculator"
     },
     {
       "@context": "https://schema.org",

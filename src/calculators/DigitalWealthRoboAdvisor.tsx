@@ -1,7 +1,7 @@
 "use client";
 import React, { useState, useEffect } from 'react';
 import { formatCurrency } from '@/utils/calculatorUtils';
-import { IndianRupee, PieChart, TrendingUp, ArrowRight, AlertTriangle, Info, Check, ChevronDown, ChevronUp } from 'lucide-react';
+import { IndianRupee, PieChart, TrendingUp, ArrowRight, AlertTriangle, Info, Check, ChevronDown, ChevronUp, Calendar } from 'lucide-react';
 import { ResultChart } from '@/components/ResultChart';
 import SEOHelmet from '@/components/SEOHelmet';
 
