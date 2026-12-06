@@ -119,7 +119,7 @@ assetallocation,/tools/asset-allocation/,yes,src/app/tools/asset-allocation/Asse
 stockmarketbasics,/learn/investing/stock-market-basics/,no,src/app/learn/investing/stock-market-basics/StockMarketBasicsClient.tsx,0.13,review,/stock-market-basics/
 stockmarketbasics,/stock-market-basics/,no,src/app/stock-market-basics/StockMarketBasicsClient.tsx,1.00,keep,
 loans,/learn/loans/,yes,,1.00,keep,
-loans,/loans/,no,,0.14,review,/learn/loans/
+loans,/loans/,no,,0.17,review,/learn/loans/
 loanaffordabilitycalculator,/loan-tools/loan-affordability-calculator/,no,src/app/loan-tools/loan-affordability-calculator/LoanAffordabilityCalculator.tsx,,review,/calculators/loan-affordability-calculator/
 loanaffordabilitycalculator,/calculators/loan-affordability-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
 prepaymentcalculator,/loan-tools/prepayment-calculator/,yes,src/app/loan-tools/prepayment-calculator/PrepaymentCalculator.tsx,,review,/calculators/prepayment-calculator/

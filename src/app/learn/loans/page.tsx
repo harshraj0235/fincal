@@ -51,6 +51,9 @@ export default function Page() {
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900">Loan Basics</h1>
           </div>
           <p className="text-gray-600 text-lg mt-2">Comprehensive guides and lessons on loan basics in India.</p>
+          <p className="text-gray-600 mt-2">
+            Want numbers? See <Link href="/loans/" className="text-blue-600 underline">EMI tables for home, personal and car loans</Link>.
+          </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
           {lessons.map((lesson) => (

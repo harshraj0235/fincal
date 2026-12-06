@@ -82,6 +82,14 @@ export default function Page() {
         );
       })}
 
+      <h2 className="text-2xl font-semibold mb-3">Guides</h2>
+      <ul className="list-disc pl-6 mb-10 space-y-1">
+        <li><Link href="/learn/loans/" className="text-blue-700 hover:underline">Loan basics: all lessons</Link></li>
+        <li><Link href="/learn/loans/fixed-vs-floating-rates/" className="text-blue-700 hover:underline">Fixed vs floating interest rates</Link></li>
+        <li><Link href="/learn/loans/compare-loan-offers/" className="text-blue-700 hover:underline">How to compare loan offers</Link></li>
+        <li><Link href="/learn/loans/calculate-true-cost/" className="text-blue-700 hover:underline">The true cost of a loan</Link></li>
+      </ul>
+
       <p className="mb-10">
         Paying for a home on a salary? See <Link href="/salary/" className="text-blue-700 underline">in-hand salary by CTC</Link> and{' '}
         <Link href="/income-tax/" className="text-blue-700 underline">income tax by salary</Link>.
