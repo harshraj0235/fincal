@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Product Comparison Matrix | MoneyCal India',
   description: "Explore Product Comparison Matrix on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/product-comparison-matrix'
+    canonical: 'https://moneycal.in/tools/product-comparison-matrix/'
   }
 };
 

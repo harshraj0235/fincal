@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'CustomInvoiceGenerator | MoneyCal India',
   description: 'Free online CustomInvoiceGenerator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/custom-invoice-generator',
+    canonical: 'https://moneycal.in/invoicing-tools/custom-invoice-generator/',
   }
 };
 

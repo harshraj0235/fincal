@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Equity Vs Debt Split Recommender | MoneyCal India',
   description: "Explore Equity Vs Debt Split Recommender on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/equity-vs-debt-split-recommender'
+    canonical: 'https://moneycal.in/finance-tools/equity-vs-debt-split-recommender/'
   }
 };
 

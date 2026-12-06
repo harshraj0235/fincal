@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'MultiCurrencyInvoiceGenerator | MoneyCal India',
   description: 'Free online MultiCurrencyInvoiceGenerator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/multi-currency-invoice-generator',
+    canonical: 'https://moneycal.in/invoicing-tools/multi-currency-invoice-generator/',
   }
 };
 

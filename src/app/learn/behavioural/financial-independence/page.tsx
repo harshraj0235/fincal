@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Financial Independence | MoneyCal India',
   description: "Explore Financial Independence on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/behavioural/financial-independence'
+    canonical: 'https://moneycal.in/learn/behavioural/financial-independence/'
   }
 };
 

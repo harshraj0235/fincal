@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'ELSSLockin Vs Tax Benefit Visualizer | MoneyCal India',
   description: "Explore ELSSLockin Vs Tax Benefit Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/elsslockin-vs-tax-benefit-visualizer'
+    canonical: 'https://moneycal.in/tax-tools/elsslockin-vs-tax-benefit-visualizer/'
   }
 };
 

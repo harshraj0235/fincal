@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'How Calculated | MoneyCal India',
   description: "Explore How Calculated on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-score/how-calculated'
+    canonical: 'https://moneycal.in/learn/credit-score/how-calculated/'
   }
 };
 

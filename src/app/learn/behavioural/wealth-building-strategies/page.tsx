@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Wealth Building Strategies | MoneyCal India',
   description: "Explore Wealth Building Strategies on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/behavioural/wealth-building-strategies'
+    canonical: 'https://moneycal.in/learn/behavioural/wealth-building-strategies/'
   }
 };
 

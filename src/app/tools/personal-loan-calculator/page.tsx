@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Personal Loan Calculator | MoneyCal India',
   description: "Explore Personal Loan Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/personal-loan-calculator'
+    canonical: 'https://moneycal.in/tools/personal-loan-calculator/'
   }
 };
 

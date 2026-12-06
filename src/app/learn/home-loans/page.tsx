@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Home Loans - Learn Finance | MoneyCal India',
   description: 'Learn everything about home loans with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans'
+    canonical: 'https://moneycal.in/learn/home-loans/'
   }
 };
 

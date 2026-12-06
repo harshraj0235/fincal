@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'POTo Invoice Converter | MoneyCal India',
   description: "Explore POTo Invoice Converter on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/poto-invoice-converter'
+    canonical: 'https://moneycal.in/invoicing-tools/poto-invoice-converter/'
   }
 };
 

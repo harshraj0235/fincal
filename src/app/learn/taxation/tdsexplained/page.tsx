@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'TDSExplained | MoneyCal India',
   description: "Explore TDSExplained on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/taxation/tdsexplained'
+    canonical: 'https://moneycal.in/learn/taxation/tdsexplained/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'PERatio Calculator | MoneyCal India',
   description: "Explore PERatio Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/peratio-calculator'
+    canonical: 'https://moneycal.in/peratio-calculator/'
   }
 };
 

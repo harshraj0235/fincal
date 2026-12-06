@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Term Insurance Planner | MoneyCal India',
   description: 'Use our free Term Insurance Planner to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/insurance-tools/term-insurance-planner'
+    canonical: 'https://moneycal.in/insurance-tools/term-insurance-planner/'
   }
 };
 

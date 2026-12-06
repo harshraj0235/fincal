@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Cryptocurrency Guide | MoneyCal India',
   description: "Explore Cryptocurrency Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/advanced/cryptocurrency-guide'
+    canonical: 'https://moneycal.in/learn/advanced/cryptocurrency-guide/'
   }
 };
 

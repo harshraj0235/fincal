@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Gold & Silver Tools | MoneyCal',
   description: 'Track live gold rates, purity, and plan your precious metal investments.',
   alternates: {
-    canonical: 'https://moneycal.in/gold-tools'
+    canonical: 'https://moneycal.in/gold-tools/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Online Banking Guide | MoneyCal India',
   description: "Explore Online Banking Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/fintech/online-banking-guide'
+    canonical: 'https://moneycal.in/learn/fintech/online-banking-guide/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Nakshatra Festival | MoneyCal India',
   description: 'Use our free Nakshatra Festival to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/festival-tools/nakshatra-festival'
+    canonical: 'https://moneycal.in/festival-tools/nakshatra-festival/'
   }
 };
 

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Business Loans - Learn Finance | MoneyCal India',
   description: 'Learn everything about business loans with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/business-loans'
+    canonical: 'https://moneycal.in/learn/business-loans/'
   }
 };
 

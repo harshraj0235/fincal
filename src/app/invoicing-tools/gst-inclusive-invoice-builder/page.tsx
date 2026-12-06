@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTInclusiveInvoiceBuilder | MoneyCal India',
   description: 'Free online GSTInclusiveInvoiceBuilder tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/gst-inclusive-invoice-builder',
+    canonical: 'https://moneycal.in/invoicing-tools/gst-inclusive-invoice-builder/',
   }
 };
 

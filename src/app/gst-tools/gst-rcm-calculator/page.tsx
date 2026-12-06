@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTRCMCalculator | MoneyCal India',
   description: "Explore GSTRCMCalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstrcmcalculator'
+    canonical: 'https://moneycal.in/gst/gstrcmcalculator/'
   }
 };
 

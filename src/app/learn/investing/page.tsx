@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Investing & Wealth - Learn Finance | MoneyCal India',
   description: 'Learn everything about investing & wealth with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/investing'
+    canonical: 'https://moneycal.in/learn/investing/'
   }
 };
 

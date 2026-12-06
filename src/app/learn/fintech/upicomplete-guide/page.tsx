@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'UPIComplete Guide | MoneyCal India',
   description: "Explore UPIComplete Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/fintech/upicomplete-guide'
+    canonical: 'https://moneycal.in/learn/fintech/upicomplete-guide/'
   }
 };
 

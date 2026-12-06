@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'BankLockerFinder | MoneyCal India',
   description: 'Free online BankLockerFinder tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/calculators/bank-locker-finder',
+    canonical: 'https://moneycal.in/calculators/bank-locker-finder/',
   }
 };
 

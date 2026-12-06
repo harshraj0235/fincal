@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Cibil Impact | MoneyCal India',
   description: "Explore Cibil Impact on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-cards/cibil-impact'
+    canonical: 'https://moneycal.in/learn/credit-cards/cibil-impact/'
   }
 };
 

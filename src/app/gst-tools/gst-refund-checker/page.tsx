@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTRefund Checker Page | MoneyCal India',
   description: "Explore GSTRefund Checker Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstrefund-checker-page'
+    canonical: 'https://moneycal.in/gst/gstrefund-checker-page/'
   }
 };
 

@@ -17,7 +17,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: `${tool.seo?.title || tool.name} | Gold Tools | MoneyCal.in`,
     description: tool.seo?.description || tool.description,
     alternates: {
-      canonical: `https://moneycal.in/gold/${tool.slug}`,
+      canonical: `https://moneycal.in/gold/${tool.slug}/`,
     }
   };
 }

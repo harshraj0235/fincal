@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Write Blog | MoneyCal India',
   description: "Explore Write Blog on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/write-blog'
+    canonical: 'https://moneycal.in/write-blog/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Loan Repayment Options | MoneyCal India',
   description: "Explore Loan Repayment Options on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/loan-repayment-options'
+    canonical: 'https://moneycal.in/learn/loans/loan-repayment-options/'
   }
 };
 

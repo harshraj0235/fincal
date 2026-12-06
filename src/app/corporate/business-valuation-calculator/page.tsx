@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Business Valuation Calculator | MoneyCal India',
   description: "Explore Business Valuation Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/corporate/business-valuation-calculator'
+    canonical: 'https://moneycal.in/corporate/business-valuation-calculator/'
   }
 };
 

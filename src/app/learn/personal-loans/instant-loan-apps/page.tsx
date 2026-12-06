@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Instant Loan Apps | MoneyCal India',
   description: "Explore Instant Loan Apps on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/personal-loans/instant-loan-apps'
+    canonical: 'https://moneycal.in/learn/personal-loans/instant-loan-apps/'
   }
 };
 

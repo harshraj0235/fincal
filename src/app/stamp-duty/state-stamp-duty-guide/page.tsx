@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'State Stamp Duty Guide | MoneyCal India',
   description: "Explore State Stamp Duty Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/stamp-duty/state-stamp-duty-guide'
+    canonical: 'https://moneycal.in/stamp-duty/state-stamp-duty-guide/'
   }
 };
 

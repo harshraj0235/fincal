@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Outstanding Receivable Heatmap | MoneyCal India',
   description: 'Use our free Outstanding Receivable Heatmap to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/invoice-generator-business/outstanding-receivable-heatmap'
+    canonical: 'https://moneycal.in/invoice-generator-business/outstanding-receivable-heatmap/'
   }
 };
 

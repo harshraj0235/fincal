@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Reverse GSTCalculator Page | MoneyCal India',
   description: "Explore Reverse GSTCalculator Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/reverse-gstcalculator-page'
+    canonical: 'https://moneycal.in/gst/reverse-gstcalculator-page/'
   }
 };
 

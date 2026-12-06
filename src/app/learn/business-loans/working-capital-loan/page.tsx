@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Working Capital Loan | MoneyCal India',
   description: "Explore Working Capital Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/business-loans/working-capital-loan'
+    canonical: 'https://moneycal.in/learn/business-loans/working-capital-loan/'
   }
 };
 

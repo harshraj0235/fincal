@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Pongal Calendar | MoneyCal India',
   description: "Explore Pongal Calendar on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/pongal-calendar'
+    canonical: 'https://moneycal.in/festival/pongal-calendar/'
   }
 };
 

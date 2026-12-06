@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GKTopic Page | MoneyCal India',
   description: "Explore GKTopic Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gk/gktopic-page'
+    canonical: 'https://moneycal.in/gk/gktopic-page/'
   }
 };
 

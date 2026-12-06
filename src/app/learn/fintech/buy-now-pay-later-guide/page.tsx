@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Buy Now Pay Later Guide | MoneyCal India',
   description: "Explore Buy Now Pay Later Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/fintech/buy-now-pay-later-guide'
+    canonical: 'https://moneycal.in/learn/fintech/buy-now-pay-later-guide/'
   }
 };
 

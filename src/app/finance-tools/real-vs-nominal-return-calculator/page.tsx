@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Real Vs Nominal Return Calculator | MoneyCal India',
   description: "Explore Real Vs Nominal Return Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/real-vs-nominal-return-calculator'
+    canonical: 'https://moneycal.in/finance-tools/real-vs-nominal-return-calculator/'
   }
 };
 

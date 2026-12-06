@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Car Loan Basics | MoneyCal India',
   description: "Explore Car Loan Basics on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/car-loan-basics'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/car-loan-basics/'
   }
 };
 

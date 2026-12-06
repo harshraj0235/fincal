@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Billing Cycle | MoneyCal India',
   description: "Explore Billing Cycle on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-cards/billing-cycle'
+    canonical: 'https://moneycal.in/learn/credit-cards/billing-cycle/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Tax Benefits | MoneyCal India',
   description: "Explore Tax Benefits on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans/tax-benefits'
+    canonical: 'https://moneycal.in/learn/home-loans/tax-benefits/'
   }
 };
 

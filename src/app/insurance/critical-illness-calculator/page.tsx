@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Critical Illness Calculator | MoneyCal India',
   description: "Explore Critical Illness Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/insurance/critical-illness-calculator'
+    canonical: 'https://moneycal.in/insurance/critical-illness-calculator/'
   }
 };
 

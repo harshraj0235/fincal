@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Government Salary Slip Pdf To Excel | MoneyCal India',
   description: "Explore Government Salary Slip Pdf To Excel on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/salary-slip/government-salary-slip-pdf-to-excel'
+    canonical: 'https://moneycal.in/finance-tools/salary-slip/government-salary-slip-pdf-to-excel/'
   }
 };
 

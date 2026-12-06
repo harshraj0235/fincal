@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Retirement Calculator | MoneyCal India',
   description: "Explore Retirement Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/retirement-calculator'
+    canonical: 'https://moneycal.in/tools/retirement-calculator/'
   }
 };
 

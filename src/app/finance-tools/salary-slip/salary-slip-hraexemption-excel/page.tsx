@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Salary Slip HRAExemption Excel | MoneyCal India',
   description: "Explore Salary Slip HRAExemption Excel on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/salary-slip/salary-slip-hraexemption-excel'
+    canonical: 'https://moneycal.in/finance-tools/salary-slip/salary-slip-hraexemption-excel/'
   }
 };
 

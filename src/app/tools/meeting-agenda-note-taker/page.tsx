@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Meeting Agenda Note Taker | MoneyCal India',
   description: "Explore Meeting Agenda Note Taker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/meeting-agenda-note-taker'
+    canonical: 'https://moneycal.in/tools/meeting-agenda-note-taker/'
   }
 };
 

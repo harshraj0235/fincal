@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Vehicle Insurance | MoneyCal India',
   description: "Explore Vehicle Insurance on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/vehicle-insurance'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/vehicle-insurance/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Time Vs Billable Hours Graph | MoneyCal India',
   description: 'Use our free Time Vs Billable Hours Graph to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/invoice-generator-business/time-vs-billable-hours-graph'
+    canonical: 'https://moneycal.in/invoice-generator-business/time-vs-billable-hours-graph/'
   }
 };
 

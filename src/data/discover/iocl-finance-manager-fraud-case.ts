@@ -2,7 +2,7 @@ import { DiscoverArticle } from './types';
 
 export const ioclFinanceManagerFraudCase: DiscoverArticle = {
   id: "iocl-finance-manager-fraud-case",
-  title: "SHOCKING SCAM 🚨 IOCL Finance Manager Booked in ₹1.5 Crore Corporate Fraud Case",
+  title: "IOCL Finance Manager Booked in ₹1.5 Crore Corporate Fraud Case",
   slug: "iocl-finance-manager-fraud-case",
   snippet: "The CBI has registered a criminal case against a Senior Finance Manager at Indian Oil Corporation (IOCL) for allegedly orchestrating a ₹1.53 crore financial fraud. Read how the scam was executed.",
   coverImage: '/images/discover/top-business-trends-exploding.png',

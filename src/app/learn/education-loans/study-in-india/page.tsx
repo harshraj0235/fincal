@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Study In India | MoneyCal India',
   description: "Explore Study In India on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/education-loans/study-in-india'
+    canonical: 'https://moneycal.in/learn/education-loans/study-in-india/'
   }
 };
 

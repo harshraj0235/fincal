@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Calculate True Cost | MoneyCal India',
   description: "Explore Calculate True Cost on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/calculate-true-cost'
+    canonical: 'https://moneycal.in/learn/loans/calculate-true-cost/'
   }
 };
 

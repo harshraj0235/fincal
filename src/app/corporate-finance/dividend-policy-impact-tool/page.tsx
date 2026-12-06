@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'DividendPolicyImpactTool | MoneyCal India',
   description: 'Free online DividendPolicyImpactTool tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/corporate-finance/dividend-policy-impact-tool',
+    canonical: 'https://moneycal.in/corporate-finance/dividend-policy-impact-tool/',
   }
 };
 

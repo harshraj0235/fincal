@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Mutual Fund Switch Calculator | MoneyCal India',
   description: "Explore Mutual Fund Switch Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/mutual-fund-switch-calculator'
+    canonical: 'https://moneycal.in/finance-tools/mutual-fund-switch-calculator/'
   }
 };
 

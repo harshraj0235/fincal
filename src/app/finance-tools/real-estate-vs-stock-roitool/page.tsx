@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Real Estate Vs Stock ROITool | MoneyCal India',
   description: "Explore Real Estate Vs Stock ROITool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/real-estate-vs-stock-roitool'
+    canonical: 'https://moneycal.in/finance-tools/real-estate-vs-stock-roitool/'
   }
 };
 

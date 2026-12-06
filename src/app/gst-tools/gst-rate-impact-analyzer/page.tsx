@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTRate Impact Analyzer | MoneyCal India',
   description: "Explore GSTRate Impact Analyzer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstrate-impact-analyzer'
+    canonical: 'https://moneycal.in/gst/gstrate-impact-analyzer/'
   }
 };
 

@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: `${goldCity.name} Gold Rate Today | 22K & 24K Price | MoneyCal`,
       description: goldCity.description,
       keywords: goldCity.keywords.join(', '),
-      alternates: { canonical: `https://moneycal.in/${slug}` }
+      alternates: { canonical: `https://moneycal.in/${slug}/` }
     };
   }
 
@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: `${silverCity.name} Silver Rate Today | 1KG Price | MoneyCal`,
       description: silverCity.description,
       keywords: silverCity.keywords.join(', '),
-      alternates: { canonical: `https://moneycal.in/${slug}` }
+      alternates: { canonical: `https://moneycal.in/${slug}/` }
     };
   }
 
@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
       title: `${newsCat.name} News | MoneyCal India`,
       description: newsCat.description,
-      alternates: { canonical: `https://moneycal.in/${slug}` }
+      alternates: { canonical: `https://moneycal.in/${slug}/` }
     };
   }
 

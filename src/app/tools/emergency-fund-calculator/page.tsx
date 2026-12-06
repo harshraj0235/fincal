@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Emergency Fund Calculator | MoneyCal India',
   description: "Explore Emergency Fund Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/emergency-fund-calculator'
+    canonical: 'https://moneycal.in/tools/emergency-fund-calculator/'
   }
 };
 

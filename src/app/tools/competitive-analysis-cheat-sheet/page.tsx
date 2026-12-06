@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Competitive Analysis Cheat Sheet | MoneyCal India',
   description: "Explore Competitive Analysis Cheat Sheet on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/competitive-analysis-cheat-sheet'
+    canonical: 'https://moneycal.in/tools/competitive-analysis-cheat-sheet/'
   }
 };
 

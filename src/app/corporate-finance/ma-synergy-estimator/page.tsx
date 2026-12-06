@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'MASynergyEstimator | MoneyCal India',
   description: 'Free online MASynergyEstimator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/corporate-finance/ma-synergy-estimator',
+    canonical: 'https://moneycal.in/corporate-finance/ma-synergy-estimator/',
   }
 };
 

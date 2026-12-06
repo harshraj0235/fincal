@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Section80 C Tally Analyzer | MoneyCal India',
   description: 'Use our free Section80 C Tally Analyzer to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/section80-c-tally-analyzer'
+    canonical: 'https://moneycal.in/tax-tools/section80-c-tally-analyzer/'
   }
 };
 

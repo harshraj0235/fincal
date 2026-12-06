@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     description,
     keywords,
     alternates: {
-      canonical: `https://moneycal.in/calculators/${resolvedParams.id}`
+      canonical: `https://moneycal.in/calculators/${resolvedParams.id}/`
     },
     openGraph: {
       title,

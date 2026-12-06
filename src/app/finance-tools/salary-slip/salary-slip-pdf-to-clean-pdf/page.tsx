@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Salary Slip Pdf To Clean Pdf | MoneyCal India',
   description: "Explore Salary Slip Pdf To Clean Pdf on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/salary-slip/salary-slip-pdf-to-clean-pdf'
+    canonical: 'https://moneycal.in/finance-tools/salary-slip/salary-slip-pdf-to-clean-pdf/'
   }
 };
 

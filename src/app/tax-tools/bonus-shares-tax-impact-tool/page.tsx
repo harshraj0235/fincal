@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Bonus Shares Tax Impact Tool | MoneyCal India',
   description: 'Use our free Bonus Shares Tax Impact Tool to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/bonus-shares-tax-impact-tool'
+    canonical: 'https://moneycal.in/tax-tools/bonus-shares-tax-impact-tool/'
   }
 };
 

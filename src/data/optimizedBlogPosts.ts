@@ -188,7 +188,7 @@ export const optimizedBlogPosts: EnhancedBlogPost[] = [
     slug: "sip-calculator-mutual-fund-investment-planning-2025",
     title: "SIP Calculator 2025: Plan Your Mutual Fund Investment for Maximum Returns | Step-by-Step Guide",
     author: "Priya Sharma",
-    authorTitle: "Certified Financial Planner & Investment Advisor",
+    authorTitle: "Personal Finance Writer",
     authorImage: "/authors/priya-sharma.jpg",
     authorBio: "Priya Sharma is a SEBI-registered investment advisor with 12+ years of experience in mutual fund planning. She has helped 10,000+ investors achieve their financial goals through systematic investing.",
     

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Payment Reminder Tool | MoneyCal India',
   description: 'Use our free Payment Reminder Tool to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/invoice-generator-business/payment-reminder-tool'
+    canonical: 'https://moneycal.in/invoice-generator-business/payment-reminder-tool/'
   }
 };
 

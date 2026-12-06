@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTInvoice Generator | MoneyCal India',
   description: "Explore GSTInvoice Generator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstinvoice-generator'
+    canonical: 'https://moneycal.in/gst/gstinvoice-generator/'
   }
 };
 

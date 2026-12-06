@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Liquid Fund Calculator | MoneyCal India',
   description: "Explore Liquid Fund Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/liquid-fund-calculator'
+    canonical: 'https://moneycal.in/tools/liquid-fund-calculator/'
   }
 };
 

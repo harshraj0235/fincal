@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Budget Calculator | MoneyCal India',
   description: "Explore Budget Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/budget-calculator'
+    canonical: 'https://moneycal.in/tools/budget-calculator/'
   }
 };
 

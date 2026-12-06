@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'SIPWithdrawal Planner | MoneyCal India',
   description: "Explore SIPWithdrawal Planner on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/sipwithdrawal-planner'
+    canonical: 'https://moneycal.in/finance-tools/sipwithdrawal-planner/'
   }
 };
 

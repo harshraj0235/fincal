@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Scholarships Alternatives | MoneyCal India',
   description: "Explore Scholarships Alternatives on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/education-loans/scholarships-alternatives'
+    canonical: 'https://moneycal.in/learn/education-loans/scholarships-alternatives/'
   }
 };
 

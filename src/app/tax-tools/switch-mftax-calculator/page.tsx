@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Switch MFTax Calculator | MoneyCal India',
   description: "Explore Switch MFTax Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/switch-mftax-calculator'
+    canonical: 'https://moneycal.in/tax-tools/switch-mftax-calculator/'
   }
 };
 

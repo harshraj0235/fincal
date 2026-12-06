@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Custom Festival Reminder | MoneyCal India',
   description: "Explore Custom Festival Reminder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/custom-festival-reminder'
+    canonical: 'https://moneycal.in/festival/custom-festival-reminder/'
   }
 };
 

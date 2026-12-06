@@ -28,7 +28,7 @@ export function generateMetadata({ params }: { params: { festivalSlug: string, t
     title: `${tool.name} | ${fest?.name} Tools | MoneyCal.in`,
     description: tool.description,
     alternates: {
-      canonical: `https://moneycal.in/festival/${params.festivalSlug}/${params.toolSlug}`,
+      canonical: `https://moneycal.in/festival/${params.festivalSlug}/${params.toolSlug}/`,
     }
   };
 }

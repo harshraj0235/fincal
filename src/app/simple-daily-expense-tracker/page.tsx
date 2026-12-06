@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Simple Daily Expense Tracker | MoneyCal India',
   description: "Explore Simple Daily Expense Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/simple-daily-expense-tracker'
+    canonical: 'https://moneycal.in/simple-daily-expense-tracker/'
   }
 };
 

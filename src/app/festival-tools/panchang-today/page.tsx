@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Panchang Today | MoneyCal India',
   description: 'Use our free Panchang Today to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/festival-tools/panchang-today'
+    canonical: 'https://moneycal.in/festival-tools/panchang-today/'
   }
 };
 

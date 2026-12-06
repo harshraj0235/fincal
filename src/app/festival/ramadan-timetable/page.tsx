@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Ramadan Timetable | MoneyCal India',
   description: "Explore Ramadan Timetable on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/ramadan-timetable'
+    canonical: 'https://moneycal.in/festival/ramadan-timetable/'
   }
 };
 

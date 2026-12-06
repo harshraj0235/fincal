@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Loan Default Consequences | MoneyCal India',
   description: "Explore Loan Default Consequences on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/loan-default-consequences'
+    canonical: 'https://moneycal.in/learn/loans/loan-default-consequences/'
   }
 };
 

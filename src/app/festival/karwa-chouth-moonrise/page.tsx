@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Karwa Chouth Moonrise | MoneyCal India',
   description: "Explore Karwa Chouth Moonrise on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/karwa-chouth-moonrise'
+    canonical: 'https://moneycal.in/festival/karwa-chouth-moonrise/'
   }
 };
 

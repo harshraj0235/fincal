@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Value Vs Growth | MoneyCal India',
   description: "Explore Value Vs Growth on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/investing/value-vs-growth'
+    canonical: 'https://moneycal.in/learn/investing/value-vs-growth/'
   }
 };
 

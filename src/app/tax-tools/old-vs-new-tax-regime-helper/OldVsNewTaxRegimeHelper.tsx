@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import { taxOnTaxableIncome, STANDARD_DEDUCTION } from '@/lib/tax/incomeTax';
 import { 
   Calculator, 
   TrendingUp, 
@@ -76,8 +77,8 @@ const OldVsNewTaxRegimeHelper: React.FC = () => {
         'Simplified tax calculation',
         'Lower tax rates for most income brackets',
         'No documentation requirements',
-        'More disposable income',
-        'Standard deduction of ₹50,000'
+        'No tax up to ₹12 lakh taxable income (Section 87A rebate)',
+        'Standard deduction of ₹75,000'
       ],
       disadvantages: [
         'No deductions or exemptions',
@@ -99,41 +100,12 @@ const OldVsNewTaxRegimeHelper: React.FC = () => {
       return;
     }
 
-    // Old Regime Tax Calculation (FY 2024-25)
-    const taxableIncomeOld = Math.max(0, totalIncome - totalDeductions - 50000); // Standard deduction
-    let oldRegimeTax = 0;
-    
-    if (taxableIncomeOld <= 300000) {
-      oldRegimeTax = 0;
-    } else if (taxableIncomeOld <= 600000) {
-      oldRegimeTax = (taxableIncomeOld - 300000) * 0.05;
-    } else if (taxableIncomeOld <= 900000) {
-      oldRegimeTax = 15000 + (taxableIncomeOld - 600000) * 0.10;
-    } else if (taxableIncomeOld <= 1200000) {
-      oldRegimeTax = 45000 + (taxableIncomeOld - 900000) * 0.15;
-    } else if (taxableIncomeOld <= 1500000) {
-      oldRegimeTax = 90000 + (taxableIncomeOld - 1200000) * 0.20;
-    } else {
-      oldRegimeTax = 150000 + (taxableIncomeOld - 1500000) * 0.30;
-    }
-
-    // New Regime Tax Calculation (FY 2024-25)
-    const taxableIncomeNew = Math.max(0, totalIncome - 50000); // Standard deduction only
-    let newRegimeTax = 0;
-    
-    if (taxableIncomeNew <= 300000) {
-      newRegimeTax = 0;
-    } else if (taxableIncomeNew <= 600000) {
-      newRegimeTax = (taxableIncomeNew - 300000) * 0.05;
-    } else if (taxableIncomeNew <= 900000) {
-      newRegimeTax = 15000 + (taxableIncomeNew - 600000) * 0.10;
-    } else if (taxableIncomeNew <= 1200000) {
-      newRegimeTax = 45000 + (taxableIncomeNew - 900000) * 0.15;
-    } else if (taxableIncomeNew <= 1500000) {
-      newRegimeTax = 90000 + (taxableIncomeNew - 1200000) * 0.20;
-    } else {
-      newRegimeTax = 150000 + (taxableIncomeNew - 1500000) * 0.30;
-    }
+    // FY 2026-27 rules from the shared, tested engine (src/lib/tax/incomeTax.ts), including the
+    // 87A rebate, surcharge and 4% cess. Deductions apply only to the old regime.
+    const taxableIncomeOld = Math.max(0, totalIncome - totalDeductions - STANDARD_DEDUCTION.old);
+    const oldRegimeTax = taxOnTaxableIncome(taxableIncomeOld, 'old').totalTax;
+    const taxableIncomeNew = Math.max(0, totalIncome - STANDARD_DEDUCTION.new);
+    const newRegimeTax = taxOnTaxableIncome(taxableIncomeNew, 'new').totalTax;
 
     const taxDifference = oldRegimeTax - newRegimeTax;
     const betterRegime = taxDifference > 0 ? 'New Regime' : 'Old Regime';
@@ -209,9 +181,9 @@ const OldVsNewTaxRegimeHelper: React.FC = () => {
       
       <CalculatorSchema 
         name="Old vs New Tax Regime Helper"
-        description="Compare the Old and New Income Tax Regimes to find which one saves you the most money. Calculate taxes for FY 2024-25 and make an informed decision."
+        description="Compare the Old and New Income Tax Regimes to find which one saves you the most money. Calculate taxes for FY 2026-27 and make an informed decision."
         url="/tax-tools/old-vs-new-tax-regime"
-        features={['Tax Regime Comparison', 'FY 2024-25 Tax Rates', 'Deduction Impact Analysis', 'Effective Tax Rate Calculation']}
+        features={['Tax Regime Comparison', 'FY 2026-27 Tax Rates', 'Deduction Impact Analysis', 'Effective Tax Rate Calculation']}
         category="FinanceApplication"
         faqData={[
           {
@@ -220,7 +192,7 @@ const OldVsNewTaxRegimeHelper: React.FC = () => {
           },
           {
             question: 'Are deductions allowed in the new tax regime?',
-            answer: 'Most deductions (like 80C, 80D, HRA) are not allowed in the new tax regime, but standard deduction of ₹50,000 is now available under both regimes.'
+            answer: 'Most deductions (like 80C, 80D, HRA) are not allowed in the new tax regime, but a standard deduction is available under both: ₹75,000 in the new regime and ₹50,000 in the old regime.'
           }
         ]}
       />

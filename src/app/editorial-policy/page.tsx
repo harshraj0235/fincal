@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Editorial Policy | MoneyCal India',
   description: "Explore Editorial Policy on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/editorial-policy'
+    canonical: 'https://moneycal.in/editorial-policy/'
   }
 };
 

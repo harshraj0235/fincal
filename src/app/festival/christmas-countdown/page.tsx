@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Christmas Countdown | MoneyCal India',
   description: "Explore Christmas Countdown on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/christmas-countdown'
+    canonical: 'https://moneycal.in/festival/christmas-countdown/'
   }
 };
 

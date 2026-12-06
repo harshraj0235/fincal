@@ -12,7 +12,7 @@ export const discoverMetadata = [
     {
         "id": "desi-ai-chatbot-india",
         "slug": "desi-ai-chatbot-india",
-        "title": "This New Desi AI Chatbot Is Replacing Indian Customer Care Executives At A Scary Pace!",
+        "title": "Indian AI Chatbots in Customer Care: What They Mean for Jobs and Banking",
         "snippet": "A massive shift is happening across Indian tech and banking sectors as homegrown AI chatbots achieve human-like conversation capabilities. Discover how this viral AI trend is cutting corporate costs by 80% and what it means for white-collar jobs in India.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
@@ -21,7 +21,7 @@ export const discoverMetadata = [
     {
         "id": "ntpc-green-cube-highways",
         "slug": "ntpc-green-cube-highways",
-        "title": "NTPC Green vs Cube Highways: The Government’s Secret Infrastructure Boom Decoded!",
+        "title": "NTPC Green vs Cube Highways: India's Infrastructure Investment Push Explained",
         "snippet": "Green energy and infrastructure assets are receiving massive institutional backing today. If you have been looking for stable, long-term wealth generation, these two trending assets offer completely different risk profiles. Here is where you should park your money.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
@@ -30,7 +30,7 @@ export const discoverMetadata = [
     {
         "id": "bajaj-auto-suzuki-share-trends",
         "slug": "bajaj-auto-suzuki-share-trends",
-        "title": "Bajaj Auto vs Suzuki: The Shocking New EV Launch That Will Destroy The Competition!",
+        "title": "Bajaj Auto vs Suzuki: New EV Launches and What They Mean for the Shares",
         "snippet": "The Indian two-wheeler war just took a massive turn. A surprise regulatory update and fresh production plans have sent both stock volumes soaring today. Find out which auto giant is actually winning the Indian middle-class market this quarter.",
         "coverImage": "/images/discover/ev-auto-war.png",
         "author": "MoneyCal Team",
@@ -89,15 +89,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/sbi-po-admit-card-2026.png",
         "author": "MoneyCal Team",
         "date": "2026-07-23T11:00:00+05:30"
-    },
-    {
-        "id": "odyssey-movie-2026-hindi-dubbed-vegamovies",
-        "slug": "odyssey-movie-2026-hindi-dubbed-vegamovies",
-        "title": "Vegamovies 2026: how to download the odyssey movie in hindi dubbed? बड़ी खबर",
-        "snippet": "Want to know how to download the odyssey movie in hindi dubbed? Read this full article to understand the truth, legal facts, and cyber security warnings before clicking any links.",
-        "coverImage": "/images/discover/odyssey-movie-2026-hindi-dubbed-vegamovies.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-18T12:00:00+05:30"
     },
     {
         "id": "jio-financial-services-profit-growth",
@@ -244,15 +235,6 @@ export const discoverMetadata = [
         "date": "2026-07-15T21:29:48.942Z"
     },
     {
-        "id": "bukayo-saka-brand-endorsements",
-        "slug": "bukayo-saka-brand-endorsements",
-        "title": "Bukayo Saka: Brand Endorsements Aur Unka Football Market Value Par Asar",
-        "snippet": "Is article mein hum Bukayo Saka ke brand endorsements aur unke football market value par unke asar ko explore karenge.",
-        "coverImage": "/images/discover/bukayo-saka-brand-endorsements.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-15T20:05:27.009Z"
-    },
-    {
         "id": "zee5-subscription-growth-revenue-impact",
         "slug": "zee5-subscription-growth-revenue-impact",
         "title": "Zee5 Ka Subscription Growth Aur Revenue Impact: Ek Ghar Ki Baat",
@@ -271,15 +253,6 @@ export const discoverMetadata = [
         "date": "2026-07-15T19:05:30.213Z"
     },
     {
-        "id": "dhamaal-4-movie",
-        "slug": "dhamaal-4-movie",
-        "title": "Dhamaal 4 Movie: Box Office Impact and Brand Opportunities",
-        "snippet": "Dhamaal 4 ki box office collection aur Indian film industry par uska prabhav...",
-        "coverImage": "/images/discover/dhamaal-4-movie.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-15T18:19:07.936Z"
-    },
-    {
         "id": "irctc-financial-performance-growth-strategy",
         "slug": "irctc-financial-performance-growth-strategy",
         "title": "IRCTC ki Financial Performance aur Digital Ticketing Growth Strategy",
@@ -296,15 +269,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/akshay-kumar-brand-endorsements.png",
         "author": "MoneyCal Team",
         "date": "2026-07-15T17:42:34.843Z"
-    },
-    {
-        "id": "iphone-18-release-date-leaks-features-2026",
-        "slug": "iphone-18-release-date-leaks-features-2026",
-        "title": "iPhone 18 Release Date: लॉन्च से पहले ही लीक हुए आईफोन 18 के धांसू फीचर्स, इस महीने देगा दस्तक!",
-        "snippet": "एप्पल लवर्स के लिए बड़ी खबर! आईफोन 18 सीरीज की लॉन्चिंग टाइमलाइन और कुछ हैरान करने वाले फीचर्स सामने आ गए हैं। प्रोसेसर से लेकर कैमरा अपग्रेड तक, जानिए क्या कुछ होगा खास।",
-        "coverImage": "/images/discover/iphone-18-release-date-leak.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-14T13:00:00+05:30"
     },
     {
         "id": "8th-pay-commission-hra-calculator-x-y-z-cities",
@@ -330,15 +294,6 @@ export const discoverMetadata = [
         "title": "रणबीर कपूर ने पुणे में खरीदी करोड़ों की जमीन! अयोध्या के बाद अब यहां लगाया बड़ा दांव",
         "snippet": "बॉलीवुड के 'रॉकस्टार' रणबीर कपूर ने पुणे के मुलशी में 25.7 एकड़ जमीन की बड़ी डील की है। इसके लिए उन्होंने ₹16.42 करोड़ चुकाए हैं। जानिए इस लग्जरी इन्वेस्टमेंट की पूरी डिटेल।",
         "coverImage": "/images/discover/ranbir-kapoor-pune-land-deal.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-14T10:00:00+05:30"
-    },
-    {
-        "id": "wi-vs-nz-2nd-odi-jayden-lennox-5-wickets",
-        "slug": "wi-vs-nz-2nd-odi-jayden-lennox-5-wickets",
-        "title": "WI vs NZ: 2nd ODI में न्यूजीलैंड ने पलटी बाजी, जानें 5 विकेट से जीत के असली हीरो कौन!",
-        "snippet": "पहले वनडे में हार के बाद कीवी टीम ने शानदार वापसी की। जयडेन लेनॉक्स के 'पंजा' (5 विकेट) के दम पर वेस्टइंडीज की टीम ढेर हो गई। जानें इस थ्रिलर मैच के बड़े टर्निंग पॉइंट्स।",
-        "coverImage": "/images/discover/wi-vs-nz-2nd-odi.png",
         "author": "MoneyCal Team",
         "date": "2026-07-14T10:00:00+05:30"
     },
@@ -433,29 +388,11 @@ export const discoverMetadata = [
         "date": "2026-07-14T10:00:00+05:30"
     },
     {
-        "id": "bcci-squad-changes-rohit-sharma",
-        "slug": "bcci-squad-changes-rohit-sharma",
-        "title": "BCCI का बड़ा फैसला: Rohit Sharma की कप्तानी और Team India के स्क्वाड में हुए ये चौंकाने वाले बदलाव!",
-        "snippet": "भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) ने आगामी सीरीज के लिए टीम इंडिया में बड़े बदलाव किए हैं। चोटिल खिलाड़ियों को बाहर का रास्ता दिखा दिया गया है और कप्तानी को लेकर भी बड़ा अपडेट आया है। जानिए पूरी सच्चाई।",
-        "coverImage": "/images/discover/bcci-squad-changes-rohit-sharma.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:00:00+05:30"
-    },
-    {
         "id": "avengers-doomsday-poster-easter-eggs",
         "slug": "avengers-doomsday-poster-easter-eggs",
         "title": "Avengers Doomsday Poster: मार्वल की नई फिल्म के पोस्टर ने मचाया तहलका! डॉक्टर डूम के रूप में इस दिग्गज की वापसी?",
         "snippet": "Marvel Studios की अपकमिंग फिल्म Avengers: Doomsday का नया पोस्टर (Concept Art) रिलीज़ हो गया है। इस पोस्टर में X-Men से लेकर Fantastic Four तक के ढेरों हिडन डिटेल्स (Easter Eggs) छिपे हैं। जानिए भारत में कब रिलीज़ होगी ये फिल्म।",
         "coverImage": "/images/discover/avengers-doomsday-poster-easter-eggs.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:00:00+05:30"
-    },
-    {
-        "id": "dhamaal-4-announcement",
-        "slug": "dhamaal-4-announcement",
-        "title": "Dhamaal 4 Announcement: 'धमाल 4' की हुई धांसू एंट्री! अरशद वारसी और रितेश ने फिर किया लोटपोट, जानिए फिल्म का असली सच",
-        "snippet": "कॉमेडी फैंस का इंतज़ार हुआ खत्म! Dhamaal 4 सिनेमाघरों में रिलीज़ हो चुकी है। अरशद वारसी और अजय देवगन की इस फिल्म ने बॉक्स ऑफिस पर धमाल मचा दिया है। क्या संजय दत्त (Sanjay Dutt) की वापसी हुई है? जानिए पूरी सच्चाई।",
-        "coverImage": "/images/discover/dhamaal-4-announcement.png",
         "author": "MoneyCal Team",
         "date": "2026-07-13T12:00:00+05:30"
     },
@@ -501,24 +438,6 @@ export const discoverMetadata = [
         "title": "Sensex Update: शेयर बाजार में ऐतिहासिक उछाल! इन 5 शेयरों ने दिया 300% रिटर्न, क्या अब 1 लाख पार करेगा सेंसेक्स?",
         "snippet": "जुलाई 2026 में BSE Sensex ने सभी पुराने रिकॉर्ड तोड़ दिए हैं। मार्केट के इस बूम (Market Boom) में किन शेयरों ने निवेशकों को मालामाल किया? क्या अब सेंसेक्स 1 लाख का जादुई आंकड़ा छूने वाला है?",
         "coverImage": "/images/discover/bse-sensex-high-july-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:00:00+05:30"
-    },
-    {
-        "id": "aamir-khan-3rd-marriage-fake-news-busted",
-        "slug": "aamir-khan-3rd-marriage-fake-news-busted",
-        "title": "Aamir Khan 3rd Marriage: क्या सच में तीसरी बार दूल्हा बन रहे हैं आमिर खान? जानिए वायरल तस्वीर की पूरी सच्चाई",
-        "snippet": "बॉलीवुड के मिस्टर परफेक्शनिस्ट आमिर खान (Aamir Khan) की तीसरी शादी की खबरें सोशल मीडिया पर आग की तरह फैल रही हैं। क्या फातिमा सना शेख (Fatima Sana Shaikh) के साथ वायरल हो रही वह तस्वीर असली है? जानिए इस खबर का पूरा सच (Fact Check)।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:00:00+05:30"
-    },
-    {
-        "id": "netflix-obsession-breaking-records-india",
-        "slug": "netflix-obsession-breaking-records-india",
-        "title": "Netflix 'Obsession' Review: सस्पेंस और थ्रिल का बाप! क्यों भारत में नंबर 1 पर ट्रेंड कर रही है ये सीरीज?",
-        "snippet": "अगर आप ओटीटी (OTT) पर कुछ दमदार सस्पेंस और साइकोलॉजिकल थ्रिलर (Psychological Thriller) देखने का प्लान बना रहे हैं, तो Netflix की नई सीरीज 'Obsession' आपके होश उड़ा देगी। बिना स्पॉइलर के जानिए इसका रिव्यू और कहानी का सच।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-13T12:00:00+05:30"
     },
@@ -676,15 +595,6 @@ export const discoverMetadata = [
         "date": "2026-07-12T16:03:00+05:30"
     },
     {
-        "id": "indian-fighter-pilots-diet-routine-sukhoi-rafale",
-        "slug": "indian-fighter-pilots-diet-routine-sukhoi-rafale",
-        "title": "सुखोई और राफेल उड़ाने से पहले क्या खाते हैं भारतीय पायलट? शरीर पर होता है इतना खतरनाक दबाव",
-        "snippet": "आसमान में ध्वनि की गति (Speed of Sound) से उड़ने वाले भारतीय वायुसेना (IAF) के फाइटर पायलट्स की डाइट और रूटीन कैसी होती है? जानिए उनकी फिटनेस के वो गहरे राज जो आपको हैरान कर देंगे।",
-        "coverImage": "/images/discover/ev-battery-blast-prevention-bms-app-settings.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-12T16:02:00+05:30"
-    },
-    {
         "id": "real-cost-1-lakh-salary-delhi-mumbai-middle-class",
         "slug": "real-cost-1-lakh-salary-delhi-mumbai-middle-class",
         "title": "₹1 लाख महीना कमाने वाले भी दिल्ली-मुंबई में क्यों हैं परेशान? देखें मिडिल क्लास का असली खर्च",
@@ -712,15 +622,6 @@ export const discoverMetadata = [
         "date": "2026-07-12T15:09:00+05:30"
     },
     {
-        "id": "argentina-england-messi-switzerland-football-rivalry",
-        "slug": "argentina-england-messi-switzerland-football-rivalry",
-        "title": "Messi और अर्जेंटीना के खिलाफ क्यों खौफ में रहती हैं यूरोपीय टीमें? मैदान के बाहर की वो दुश्मनी जो मैच को बनाती है जंग",
-        "snippet": "अर्जेंटीना और यूरोपीय टीमों (विशेषकर इंग्लैंड और स्विट्जरलैंड) के बीच की वो खौफनाक फुटबॉल दुश्मनी (Football Rivalry) जिसे बहुत कम भारतीय फैंस जानते हैं। जानिए इनसाइड स्टोरी।",
-        "coverImage": "/images/discover/portugal_vs_croatia_highlights.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-12T15:08:00+05:30"
-    },
-    {
         "id": "oman-golden-visa-scheme-rules-indians",
         "slug": "oman-golden-visa-scheme-rules-indians",
         "title": "ओमान में रहने का सुनहरा मौका! भारतीयों के लिए बदले नियम, बिना किसी पाबंदी के ऐसे पा सकते हैं लॉन्ग-टर्म वीजा",
@@ -739,15 +640,6 @@ export const discoverMetadata = [
         "date": "2026-07-12T15:06:00+05:30"
     },
     {
-        "id": "obsession-movie-netflix-ending-explained-clues",
-        "slug": "obsession-movie-netflix-ending-explained-clues",
-        "title": "Netflix पर तहलका मचा रही है ये सस्पेंस थ्रिलर फिल्म, क्लाइमेक्स का वो सच जो आधे लोगों को समझ ही नहीं आया",
-        "snippet": "नेटफ्लिक्स (Netflix) की सस्पेंस थ्रिलर फिल्म 'Obsession' ने इंटरनेट पर तहलका मचा रखा है। जानिए इस फिल्म के खौफनाक क्लाइमेक्स और हिडन क्लूज (Hidden Clues) की पूरी सच्चाई।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-12T15:05:00+05:30"
-    },
-    {
         "id": "indian-army-agniveer-hidden-benefits-fighter-jets",
         "slug": "indian-army-agniveer-hidden-benefits-fighter-jets",
         "title": "Indian Army में भर्ती होने वालों को अब मिलेंगे ये नए हिडन भत्ते, लड़ाकू विमानों की सुरक्षा यूनिट में शामिल होने का मौका",
@@ -755,24 +647,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-12T15:04:00+05:30"
-    },
-    {
-        "id": "pixel-11-pro-hidden-features-leaked-price",
-        "slug": "pixel-11-pro-hidden-features-leaked-price",
-        "title": "Pixel 11 Pro का ये एक सीक्रेट फीचर iPhone को कर देगा फेल, लॉन्च से पहले लीक हुई असली कीमत",
-        "snippet": "Google Pixel 11 Pro के लॉन्च से पहले इसके खुफिया फीचर्स और कीमत लीक हो गई है। जानिए इसका वह सीक्रेट कैमरा और AI फीचर जो आईफोन (iPhone) के भी पसीने छुड़ा देगा।",
-        "coverImage": "/images/discover/smartphone-battery-health-app-accubattery.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-12T15:03:00+05:30"
-    },
-    {
-        "id": "bcci-india-squad-jemimah-rodrigues-inside-story",
-        "slug": "bcci-india-squad-jemimah-rodrigues-inside-story",
-        "title": "BCCI का अचानक बड़ा फैसला: स्क्वाड में रातों-रात बदलाव के पीछे की वो इनसाइड स्टोरी जो किसी को नहीं पता",
-        "snippet": "BCCI ने भारतीय महिला क्रिकेट टीम के स्क्वाड में अचानक बदलाव कर सबको चौंका दिया है। जेमिमा रोड्रिग्स को लेकर हुए इस फैसले की असली वजह और पूरी इनसाइड स्टोरी जानिए।",
-        "coverImage": "/images/discover/t20-rule-change-icc-new-update-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-12T15:02:00+05:30"
     },
     {
         "id": "sabrina-pasterski-next-einstein-physics-genius",
@@ -1090,15 +964,6 @@ export const discoverMetadata = [
         "date": "2026-07-08T11:45:00+05:30"
     },
     {
-        "id": "vande-bharat-running-through-waterlogged-tracks-mumbai",
-        "slug": "vande-bharat-running-through-waterlogged-tracks-mumbai",
-        "title": "Vande Bharat Mumbai Rain: पानी में डूबे ट्रैक को चीरती हुई गुजरी 'वंदे भारत' एक्सप्रेस, रोंगटे खड़े कर देगा यह वायरल वीडियो",
-        "snippet": "Vande Bharat Water Spray Viral Video: मुंबई की भारी बारिश (Mumbai Monsoon) में कंजुरमार्ग के पास पानी से भरे ट्रैक पर हाई-स्पीड में दौड़ती वंदे भारत एक्सप्रेस का वीडियो वायरल हो रहा है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:45:00+05:30"
-    },
-    {
         "id": "hr-reply-to-monday-sick-leave-viral-corporate-culture",
         "slug": "hr-reply-to-monday-sick-leave-viral-corporate-culture",
         "title": "HR Reply to Monday Sick Leave: सोमवार को बीमार पड़ा कर्मचारी, HR ने मांगा सुबूत! टॉक्सिक वर्क कल्चर पर छिड़ी नई बहस",
@@ -1126,46 +991,10 @@ export const discoverMetadata = [
         "date": "2026-07-08T11:45:00+05:30"
     },
     {
-        "id": "virat-kohli-lookalike-in-lucknow-mall-kartik-sharma",
-        "slug": "virat-kohli-lookalike-in-lucknow-mall-kartik-sharma",
-        "title": "Virat Kohli Lookalike in Lucknow Mall: लखनऊ के मॉल में अचानक पहुंचे 'विराट कोहली'! बेकाबू हुई भीड़, फिर सामने आया असली सच",
-        "snippet": "Kartik Sharma Virat Kohli Lookalike: लखनऊ के एक मॉल में विराट कोहली (Virat Kohli) के हमशक्ल कार्तिक शर्मा को देखकर भीड़ बेकाबू हो गई। सेल्फी लेने के लिए मची भारी अफरा-तफरी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:45:00+05:30"
-    },
-    {
-        "id": "indore-monsoon-wedding-viral-video-waterlogged-mandap",
-        "slug": "indore-monsoon-wedding-viral-video-waterlogged-mandap",
-        "title": "Indore Monsoon Wedding: बारिश में डूबा पूरा गार्डन, फिर दूल्हे ने दुल्हन को गोद में उठाकर लिए 7 फेरे! वीडियो जीत रहा दिल",
-        "snippet": "Indore Monsoon Wedding Viral Video: भारी बारिश (Heavy Rain) में डूबे शादी के मंडप में दूल्हे ने अपनी दुल्हन को गोद में उठाकर सात फेरे लिए। यह अद्भुत नजारा इंटरनेट पर वायरल हो गया है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:45:00+05:30"
-    },
-    {
-        "id": "indore-loco-pilot-stops-train-for-samosa-video",
-        "slug": "indore-loco-pilot-stops-train-for-samosa-video",
-        "title": "Indore Loco Pilot Samosa Video: समोसे के लिए रोक दी पूरी ट्रेन! इंदौर के लोको पायलट का वीडियो वायरल, रेलवे ने दिए जांच के आदेश",
-        "snippet": "Indore Viral Video: मध्य प्रदेश के इंदौर में एक लोको पायलट ने केवल समोसे (Samosa) खरीदने के लिए बीच रास्ते में ट्रेन रोक दी। वीडियो वायरल होने के बाद रेलवे ने लिया बड़ा एक्शन।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:45:00+05:30"
-    },
-    {
         "id": "cochin-shipyard-share-price-defense-stock",
         "slug": "cochin-shipyard-share-price-defense-stock",
         "title": "Cochin Shipyard Share Price: कोचीन शिपयार्ड के शेयरों में भारी हलचल! डिफेंस सेक्टर के इस दिग्गज स्टॉक पर एक्सपर्ट्स ने दी ये राय",
         "snippet": "Cochin Shipyard Share Price Target: डिफेंस सेक्टर (Defense Sector) के दिग्गज स्टॉक कोचीन शिपयार्ड (Cochin Shipyard) में भारी हलचल है। जानिए क्या निवेशकों को इसमें निवेश (Invest) करना चाहिए या नहीं।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:00:00+05:30"
-    },
-    {
-        "id": "sams-odisha-admission-2026-waiting-list",
-        "slug": "sams-odisha-admission-2026-waiting-list",
-        "title": "SAMS Odisha Admission 2026: SAMS Odisha +3 Admission: आज जारी होगी स्पॉट एडमिशन की वेटिंग लिस्ट, जानें आगे का पूरा शेड्यूल",
-        "snippet": "SAMS Odisha +3 Admission 2026: ओडिशा उच्च शिक्षा (Odisha Higher Education) विभाग आज स्पॉट एडमिशन (Spot Admission) की वेटिंग लिस्ट जारी करेगा। डायरेक्ट लिंक (Direct Link) और शेड्यूल जानें।",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-08T11:00:00+05:30"
@@ -1279,51 +1108,6 @@ export const discoverMetadata = [
         "date": "2026-07-08T11:00:00+05:30"
     },
     {
-        "id": "nagarjuna-movie-update-sikandar",
-        "slug": "nagarjuna-movie-update-sikandar",
-        "title": "Nagarjuna Movie Update: 'सिकंदर' में नागार्जुन का खूंखार लुक लीक! विलेन बनकर उड़ाएंगे होश?",
-        "snippet": "Sikandar Movie Update: साउथ सुपरस्टार नागार्जुन (Nagarjuna) सलमान खान (Salman Khan) की फिल्म 'सिकंदर' में एक खूंखार विलेन (Villain) के रूप में नजर आ सकते हैं। जानिए इस मल्टी-स्टारर फिल्म की इनसाइड डिटेल्स।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:00:00+05:30"
-    },
-    {
-        "id": "welcome-to-the-jungle-akshay-kumar-twist",
-        "slug": "welcome-to-the-jungle-akshay-kumar-twist",
-        "title": "Welcome to the Jungle: अक्षय कुमार की 'वेलकम 3' में बड़ा ट्विस्ट! कॉमेडी का डबल डोज या फ्लॉप का डर?",
-        "snippet": "Welcome 3 Update: अक्षय कुमार (Akshay Kumar) और 20+ सितारों से सजी 'वेलकम टू द जंगल' (Welcome to the Jungle) में आया एक नया ट्विस्ट। जानिए फिल्म की रिलीज डेट और इनसाइड गॉसिप (Inside Gossip)।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:00:00+05:30"
-    },
-    {
-        "id": "nothing-4b-unboxing-features-iphone-killer",
-        "slug": "nothing-4b-unboxing-features-iphone-killer",
-        "title": "Nothing 4b Unboxing: कम बजट में धांसू फीचर्स! क्या नथिंग का यह नया फोन iPhone को देगा टक्कर?",
-        "snippet": "Nothing 4b Unboxing & Review: नथिंग 4बी के अनबॉक्सिंग वीडियो ने इंटरनेट पर तहलका मचा दिया है। जानिए इसका अनोखा ग्लिफ इंटरफेस (Glyph Interface) और कैमरा आईफोन (iPhone) को कैसे चुनौती दे रहा है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:00:00+05:30"
-    },
-    {
-        "id": "shpageeza-cricket-league-rashid-khan",
-        "slug": "shpageeza-cricket-league-rashid-khan",
-        "title": "Shpageeza Cricket League: राशिद खान के देश में शुरू हुआ छक्कों का महाकुंभ, भारत में यहां देखें लाइव मैच",
-        "snippet": "Shpageeza Cricket League 2026: अफगानिस्तान (Afghanistan) का अपना टी20 टूर्नामेंट, स्पीजा क्रिकेट लीग, शुरू हो गया है। जानिए राशिद खान (Rashid Khan) और अन्य सितारों को भारत में कैसे लाइव देखें।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:00:00+05:30"
-    },
-    {
-        "id": "asia-cup-ind-vs-pak-live-match",
-        "slug": "asia-cup-ind-vs-pak-live-match",
-        "title": "Asia Cup: एशिया कप में भारत-पाकिस्तान महामुकाबला! जानिए कब, कहां और कैसे देखें लाइव मैच",
-        "snippet": "Asia Cup 2026: भारत बनाम पाकिस्तान (India vs Pakistan) मैच का इंतजार खत्म! जानिए मैच का शेड्यूल, स्क्वाड (Squad) और फ्री लाइव स्ट्रीमिंग (Live Streaming) की पूरी जानकारी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-08T11:00:00+05:30"
-    },
-    {
         "id": "ind-vs-eng-josh-tongue-bowling",
         "slug": "ind-vs-eng-josh-tongue-bowling",
         "title": "IND vs ENG: जोश टंग की वो गिल्लियां उड़ाने वाली गेंदें, जिससे भारतीय बल्लेबाज भी खा गए गच्चा!",
@@ -1331,42 +1115,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-08T11:00:00+05:30"
-    },
-    {
-        "id": "usa-vs-belgium-world-cup-2026-thriller-outrage",
-        "slug": "usa-vs-belgium-world-cup-2026-thriller-outrage",
-        "title": "USA vs Belgium World Cup 2026: Outrage and Drama as Shocking Result Leaves Fans Stunned!",
-        "snippet": "USA vs Belgium 2026 Highlights: A high-intensity World Cup match filled with shocking drama, viral fan outrage, and an unforgettable climax. Read the full match review.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T16:00:00+05:30"
-    },
-    {
-        "id": "portugal-vs-spain-live-streaming-india-ott",
-        "slug": "portugal-vs-spain-live-streaming-india-ott",
-        "title": "Portugal vs Spain Live Streaming: Where to Watch the High-Voltage World Cup 2026 Match Free in India?",
-        "snippet": "Looking for Portugal vs Spain Live Streaming? Here is the complete guide on where to watch the World Cup 2026 match for free in India, including TV channels and OTT apps.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T16:00:00+05:30"
-    },
-    {
-        "id": "cristiano-ronaldo-age-fitness-diet-workout",
-        "slug": "cristiano-ronaldo-age-fitness-diet-workout",
-        "title": "Cristiano Ronaldo Age & Fitness Secrets: How the Football Legend is Still Dominating World Cup 2026 at This Age!",
-        "snippet": "Discover the ultimate fitness secrets, strict diet plan, and insane workout routine of Cristiano Ronaldo (CR7) that keeps him dominating the FIFA World Cup 2026.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T16:00:00+05:30"
-    },
-    {
-        "id": "ms-dhoni-birthday-viral-video-thala-celebration",
-        "slug": "ms-dhoni-birthday-viral-video-thala-celebration",
-        "title": "MS Dhoni Birthday Viral Video: Thala’s Unseen Celebration Inside; Fans Emotional on Legendary Cricketer's Special Day!",
-        "snippet": "Happy Birthday MS Dhoni! Watch the unseen viral videos of Thala’s birthday celebration. Fans and teammates get emotional sharing heartfelt tributes across social media.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T16:00:00+05:30"
     },
     {
         "id": "multibagger-stock-trent-share-price-rockets",
@@ -1387,24 +1135,6 @@ export const discoverMetadata = [
         "date": "2026-07-07T16:00:00+05:30"
     },
     {
-        "id": "nothing-4b-first-look-leaked-glyph-india-launch",
-        "slug": "nothing-4b-first-look-leaked-glyph-india-launch",
-        "title": "Nothing 4b First Look Leaked! Glyph Interface, Expected Price in India, and Specifications Revealed Before Launch.",
-        "snippet": "Nothing Phone 4b Leaks: कार्ल पेई (Carl Pei) की कंपनी Nothing का नया मिड-रेंज फोन लीक्स में सामने आया। जानिए भारत में इसकी लॉन्च डेट, संभावित कीमत और नए Glyph डिज़ाइन के बारे में सबकुछ।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T16:00:00+05:30"
-    },
-    {
-        "id": "welcome-to-the-jungle-release-date-akshay-kumar",
-        "slug": "welcome-to-the-jungle-release-date-akshay-kumar",
-        "title": "Welcome To The Jungle Release Date & Cast: Akshay Kumar's Mega Comedy Face-Off Details That Will Leave You Excited!",
-        "snippet": "Welcome 3 (Welcome To The Jungle) Release Date, Cast & Behind-The-Scenes Drama: अक्षय कुमार, संजय दत्त और अरशद वारसी की मल्टी-स्टारर कॉमेडी फिल्म का ट्रेलर कब आएगा? जानिए पूरी डिटेल्स।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T16:00:00+05:30"
-    },
-    {
         "id": "central-govt-da-hike-update-7th-pay-commission",
         "slug": "central-govt-da-hike-update-7th-pay-commission",
         "title": "7th Pay Commission Update: Central Government Employees to Get DA Hike Benefit; Check New Salary Calculation and Date!",
@@ -1412,33 +1142,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-07T16:00:00+05:30"
-    },
-    {
-        "id": "cancer-horoscope-today-sudden-financial-gains",
-        "slug": "cancer-horoscope-today-sudden-financial-gains",
-        "title": "Cancer Horoscope Today (கற்க ராசி பலன்): Sudden Financial Gains and Major Career Shift Predicted for This Zodiac Sign!",
-        "snippet": "Cancer Horoscope Today (कर्क राशिफल / கற்க ராசி பலன்): कर्क राशि वालों के लिए आज का दिन ला सकता है अचानक धन लाभ (Wealth) और करियर (Career) में बड़ा बदलाव। जानिए अपना पूरा राशिफल।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T16:00:00+05:30"
-    },
-    {
-        "id": "usa-vs-belgium-world-cup-heartbreak-matt-freese",
-        "slug": "usa-vs-belgium-world-cup-heartbreak-matt-freese",
-        "title": "USA vs Belgium: बेल्जियम के खूंखार अटैक ने तोड़ा अमेरिकी सपना! 4-1 की हार के बाद वर्ल्ड कप से बाहर हुआ USA!",
-        "snippet": "USA vs Belgium World Cup 2026: मॉरिसियो पोचेतीनो (Mauricio Pochettino) की टीम बेल्जियम से 4-1 से हारकर वर्ल्ड कप से बाहर। मैट फ्रीस (Matt Freese) की एक गलती ने बदल दिया पूरा मैच!",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T14:00:00+05:30"
-    },
-    {
-        "id": "portugal-vs-spain-ronaldo-last-dance-roberto-martinez",
-        "slug": "portugal-vs-spain-ronaldo-last-dance-roberto-martinez",
-        "title": "Stoppage-Time Heartbreak! स्पेन ने पुर्तगाल को नॉकआउट किया, क्रिस्टियानो रोनाल्डो का आखिरी वर्ल्ड कप खत्म!",
-        "snippet": "स्पेन ने 90वें मिनट में गोल दागकर पुर्तगाल को वर्ल्ड कप 2026 से बाहर किया। रोनाल्डो (Cristiano Ronaldo) का 233वां और आखिरी इंटरनेशनल मैच। कोच रोबर्टो मार्टिनेज (Roberto Martinez) ने दिया इस्तीफा!",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T14:00:00+05:30"
     },
     {
         "id": "dipika-kakar-health-update-immunotherapy-no-side-effects",
@@ -1459,15 +1162,6 @@ export const discoverMetadata = [
         "date": "2026-07-07T14:00:00+05:30"
     },
     {
-        "id": "nothing-phone-4b-leak-specs-india-launch",
-        "slug": "nothing-phone-4b-leak-specs-india-launch",
-        "title": "क्या Nothing Phone (4b) बनेगा बजट स्मार्टफोन का नया किंग? Specs, Glyph Design और India Launch लीक!",
-        "snippet": "Nothing Phone (4b) Launch in India: कार्ल पेई (Carl Pei) की कंपनी Nothing 25,000 रुपये के बजट में अपना नया मिड-रेंजर ला रही है। जानिए इसके लीक हुए स्पेसिफिकेशन्स और खास फीचर्स।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T14:00:00+05:30"
-    },
-    {
         "id": "multibagger-stock-strategies-2026-rules",
         "slug": "multibagger-stock-strategies-2026-rules",
         "title": "Multibagger Stocks 2026: 100 गुना रिटर्न की तलाश में कहीं आप तो नहीं कर रहे ये 3 बड़ी गलतियां? जानिए सही स्ट्रैटेजी!",
@@ -1475,51 +1169,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-07T14:00:00+05:30"
-    },
-    {
-        "id": "sudden-monsoon-school-holidays-viral-truth",
-        "slug": "sudden-monsoon-school-holidays-viral-truth",
-        "title": "क्या आपके शहर में अचानक School Holidays घोषित हो गए हैं? जानिए WhatsApp पर वायरल हो रहे इस मैसेज का पूरा सच!",
-        "snippet": "Monsoon School Holidays 2026: भारी बारिश के बीच कई राज्यों में अचानक स्कूल बंद होने की खबरें वायरल हैं। जानिए कैसे चेक करें असली नोटिफिकेशन और फेक न्यूज से कैसे बचें।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T14:00:00+05:30"
-    },
-    {
-        "id": "usa-crashes-out-world-cup-belgium-4-1",
-        "slug": "usa-crashes-out-world-cup-belgium-4-1",
-        "title": "बेल्जियम ने USA को 4-1 से कुचला! मेजबान टीम का वर्ल्ड कप सपना चकनाचूर, सिएटल में छाया मातम!",
-        "snippet": "फीफा वर्ल्ड कप 2026 में मेजबान अमेरिका (USA) का सफर बेहद दर्दनाक तरीके से खत्म हो गया। बेल्जियम (Belgium) ने 4-1 से बेरहमी से कुचलकर USA को टूर्नामेंट से बाहर कर दिया।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T12:30:00+05:30"
-    },
-    {
-        "id": "trump-balogun-red-card-controversy",
-        "slug": "trump-balogun-red-card-controversy",
-        "title": "Trump ने FIFA पर बनाया दबाव, Balogun का रेड कार्ड पलटा! फिर भी USA हारा— जानिए पूरा राजनीतिक और फुटबॉल ड्रामा!",
-        "snippet": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने FIFA पर दबाव डालकर Folarin Balogun का रेड कार्ड रिवर्स करवाया। लेकिन मैदान पर Balogun फ्लॉप रहे। जानिए इस बड़े विवाद की पूरी कहानी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T12:30:00+05:30"
-    },
-    {
-        "id": "mikel-merino-spain-knocks-out-portugal-ronaldo",
-        "slug": "mikel-merino-spain-knocks-out-portugal-ronaldo",
-        "title": "Mikel Merino का 90वें मिनट में गोल! स्पेन ने पुर्तगाल को 1-0 से हराया, रोनाल्डो के वर्ल्ड कप करियर का THE END!",
-        "snippet": "स्पेन के सब्स्टीट्यूट Mikel Merino ने 90वें मिनट के स्टॉपेज टाइम में गोल दागकर पुर्तगाल को 1-0 से हराया। क्रिस्टियानो रोनाल्डो (Ronaldo) का आखिरी वर्ल्ड कप इस दर्दनाक हार के साथ खत्म।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T12:30:00+05:30"
-    },
-    {
-        "id": "ronaldo-world-cup-career-ends-clear-conscience",
-        "slug": "ronaldo-world-cup-career-ends-clear-conscience",
-        "title": "Cristiano Ronaldo ने कहा \"I Go With a Clear Conscience\"— 41 साल के CR7 का वर्ल्ड कप करियर खत्म, रो पड़ी दुनिया!",
-        "snippet": "पुर्तगाल की हार के बाद 41 साल के क्रिस्टियानो रोनाल्डो (Cristiano Ronaldo) ने आधिकारिक रूप से वर्ल्ड कप से संन्यास की पुष्टि की। \"Ronaldo age\" और उनके रिकॉर्ड्स अब दुनियाभर में ट्रेंड कर रहे हैं।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T12:30:00+05:30"
     },
     {
         "id": "trent-shares-crash-11-percent-zudio",
@@ -1558,64 +1207,10 @@ export const discoverMetadata = [
         "date": "2026-07-07T12:30:00+05:30"
     },
     {
-        "id": "ms-dhoni-birthday-fans-tribute-unseen",
-        "slug": "ms-dhoni-birthday-fans-tribute-unseen",
-        "title": "MS Dhoni Birthday: थाला के जन्मदिन पर फैंस ने सोशल मीडिया को कर दिया पागल! अनदेखे वीडियो और क्लासिक फिनिशिंग मोमेंट्स हुए वायरल!",
-        "snippet": "एमएस धोनी (MS Dhoni) के जन्मदिन पर पूरी दुनिया में फैंस का जश्न! अनदेखी तस्वीरें, रेयर वीडियो और 2011 वर्ल्ड कप फाइनल का वो छक्का— सब कुछ ट्रेंड कर रहा है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T12:30:00+05:30"
-    },
-    {
-        "id": "zimbabwe-vs-england-cricket-upcoming-fixtures",
-        "slug": "zimbabwe-vs-england-cricket-upcoming-fixtures",
-        "title": "Zimbabwe vs England: दोनों टीमों के बीच नई राइवलरी! आगामी वाइट-बॉल सीरीज के शेड्यूल, स्क्वाड और हेड-टू-हेड रिकॉर्ड!",
-        "snippet": "जिम्बाब्वे और इंग्लैंड (Zimbabwe vs England) के बीच आगामी वाइट-बॉल सीरीज (White-ball Series) को लेकर फैंस में जबरदस्त उत्साह। जानिए मैच शेड्यूल, स्क्वाड अनाउंसमेंट और H2H रिकॉर्ड।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T12:30:00+05:30"
-    },
-    {
-        "id": "portugal-vs-spain-live-stream-india-guide",
-        "slug": "portugal-vs-spain-live-stream-india-guide",
-        "title": "Portugal vs Spain World Cup 2026: भारत में कहां और कैसे देखें लाइव मैच? फ्री चैनल्स, टाइमिंग और रोनाल्डो का आखिरी वर्ल्ड कप!",
-        "snippet": "फीफा वर्ल्ड कप 2026 का सबसे बड़ा मुकाबला Portugal vs Spain आज रात! जानिए भारत में किस चैनल पर आएगा लाइव, IST में मैच टाइमिंग और 41 साल के रोनाल्डो का लास्ट डांस।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T10:30:00+05:30"
-    },
-    {
-        "id": "zim-vs-ban-highlights-full-match-report",
-        "slug": "zim-vs-ban-highlights-full-match-report",
-        "title": "ZIM vs BAN Highlights: जिम्बाब्वे ने बांग्लादेश को रोमांचक मुकाबले में चटाई धूल! फुल मैच रिपोर्ट और की-मोमेंट्स!",
-        "snippet": "जिम्बाब्वे क्रिकेट टीम ने बांग्लादेश के खिलाफ एक ऐतिहासिक जीत दर्ज की। ZIM vs BAN के इस थ्रिलिंग मैच की हाइलाइट्स, टर्निंग पॉइंट और भारतीय फैंस का रिएक्शन।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T10:30:00+05:30"
-    },
-    {
         "id": "multibagger-stock-trent-titan-share-price",
         "slug": "multibagger-stock-trent-titan-share-price",
         "title": "3 मल्टीबैगर स्टॉक जो 2026 में कर सकते हैं आपका पैसा डबल; Trent और Titan Share Price पर आई बड़ी अपडेट!",
         "snippet": "टाटा ग्रुप के Trent और Titan के शेयर प्राइस ने नई ऊंचाई छुई! क्या ये मल्टीबैगर स्टॉक्स 2026 में भी आपका पैसा डबल कर सकते हैं? जानिए एक्सपर्ट्स की राय।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T10:30:00+05:30"
-    },
-    {
-        "id": "usa-vs-belgium-mikel-merino-world-cup",
-        "slug": "usa-vs-belgium-mikel-merino-world-cup",
-        "title": "USA vs Belgium Shock Result! कौन है Mikel Merino? वर्ल्ड कप 2026 में दिग्गजों को चौंकाने वाला मिडफील्ड मेस्ट्रो!",
-        "snippet": "फीफा वर्ल्ड कप 2026 में USA vs Belgium का नतीजा सबको चौंका गया! और Mikel Merino ने अपनी मिडफील्ड मास्टरक्लास से पूरी दुनिया को हैरान किया। जानिए कौन हैं यह उभरता सितारा।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T10:30:00+05:30"
-    },
-    {
-        "id": "ms-dhoni-viral-video-thala-latest-look",
-        "slug": "ms-dhoni-viral-video-thala-latest-look",
-        "title": "MS Dhoni का वायरल वीडियो देख इमोशनल हुए फैंस! थाला के लेटेस्ट लुक ने इंटरनेट पर मचाई धूम, देखें दिल छू लेने वाला मोमेंट!",
-        "snippet": "क्रिकेट के भगवान एमएस धोनी (MS Dhoni) का एक नया वायरल वीडियो सोशल मीडिया पर तहलका मचा रहा है। थाला (Thala) के इस लेटेस्ट लुक और इमोशनल पल ने करोड़ों फैंस को रुला दिया।",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-07T10:30:00+05:30"
@@ -1648,15 +1243,6 @@ export const discoverMetadata = [
         "date": "2026-07-07T10:30:00+05:30"
     },
     {
-        "id": "kark-rashi-weekly-horoscope-hindi",
-        "slug": "kark-rashi-weekly-horoscope-hindi",
-        "title": "कर्क राशि साप्ताहिक राशिफल: इस हफ्ते चमकेगी किस्मत, धन लाभ के प्रबल योग! जानें भाग्यशाली अंक और उपाय!",
-        "snippet": "कर्क राशि (Cancer Horoscope) वालों के लिए यह हफ्ता बेहद शानदार रहने वाला है। करियर, धन, प्रेम और स्वास्थ्य— जानिए इस सप्ताह क्या कहते हैं आपके सितारे और कौन सा उपाय बदलेगा किस्मत।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T10:30:00+05:30"
-    },
-    {
         "id": "kishore-kumar-birthday-special-unheard-stories",
         "slug": "kishore-kumar-birthday-special-unheard-stories",
         "title": "किशोर कुमार के वो 5 अनसुने किस्से जो आज भी आपको हैरान कर देंगे; जब महान गायक ने बिना पैसों के रिकॉर्ड किया था सदाबहार गाना!",
@@ -1664,42 +1250,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-07T10:30:00+05:30"
-    },
-    {
-        "id": "mexico-vs-england-world-cup-highlights",
-        "slug": "mexico-vs-england-world-cup-highlights",
-        "title": "Mexico vs England: वर्ल्ड कप में इंग्लैंड की जीत या मेक्सिको का पलटवार? मैच हाइलाइट्स और चौंकाने वाले पल!",
-        "snippet": "फीफा वर्ल्ड कप 2026 का सबसे रोमांचक मुकाबला मेक्सिको और इंग्लैंड के बीच खेला गया। जानिए मैच के हर चौंकाने वाले पल और फाइनल स्कोर की पूरी कहानी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T00:30:00+05:30"
-    },
-    {
-        "id": "portugal-vs-spain-world-cup-ronaldo",
-        "slug": "portugal-vs-spain-world-cup-ronaldo",
-        "title": "Portugal vs Spain: क्या रोनाल्डो की टीम ने स्पेन को चटाई धूल? जानें वर्ल्ड कप के इस सबसे बड़े मैच का पूरा रोमांच।",
-        "snippet": "फीफा वर्ल्ड कप 2026 में पुर्तगाल और स्पेन (Portugal vs Spain) के बीच हुए इस महामुकाबले में क्रिस्टियानो रोनाल्डो ने क्या कमाल किया? जानिए मैच की पूरी कहानी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T00:30:00+05:30"
-    },
-    {
-        "id": "erling-haaland-viral-goal-new-record",
-        "slug": "erling-haaland-viral-goal-new-record",
-        "title": "Erling Haaland News: हालैंड ने मैदान पर रचा नया इतिहास, पैर के इस जादुई मूव का वीडियो सोशल मीडिया पर हुआ वायरल!",
-        "snippet": "नॉर्वे के सुपरस्टार एर्लिंग हालैंड (Erling Haaland) ने मैदान पर एक ऐसा अविश्वसनीय गोल दागा कि पूरी फुटबॉल दुनिया हैरान रह गई। जानिए इस वायरल गोल की पूरी कहानी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T00:30:00+05:30"
-    },
-    {
-        "id": "neymar-jr-comeback-goal-update",
-        "slug": "neymar-jr-comeback-goal-update",
-        "title": "Neymar Jr Update: फैंस के लिए बड़ी खुशखबरी! मैदान पर लौटते ही नेमार ने दागा ऐसा गोल, देखकर आंखें फटी रह जाएंगी।",
-        "snippet": "ब्राजील के सुपरस्टार नेमार जूनियर (Neymar Jr) की लंबे समय बाद मैदान पर धमाकेदार वापसी! चोट से उबरकर पहले ही मैच में दागा शानदार गोल।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-07T00:30:00+05:30"
     },
     {
         "id": "zim-vs-ban-sikandar-raza-captaincy",
@@ -1711,46 +1261,10 @@ export const discoverMetadata = [
         "date": "2026-07-07T00:30:00+05:30"
     },
     {
-        "id": "monsoon-weather-tomorrow-red-alert",
-        "slug": "monsoon-weather-tomorrow-red-alert",
-        "title": "सावधान! अगले 24 घंटे में आपके शहर में तबाही मचाएगा मानसून? मौसम विभाग ने जारी किया रेड अलर्ट, तुरंत देखें लिस्ट!",
-        "snippet": "देशभर में मानसून ने भयंकर रूप ले लिया है। IMD (मौसम विभाग) ने अगले 24 घंटों के लिए कई राज्यों में भारी बारिश और रेड अलर्ट जारी किया है। जानिए क्या आपके शहर के स्कूल बंद रहेंगे?",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T22:30:00+05:30"
-    },
-    {
         "id": "super-typhoon-alert-india-coastal-areas",
         "slug": "super-typhoon-alert-india-coastal-areas",
         "title": "समुद्र से उठा महाविनाशकारी 'सुपर टाइफून'! भारत के इन राज्यों में मचेगी भारी तबाही? अभी देख लें लाइव स्टेटस!",
         "snippet": "समुद्र में एक बहुत ही ताकतवर सुपर टाइफून (Super Typhoon) बन रहा है। क्या यह चक्रवात भारत के तटीय राज्यों से टकराएगा? जानिए मौसम विभाग का लेटेस्ट अपडेट और तबाही का खतरा।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T22:30:00+05:30"
-    },
-    {
-        "id": "gautam-gambhir-team-india-shocking-decision",
-        "slug": "gautam-gambhir-team-india-shocking-decision",
-        "title": "गौतम गंभीर ने अचानक लिया ऐसा हैरान करने वाला फैसला! रातों-रात टीम इंडिया से बाहर हुआ यह मैच-विनर खिलाड़ी?",
-        "snippet": "भारतीय टीम के हेड कोच गौतम गंभीर ने एक ऐसा कड़ा फैसला लिया है, जिसने पूरे क्रिकेट जगत को चौंका दिया है। जानिए क्यों इस स्टार खिलाड़ी को टीम इंडिया से बाहर का रास्ता दिखाया गया।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T22:30:00+05:30"
-    },
-    {
-        "id": "england-vs-australia-cricket-field-fight",
-        "slug": "england-vs-australia-cricket-field-fight",
-        "title": "ENG vs AUS: बीच मैदान पर भिड़ गए इंग्लैंड और ऑस्ट्रेलिया के खिलाड़ी! लाइव मैच में हुआ ऐसा बवाल कि रोकने पड़े अंपायर!",
-        "snippet": "एशेज जैसी राइवलरी में फिर से दिखा हाई-वोल्टेज ड्रामा! इंग्लैंड और ऑस्ट्रेलिया (ENG vs AUS) के खिलाड़ियों के बीच लाइव मैच में हुई जबरदस्त झड़प। अंपायर्स को करना पड़ा बीच-बचाव।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T22:30:00+05:30"
-    },
-    {
-        "id": "aamir-khan-third-marriage-announcement-gossip",
-        "slug": "aamir-khan-third-marriage-announcement-gossip",
-        "title": "Aamir Khan ने अचानक किया ऐसा बड़ा ऐलान, बॉलीवुड में मचा हड़कंप! क्या तीसरी शादी करने जा रहे हैं मिस्टर परफेक्शनिस्ट?",
-        "snippet": "बॉलीवुड के मिस्टर परफेक्शनिस्ट आमिर खान (Aamir Khan) ने हाल ही में एक ऐसा चौंकाने वाला ऐलान किया है, जिससे सोशल मीडिया पर गॉसिप्स का बाजार गर्म हो गया है। क्या वे तीसरी शादी करने वाले हैं?",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-05T22:30:00+05:30"
@@ -1783,24 +1297,6 @@ export const discoverMetadata = [
         "date": "2026-07-05T22:30:00+05:30"
     },
     {
-        "id": "pritam-and-pedro-2026-movie-suspense-review",
-        "slug": "pritam-and-pedro-2026-movie-suspense-review",
-        "title": "Pritam and Pedro देखने से पहले जान लें ये 3 कड़वे सच! थिएटर जाने वाले दर्शकों ने फिल्म को लेकर किया ऐसा खुलासा!",
-        "snippet": "इस साल की सबसे बहुप्रतीक्षित फिल्म 'Pritam and Pedro' (प्रीतम एंड पेड्रो) बॉक्स ऑफिस पर रिलीज हो चुकी है। क्या यह फिल्म उम्मीदों पर खरी उतरी? जानिए पब्लिक रिव्यू और सस्पेंस की कहानी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T22:30:00+05:30"
-    },
-    {
-        "id": "sumona-chakravarti-new-look-viral-photos",
-        "slug": "sumona-chakravarti-new-look-viral-photos",
-        "title": "The Kapil Sharma Show फेम सुमोना चक्रवर्ती के नए लुक ने इंटरनेट पर लगाई आग! बोल्ड तस्वीरें देख फैंस के उड़े होश!",
-        "snippet": "कॉमेडी क्वीन सुमोना चक्रवर्ती (Sumona Chakravarti) इन दिनों अपने शानदार और बोल्ड ट्रांसफॉर्मेशन (Bold Transformation) के कारण चर्चा में हैं। उनकी लेटेस्ट वेकेशन फोटोज़ ने सोशल मीडिया का पारा बढ़ा दिया है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T22:30:00+05:30"
-    },
-    {
         "id": "share-market-best-penny-stock-under-50",
         "slug": "share-market-best-penny-stock-under-50",
         "title": "रातों-रात अमीर बना देगा ₹50 से कम का यह शेयर! राकेश झुनझुनवाला के नक्शेकदम पर चल रहे इस स्टॉक को खरीदने की मची लूट!",
@@ -1810,64 +1306,10 @@ export const discoverMetadata = [
         "date": "2026-07-05T22:30:00+05:30"
     },
     {
-        "id": "aamir-khan-third-marriage-convoy-secret-guests",
-        "slug": "aamir-khan-third-marriage-convoy-secret-guests",
-        "title": "मुंबई की भारी बारिश के बीच आमिर खान के घर पहुंचा अंबानी का काफिला! तीसरे निकाह में गुपचुप पहुंचे ये बड़े मेहमान!",
-        "snippet": "5 जुलाई 2026 की भारी बारिश में आमिर खान और गौरी स्प्रैट की गुपचुप शादी। अंबानी परिवार और राज ठाकरे समेत कई वीआईपी मेहमानों का बांद्रा में जमावड़ा।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T21:00:00+05:30"
-    },
-    {
-        "id": "who-is-gauri-spratt-aamir-khan-third-wife",
-        "slug": "who-is-gauri-spratt-aamir-khan-third-wife",
-        "title": "कौन हैं आमिर खान की तीसरी बेगम गौरी स्प्रैट? दादा रह चुके हैं भारत के स्वतंत्रता सेनानी; बैकग्राउंड जानकर चौंक जाएंगे आप!",
-        "snippet": "आमिर खान की तीसरी पत्नी गौरी स्प्रैट का जीवन परिचय। जानिए उनके ब्रिटिश दादा का भारत की आजादी में योगदान और उनका करोड़ों का बिजनेस एम्पायर।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T21:00:00+05:30"
-    },
-    {
-        "id": "aamir-khan-gauri-spratt-age-gap-friendship",
-        "slug": "aamir-khan-gauri-spratt-age-gap-friendship",
-        "title": "61 के आमिर और 47 की गौरी! 25 साल पुरानी दोस्ती को मिला शादी का नाम; रजिस्ट्री से ठीक पहले सुपरस्टार ने कही ये भावुक बात!",
-        "snippet": "आमिर खान और गौरी स्प्रैट की 14 साल के उम्र के फासले और 25 साल पुरानी दोस्ती की कहानी। कोर्ट मैरिज के समय आमिर खान भावुक हो गए।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T21:00:00+05:30"
-    },
-    {
-        "id": "kiran-rao-reena-dutta-reaction-aamir-third-marriage",
-        "slug": "kiran-rao-reena-dutta-reaction-aamir-third-marriage",
-        "title": "आमिर खान की तीसरी शादी में क्यों नहीं दिखीं किरण राव और रीना दत्ता? सामने आई बांद्रा कोर्ट मैरिज के अंदर की असली कहानी!",
-        "snippet": "आमिर खान की तीसरी शादी में उनकी पूर्व पत्नियां रीना दत्ता और किरण राव क्यों नहीं पहुंचीं? जानिए इस गुपचुप मैरिज के अंदर की इनसाइड स्टोरी और सच।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T21:00:00+05:30"
-    },
-    {
-        "id": "junaid-ira-khan-reaction-aamir-third-marriage",
-        "slug": "junaid-ira-khan-reaction-aamir-third-marriage",
-        "title": "पापा की तीसरी शादी पर कैसा था जुनैद और इरा खान का रिएक्शन? आमिर खान के घर के बाहर कैमरे में कैद हुए बच्चे!",
-        "snippet": "आमिर खान की तीसरी शादी पर उनके बच्चों— जुनैद, इरा और आज़ाद का क्या रिएक्शन था? बांद्रा वाले घर के बाहर की तस्वीरें और सौतेली मां गौरी स्प्रैट से उनके रिश्ते की इनसाइड स्टोरी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T21:00:00+05:30"
-    },
-    {
         "id": "gauri-spratt-net-worth-business-empire",
         "slug": "gauri-spratt-net-worth-business-empire",
         "title": "करोड़ों की मालकिन हैं आमिर खान की नई पत्नी गौरी! बेंगलुरु से मुंबई तक फैला है बिजनेस; कमाई के मामले में बड़ी-बड़ी हीरोइनें फेल!",
         "snippet": "आमिर खान की नई पत्नी गौरी स्प्रैट की नेट वर्थ और उनका करोड़ों का बिजनेस एम्पायर। जानिए BBlunt से लेकर रियल एस्टेट में उनका निवेश।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T21:00:00+05:30"
-    },
-    {
-        "id": "gauri-spratt-does-not-like-aamir-khan-movies",
-        "slug": "gauri-spratt-does-not-like-aamir-khan-movies",
-        "title": "\"मुझे आमिर खान की फिल्में देखना पसंद नहीं!\" गौरी स्प्रैट के इस एक बयान ने उड़ा दिए थे बॉलीवुड के होश; जानिए क्यों कहा था ऐसा!",
-        "snippet": "आमिर खान की नई पत्नी गौरी स्प्रैट उन्हें सुपरस्टार नहीं मानतीं! जानिए क्यों गौरी ने आमिर की कई सुपरहिट फिल्में आज तक नहीं देखी हैं।",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-05T21:00:00+05:30"
@@ -1918,15 +1360,6 @@ export const discoverMetadata = [
         "date": "2026-07-05T16:30:00+05:30"
     },
     {
-        "id": "foreign-players-ipl-advantage-international",
-        "slug": "foreign-players-ipl-advantage-international",
-        "title": "IPL में RCB बेंच से सीधे भारत के खिलाफ मैच विनर बनने की कहानी: कैसे विदेशी खिलाड़ी समझ रहे हैं हमारी कमजोरी?",
-        "snippet": "क्या IPL विदेशी खिलाड़ियों के लिए भारतीय गेंदबाजों की कमजोरियां पकड़ने का हथियार बन गया है? क्रिकबज (Cricbuzz) के आंकड़ों से समझिए कि कैसे IPL का अनुभव इंटरनेशनल मैचों में भारत पर भारी पड़ रहा है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T16:00:00+05:30"
-    },
-    {
         "id": "electricity-saving-tips-phantom-load",
         "slug": "electricity-saving-tips-phantom-load",
         "title": "Electricity Saving Tips: क्या बंद स्विच भी चूस रहा है बिजली? इन 5 छिपे कारणों को रोकें और बिजली बिल आधा करें!",
@@ -1954,29 +1387,11 @@ export const discoverMetadata = [
         "date": "2026-07-05T15:00:00+05:30"
     },
     {
-        "id": "pritam-pedro-series-review",
-        "slug": "pritam-pedro-series-review",
-        "title": "राजकुमार हिरानी की 'Pritam & Pedro' में उनके बेटे वीर हिरानी की एक्टिंग कैसी है? जानिए पब्लिक का पहला रिएक्शन!",
-        "snippet": "राजकुमार हिरानी ने OTT पर अपना पहला कदम रखा है! अरशद वारसी और उनके बेटे वीर हिरानी स्टारर 'प्रीतम और पेड्रो' एक साइबर-क्राइम कॉमेडी है। जानिए यह सीरीज़ आपको क्यों देखनी चाहिए।",
-        "coverImage": "/images/discover/pritam-pedro-series-review.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T14:30:00+05:30"
-    },
-    {
         "id": "semiconductor-jobs-in-india",
         "slug": "semiconductor-jobs-in-india",
         "title": "Semiconductor Jobs in India: भारत में चिप बनाने वाली कंपनियों की बाढ़, जानें कौन से कोर्स बदल देंगे आपकी किस्मत!",
         "snippet": "भारत में सेमीकंडक्टर प्लांट्स की बाढ़ आ गई है। जानिए कौन सी स्किल्स और कोर्सेज आपको इस 55 बिलियन डॉलर की इंडस्ट्री में हाई-पेइंग जॉब दिला सकते हैं।",
         "coverImage": "/images/discover/semiconductor-jobs-in-india.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-05T12:00:00+05:30"
-    },
-    {
-        "id": "windy-app-weather-update-online",
-        "slug": "windy-app-weather-update-online",
-        "title": "Weather Update Online: बारिश होगी या नहीं? मौसम विभाग के भरोसे न रहें, खुद 'Windy App' से लाइव देखें बादलों का रास्ता!",
-        "snippet": "क्या आप भी मौसम विभाग की सामान्य भविष्यवाणियों से परेशान हैं? Windy App के रडार लेयर्स का इस्तेमाल करके खुद जानिए कि भारी बारिश और आंधी आपके इलाके में कब पहुंचेगी।",
-        "coverImage": "/images/discover/windy-app-weather-update-online.png",
         "author": "MoneyCal Team",
         "date": "2026-07-05T12:00:00+05:30"
     },
@@ -2008,348 +1423,6 @@ export const discoverMetadata = [
         "date": "2026-07-05T12:00:00+05:30"
     },
     {
-        "id": "omar-marmoush-mohamed-salah-egyptian-duo-tearing-australia",
-        "slug": "omar-marmoush-mohamed-salah-egyptian-duo-tearing-australia",
-        "title": "Omar Marmoush and Mohamed Salah: The Premier League Duo Tearing Australia's Defense Apart",
-        "snippet": "Analyze the terrifying chemistry between Mohamed Salah and Omar Marmoush that occupied Australia's center-backs and allowed Emam Ashour to score.",
-        "coverImage": "/images/discover/wc-marmoush-salah.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T23:59:51+05:30"
-    },
-    {
-        "id": "egypt-vs-australia-live-reactions-fan-memes-shock",
-        "slug": "egypt-vs-australia-live-reactions-fan-memes-shock",
-        "title": "Australia vs Egypt Live Reactions: Best Fan Memes and Shock over the Early Pharaohs Goal",
-        "snippet": "Check out the funniest memes, tweets, and social media reactions from Egypt vs Australia World Cup Round of 32 match after the early 13th-minute goal.",
-        "coverImage": "/images/discover/egypt-memes-reactions.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T23:59:50+05:30"
-    },
-    {
-        "id": "mohamed-salah-fitness-truth-egypt-vs-australia",
-        "slug": "mohamed-salah-fitness-truth-egypt-vs-australia",
-        "title": "Is Mohamed Salah 100% Fit? The Truth Behind His Masterful Start Against Australia",
-        "snippet": "Analyze Mohamed Salah's fitness levels and his tactical movement in the opening half-hour against Australia that helped set up Egypt's early goal.",
-        "coverImage": "/images/discover/salah-fitness-truth.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T23:59:30+05:30"
-    },
-    {
-        "id": "karim-hafez-cross-exposes-australia-socceroos-defense",
-        "slug": "karim-hafez-cross-exposes-australia-socceroos-defense",
-        "title": "The 13th-Minute Heartbreak: How Karim Hafez's Masterclass Exposed the Socceroos' Defense",
-        "snippet": "A tactical breakdown of Karim Hafez's perfect assist and Emam Ashour's header that exposed Australia's defense in the World Cup Round of 32.",
-        "coverImage": "/images/discover/socceroos-heartbreak.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T23:59:00+05:30"
-    },
-    {
-        "id": "live-bracket-update-egypt-lionel-messi-round-of-16",
-        "slug": "live-bracket-update-egypt-lionel-messi-round-of-16",
-        "title": "Live Bracket Update: Is Egypt Booking a Blockbuster Round of 16 Clash with Lionel Messi?",
-        "snippet": "Check the live projected bracket path for Egypt in the FIFA World Cup 2026. A potential Mohamed Salah vs Lionel Messi Round of 16 clash is on the cards.",
-        "coverImage": "/images/discover/world-cup-bracket.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T23:58:00+05:30"
-    },
-    {
-        "id": "who-is-emam-ashour-egyptian-midfielder-world-cup",
-        "slug": "who-is-emam-ashour-egyptian-midfielder-world-cup",
-        "title": "Who is Emam Ashour? The Midfield Maverick Silencing Australia in Dallas",
-        "snippet": "Get to know Emam Ashour, the Egyptian midfielder whose clinical 13th-minute header put Egypt ahead of Australia in the FIFA World Cup 2026 Round of 32.",
-        "coverImage": "/images/discover/emam-ashour-header.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T23:55:00+05:30"
-    },
-    {
-        "id": "yash-toxic-movie-budget-global-distribution-syndication",
-        "slug": "yash-toxic-movie-budget-global-distribution-syndication",
-        "title": "Inside the Rs. 200 Crore Budget of Yash's Global Magnum Opus",
-        "snippet": "Explore the details of Yash's Toxic budget, reportedly around Rs. 200 crore, its global release strategy, English shooting, and international syndication.",
-        "coverImage": "/images/discover/toxic-budget-opus.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T23:10:00+05:30"
-    },
-    {
-        "id": "ravi-basrur-magic-music-bgm-yash-toxic-movie",
-        "slug": "ravi-basrur-magic-music-bgm-yash-toxic-movie",
-        "title": "Ravi Basrur's Magic: What to Expect from the Music of Yash's 'Toxic'",
-        "snippet": "Explore the musical world-building of Yash's Toxic, comparing Ravi Basrur's upcoming work to KGF and analyzing Jeremy Stack's teaser music.",
-        "coverImage": "/images/discover/toxic-music-basrur.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T23:00:00+05:30"
-    },
-    {
-        "id": "yash-toxic-movie-teaser-backlash-fan-division-analysis",
-        "slug": "yash-toxic-movie-teaser-backlash-fan-division-analysis",
-        "title": "'Ladies & Ladies' Teaser Backlash: Why Fans Are Divided Over the Toxic Teaser",
-        "snippet": "Analyze the online debate and criticism surrounding Yash's Toxic teaser, focusing on themes of violence and objectification, and the director's response.",
-        "coverImage": "/images/discover/toxic-teaser-backlash.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T22:50:00+05:30"
-    },
-    {
-        "id": "geetu-mohandas-yash-creative-duo-behind-toxic",
-        "slug": "geetu-mohandas-yash-creative-duo-behind-toxic",
-        "title": "Geetu Mohandas & Yash: The Surprising Creative Duo Behind the 'Dark Fairytale'",
-        "snippet": "Explore the surprising creative collaboration between indie female director Geetu Mohandas and mass megastar Yash behind Toxic's dark fairytale gangster world.",
-        "coverImage": "/images/discover/toxic-director-duo.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T22:40:00+05:30"
-    },
-    {
-        "id": "yash-toxic-movie-release-date-updates-clash",
-        "slug": "yash-toxic-movie-release-date-updates-clash",
-        "title": "Ugadi or August? Tracking the Exact Release Date and Clash of the Year",
-        "snippet": "Keep track of the official release date of Yash's Toxic, including recent delays, Ugadi expectations, and the clash of the year in August 2026.",
-        "coverImage": "/images/discover/toxic-release-date.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T22:30:00+05:30"
-    },
-    {
-        "id": "yash-toxic-movie-mega-star-cast-roles-decoded",
-        "slug": "yash-toxic-movie-mega-star-cast-roles-decoded",
-        "title": "Who is Playing Who? Decoding the Mega Star Cast of 'Toxic: A Fairytale for Grown-Ups'",
-        "snippet": "A comprehensive guide to the mega star cast of Yash's Toxic, detailing the roles of Kiara Advani, Nayanthara, Huma Qureshi, Tara Sutaria, and Rukmini Vasanth.",
-        "coverImage": "/images/discover/toxic-star-cast.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T22:20:00+05:30"
-    },
-    {
-        "id": "yash-toxic-behind-the-action-international-team",
-        "slug": "yash-toxic-behind-the-action-international-team",
-        "title": "Behind the Action: The International Team Making Yash's 'Toxic' Look Like 'John Wick'",
-        "snippet": "Discover the Hollywood-level crew behind Yash's Toxic, including action director J.J. Perry and DNEG VFX team, bringing a John Wick-style aesthetic.",
-        "coverImage": "/images/discover/toxic-action-team.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T22:10:00+05:30"
-    },
-    {
-        "id": "yash-toxic-teaser-hidden-easter-eggs-cinematic-universe",
-        "slug": "yash-toxic-teaser-hidden-easter-eggs-cinematic-universe",
-        "title": "5 Hidden Easter Eggs in the 'Toxic' Teaser That Prove It’s a Cinematic Universe",
-        "snippet": "Analyze the visual clues, international elements, and easter eggs in Yash's Toxic teaser that prove it is a part of a larger cinematic universe.",
-        "coverImage": "/images/discover/toxic-easter-eggs.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T22:00:00+05:30"
-    },
-    {
-        "id": "nayanthara-kiara-advani-toxic-ladies-teaser",
-        "slug": "nayanthara-kiara-advani-toxic-ladies-teaser",
-        "title": "Nayanthara and Kiara Advani's 'Toxic' Avatars: Breaking Down the Epic 'Ladies & Ladies' Teaser",
-        "snippet": "A deep dive into the female characters of Yash's Toxic, examining Nayanthara's superbike look, Kiara Advani's role, and the meaning behind the voiceover.",
-        "coverImage": "/images/discover/toxic-ladies-teaser.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T21:50:00+05:30"
-    },
-    {
-        "id": "yash-toxic-movie-goa-1940-plot-leak",
-        "slug": "yash-toxic-movie-goa-1940-plot-leak",
-        "title": "Exclusive: Is Yash's 'Toxic' Secretly Set in 1940s Goa? Leaked Plot Details!",
-        "snippet": "Explore the leaked plot details of Yash's upcoming movie Toxic: A Fairy Tale for Grown-Ups, reportedly set in 1940s Goa under Portuguese rule, according to a UAE distributor leak.",
-        "coverImage": "/images/discover/toxic-goa-leak.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T21:40:00+05:30"
-    },
-    {
-        "id": "sharvari-durga-yrf-spy-universe-star",
-        "slug": "sharvari-durga-yrf-spy-universe-star",
-        "title": "Sharvari Shines as Durga: What's Next for the New Spy Universe Star?",
-        "snippet": "Spotlight on Sharvari Wagh's breakout performance as Durga in Alpha, her career trajectory, and how her character sets up future films in the Spyverse.",
-        "coverImage": "/images/discover/yrf-spy-universe-doomed.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T21:10:00+05:30"
-    },
-    {
-        "id": "alpha-movie-shooting-locations-kashmir-rajasthan",
-        "slug": "alpha-movie-shooting-locations-kashmir-rajasthan",
-        "title": "The Kashmir and Rajasthan Connection: All the Real-Life Locations in 'Alpha'",
-        "snippet": "Explore the real-life shooting locations of Alpha movie. Journey from the snowy peaks of Kashmir and Kargil to the hidden military bases in remote Rajasthan.",
-        "coverImage": "/images/discover/alpha-vs-pathaan-tiger.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T21:00:00+05:30"
-    },
-    {
-        "id": "shiv-rawail-director-alpha-action-spectacle",
-        "slug": "shiv-rawail-director-alpha-action-spectacle",
-        "title": "From 'The Railway Men' to YRF: How Director Shiv Rawail Pulled Off the Biggest Action Spectacle",
-        "snippet": "Profile on debut feature film director Shiv Rawail. Explore his transition from historical drama to high-octane espionage in YRF's Alpha.",
-        "coverImage": "/images/discover/alpha-vfx-delay.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T20:50:00+05:30"
-    },
-    {
-        "id": "alpha-ending-hrithik-roshan-kabir-cameo",
-        "slug": "alpha-ending-hrithik-roshan-kabir-cameo",
-        "title": "YRF's 'Alpha' Ends with a Bang! Did You Catch the Hrithik Roshan Cameo?",
-        "snippet": "Explaining the ending, the cameo of Agent Kabir (Hrithik Roshan), and what this means for the YRF spy universe crossover timeline in War 2.",
-        "coverImage": "/images/discover/kabir-cameo-alpha.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T20:40:00+05:30"
-    },
-    {
-        "id": "sita-durga-sisterhood-mission-alpha",
-        "slug": "sita-durga-sisterhood-mission-alpha",
-        "title": "The Sisterhood Bond: Decoding Sita and Durga's Deadly Mission",
-        "snippet": "Analyze the estranged sister dynamic between Alia Bhatt (Sita) and Sharvari (Durga), and how they team up to fight their adoptive father/creator in Alpha.",
-        "coverImage": "/images/discover/alpha-ending-explained.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T20:30:00+05:30"
-    },
-    {
-        "id": "bobby-deol-fateh-singh-villain-roles",
-        "slug": "bobby-deol-fateh-singh-villain-roles",
-        "title": "Bobby Deol's Terrifying 'Fate Singh': Ranking His Best Villain Roles",
-        "snippet": "Compare Bobby Deol's Fateh Singh in Alpha to his iconic role in Animal. Explore his best antagonist performances and character depth.",
-        "coverImage": "/images/discover/bobby-deol-alpha.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T20:20:00+05:30"
-    },
-    {
-        "id": "alpha-hollywood-inspiration-la-femme-nikita",
-        "slug": "alpha-hollywood-inspiration-la-femme-nikita",
-        "title": "How 'Alpha' Borrows from Hollywood Classics: The Truth Behind the 'La Femme Nikita' Inspiration",
-        "snippet": "Explore how director Shiv Rawail adapted female assassin tropes for Alia Bhatt's Alpha, drawing parallels to Hollywood classics La Femme Nikita and Atomic Blonde.",
-        "coverImage": "/images/discover/female-assassin-noir.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T20:10:00+05:30"
-    },
-    {
-        "id": "alia-bhatt-transformation-alpha-action",
-        "slug": "alia-bhatt-transformation-alpha-action",
-        "title": "Alia Bhatt's Grueling 20 Crore 'Alpha' Transformation: How She Trained for the Action",
-        "snippet": "Explore Alia Bhatt's physical transformation, 20 crore salary, and intense martial arts training for YRF's first female-led spy action movie Alpha.",
-        "coverImage": "/images/discover/alia-bhatt-transformation.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T20:00:00+05:30"
-    },
-    {
-        "id": "project-alpha-serum-explained",
-        "slug": "project-alpha-serum-explained",
-        "title": "The 'Project Alpha' Serum Explained: Is the Super-Soldier Program Real?",
-        "snippet": "Explore the sci-fi elements of Alpha movie. Fictional Alpha serum, its Kargil War origin, and how it transforms commandos into super-soldier human weapons.",
-        "coverImage": "/images/discover/alpha-serum-vial.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T19:50:00+05:30"
-    },
-    {
-        "id": "yrf-spy-universe-doomed-alpha-box-office",
-        "slug": "yrf-spy-universe-doomed-alpha-box-office",
-        "title": "Is the YRF Spy Universe Doomed? The Real Reason 'Alpha' Stumbled at the Box Office",
-        "snippet": "Compare Alpha's opening numbers to Pathaan and War. Analyze the box office metrics and whether the YRF Spy Universe is star-driven or universe-driven.",
-        "coverImage": "/images/discover/yrf-spy-universe-doomed.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T19:40:00+05:30"
-    },
-    {
-        "id": "before-watching-alpha",
-        "slug": "before-watching-alpha",
-        "title": "Action, Betrayal, and Cameos: Everything You Need to Know Before Watching Alpha",
-        "snippet": "Read this spoiler-free guide before watching Alpha movie. Learn YRF spy universe watch order, connections, characters, and key details.",
-        "coverImage": "/images/discover/before-watching-alpha.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T19:30:00+05:30"
-    },
-    {
-        "id": "alpha-movie-review",
-        "slug": "alpha-movie-review",
-        "title": "Alpha Movie Review Roundup: Why Critics are Divided on Alia Bhatt's Action Avatar",
-        "snippet": "Synthesize critical reviews and ratings of Alpha movie. Analyze Alia Bhatt and Sharvari's performances, Shiv Rawail's direction, action, and story.",
-        "coverImage": "/images/discover/alpha-movie-review.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T19:20:00+05:30"
-    },
-    {
-        "id": "alpha-vfx-delay",
-        "slug": "alpha-vfx-delay",
-        "title": "Inside the VFX Delay: Is Alpha's Grand Visual Scale Worth the Wait?",
-        "snippet": "Analyze the release postponements and VFX work of Alpha. Did YRF's extra post-production time deliver on action scenes and CGI expectations?",
-        "coverImage": "/images/discover/alpha-vfx-delay.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T19:10:00+05:30"
-    },
-    {
-        "id": "alpha-ending-explained",
-        "slug": "alpha-ending-explained",
-        "title": "Alpha Ending Explained: Major Spoilers and What It Means for War 2",
-        "snippet": "Understand the twists, twin sisters revelation, serum climax, and YRF spy universe Kabir connection in this detailed Alpha ending explained guide.",
-        "coverImage": "/images/discover/alpha-ending-explained.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T19:00:00+05:30"
-    },
-    {
-        "id": "divya-khosla-kumar-alpha",
-        "slug": "divya-khosla-kumar-alpha",
-        "title": "Fact Check: Did Divya Khosla Kumar Really Call Alpha's Box Office Numbers 'Fake'?",
-        "snippet": "Address the viral social media debate by separating recycled internet rumors from what truly happened with the Divya Khosla Kumar Alpha controversy.",
-        "coverImage": "/images/discover/divya-khosla-kumar-alpha.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T18:50:00+05:30"
-    },
-    {
-        "id": "alpha-vs-pathaan-tiger",
-        "slug": "alpha-vs-pathaan-tiger",
-        "title": "Alpha vs. Pathaan and Tiger: How the First Female-Led Spy Film Fares",
-        "snippet": "Compare Alia Bhatt's Alpha to YRF Spy Universe hits Pathaan and Tiger. Analyze Shiv Rawail's direction, action scale, thriller quotient, and patriotism.",
-        "coverImage": "/images/discover/alpha-vs-pathaan-tiger.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T18:40:00+05:30"
-    },
-    {
-        "id": "alpha-box-office",
-        "slug": "alpha-box-office",
-        "title": "Alpha Box Office: Can Alia Bhatt and Sharvari's Action Debut Break Records?",
-        "snippet": "Alpha box office collection predictions and early estimates. Analyze Alia Bhatt and Sharvari's action debut budget, show count, and YRF spy universe comparison.",
-        "coverImage": "/images/discover/alpha-box-office.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T18:30:00+05:30"
-    },
-    {
-        "id": "bobby-deol-alpha",
-        "slug": "bobby-deol-alpha",
-        "title": "Alpha Character Breakdown: Is Bobby Deol the Best Villain in YRF Spy Universe?",
-        "snippet": "Bobby Deol plays Colonel Fateh Singh Lakhawat in Alpha. Analyze his rogue villain performance, Haryanvi accent, and how his role compares to other YRF villains.",
-        "coverImage": "/images/discover/bobby-deol-alpha.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T18:20:00+05:30"
-    },
-    {
-        "id": "kabir-cameo-alpha",
-        "slug": "kabir-cameo-alpha",
-        "title": "Did Hrithik Roshan Save Alpha? Fans React to the Epic Kabir Cameo in YRF Spy Universe",
-        "snippet": "Hrithik Roshan ka Kabir cameo in Alpha internet par viral ho raha hai. Fans react to this John Wick inspired action sequence and YRF Spy Universe connection.",
-        "coverImage": "/images/discover/kabir-cameo-alpha.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T18:10:00+05:30"
-    },
-    {
-        "id": "alpha-twitter-review",
-        "slug": "alpha-twitter-review",
-        "title": "Alpha Twitter Review: Netizens Call Alia Bhatt's Spy Thriller 'Predictable' or 'Popcorn Fun'?",
-        "snippet": "Alia Bhatt aur Sharvari ki new film Alpha release ho chuki hai. Twitter par public reviews me ise popcorn entertainer aur predictable plot dono bataya ja raha hai.",
-        "coverImage": "/images/discover/alpha-twitter-review.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T18:00:00+05:30"
-    },
-    {
-        "id": "taylor-swift-travis-kelce-wedding-news",
-        "slug": "taylor-swift-travis-kelce-wedding-news",
-        "title": "क्या टेलर स्विफ्ट ने गुपचुप रचा ली शादी? वायरल तस्वीरों का पूरा सच",
-        "snippet": "पॉप स्टार टेलर स्विफ्ट और ट्रैविस केल्स की न्यूयॉर्क में शादी की खबरें सोशल मीडिया पर वायरल। क्या AI जनरेटेड हैं तस्वीरें? जानें इस सीक्रेट वेडिंग की पूरी इनसाइड स्टोरी।",
-        "coverImage": "/images/discover/taylor-swift-travis-kelce-wedding-news.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T16:00:00+05:30"
-    },
-    {
-        "id": "bat-rabies-canadian-boy-death-awareness-first-aid-guide",
-        "slug": "bat-rabies-canadian-boy-death-awareness-first-aid-guide",
-        "title": "सोते समय कमरे में घुस आए चमगादड़ तो तुरंत करें ये काम, कनाडा की इस घटना ने सबको डराया",
-        "snippet": "एक कनाडाई बच्चे की चमगादड़ के काटने से रेबीज के कारण मौत ने पूरी दुनिया को हिला दिया है। जानिए रेबीज के शुरुआती लक्षण, चमगादड़ से बचाव के उपाय और फर्स्ट-एड गाइड।",
-        "coverImage": "/images/discover/bat-rabies-awareness.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T15:50:00+05:30"
-    },
-    {
         "id": "jharkhand-minister-radha-krishna-kishore-returns-vip-security",
         "slug": "jharkhand-minister-radha-krishna-kishore-returns-vip-security",
         "title": "झारखंड के इस मंत्री ने क्यों ठुकरा दी VIP सुरक्षा? DGP को पत्र लिख कही ये बड़ी बात",
@@ -2357,33 +1430,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/radha-krishna-vip-security.png",
         "author": "MoneyCal Team",
         "date": "2026-07-04T15:45:00+05:30"
-    },
-    {
-        "id": "alpha-movie-review-alia-bhatt-3-surprise-cameos-yrf-spy-universe",
-        "slug": "alpha-movie-review-alia-bhatt-3-surprise-cameos-yrf-spy-universe",
-        "title": "Alpha Movie Review: आलिया भट्ट की 'अल्फा' में वो 3 सरप्राइज कैमियो, जिसने उड़ा दिए दर्शकों के होश!",
-        "snippet": "आलिया भट्ट और शर्वरी वाघ स्टारर स्पाई थ्रिलर फिल्म 'अल्फा' सिनेमाघरों में रिलीज हो चुकी है। जानिए इस फिल्म के उन 3 सरप्राइज कैमियो के बारे में जिन्होंने थिएटर्स को स्टेडियम में बदल दिया।",
-        "coverImage": "/images/discover/alpha-cameos-review.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T15:40:00+05:30"
-    },
-    {
-        "id": "pritam-and-pedro-cast-ott-rajkumar-hirani-web-series",
-        "slug": "pritam-and-pedro-cast-ott-rajkumar-hirani-web-series",
-        "title": "Pritam and Pedro Cast: अरशद वारसी के साथ स्क्रीन शेयर करने वाला यह नया लड़का कौन है? जानें पूरी स्टारकास्ट",
-        "snippet": "राजकुमार हिरानी की पहली वेब सीरीज 'प्रीतम एंड पेड्रो' जियो हॉटस्टार पर रिलीज हो चुकी है। जानिए इस सीरीज की पूरी स्टारकास्ट और वीर हिरानी के डेब्यू के बारे में सब कुछ।",
-        "coverImage": "/images/discover/pritam-pedro-ott.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T15:35:00+05:30"
-    },
-    {
-        "id": "who-is-lahiru-udara-sri-lanka-cricket-west-indies-188-runs",
-        "slug": "who-is-lahiru-udara-sri-lanka-cricket-west-indies-188-runs",
-        "title": "कौन हैं लाहिरू उदारा? वेस्टइंडीज के गेंदबाजों की धज्जियां उड़ाने वाले श्रीलंकाई विकेटकीपर की पूरी कहानी",
-        "snippet": "श्रीलंका के बल्लेबाज लाहिरू उदारा ने वेस्टइंडीज के खिलाफ दूसरे टेस्ट मैच में शानदार 188 रनों की पारी खेलकर क्रिकेट जगत में तहलका मचा दिया है। जानिए इस नए स्टार की पूरी कहानी।",
-        "coverImage": "/images/discover/lahiru-udara-cricket.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T15:30:00+05:30"
     },
     {
         "id": "social-security-eshram-apy-benefits",
@@ -2404,15 +1450,6 @@ export const discoverMetadata = [
         "date": "2026-07-04T14:00:00+05:30"
     },
     {
-        "id": "argentina-vs-cape-verde-world-cup-thriller",
-        "slug": "argentina-vs-cape-verde-world-cup-thriller",
-        "title": "कौन है केप वर्डे? जिसने मेसी की अर्जेंटीना के पसीने छुड़ा दिए!",
-        "snippet": "FIFA World Cup 2026 में केप वर्डे ने अर्जेंटीना को एक्स्ट्रा टाइम तक खींचा। 3-2 का रोमांचक मैच, मेसी का गोल, और अंडरडॉग की अविश्वसनीय कहानी — पूरी इनसाइड स्टोरी पढ़ें।",
-        "coverImage": "/images/discover/argentina-vs-cape-verde-world-cup-thriller.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T13:00:00+05:30"
-    },
-    {
         "id": "aadhaar-card-photo-update-process",
         "slug": "aadhaar-card-photo-update-process",
         "title": "UIDAI Update: आधार कार्ड में फोटो बदलना है? जानें पूरा प्रोसेस",
@@ -2422,56 +1459,11 @@ export const discoverMetadata = [
         "date": "2026-07-04T12:00:00+05:30"
     },
     {
-        "id": "iphone-17-pro-max-camera-specs-leak-2026",
-        "slug": "iphone-17-pro-max-camera-specs-leak-2026",
-        "title": "iPhone 17 Pro Max Camera Leak: लॉन्च से पहले ही मचा तहलका, मिलेगा 48MP का खतरनाक कैमरा",
-        "snippet": "आईफोन 17 प्रो मैक्स (iPhone 17 Pro Max) के कैमरा फीचर्स लॉन्च से पहले ही लीक हो गए हैं। जानिए इसमें मिलने वाले नए लेंस अपग्रेड और नाइट मोड की डिटेल्स।",
-        "coverImage": "/images/discover/iphone-17-pro-max-camera-specs-leak-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
-        "id": "apple-iphone-ultra-features-price-leak-2026",
-        "slug": "apple-iphone-ultra-features-price-leak-2026",
-        "title": "iPhone Ultra Leaks: एप्पल का नया आईफोन अल्ट्रा फीचर्स और टाइटेनियम डिजाइन के साथ उड़ाएगा सबके होश",
-        "snippet": "एप्पल लवर्स के लिए बड़ी खबर! बहुप्रतीक्षित आईफोन अल्ट्रा (iPhone Ultra) के फीचर्स, कीमत और स्पेसिफिकेशन्स ऑनलाइन लीक हो गए हैं।",
-        "coverImage": "/images/discover/apple-iphone-ultra-features-price-leak-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
         "id": "ashadha-month-rules-and-rituals-2026",
         "slug": "ashadha-month-rules-and-rituals-2026",
         "title": "Ashadha Month 2026: आषाढ़ महीने में भूलकर भी ना करें ये 5 काम, होगा भारी नुकसान",
         "snippet": "पवित्र आषाढ़ का महीना (Ashadha Month) शुरू हो चुका है। ज्योतिष शास्त्र के अनुसार इस महीने के कुछ विशेष नियम हैं, जिनका पालन करना हर व्यक्ति के लिए जरूरी है।",
         "coverImage": "/images/discover/ashadha-month-rules-and-rituals-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
-        "id": "surya-mangal-yuti-planetary-transit-effects",
-        "slug": "surya-mangal-yuti-planetary-transit-effects",
-        "title": "Planetary Transit: सूर्य-मंगल की खतरनाक युति! अगले 48 घंटे इन 4 राशियों के लिए हैं भारी",
-        "snippet": "ग्रहों के राजा सूर्य और मंगल की युति (Surya Mangal Yuti) से एक बड़ा ज्योतिषीय प्रभाव देखने को मिलेगा। जानें इससे बचने के अचूक उपाय और प्रभाव।",
-        "coverImage": "/images/discover/surya-mangal-yuti-planetary-transit-effects.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
-        "id": "shani-gochar-2026-lucky-zodiac-signs",
-        "slug": "shani-gochar-2026-lucky-zodiac-signs",
-        "title": "Shani Gochar 2026: शनि देव चलेंगे सीधी चाल, इन 3 भाग्यशाली राशियों की लगने वाली है लॉटरी",
-        "snippet": "कर्मफल दाता शनि देव (Shani Dev) गोचर करने जा रहे हैं। शनि गोचर (Shani Gochar) से किन राशियों को मिलेगा धन लाभ और किन पर पड़ेगा भारी असर, यहाँ जानें।",
-        "coverImage": "/images/discover/shani-gochar-2026-lucky-zodiac-signs.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
-        "id": "ajay-devgn-new-suspense-thriller-movie-announcement",
-        "slug": "ajay-devgn-new-suspense-thriller-movie-announcement",
-        "title": "Ajay Devgn New Movie: \"दृश्यम\" का रिकॉर्ड तोड़ने आ रही है अजय देवगन की नई सस्पेंस थ्रिलर",
-        "snippet": "बॉलीवुड सुपरस्टार अजय देवगन (Ajay Devgn) ने अपनी नई फिल्म की घोषणा कर दी है, जो एक खौफनाक सस्पेंस थ्रिलर होने वाली है। जानें फिल्म की पूरी कास्ट और रिलीज डेट।",
-        "coverImage": "/images/discover/ajay-devgn-new-suspense-thriller-movie-announcement.png",
         "author": "MoneyCal Team",
         "date": "2026-07-04T12:00:00+05:30"
     },
@@ -2512,42 +1504,6 @@ export const discoverMetadata = [
         "date": "2026-07-04T12:00:00+05:30"
     },
     {
-        "id": "nat-sciver-brunt-historical-cricket-record",
-        "slug": "nat-sciver-brunt-historical-cricket-record",
-        "title": "Nat Sciver-Brunt: नताली साइवर-ब्रंट ने रचा इतिहास! महिला क्रिकेट में बना दिया ये अनोखा रिकॉर्ड",
-        "snippet": "इंग्लैंड की स्टार ऑलराउंडर नताली साइवर-ब्रंट (Nat Sciver-Brunt) ने अपने नाम एक और ऐतिहासिक रिकॉर्ड दर्ज कर लिया है।",
-        "coverImage": "/images/discover/nat-sciver-brunt-historical-cricket-record.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
-        "id": "t20-rule-change-icc-new-update-2026",
-        "slug": "t20-rule-change-icc-new-update-2026",
-        "title": "T20 Rule Change: ICC ने बदले T20 क्रिकेट के अहम नियम, अब बदल जाएगा खेल का पूरा रोमांच",
-        "snippet": "अंतर्राष्ट्रीय क्रिकेट परिषद (ICC) ने टी20 फॉर्मेट को और रोमांचक बनाने के लिए कुछ बड़े नियमों (T20 Rule Change) में बदलाव किया है।",
-        "coverImage": "/images/discover/t20-rule-change-icc-new-update-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
-        "id": "jos-buttler-news-cricket-update-2026",
-        "slug": "jos-buttler-news-cricket-update-2026",
-        "title": "Jos Buttler News: जोस बटलर ने किया बड़ा ऐलान! संन्यास की खबरों के बीच फैंस को दिया झटका",
-        "snippet": "इंग्लैंड के दिग्गज क्रिकेटर जोस बटलर (Jos Buttler) के हालिया फैसले ने क्रिकेट जगत को चौंका दिया है। जानें क्या है पूरी खबर और उनका अगला कदम।",
-        "coverImage": "/images/discover/jos-buttler-news-cricket-update-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
-        "id": "samit-dravid-batting-highlights-future-star",
-        "slug": "samit-dravid-batting-highlights-future-star",
-        "title": "Samit Dravid Batting: राहुल द्रविड़ के बेटे समित द्रविड़ की बैटिंग देख हैरान हुए फैंस, क्या बनेगा अगला 'दीवार'?",
-        "snippet": "समित द्रविड़ (Samit Dravid) ने अपनी शानदार बैटिंग तकनीक से सबका ध्यान खींचा है। जानिए उनके हालिया प्रदर्शन और क्रिकेट करियर के बारे में।",
-        "coverImage": "/images/discover/samit-dravid-batting-highlights-future-star.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
         "id": "abhishek-sharma-batting-video-highlights-2026",
         "slug": "abhishek-sharma-batting-video-highlights-2026",
         "title": "Abhishek Sharma: 47 गेंदों में शतक! अभिषेक शर्मा की बैटिंग ने तोड़े सारे रिकॉर्ड, देखें वीडियो",
@@ -2580,15 +1536,6 @@ export const discoverMetadata = [
         "title": "DMK இடைத்தேர்தல் வியூகம்: மு.க.ஸ்டாலின் எடுத்த அந்த அதிரடி முடிவு என்ன தெரியுமா?",
         "snippet": "தமிழ்நாட்டில் வரவிருக்கும் 5 சட்டமன்ற இடைத்தேர்தல்களுக்கான DMK-வின் மாஸ்டர் பிளான் கசிந்தது. TVK-வை எதிர்கொள்ள மு.க.ஸ்டாலின் வகுத்துள்ள வியூகம் என்ன? முழு விவரம்.",
         "coverImage": "/images/discover/dmk-upcoming-by-elections-tamil-nadu-2026-strategy.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T12:00:00+05:30"
-    },
-    {
-        "id": "tom-banton-t20-explosive-batting-ipl-2026",
-        "slug": "tom-banton-t20-explosive-batting-ipl-2026",
-        "title": "200+ Strike Rate! Why Tom Banton Is Currently The Most Feared T20 Batter",
-        "snippet": "Tom Banton is making waves with a huge strike rate in 2026. Know why IPL scouts are watching him and what makes him the most dangerous T20 batsman right now.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-04T12:00:00+05:30"
     },
@@ -2647,15 +1594,6 @@ export const discoverMetadata = [
         "date": "2026-07-04T06:22:48.508Z"
     },
     {
-        "id": "smartphone-battery-health-app-accubattery",
-        "slug": "smartphone-battery-health-app-accubattery",
-        "title": "फोन की बैटरी 5 साल तक नहीं होगी खराब! बस डाउनलोड करें यह जादुई Battery App और देखें कमाल।",
-        "snippet": "अपने स्मार्टफोन की घटती बैटरी लाइफ से हैं परेशान? जानिए AccuBattery ऐप के जरिए फोन के इंटरनल BMS डेटा को ट्रैक करके बैटरी हेल्थ को 5 साल तक सुरक्षित रखने का जादुई तरीका।",
-        "coverImage": "/images/discover/smartphone-battery-health-app-accubattery.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
         "id": "ev-charging-error-codes-voltage-variance",
         "slug": "ev-charging-error-codes-voltage-variance",
         "title": "भूलकर भी न करें यह गलती! आपके BMS App का यह 1 नोटिफिकेशन बताता है कि बैटरी अंदर से खराब हो रही है।",
@@ -2692,74 +1630,11 @@ export const discoverMetadata = [
         "date": "2026-07-04T06:22:48.508Z"
     },
     {
-        "id": "lok-sabha-erupts-nda-leaders-controversy-velumani",
-        "slug": "lok-sabha-erupts-nda-leaders-controversy-velumani",
-        "title": "Lok Sabha Erupts: NDA Leaders Break Silence Over This Viral Controversy!",
-        "snippet": "तमिलनाडु विधानसभा चुनाव 2026 के नतीजों के बाद अन्नाद्रमुक (AIADMK) नेता एस. पी. वेलुमणि के असंतोष और एनडीए गठबंधन को लेकर संसद में मचे हंगामे की पूरी रिपोर्ट।",
-        "coverImage": "/images/discover/lok-sabha-erupts-nda-leaders-controversy-velumani.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
         "id": "india-hard-stance-indus-water-treaty-geopolitics",
         "slug": "india-hard-stance-indus-water-treaty-geopolitics",
         "title": "Geopolitical Shift: India Takes Hard Stance On Indus Water Treaty Amid Global Changes!",
         "snippet": "सिंधु जल समझौते (Indus Water Treaty) पर भारत सरकार ने अपना रुख कड़ा कर लिया है। जानिए द हेग कोर्ट के फैसले और रूस-पाकिस्तान के समीकरणों की पूरी सच्चाई।",
         "coverImage": "/images/discover/india-hard-stance-indus-water-treaty-geopolitics.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "unstoppable-performance-match-saving-heroics",
-        "slug": "unstoppable-performance-match-saving-heroics",
-        "title": "Unstoppable Performance! How This Star Player Just Saved The Match From Defeat.",
-        "snippet": "फीफा वर्ल्ड कप 2026 में मलिक टिलमैन के सनसनीखेज गोल और मेजर लीग क्रिकेट में अली खान व जेसन होल्डर के शानदार प्रदर्शन की पूरी कहानी।",
-        "coverImage": "/images/discover/unstoppable-performance-match-saving-heroics.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "icc-womens-t20-world-cup-records-broken",
-        "slug": "icc-womens-t20-world-cup-records-broken",
-        "title": "ICC Women's T20 World Cup: Unbelievable Records Broken In Today's Match!",
-        "snippet": "इंग्लैंड और वेल्स में खेले जा रहे आईसीसी महिला टी20 विश्व कप 2026 के सेमीफाइनल में बने कई ऐतिहासिक और हैरान करने वाले रिकॉर्ड्स की पूरी रिपोर्ट।",
-        "coverImage": "/images/discover/icc-womens-t20-world-cup-records-broken.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "lakr-vs-washington-freedom-mlc-2026-scorecard",
-        "slug": "lakr-vs-washington-freedom-mlc-2026-scorecard",
-        "title": "LAKR vs Washington Freedom Scorecard: This Player Single-Handedly Changed The Game!",
-        "snippet": "मेजर लीग क्रिकेट 2026 (MLC) में लॉस एंजिल्स नाइट राइडर्स और वॉशिंगटन फ्रीडम के बीच खेले जा रहे रोमांचक मुकाबले के लाइव अपडेट्स और स्टार प्लेयर का प्रदर्शन।",
-        "coverImage": "/images/discover/lakr-vs-washington-freedom-mlc-2026-scorecard.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "boost-defenders-vs-amo-sharks-thriller-scl-2026",
-        "slug": "boost-defenders-vs-amo-sharks-thriller-scl-2026",
-        "title": "Boost Defenders vs Amo Sharks Thriller: Last-Over Drama Leaves Fans Stunned!",
-        "snippet": "श्पेगीज़ा क्रिकेट लीग 2026 (SCL) में बूस्ट डिफेंडर्स और एमो शार्क्स के बीच हुए मुकाबले ने रोमांच की सारी हदें पार कर दीं। जानिए आखिरी ओवर के ड्रामे की पूरी कहानी।",
-        "coverImage": "/images/discover/boost-defenders-vs-amo-sharks-thriller-scl-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "jos-buttler-steps-down",
-        "slug": "jos-buttler-steps-down",
-        "title": "Jos Buttler Steps Down? Major Shakeup In England Cricket Team Revealed!",
-        "snippet": "इंग्लैंड क्रिकेट टीम के कप्तान जोस बटलर के कप्तानी छोड़ने और टीम में होने वाले बड़े बदलावों की पूरी सच्चाई। जानिए नए कप्तान और भविष्य के प्लान की पूरी रिपोर्ट।",
-        "coverImage": "/images/discover/jos-buttler-steps-down.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "abhishek-sharma-insane-knock",
-        "slug": "abhishek-sharma-insane-knock",
-        "title": "Abhishek Sharma Hits Insane Knock! Former Cricketers React To This Brutal Batting.",
-        "snippet": "इंग्लैंड के खिलाफ पहले टी20 मैच में अभिषेक शर्मा ने मात्र 19 गेंदों में 49 रनों की तूफानी पारी खेली। जानिए उनके इस प्रदर्शन पर दिग्गज क्रिकेटरों की प्रतिक्रियाएं।",
-        "coverImage": "/images/discover/abhishek-sharma-insane-knock.png",
         "author": "MoneyCal Team",
         "date": "2026-07-04T06:22:48.508Z"
     },
@@ -2805,15 +1680,6 @@ export const discoverMetadata = [
         "title": "Vedanta Share Price Skyrockets: Anil Agarwal’s Big Move Sparks Massive Buying!",
         "snippet": "वेदांता लिमिटेड (Vedanta Ltd) के डिमर्जर के बाद इसकी नई कंपनियों की लिस्टिंग ने बाजार में धूम मचा दी है। जानिए अनिल अग्रवाल के नए प्लान और शेयरों में आई तेजी की पूरी सच्चाई।",
         "coverImage": "/images/discover/vedanta-share-price-skyrockets.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "iphone-ultra-first-look-leak",
-        "slug": "iphone-ultra-first-look-leak",
-        "title": "Apple iPhone Ultra First Look Leaked? This Groundbreaking Feature Changes Everything!",
-        "snippet": "ऐप्पल (Apple) के पहले फोल्डेबल स्मार्टफोन यानी iPhone Ultra का पहला लुक लीक हो चुका है। जानिए इसके स्पेसिफिकेशन्स, फीचर्स, लॉन्च की तारीख और कीमत की पूरी सच्चाई।",
-        "coverImage": "/images/discover/iphone-ultra-first-look-leak.png",
         "author": "MoneyCal Team",
         "date": "2026-07-04T06:22:48.508Z"
     },
@@ -2881,47 +1747,11 @@ export const discoverMetadata = [
         "date": "2026-07-04T06:22:48.508Z"
     },
     {
-        "id": "rrb-group-d-results-2026-guide",
-        "slug": "rrb-group-d-results-2026-guide",
-        "title": "RRB Group D Results Are Out: जारी हुआ रिजल्ट, ऐसे चेक करें अपना स्कोर और डाउनलोड करें स्कोरकार्ड",
-        "snippet": "रेलवे भर्ती बोर्ड (RRB) ने ग्रुप डी परीक्षा 2026 के परिणाम घोषित कर दिए हैं। जानिए कैसे रजिस्ट्रेशन नंबर और जन्मतिथि के जरिए अपना स्कोरकार्ड डाउनलोड करें।",
-        "coverImage": "/images/discover/rrb-group-d-results-2026-guide.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "who-is-luke-wood-cricket-hero-villain",
-        "slug": "who-is-luke-wood-cricket-hero-villain",
-        "title": "Who is Luke Wood? आखिर कौन हैं ल्यूक वुड, जो रातों-रात भारत-इंग्लैंड मैच के बाद गूगल पर ट्रेंड करने लगे?",
-        "snippet": "भारत और इंग्लैंड के बीच पहले टी20 मैच में अपनी घातक गेंदबाजी से तहलका मचाने वाले ल्यूक वुड कौन हैं? जानिए उनके करियर, आंकड़े और मैच-विनिंग परफॉर्मेंस की पूरी कहानी।",
-        "coverImage": "/images/discover/who-is-luke-wood-cricket-hero-villain.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
         "id": "mexico-vs-ecuador-referee-controversy",
         "slug": "mexico-vs-ecuador-referee-controversy",
         "title": "Mexico vs Ecuador: क्या रेफरी के उस एक फैसले ने बदल दिया पूरे मैच का नतीजा?",
         "snippet": "FIFA World Cup 2026 में मैक्सिको बनाम इक्वाडोर के बीच हुए मुकाबले में स्लोवेनियाई रेफरी स्लाव्को विंचिच के एक फैसले ने बवाल खड़ा कर दिया है। जानिए क्या था वह विवादित कार्ड।",
         "coverImage": "/images/discover/mexico-vs-ecuador-referee-controversy.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "vaibhav-sooryavanshi-prodigy",
-        "slug": "vaibhav-sooryavanshi-prodigy",
-        "title": "Vaibhav Sooryavanshi: क्यों हर दिग्गज की नजर 15 साल के इस उभरते सितारे पर है?",
-        "snippet": "15 वर्षीय बल्लेबाजी सनसनी वैभव सूर्यवंशी आईपीएल 2026 में धूम मचाने के बाद टीम इंडिया के दरवाजे पर दस्तक दे रहे हैं। जानिए क्यों क्रिकेट पंडित उन्हें भारतीय क्रिकेट का भविष्य मान रहे हैं।",
-        "coverImage": "/images/discover/vaibhav-sooryavanshi-prodigy.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "ishan-kishan-t20-ranking-warning",
-        "slug": "ishan-kishan-t20-ranking-warning",
-        "title": "Ishan Kishan T20I Ranking: क्या ईशान किशन की नंबर-1 रैंकिंग भारतीय चयनकर्ताओं के लिए एक बड़ी चेतावनी है?",
-        "snippet": "ICC T20I रैंकिंग में नंबर-1 बल्लेबाज बनने के बाद भी ईशान किशन भारतीय टीम की प्लेइंग इलेवन से बाहर चल रहे हैं। जानिए क्यों यह रैंकिंग चयनकर्ताओं के लिए एक बड़ा सिरदर्द बन चुकी है।",
-        "coverImage": "/images/discover/ishan-kishan-t20-ranking-warning.png",
         "author": "MoneyCal Team",
         "date": "2026-07-04T06:22:48.508Z"
     },
@@ -3223,82 +2053,10 @@ export const discoverMetadata = [
         "date": "2026-07-04T06:22:48.508Z"
     },
     {
-        "id": "assam-ongc-gas-leak-panic",
-        "slug": "assam-ongc-gas-leak-panic",
-        "title": "BIG UPDATE 🚨 Gas Leak Panic: What Really Happened in Assam and Tripura?",
-        "snippet": "Rumors of a \"massive explosion\" have flooded social media, but what is the truth? Recent gas leak incidents in Assam and Tripura have triggered widespread panic among local residents.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "ram-temple-donation-controversy",
-        "slug": "ram-temple-donation-controversy",
-        "title": "BIG UPDATE 🚨 Ram Temple Donation Controversy: SIT Arrests 8 People Over Missing Funds",
-        "snippet": "A massive controversy has erupted over alleged missing donations at the Ram Temple in Ayodhya. The UP government's SIT has arrested 8 individuals, and a PIL has reached the Supreme Court.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
         "id": "maharashtra-mega-project-89731-crore",
         "slug": "maharashtra-mega-project-89731-crore",
         "title": "BIG UPDATE 🚨 Mega ₹89,731 Crore Project Cleared for Maharashtra – 20,000 Jobs Expected!",
         "snippet": "In a massive boost for industrial growth, the Maharashtra government has cleared five mega projects worth ₹89,731 crore. These high-tech factories will generate over 20,000 jobs across the state.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "pune-murder-case-shocking-turn",
-        "slug": "pune-murder-case-shocking-turn",
-        "title": "BIG UPDATE 🚨 Pune Murder Case Takes Shocking Turn – Blood Samples Swapped?",
-        "snippet": "The infamous Pune Porsche crash case has taken another dramatic turn. Police are now demanding the cancellation of bail for the accused's father, citing witness intimidation and a shocking blood-swapping conspiracy.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "india-ireland-t20-new-era-begins",
-        "slug": "india-ireland-t20-new-era-begins",
-        "title": "BIG UPDATE 🚨 New Era in Indian Cricket Begins Today – Fans React!",
-        "snippet": "A fresh chapter in Indian cricket begins today as a young squad led by Shreyas Iyer takes on Ireland in a thrilling T20I series. All eyes are on the potential debut of a 15-year-old batting prodigy.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "jacqueline-fernandez-viral-video-debate",
-        "slug": "jacqueline-fernandez-viral-video-debate",
-        "title": "BIG UPDATE 🚨 Jacqueline Fernandez Viral Video Sparks Huge Debate – What Really Happened?",
-        "snippet": "A recent viral video showing Jacqueline Fernandez’s bodyguard aggressively grabbing her wrist to pull her away from fans has left the internet completely divided over celebrity safety and personal boundaries.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "cm-claims-viral-video-fake-mask",
-        "slug": "cm-claims-viral-video-fake-mask",
-        "title": "BIG UPDATE 🚨 Shocking Twist! \"That’s Not Me\" – CM Claims Viral Video Is Fake",
-        "snippet": "In a massive political shocker, Punjab CM Bhagwant Mann has denied being the person in a controversial viral video, claiming a Canada-based impostor used a hyper-realistic prosthetic mask to frame him.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "imd-red-alert-heavy-rain-15-states",
-        "slug": "imd-red-alert-heavy-rain-15-states",
-        "title": "BIG UPDATE 🚨 IMD Red Alert: Heavy Rain to Hit 15+ States – Is Your City Next?",
-        "snippet": "The IMD has issued a severe red alert as the southwest monsoon advances rapidly. Over 15 states, including Maharashtra, Gujarat, and Karnataka, are bracing for extreme rainfall and flood-like conditions.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "mumbai-peacocks-viral-video",
-        "slug": "mumbai-peacocks-viral-video",
-        "title": "BIG UPDATE 🚨 Mumbai Shocked! Peacocks Walking on Busy Roads – Viral Video Breaks Internet",
-        "snippet": "In a rare and stunning urban wildlife moment, majestic peacocks were spotted casually walking down Mumbai's busy Pedder Road after heavy monsoon rains. The viral videos have left netizens completely amazed.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-07-04T06:22:48.508Z"
@@ -3736,93 +2494,12 @@ export const discoverMetadata = [
         "date": "2026-07-04T06:22:48.508Z"
     },
     {
-        "id": "mexico-vs-ecuador-aftermath",
-        "slug": "mexico-vs-ecuador-aftermath",
-        "title": "The Unseen Drama: Why the Mexico vs Ecuador Clash Has Sparked a Massive Football Row",
-        "snippet": "A deeper look into the controversial referee decisions, player clashes, and locker room statements following the highly contested Mexico vs Ecuador match.",
-        "coverImage": "/images/discover/mexico-ecuador-aftermath.png",
-        "author": "Football Insider",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "france-vs-sweden-tactical-shock",
-        "slug": "france-vs-sweden-tactical-shock",
-        "title": "France vs Sweden: क्यों विश्व फुटबॉल में फ्रांस बनाम स्वीडन की भिड़ंत बन गई है सबसे बड़ी प्रतिद्वंद्विता?",
-        "snippet": "FIFA World Cup 2026 के राउंड ऑफ 32 में फ्रांस और स्वीडन के बीच हुए मुकाबले ने फुटबॉल जगत को हिला कर रख दिया है। जानिए कोच दिदिएर डेसचैम्प्स की वह रणनीति जिसने स्वीडन को पस्त कर दिया।",
-        "coverImage": "/images/discover/france-sweden-tactics.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "cote-divoire-vs-norway-shock-result",
-        "slug": "cote-divoire-vs-norway-shock-result",
-        "title": "How Côte d'Ivoire Just Exposed Norway’s Biggest Tactical Flaw to the Entire World",
-        "snippet": "A deep dive into how an African powerhouse completely neutralized Europe's elite attackers and exposed a glaring systemic weakness.",
-        "coverImage": "/images/discover/cote-divoire-norway-tactics.png",
-        "author": "Global Football Analyst",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "raul-jimenez-renaissance",
-        "slug": "raul-jimenez-renaissance",
-        "title": "Why Raúl Jiménez’s Latest On-Field Display Has Left Football Pundits Speechless",
-        "snippet": "A look into the remarkable career revival of Raúl Jiménez, detailing his incredible resilience and how he definitively silenced his fiercest critics.",
-        "coverImage": "/images/discover/raul-jimenez-renaissance.png",
-        "author": "Sports Desk",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
         "id": "gilberto-mora-phenomenon",
         "slug": "gilberto-mora-phenomenon",
         "title": "Europe’s Elite Clubs Are Already Racing to Sign Mexico’s New 15-Year-Old Wonderkid",
         "snippet": "Introducing Gilberto Mora to global fans: a deep dive into the scout reports, his record-breaking rise, and the sudden astronomical spike in his price tag.",
         "coverImage": "/images/discover/gilberto-mora-phenomenon.png",
         "author": "Football Scout Analytics",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "india-secret-strategy-england-t20",
-        "slug": "india-secret-strategy-england-t20",
-        "title": "IND vs ENG T20: वह गुप्त रणनीति जिसने इंग्लैंड के मजबूत टॉप ऑर्डर को घुटने टेकने पर मजबूर कर दिया",
-        "snippet": "भारत बनाम इंग्लैंड टी20 सीरीज के पहले ही मुकाबले में भारतीय टीम प्रबंधन ने एक ऐसी रणनीति का उपयोग किया जिसने इंग्लैंड के खतरनाक बल्लेबाजों को बैकफुट पर ला दिया। जानिए पूरा विश्लेषण।",
-        "coverImage": "/images/discover/india-secret-strategy-england-t20.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "west-indies-australia-power-hitting",
-        "slug": "west-indies-australia-power-hitting",
-        "title": "Did the West Indies Just Expose Australia’s Bowling Attack With This Ridiculous Power Hitting?",
-        "snippet": "A deep dive into the sheer physics, bat-speed metrics, and tactical breakdown behind the explosive power hitting that dismantled the Australian bowling attack.",
-        "coverImage": "/images/discover/west-indies-australia-power-hitting.png",
-        "author": "Cricket Science Analytics",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "moises-henriques-portugal-twist",
-        "slug": "moises-henriques-portugal-twist",
-        "title": "Why Australian Cricketer Moises Henriques Just Officially Debuted for Portugal",
-        "snippet": "The emotional and technical story behind the former Australian all-rounder’s international switch, and what his debut means for the future of European cricket.",
-        "coverImage": "/images/discover/moises-henriques-portugal.png",
-        "author": "Global Cricket Correspondent",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "alia-bhatt-spy-universe-transformation",
-        "slug": "alia-bhatt-spy-universe-transformation",
-        "title": "Alia Bhatt’s Brutal Spy Universe Transformation Will Leave You Speechless",
-        "snippet": "Inside the gruelling physical and emotional preparation behind Alia Bhatt’s turn as the lethal assassin \"Sita\" in the upcoming YRF blockbuster \"Alpha\".",
-        "coverImage": "/images/discover/alia-bhatt-spy-universe.png",
-        "author": "Entertainment Desk",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
-        "id": "nayanthara-toxic-look-revealed",
-        "slug": "nayanthara-toxic-look-revealed",
-        "title": "Nayanthara’s \"Toxic\" Look Revealed: Why Fans Are Losing Their Minds Over Ganga",
-        "snippet": "The first official look of Nayanthara as the formidable \"Ganga\" in Yash’s upcoming blockbuster \"Toxic\" has dropped, and it is breaking the internet.",
-        "coverImage": "/images/discover/nayanthara-toxic-look.png",
-        "author": "Cinema Updates",
         "date": "2026-07-04T06:22:48.508Z"
     },
     {
@@ -3837,7 +2514,7 @@ export const discoverMetadata = [
     {
         "id": "8th-cpc-arrears-calculation",
         "slug": "8th-cpc-arrears-calculation",
-        "title": "The Truth About the 8th CPC Arrears Calculation That No One Is Telling You",
+        "title": "8th Pay Commission Arrears: How the Calculation Works",
         "snippet": "Debunking the viral WhatsApp rumors about the 8th Central Pay Commission arrears and breaking down the real math behind the expected payouts for 2026.",
         "coverImage": "/images/discover/8th-cpc-arrears.png",
         "author": "Financial Desk",
@@ -3862,15 +2539,6 @@ export const discoverMetadata = [
         "date": "2026-07-04T06:22:48.508Z"
     },
     {
-        "id": "strawberry-moon-spiritual-meaning",
-        "slug": "strawberry-moon-spiritual-meaning",
-        "title": "Strawberry Full Moon Astrology: जानिए इस सप्ताह का स्ट्रॉबेरी मून आपकी राशि पर क्या प्रभाव डालेगा?",
-        "snippet": "जून 2026 का स्ट्रॉबेरी मून (Strawberry Full Moon) ज्योतिषीय दृष्टि से बेहद महत्वपूर्ण है। जानिए सभी 12 राशियों पर इसका प्रभाव और अपनी वित्तीय व व्यक्तिगत स्थिति को सुधारने के उपाय।",
-        "coverImage": "/images/discover/strawberry-moon-spiritual.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T06:22:48.508Z"
-    },
-    {
         "id": "yrf-spy-universe-economics-alpha",
         "slug": "yrf-spy-universe-economics-alpha",
         "title": "The Economics of the YRF Spy Universe & Alpha's ₹100 Crore Gamble",
@@ -3889,27 +2557,10 @@ export const discoverMetadata = [
         "date": "2026-07-01T23:59:59.000Z"
     },
     {
-        "id": "ott-vs-theatrical-strategy-alpha",
-        "slug": "ott-vs-theatrical-strategy-alpha",
-        "title": "OTT Rights vs Theatrical Release: The Business Strategy Behind Alpha",
-        "snippet": "Why did YRF reject a rumored ₹215 crore Netflix deal? A financial analysis of the theatrical-first release strategy behind the upcoming blockbuster Alpha.",
-        "coverImage": "/images/discover/alpha-ott.png",
-        "author": "Entertainment Business Desk",
-        "date": "2026-07-01T23:59:59.000Z"
-    },
-    {
         "id": "monsoon-home-appliance-protection-tips",
         "slug": "monsoon-home-appliance-protection-tips",
         "title": "मानसून और बिजली का खेल: बारिश के मौसम में इलेक्ट्रॉनिक सामानों को फुंकने से बचाने के 5 घरेलू उपाय!",
         "snippet": "बारिश के मौसम में भारी उमस (Humidity) और वोल्टेज के उतार-चढ़ाव से Inverter AC, Smart TV और फ्रिज जैसे महंगे अप्लायंसेज खराब हो सकते हैं। जानिए इन्हें कैसे सुरक्षित रखें।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team"
-    },
-    {
-        "id": "rrb-group-d-general-science-preparation-strategy",
-        "slug": "rrb-group-d-general-science-preparation-strategy",
-        "title": "RRB Group D Exam: सामान्य विज्ञान (General Science) में पूरे नंबर लाने का गुप्त फॉर्मूला, बदल देगा आपका स्कोर!",
-        "snippet": "रेलवे ग्रुप डी (RRB Group D) में जनरल साइंस के 25 प्रश्न सिलेक्शन तय करते हैं। जानिए NCERT आधारित फिजिक्स, केमिस्ट्री और बायोलॉजी की फर्स्ट-अटेम्प्ट सक्सेस स्ट्रेटेजी।",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team"
     },
@@ -3940,7 +2591,7 @@ export const discoverMetadata = [
     {
         "id": "caliber-xtranet-ipo-gmp",
         "slug": "caliber-xtranet-ipo-gmp",
-        "title": "Got Caliber Mining or Xtranet IPO Allotment? This Shocking GMP Drop Changes Everything!",
+        "title": "Caliber Mining and Xtranet IPO: Allotment Status and What the GMP Drop Means",
         "snippet": "Investors of Caliber Mining and Xtranet Technologies are in for a wild ride. While allotment status is finally being finalized, the latest Grey Market Premium (GMP) signals a massive surprise for listing day. Read this before you plan your exit strategy.",
         "coverImage": "/images/discover/ipo-caliber-xtranet-shock.png",
         "author": "MoneyCal Team",
@@ -3956,24 +2607,6 @@ export const discoverMetadata = [
         "date": "2026-07-22T06:10:19.208Z"
     },
     {
-        "id": "iphone-18-pro-leak-features-price",
-        "slug": "iphone-18-pro-leak-features-price",
-        "title": "iPhone 18 Pro का पहला लुक लीक! Apple इस बार ला रहा है ऐसा फीचर जो आपने सोचा भी न होगा?",
-        "snippet": "Apple के अपकमिंग iPhone 18 Pro के फीचर्स और डिजाइन इंटरनेट पर लीक हो गए हैं। नया कैमरा और AI फीचर्स भारतीय टेक लवर्स के होश उड़ाने वाले हैं।",
-        "coverImage": "/images/discover/iphone-18-pro-leak-cover.png",
-        "author": "MoneyCal Editor",
-        "date": "2026-07-22T06:10:19.206Z"
-    },
-    {
-        "id": "akshaye-khanna-bollywood-journey-transformation",
-        "slug": "akshaye-khanna-bollywood-journey-transformation",
-        "title": "Akshaye Khanna अचानक क्यों हो गए थे फिल्मों से गायब? अब ऐसे बदल गया है ",
-        "snippet": "बॉलीवुड के दिग्गज अभिनेता Akshaye Khanna के फिल्मों से दूर होने की असली वजह और उनके शानदार ट्रांसफॉर्मेशन की अनसुनी कहानी।",
-        "coverImage": "/images/discover/akshaye-khanna-cover.png",
-        "author": "MoneyCal Editor",
-        "date": "2026-07-22T06:10:19.204Z"
-    },
-    {
         "id": "sbi-mutual-fund-share-news",
         "slug": "sbi-mutual-fund-share-news",
         "title": "SBI Mutual Fund के आईपीओ और शेयर को लेकर आई बड़ी खबर! क्या आपके पास भी है यह धांसू स्टॉक?",
@@ -3983,33 +2616,6 @@ export const discoverMetadata = [
         "date": "2026-07-22T06:10:19.202Z"
     },
     {
-        "id": "avengers-doomsday-marvel-villain-robert-downey",
-        "slug": "avengers-doomsday-marvel-villain-robert-downey",
-        "title": "Avengers Doomsday में होने जा रही है इस खतरनाक विलेन की एंट्री! मार्वल फैंस के उड़े होश",
-        "snippet": "MCU की सबसे बड़ी फिल्म Avengers: Doomsday में आयरन मैन फेम Robert Downey Jr. एक नए और खूंखार अवतार (Doctor Doom) में वापसी कर रहे हैं। जानिए पूरी डिटेल।",
-        "coverImage": "/images/discover/avengers-doomsday-poster-easter-eggs.png",
-        "author": "MoneyCal Editor",
-        "date": "2026-07-22T06:10:19.198Z"
-    },
-    {
-        "id": "trending-old-money-aesthetic-tshirts",
-        "slug": "trending-old-money-aesthetic-tshirts",
-        "title": "Old Money Aesthetic: इस सीजन लड़कों के बीच ट्रेंड कर रही हैं ये 5 तरह की टी-शर्ट्स, देखें बजट फ्रेंडली लिस्ट",
-        "snippet": "चाहते हैं कम बजट में अमीर और क्लासी दिखना? लड़कों के बीच धूम मचा रहे ",
-        "coverImage": "/images/discover/trending-tshirts-old-money.png",
-        "author": "MoneyCal Editor",
-        "date": "2026-07-22T06:10:19.194Z"
-    },
-    {
-        "id": "imd-weather-red-alert-heavy-rain",
-        "slug": "imd-weather-red-alert-heavy-rain",
-        "title": "IMD Weather Alert: अगले 48 घंटों में इन राज्यों में होगी भारी बारिश, मौसम विभाग ने जारी किया रेड अलर्ट!",
-        "snippet": "भारत मौसम विज्ञान विभाग (IMD) ने कई राज्यों में भयंकर बारिश और बाढ़ का रेड अलर्ट जारी किया है। घर से निकलने से पहले जान लें अपने शहर का मौसम।",
-        "coverImage": "/images/discover/monsoon-2026-heavy-rain-alert-states.png",
-        "author": "MoneyCal Editor",
-        "date": "2026-07-22T06:10:19.190Z"
-    },
-    {
         "id": "nhai-rajmargyatra-app-local-pass",
         "slug": "nhai-rajmargyatra-app-local-pass",
         "title": "Rajmargyatra App: हाइवे पर सफर करने वालों के लिए बड़ी खुशखबरी! अब घर बैठे ऐसे मिलेगा लोकल टोल पास",
@@ -4017,24 +2623,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/gadkari-satellite-toll-highway-plan.png",
         "author": "MoneyCal Editor",
         "date": "2026-07-22T06:10:19.189Z"
-    },
-    {
-        "id": "takeda-dengue-vaccine-launch-india",
-        "slug": "takeda-dengue-vaccine-launch-india",
-        "title": "Dengue Vaccine: अब डेंगू का डर खत्म? भारत में जल्द आ सकती है टाकेडा की नई वैक्सीन, जानें कितनी होगी असरदार",
-        "snippet": "बरसात के मौसम में डेंगू का कहर हर साल डराता है, लेकिन अब जापानी कंपनी Takeda की नई डेंगू वैक्सीन (Qdenga) भारत में लॉन्च होने की तैयारी में है।",
-        "coverImage": "/images/discover/takeda-dengue-vaccine.png",
-        "author": "MoneyCal Editor",
-        "date": "2026-07-22T06:10:19.187Z"
-    },
-    {
-        "id": "libra-horoscope-weekly-july-2026",
-        "slug": "libra-horoscope-weekly-july-2026",
-        "title": "तुला राशिफल (Libra Horoscope): जुलाई के इस हफ्ते में चमकेगी तुला राशि वालों की किस्मत, बस रखना होगा इस बात का ध्यान",
-        "snippet": "Tula Rashifal: तुला राशि वालों के लिए जुलाई का यह सप्ताह धन और करियर के मामले में बेहद लकी साबित होने वाला है। जानिए क्या कहते हैं आपके सितारे।",
-        "coverImage": "/images/discover/libra-horoscope-july.png",
-        "author": "MoneyCal Editor",
-        "date": "2026-07-22T06:10:19.155Z"
     },
     {
         "id": "post-office-scss-scheme",
@@ -4118,69 +2706,6 @@ export const discoverMetadata = [
         "date": "2026-07-21T12:00:00+05:30"
     },
     {
-        "id": "odyssey-movie-hindi-dubbed-download-telegram",
-        "slug": "odyssey-movie-hindi-dubbed-download-telegram",
-        "title": "The Odyssey Movie: How to download the odyssey movie in hindi dubbed? सच्चाई",
-        "snippet": "Want to know how to download the odyssey movie in hindi dubbed? Read this full article to understand the truth, legal facts, and cyber security warnings before clicking any links.",
-        "coverImage": "/images/discover/odyssey-movie-hindi-dubbed-download-telegram.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-18T12:00:00+05:30"
-    },
-    {
-        "id": "odyssey-movie-download-filmyzilla-1080p-hindi",
-        "slug": "odyssey-movie-download-filmyzilla-1080p-hindi",
-        "title": "Filmyzilla Leaks: how to download the odyssey movie in hindi dubbed? जानिए",
-        "snippet": "Want to know how to download the odyssey movie in hindi dubbed? Read this full article to understand the truth, legal facts, and cyber security warnings before clicking any links.",
-        "coverImage": "/images/discover/odyssey-movie-download-filmyzilla-1080p-hindi.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-18T12:00:00+05:30"
-    },
-    {
-        "id": "how-to-watch-odyssey-hindi-dubbed-online",
-        "slug": "how-to-watch-odyssey-hindi-dubbed-online",
-        "title": "how to download the odyssey movie in hindi dubbed? Legal OTT Release चौंकाने वाला",
-        "snippet": "Want to know how to download the odyssey movie in hindi dubbed? Read this full article to understand the truth, legal facts, and cyber security warnings before clicking any links.",
-        "coverImage": "/images/discover/how-to-watch-odyssey-hindi-dubbed-online.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-18T12:00:00+05:30"
-    },
-    {
-        "id": "odyssey-christopher-nolan-hindi-dubbed-ott",
-        "slug": "odyssey-christopher-nolan-hindi-dubbed-ott",
-        "title": "Nolan's Magic: how to download the odyssey movie in hindi dubbed? पूरी जानकारी",
-        "snippet": "Want to know how to download the odyssey movie in hindi dubbed? Read this full article to understand the truth, legal facts, and cyber security warnings before clicking any links.",
-        "coverImage": "/images/discover/odyssey-christopher-nolan-hindi-dubbed-ott.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-18T12:00:00+05:30"
-    },
-    {
-        "id": "odyssey-movie-2026-hindi-dubbed-vegamovies",
-        "slug": "odyssey-movie-2026-hindi-dubbed-vegamovies",
-        "title": "Vegamovies 2026: how to download the odyssey movie in hindi dubbed? बड़ी खबर",
-        "snippet": "Want to know how to download the odyssey movie in hindi dubbed? Read this full article to understand the truth, legal facts, and cyber security warnings before clicking any links.",
-        "coverImage": "/images/discover/odyssey-movie-2026-hindi-dubbed-vegamovies.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-18T12:00:00+05:30"
-    },
-    {
-        "id": "aaj-ka-rashifal-dhan-labh-2026",
-        "slug": "aaj-ka-rashifal-dhan-labh-2026",
-        "title": "Rashifal: आज चमकेगी इन भाग्यशाली राशियों की किस्मत, होगा बड़ा धन लाभ!",
-        "snippet": "15 जुलाई 2026 को बन रहे हैं कई दुर्लभ शुभ योग। जानिए मेष से लेकर मीन राशि तक, किन राशियों के लिए आज का दिन लाएगा अपार धन और सफलता।",
-        "coverImage": "/images/discover/aaj-ka-rashifal-dhan-labh-2026.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-15T21:30:00+05:30"
-    },
-    {
-        "id": "monsoon-2026-heavy-rain-alert-states",
-        "slug": "monsoon-2026-heavy-rain-alert-states",
-        "title": "Monsoon 2026 Alert: अगले 48 घंटों में इन राज्यों में होगी भारी बारिश, IMD ने जारी किया रेड अलर्ट!",
-        "snippet": "मौसम विभाग (IMD) ने देश के 22 राज्यों में अगले 48 घंटों के लिए भारी बारिश (Heavy Rain) का अलर्ट जारी किया है। जानिए किन राज्यों में है बाढ़ का सबसे ज्यादा खतरा।",
-        "coverImage": "/images/discover/monsoon-2026-heavy-rain-alert-states.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-15T21:00:00+05:30"
-    },
-    {
         "id": "ibm-share-price-buy-or-sell",
         "slug": "ibm-share-price-buy-or-sell",
         "title": "IBM Share Price में आया 115 सालों का सबसे बड़ा क्रैश! क्या यह शेयर खरीदने का सही समय है?",
@@ -4208,24 +2733,6 @@ export const discoverMetadata = [
         "date": "2026-07-15T19:30:00+05:30"
     },
     {
-        "id": "shah-rukh-khan-bungalow-petition",
-        "slug": "shah-rukh-khan-bungalow-petition",
-        "title": "Shah Rukh Khan के बंगले 'Mannat' को लेकर सुप्रीम कोर्ट का बड़ा फैसला, जानें पूरा मामला",
-        "snippet": "शाहरुख खान के बंगले 'मन्नत' (Mannat) के रेनोवेशन को लेकर सुप्रीम कोर्ट में दायर हुई थी याचिका। चीफ जस्टिस ने याचिकाकर्ता को लगाई फटकार। जानिए क्या है पूरी सच्चाई।",
-        "coverImage": "/images/discover/shah-rukh-khan-bungalow-petition.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-15T19:00:00+05:30"
-    },
-    {
-        "id": "diljit-dosanjh-new-movie-satluj",
-        "slug": "diljit-dosanjh-new-movie-satluj",
-        "title": "Diljit Dosanjh की New Movie Satluj का धमाकेदार ऐलान, फैंस में बड़ा क्रेज और विवाद",
-        "snippet": "दिलजीत दोसांझ की नई फिल्म Satluj OTT प्लेटफॉर्म से रिलीज के 48 घंटे के भीतर ही क्यों हटा दी गई? जानिए इस विवादित फिल्म की पूरी सच्चाई और फैंस का रिएक्शन।",
-        "coverImage": "/images/discover/diljit-dosanjh-new-movie-satluj.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-15T18:30:00+05:30"
-    },
-    {
         "id": "maruti-suzuki-brezza-facelift-2026",
         "slug": "maruti-suzuki-brezza-facelift-2026",
         "title": "New Maruti Suzuki Brezza Facelift 2026 Launch! देखें बेमिसाल फीचर्स और कीमत",
@@ -4233,15 +2740,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/maruti-suzuki-brezza-facelift-2026.png",
         "author": "MoneyCal Team",
         "date": "2026-07-15T18:00:00+05:30"
-    },
-    {
-        "id": "france-vs-spain-football-upset",
-        "slug": "france-vs-spain-football-upset",
-        "title": "France vs Spain: फुटबॉल वर्ल्ड कप में बड़ा उलटफेर, फैंस हुए हैरान!",
-        "snippet": "FIFA World Cup 2026 के सेमीफाइनल में स्पेन ने फ्रांस को 2-0 से हराकर किया बड़ा उलटफेर। जानिए कैसे एम्बाप्पे (Mbappé) की टीम को मिली करारी हार।",
-        "coverImage": "/images/discover/france-vs-spain-football-upset.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-15T17:30:00+05:30"
     },
     {
         "id": "ind-vs-eng-axar-patel-record",
@@ -4343,222 +2841,6 @@ export const discoverMetadata = [
         "date": "2026-07-15T12:00:00+05:30"
     },
     {
-        "id": "toxic-movie-cast-nayanthara-kiara-huma",
-        "slug": "toxic-movie-cast-nayanthara-kiara-huma",
-        "title": "Toxic Cast: Nayanthara और Kiara Advani चलाएंगी गोवा का अंडरवर्ल्ड?",
-        "snippet": "Toxic movie में महिलाओं का दबदबा! नयनतारा और कियारा आडवाणी के खूंखार रोल्स के बारे में वो बातें जो इंटरनेट पर लीक हो गई हैं।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:45:00+05:30"
-    },
-    {
-        "id": "odyssey-movie-review-post-credit-scene",
-        "slug": "odyssey-movie-review-post-credit-scene",
-        "title": "The Odyssey Movie Review: Don't Watch It Until You See This Post-Credit Scene!",
-        "snippet": "क्रिस्टोफर नोलन की 250 मिलियन डॉलर की फिल्म The Odyssey में पहली बार होगा एक सीक्रेट पोस्ट-क्रेडिट सीन! जानिए यह सीन क्यों इतना खास है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:45:00+05:30"
-    },
-    {
-        "id": "toxic-movie-1970-goa-underworld-aesthetic",
-        "slug": "toxic-movie-1970-goa-underworld-aesthetic",
-        "title": "Toxic Movie 1970s Goa: ड्रग्स, माफिया और विंटेज लग्जरी का खूंखार खेल!",
-        "snippet": "Yash की नई फिल्म Toxic 1950 से 1970 के दशक के गोवा पर आधारित है। जानिए इस रेट्रो अंडरवर्ल्ड की सच्चाई क्या है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:40:00+05:30"
-    },
-    {
-        "id": "odyssey-where-to-watch-online-netflix-prime",
-        "slug": "odyssey-where-to-watch-online-netflix-prime",
-        "title": "Where to Watch The Odyssey Online in India: Netflix, Prime, or Hotstar?",
-        "snippet": "क्रिस्टोफर नोलन की 250 मिलियन डॉलर की फिल्म The Odyssey के डिजिटल राइट्स किस ओटीटी (OTT) प्लेटफॉर्म के पास जाएंगे? जानिए स्ट्रीमिंग डिटेल्स।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:40:00+05:30"
-    },
-    {
-        "id": "toxic-movie-release-date-4-festivals-strategy",
-        "slug": "toxic-movie-release-date-4-festivals-strategy",
-        "title": "Toxic Release Date: मेकर्स का मास्टरस्ट्रोक! एक साथ 4 बड़े त्योहारों पर कब्जा",
-        "snippet": "Yash की फिल्म Toxic 26 अगस्त 2026 को रिलीज होगी। जानिए कैसे यह रिलीज डेट बॉक्स ऑफिस पर सारे रिकॉर्ड तोड़ने के लिए चुनी गई है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:35:00+05:30"
-    },
-    {
-        "id": "odyssey-full-movie-story-leak-mythology",
-        "slug": "odyssey-full-movie-story-leak-mythology",
-        "title": "The Odyssey Full Movie Story Leak: Is This Hollywood's Greatest Mythological Epic?",
-        "snippet": "इथाका के राजा ओडीसियस की खूनी वापसी! 100 राजकुमारों का बेरहमी से कत्ल और पत्नी से दोबारा मिलने की रोंगटे खड़े कर देने वाली कहानी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:35:00+05:30"
-    },
-    {
-        "id": "toxic-movie-hollywood-action-director-jj-perry",
-        "slug": "toxic-movie-hollywood-action-director-jj-perry",
-        "title": "Toxic Movie Action: John Wick के स्टंटमैन ने Yash को दिया खतरनाक लुक!",
-        "snippet": "John Wick के एक्शन कोरियोग्राफर J.J. Perry ने Toxic में एक्शन का लेवल हॉलीवुड जैसा कर दिया है। जानिए फिल्म में क्या खास होगा।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:30:00+05:30"
-    },
-    {
-        "id": "odyssey-movie-monsters-magic-box-office",
-        "slug": "odyssey-movie-monsters-magic-box-office",
-        "title": "Monsters, Magic, and Revenge: Why The Odyssey Movie Will Break All Box Office Records!",
-        "snippet": "बिना CGI के शूट हुए साइक्लोप्स और समुद्र के देवताओं के भयंकर युद्ध सीन! जानिए 250 मिलियन डॉलर की फिल्म द ओडिसी के बॉक्स ऑफिस प्रेडिक्शंस।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:30:00+05:30"
-    },
-    {
-        "id": "toxic-movie-raya-to-ravan-ramayan-nitesh-tiwari",
-        "slug": "toxic-movie-raya-to-ravan-ramayan-nitesh-tiwari",
-        "title": "Raya से लेकर Ravan तक: Yash कैसे कर रहे हैं इंडियन सिनेमा पर कब्जा!",
-        "snippet": "Toxic में अंडरवर्ल्ड डॉन Raya और Nitesh Tiwari की Ramayan में Ravan। जानिए यश का यह मेगा-सिनेमैटिक प्लान उन्हें कैसे सबसे बड़ा ग्लोबल स्टार बनाएगा।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:25:00+05:30"
-    },
-    {
-        "id": "odyssey-movie-ending-explained-twists",
-        "slug": "odyssey-movie-ending-explained-twists",
-        "title": "The Odyssey Movie Ending Explained: 5 Mind-Blowing Twists You Completely Missed!",
-        "snippet": "क्रिस्टोफर नोलन की फिल्मों में ट्विस्ट न हो ऐसा हो ही नहीं सकता! 250 मिलियन डॉलर की फिल्म The Odyssey के टाइम और स्पेस ट्विस्ट की लीक हुई डिटेल्स।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:25:00+05:30"
-    },
-    {
-        "id": "toxic-movie-gun-scene-controversy-a-rating",
-        "slug": "toxic-movie-gun-scene-controversy-a-rating",
-        "title": "Toxic Movie Controversy: गन सीन पर मचा बवाल, फिल्म को मिलेगी 'A' रेटिंग?",
-        "snippet": "Yash की अपकमिंग फिल्म Toxic के एक सीन पर सेंसर बोर्ड की नजर। जानिए क्यों मेकर्स फिल्म से इस डार्क और हिंसक सीन को हटाने से मना कर रहे हैं।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:20:00+05:30"
-    },
-    {
-        "id": "odyssey-cast-revealed-tom-holland-zendaya",
-        "slug": "odyssey-cast-revealed-tom-holland-zendaya",
-        "title": "The Odyssey Cast Revealed: You Won't Believe Who Is Playing Odysseus!",
-        "snippet": "Matt Damon, Tom Holland और Zendaya जैसी बड़ी स्टारकास्ट वाली 250 मिलियन डॉलर की फिल्म The Odyssey हॉलीवुड का सबसे बड़ा प्रोजेक्ट है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:20:00+05:30"
-    },
-    {
-        "id": "toxic-movie-yash-double-role-theory-villain",
-        "slug": "toxic-movie-yash-double-role-theory-villain",
-        "title": "Toxic Movie Leaked Story: क्या Yash खुद ही होंगे फिल्म के सबसे बड़े विलेन?",
-        "snippet": "इंटरनेट पर तहलका मचा रही है Toxic movie की डबल रोल (Dual Role) थ्योरी! जानिए कैसे यश फिल्म में हीरो और विलेन दोनों का किरदार निभा सकते हैं।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:15:00+05:30"
-    },
-    {
-        "id": "odyssey-bollywood-superstar-cast-cameo-leak",
-        "slug": "odyssey-bollywood-superstar-cast-cameo-leak",
-        "title": "Bollywood Superstar Cast in The Odyssey Movie? Leaked First Look Inside!",
-        "snippet": "क्या क्रिस्टोफर नोलन की 250 मिलियन डॉलर की फिल्म The Odyssey में किसी बॉलीवुड या साउथ सुपरस्टार का कैमियो होने वाला है? जानिए असली सच्चाई।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:15:00+05:30"
-    },
-    {
-        "id": "toxic-movie-box-office-collection-1200-crore-budget",
-        "slug": "toxic-movie-box-office-collection-1200-crore-budget",
-        "title": "Toxic Box Office Prediction: क्या Yash की नई फिल्म ₹1200 करोड़ कमा पाएगी?",
-        "snippet": "Toxic movie budget ₹500 से ₹1000 करोड़ के बीच है। जानिए क्यों इस फिल्म पर बॉक्स ऑफिस का सबसे ज्यादा दबाव है और क्या यह KGF 2 का रिकॉर्ड तोड़ पाएगी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:10:00+05:30"
-    },
-    {
-        "id": "odyssey-official-trailer-breakdown-most-expensive",
-        "slug": "odyssey-official-trailer-breakdown-most-expensive",
-        "title": "The Odyssey Official Trailer Breakdown: Is This the Most Expensive Movie Ever Made?",
-        "snippet": "Christopher Nolan की 250 मिलियन डॉलर (₹2000 करोड़) की फिल्म द ओडिसी! क्या यह फिल्म हॉलीवुड के इतिहास की सबसे बड़ी ब्लॉकबस्टर और महंगी फिल्म बनेगी?",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:10:00+05:30"
-    },
-    {
-        "id": "toxic-movie-tabaahi-song-yash-kiara-chemistry",
-        "slug": "toxic-movie-tabaahi-song-yash-kiara-chemistry",
-        "title": "Toxic Movie Song Tabaahi: Yash और Kiara Advani की केमिस्ट्री ने तोड़े सारे रिकॉर्ड!",
-        "snippet": "Yash की Toxic movie का नया गाना Tabaahi इंटरनेट पर वायरल। जानिए क्यों यह गाना Raataan Lambiyan को भी पीछे छोड़ रहा है और फिल्म के हिट होने की गारंटी दे रहा है।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:05:00+05:30"
-    },
-    {
-        "id": "odyssey-movie-vs-ramayana-trending-india",
-        "slug": "odyssey-movie-vs-ramayana-trending-india",
-        "title": "Before Ramayana, Watch This? Why The Odyssey Movie Is Trending in India Today!",
-        "snippet": "इंडिया में रामायण (Ramayana) का बज है, लेकिन नोलन की 250 मिलियन डॉलर की फिल्म The Odyssey ने ग्लोबल माइथोलॉजी का नया ट्रेंड सेट कर दिया है। जानिए दोनों में क्या समानताएं हैं।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:05:00+05:30"
-    },
-    {
-        "id": "yash-toxic-movie-raya-release-date-box-office",
-        "slug": "yash-toxic-movie-raya-release-date-box-office",
-        "title": "Yash Toxic Movie: KGF के Rocky Bhai से 100 गुना खतरनाक है Raya! 10 बड़े खुलासे",
-        "snippet": "Yash upcoming movie Toxic: A Fairy Tale for Grown-Ups के रिलीज डेट, कास्ट, बजट और डायरेक्टर Geetu Mohandas के डार्क विजन की पूरी सच्चाई। जानिए 1500 शब्दों में पूरी डिटेल।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:00:00+05:30"
-    },
-    {
-        "id": "nolan-odyssey-movie-release-date-india-fans",
-        "slug": "nolan-odyssey-movie-release-date-india-fans",
-        "title": "The Odyssey Movie Release Date: India Fans Go Crazy Over This Epic Action Trailer!",
-        "snippet": "Christopher Nolan की 250 मिलियन डॉलर (₹2000 करोड़) की फिल्म The Odyssey की रिलीज डेट, कास्ट, और चौंकाने वाले फैक्ट्स। क्या यह Oppenheimer का रिकॉर्ड तोड़ेगी?",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-13T12:00:00+05:30"
-    },
-    {
-        "id": "tactical-shift-coach-popovic-rebuild-australia-midfield-egypt",
-        "slug": "tactical-shift-coach-popovic-rebuild-australia-midfield-egypt",
-        "title": "Tactical Shift: How Coach Tony Popovic Must Rebuild Australia's Midfield Right Now",
-        "snippet": "Focus on Australia's midfield engine room being overrun by Egypt's press, and the immediate tactical changes Popovic must make at halftime.",
-        "coverImage": "/images/discover/wc-popovic-midfield.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T00:08:00+05:30"
-    },
-    {
-        "id": "dallas-stadium-arab-fan-turnout-shaking-world-cup-egypt",
-        "slug": "dallas-stadium-arab-fan-turnout-shaking-world-cup-egypt",
-        "title": "Dallas Stadium in an Uproar: The Incredible Arab Fan Turnout Shaking the World Cup",
-        "snippet": "Discover how the massive, raucous crowd of Egyptian and Arab diaspora fans has turned Dallas Stadium into a home match for the Pharaohs.",
-        "coverImage": "/images/discover/wc-dallas-stadium.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T00:07:00+05:30"
-    },
-    {
-        "id": "nestory-irankunda-spark-australia-teenage-sensation-egypt",
-        "slug": "nestory-irankunda-spark-australia-teenage-sensation-egypt",
-        "title": "Nestory Irankunda's Spark: Can Australia's Teenage Sensation Equalise Against Egypt?",
-        "snippet": "With Australia down 1-0, all eyes are on their dynamic young forward, Nestory Irankunda, to stage a dramatic World Cup comeback.",
-        "coverImage": "/images/discover/wc-irankunda-spark.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T00:06:00+05:30"
-    },
-    {
-        "id": "patrick-beach-goalkeeper-gamble-australia-world-cup",
-        "slug": "patrick-beach-goalkeeper-gamble-australia-world-cup",
-        "title": "Can Patrick Beach Save the Socceroos? The Massive Goalkeeper Gamble Under Fire",
-        "snippet": "Why did Australia choose young Patrick Beach over Mathew Ryan? Analyzing the massive goalkeeper gamble that is currently backfiring against Egypt.",
-        "coverImage": "/images/discover/wc-patrick-beach.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-04T00:05:00+05:30"
-    },
-    {
         "id": "amarnath-yatra-2026-guide",
         "slug": "amarnath-yatra-2026-guide",
         "title": "Amarnath Yatra 2026: बाबा बर्फानी के दर्शन के लिए कैसे करें रजिस्ट्रेशन? यात्रा की पूरी गाइड",
@@ -4586,38 +2868,11 @@ export const discoverMetadata = [
         "date": "2026-07-03T12:00:00+05:30"
     },
     {
-        "id": "kerala-lottery-karunya-plus-math",
-        "slug": "kerala-lottery-karunya-plus-math",
-        "title": "Kerala Lottery Karunya Plus KN 630: जीतने की असल संभावना और इसके पीछे का गणित",
-        "snippet": "केरल लॉटरी 'Karunya Plus' लोगों के बीच बेहद लोकप्रिय है। लेकिन क्या आप जानते हैं कि प्रथम पुरस्कार जीतने की असली गणितीय संभावना क्या है? जानिए लॉटरी का सच।",
-        "coverImage": "/images/discover/kerala_lottery_karunya_plus.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-03T12:00:00+05:30"
-    },
-    {
         "id": "knack-packaging-ipo-review",
         "slug": "knack-packaging-ipo-review",
         "title": "Knack Packaging IPO: क्या आपको पैसा लगाना चाहिए? जानिए कंपनी के फंडामेंटल्स और GMP",
         "snippet": "Knack Packaging का बहुप्रतीक्षित IPO बाजार में आ चुका है। क्या यह निवेशकों को शानदार लिस्टिंग गेन (Listing Gain) दे पाएगा? निवेश से पहले जानिए इसके वित्तीय आंकड़े और एक्सपर्ट्स की राय।",
         "coverImage": "/images/discover/knack_packaging_ipo.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-03T12:00:00+05:30"
-    },
-    {
-        "id": "alpha-movie-review-spy-thriller",
-        "slug": "alpha-movie-review-spy-thriller",
-        "title": "Alpha Movie Review: फीमेल स्पाई थ्रिलर का नया बेंचमार्क या सिर्फ खोखला एक्शन?",
-        "snippet": "हाल ही में रिलीज हुई स्पाई थ्रिलर फिल्म 'Alpha' अपनी रहस्यमयी कहानी और शानदार फीमेल लीड एक्शन के कारण चर्चा में है। जानिए क्या यह फिल्म आपकी टिकट के पैसे वसूल कर पाएगी?",
-        "coverImage": "/images/discover/alpha_movie_review_spy.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-03T12:00:00+05:30"
-    },
-    {
-        "id": "gatta-kusthi-movie-review-regional",
-        "slug": "gatta-kusthi-movie-review-regional",
-        "title": "Gatta Kusthi: क्यों यह रीजनल फिल्म पूरे देश के दर्शकों का दिल जीत रही है?",
-        "snippet": "साउथ इंडियन सिनेमा की शानदार पेशकश 'Gatta Kusthi' ने एक बार फिर साबित कर दिया है कि अच्छी कहानी और शानदार निर्देशन भाषा की बाधाओं को पार कर सकता है।",
-        "coverImage": "/images/discover/gatta_kusthi_cinema.png",
         "author": "MoneyCal Team",
         "date": "2026-07-03T12:00:00+05:30"
     },
@@ -4649,38 +2904,11 @@ export const discoverMetadata = [
         "date": "2026-07-03T12:00:00+05:30"
     },
     {
-        "id": "luca-zidane-algeria-goalkeeper",
-        "slug": "luca-zidane-algeria-goalkeeper",
-        "title": "Luca Zidane: अल्जीरिया की हार के बावजूद कैसे जिदान के बेटे ने जीता फैंस का दिल?",
-        "snippet": "फीफा वर्ल्ड Cup में अल्जीरिया भले ही स्विट्जरलैंड से हार गया हो, लेकिन गोलकीपर Luca Zidane ने अपनी बेहतरीन परफॉर्मेंस से दुनिया भर के फुटबॉल फैंस का दिल जीत लिया है।",
-        "coverImage": "/images/discover/luca_zidane_algeria_goalkeeper.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-03T12:00:00+05:30"
-    },
-    {
         "id": "portugal-vs-croatia-highlights",
         "slug": "portugal-vs-croatia-highlights",
         "title": "Portugal vs Croatia Highlights: क्रिस्टियानो रोनाल्डो का वो मास्टरक्लास जिसने मैच पलट दिया",
         "snippet": "पुर्तगाल और क्रोएशिया के बीच हुए हाई-वोल्टेज मैच के हाइलाइट्स सोशल मीडिया पर वायरल हो रहे हैं। जानिए क्रिस्टियानो रोनाल्डो के शानदार प्रदर्शन और गेम-डिफाइनिंग मोमेंट्स के बारे में।",
         "coverImage": "/images/discover/portugal_vs_croatia_highlights.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-03T12:00:00+05:30"
-    },
-    {
-        "id": "ruben-vargas-swiss-midfielder",
-        "slug": "ruben-vargas-swiss-midfielder",
-        "title": "Rubén Vargas: अल्जीरिया के खिलाफ स्विट्जरलैंड की जीत का 'अनसंग हीरो'",
-        "snippet": "स्विट्जरलैंड की 2-0 की जीत में जहां स्ट्राइकर्स ने सुर्खियां बटोरीं, वहीं मिडफील्डर Rubén Vargas ने अपने शानदार वर्करेट से मैच का रुख बदल दिया। जानिए उनके योगदान के बारे में।",
-        "coverImage": "/images/discover/ruben_vargas_swiss_midfielder.png",
-        "author": "MoneyCal Team",
-        "date": "2026-07-03T12:00:00+05:30"
-    },
-    {
-        "id": "switzerland-vs-algeria-world-cup-2026",
-        "slug": "switzerland-vs-algeria-world-cup-2026",
-        "title": "Switzerland vs Algeria: कैसे स्विट्जरलैंड ने 2-0 से अल्जीरिया को हराकर किया बड़ा उलटफेर?",
-        "snippet": "FIFA World Cup Round of 32 के रोमांचक मुकाबले में Switzerland ने Algeria को 2-0 से शिकस्त दी। Breel Embolo और Dan Ndoye के गोल से स्विट्जरलैंड ने Round of 16 में जगह बनाई।",
-        "coverImage": "/images/discover/switzerland_vs_algeria_worldcup_2026.png",
         "author": "MoneyCal Team",
         "date": "2026-07-03T12:00:00+05:30"
     },
@@ -4890,15 +3118,6 @@ export const discoverMetadata = [
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-06-30T16:00:00Z"
-    },
-    {
-        "id": "kavya-maran-anirudh-wedding-rumors-sun-tv",
-        "slug": "mega-wedding-rumors-srh-kavya-maran-anirudh-sun-tv",
-        "title": "💍 Mega Wedding Rumors: क्या SRH की मालकिन काव्या मारन और म्यूजिक डायरेक्टर अनिरुद्ध करने वाले हैं शादी?",
-        "snippet": "सोशल मीडिया पर सनराइजर्स हैदराबाद (SRH) की मालकिन काव्या मारन और मशहूर म्यूजिक डायरेक्टर अनिरुद्ध रविचंदर की शादी की अफवाहें वायरल हो रही हैं। जानिए इसके पीछे की पूरी कहानी।",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-30T14:30:00Z"
     },
     {
         "id": "global-war-tension-strait-of-hormuz",
@@ -5254,7 +3473,7 @@ export const discoverMetadata = [
     {
         "id": "india-small-businesses-not-getting-loans-shocking-data",
         "slug": "india-small-businesses-not-getting-loans-shocking-data",
-        "title": "Shocking Report: Most Businesses Still Can’t Get Loans",
+        "title": "Why Most Small Businesses in India Still Struggle to Get Loans",
         "snippet": "Despite India's massive digital boom, a shocking new report reveals that 86% of small businesses still cannot access bank loans, leaving a ₹25 lakh crore credit gap.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
@@ -5585,55 +3804,10 @@ export const discoverMetadata = [
         "date": "2026-06-27"
     },
     {
-        "id": "imd-heavy-rain-heatwave-alert-june",
-        "slug": "imd-heavy-rain-heatwave-alert-june",
-        "title": "IMD ALERT ⚠️ Heavy Rain in 5 States While UP Burns - Check Now",
-        "snippet": "IMD predicts a massive weather split! Heavy rain alerts for Kerala, Gujarat, and Assam, while UP faces severe heatwaves. See the full list of affected states.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-27"
-    },
-    {
-        "id": "shreyas-iyer-captaincy-debut-record",
-        "slug": "shreyas-iyer-captaincy-debut-record",
-        "title": "SPORTS VIRAL 🏏 Shreyas Iyer Creates History on Captaincy Debut",
-        "snippet": "Shreyas Iyer began a new era as Team India's T20I captain against Ireland, but his debut came with a rare, unwanted historic record. Check full details.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-27"
-    },
-    {
-        "id": "jasleen-royal-inaam-viral-trend",
-        "slug": "jasleen-royal-inaam-viral-trend",
-        "title": "TRENDING NOW 🎵 Why Jasleen Royal's 'Inaam' is Breaking the Web",
-        "snippet": "Indie pop sensation Jasleen Royal has delivered yet another viral masterpiece. Her new track 'Inaam' is taking over streaming apps and Instagram Reels.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-27"
-    },
-    {
-        "id": "nagaland-lottery-sambad-1-crore-winner",
-        "slug": "nagaland-lottery-sambad-1-crore-winner",
-        "title": "₹1 Crore Lottery Winner Announced! Check Your Ticket Now",
-        "snippet": "The Nagaland State Lottery Sambad result for today (June 27, 2026) has been declared! See if your ticket number won the bumper ₹1 Crore prize.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-27"
-    },
-    {
         "id": "monsoon-returns-below-normal-risk",
         "slug": "monsoon-returns-below-normal-risk",
         "title": "MONSOON UPDATE 🌧️ Monsoon Returns After Delay – But Experts Warn ‘Not Enough Yet’",
         "snippet": "The delayed monsoon is finally advancing across India, but IMD warns of a 'below normal' season. What does this mean for inflation, agriculture, and you?",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-27"
-    },
-    {
-        "id": "climate-change-rain-bursts-pattern",
-        "slug": "climate-change-rain-bursts-pattern",
-        "title": "SCIENCE EXPLAINS 🌍 Why Rain Now Comes in Bursts Instead of Days",
-        "snippet": "Missing the steady monsoon rains? Climate change has altered India's weather, replacing days of gentle rain with sudden, destructive bursts. Here's the science behind it.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-06-27"
@@ -5652,15 +3826,6 @@ export const discoverMetadata = [
         "slug": "monsoon-delay-urban-crisis-water-shortage",
         "title": "DRY TAPS 🚰 Why Monsoon Delay Is Now Hitting Cities, Not Just Farmers",
         "snippet": "The delayed monsoon is no longer just an agricultural issue. Major Indian cities are facing critical water shortages, leading to severe supply cuts and an emerging urban crisis.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-27"
-    },
-    {
-        "id": "india-extreme-weather-split-floods-heatwave",
-        "slug": "india-extreme-weather-split-floods-heatwave",
-        "title": "CLIMATE CHAOS ⚡ India Weather Split: Flood Alerts in South, Heatwave in North",
-        "snippet": "India is witnessing a bizarre 'flood and furnace' weather split. While the North burns under a 45°C heatwave, the South and Northeast are drowning in heavy floods.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-06-27"
@@ -5702,15 +3867,6 @@ export const discoverMetadata = [
         "date": "2026-06-27"
     },
     {
-        "id": "delhi-police-operation-kavach-drug-crackdown",
-        "slug": "delhi-police-operation-kavach-drug-crackdown",
-        "title": "255 Drug Dealers Arrested in Just 48 Hours – Inside Delhi’s Biggest Crackdown",
-        "snippet": "Delhi Police launched 'Operation Kavach 14.0', arresting 255 individuals and raiding over 4,000 locations in a massive 48-hour anti-drug sweep across the capital.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-27"
-    },
-    {
         "id": "nifty-50-record-high-june-2026",
         "slug": "nifty-50-record-high-june-2026",
         "title": "MARKET BOOM 📈 Nifty 50 Crosses 24,000 Mark: Why is the Stock Market Surging?",
@@ -5740,17 +3896,8 @@ export const discoverMetadata = [
     {
         "id": "iocl-finance-manager-fraud-case",
         "slug": "iocl-finance-manager-fraud-case",
-        "title": "SHOCKING SCAM 🚨 IOCL Finance Manager Booked in ₹1.5 Crore Corporate Fraud Case",
+        "title": "IOCL Finance Manager Booked in ₹1.5 Crore Corporate Fraud Case",
         "snippet": "The CBI has registered a criminal case against a Senior Finance Manager at Indian Oil Corporation (IOCL) for allegedly orchestrating a ₹1.53 crore financial fraud. Read how the scam was executed.",
-        "coverImage": "/images/discover/top-business-trends-exploding.png",
-        "author": "MoneyCal Team",
-        "date": "2026-06-27"
-    },
-    {
-        "id": "imd-alert-heavy-rain-6-states",
-        "slug": "imd-alert-heavy-rain-6-states",
-        "title": "IMD RED ALERT 🚨 Heavy Rain to Batter 6 States This Week – Are You in the Danger Zone?",
-        "snippet": "The India Meteorological Department (IMD) has issued high-level alerts for widespread heavy to very heavy rainfall across 6 states. Thunderstorms, lightning, and waterlogging are expected. Read full details.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
         "date": "2026-06-27"
@@ -5767,7 +3914,7 @@ export const discoverMetadata = [
     {
         "id": "rbi-nri-100-billion-scheme",
         "slug": "rbi-nri-100-billion-scheme",
-        "title": "SECRET OPPORTUNITY 💸 RBI's New NRI Scheme Could Bring $100 Billion to India",
+        "title": "RBI's New NRI Deposit Scheme: Could It Bring $100 Billion to India?",
         "snippet": "The RBI has launched an aggressive new FCNR(B) deposit scheme offering up to 7% tax-free returns for NRIs. Experts believe this masterstroke could pump up to $100 billion into the Indian economy.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'QRCode Generator | MoneyCal India',
   description: "Explore QRCode Generator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/qrcode-generator'
+    canonical: 'https://moneycal.in/tools/qrcode-generator/'
   }
 };
 

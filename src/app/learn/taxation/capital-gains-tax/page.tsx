@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Capital Gains Tax | MoneyCal India',
   description: "Explore Capital Gains Tax on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/taxation/capital-gains-tax'
+    canonical: 'https://moneycal.in/learn/taxation/capital-gains-tax/'
   }
 };
 

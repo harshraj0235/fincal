@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Old Bank Passbook Pdf To Excel | MoneyCal India',
   description: "Explore Old Bank Passbook Pdf To Excel on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/bank-statement/old-bank-passbook-pdf-to-excel'
+    canonical: 'https://moneycal.in/finance-tools/bank-statement/old-bank-passbook-pdf-to-excel/'
   }
 };
 

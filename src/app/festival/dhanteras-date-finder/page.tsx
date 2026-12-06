@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Dhanteras Date Finder | MoneyCal India',
   description: "Explore Dhanteras Date Finder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/dhanteras-date-finder'
+    canonical: 'https://moneycal.in/festival/dhanteras-date-finder/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Collateral Requirements | MoneyCal India',
   description: "Explore Collateral Requirements on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/business-loans/collateral-requirements'
+    canonical: 'https://moneycal.in/learn/business-loans/collateral-requirements/'
   }
 };
 

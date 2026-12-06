@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Real Time Stock Checker | MoneyCal India',
   description: "Explore Real Time Stock Checker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/real-time-stock-checker'
+    canonical: 'https://moneycal.in/tools/real-time-stock-checker/'
   }
 };
 

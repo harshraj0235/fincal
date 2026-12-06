@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Credit Score Calculator | MoneyCal India',
   description: "Explore Credit Score Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/credit-score-calculator'
+    canonical: 'https://moneycal.in/tools/credit-score-calculator/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Ganesh Chaturthi Countdown | MoneyCal India',
   description: "Explore Ganesh Chaturthi Countdown on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/ganesh-chaturthi-countdown'
+    canonical: 'https://moneycal.in/festival/ganesh-chaturthi-countdown/'
   }
 };
 

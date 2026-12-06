@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Ipo Hub | MoneyCal India',
   description: "Explore Ipo Hub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/ipo/ipo-hub'
+    canonical: 'https://moneycal.in/ipo/ipo-hub/'
   }
 };
 

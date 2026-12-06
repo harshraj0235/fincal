@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Section80CGuide | MoneyCal India',
   description: "Explore Section80CGuide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/taxation/section80cguide'
+    canonical: 'https://moneycal.in/learn/taxation/section80cguide/'
   }
 };
 

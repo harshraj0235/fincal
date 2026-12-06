@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Loss Carry Forward Estimator | MoneyCal India',
   description: 'Use our free Loss Carry Forward Estimator to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/loss-carry-forward-estimator'
+    canonical: 'https://moneycal.in/tax-tools/loss-carry-forward-estimator/'
   }
 };
 

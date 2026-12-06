@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Savings Bank - Learn Finance | MoneyCal India',
   description: 'Learn everything about savings bank with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/savings-bank'
+    canonical: 'https://moneycal.in/learn/savings-bank/'
   }
 };
 

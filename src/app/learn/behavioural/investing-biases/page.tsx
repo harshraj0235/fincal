@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Investing Biases | MoneyCal India',
   description: "Explore Investing Biases on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/behavioural/investing-biases'
+    canonical: 'https://moneycal.in/learn/behavioural/investing-biases/'
   }
 };
 

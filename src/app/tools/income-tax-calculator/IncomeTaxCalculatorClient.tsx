@@ -4,6 +4,7 @@ import React, { useState, useMemo, useEffect } from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip as RechartsTooltip, ResponsiveContainer, Cell, PieChart, Pie, Sector } from 'recharts';
 
 import { CalculatorContentWrapper } from '@/components/CalculatorContentWrapper';
+import { computeIncomeTax, DEFAULT_TAX_YEAR, TAX_YEARS, type AgeBand, type TaxYear } from '@/lib/tax/incomeTax';
 
 export const formatCurrency = (amount: number) => {
   return new Intl.NumberFormat('en-IN', {
@@ -14,13 +15,14 @@ export const formatCurrency = (amount: number) => {
 };
 
 /* ═══════════════════════════════════════════════════════
-   INCOME TAX CALCULATOR — PREMIUM BUDGET 2024 EDITION
+   INCOME TAX CALCULATOR — FY 2026-27 (rules unchanged by Budget 2026)
    ═══════════════════════════════════════════════════════ */
 
 export default function IncomeTaxCalculator() {
   const [grossIncome, setGrossIncome] = useState(1200000);
   const [age, setAge] = useState<30 | 60 | 80>(30);
   const [regime, setRegime] = useState<'new' | 'old'>('new');
+  const [taxYear, setTaxYear] = useState<TaxYear>(DEFAULT_TAX_YEAR);
   
   // Deductions
   const [deduction80c, setDeduction80c] = useState(0); // Max 1.5L
@@ -41,87 +43,33 @@ export default function IncomeTaxCalculator() {
   };
 
   const calculations = useMemo(() => {
-    // 1. STANDARD DEDUCTION
-    // Old Regime: 50,000 | New Regime (Budget 2024): 75,000
-    const sdOld = 50000;
-    const sdNew = 75000;
+    // All slabs, rebates, surcharge and cess come from the shared, tested module (src/lib/tax/incomeTax.ts).
+    const ageBand: AgeBand = age >= 80 ? 'above80' : age >= 60 ? '60to80' : 'below60';
 
-    // 2. CAP DEDUCTIONS
+    // Old-regime deductions, capped at their statutory limits.
     const capped80c = Math.min(deduction80c, 150000);
     const capped80ccd = Math.min(deduction80ccd, 50000);
     const capped80d = Math.min(deduction80d, age >= 60 ? 100000 : 75000);
     const cappedHomeLoan = Math.min(homeLoanInterest, 200000);
+    const oldDeductions = capped80c + capped80ccd + capped80d + hraExemption + cappedHomeLoan + otherDeductions;
 
-    const totalOldDeductions = sdOld + capped80c + capped80ccd + capped80d + hraExemption + cappedHomeLoan + otherDeductions;
-    const taxableOld = Math.max(0, grossIncome - totalOldDeductions);
-    const taxableNew = Math.max(0, grossIncome - sdNew); // Only Standard Deduction allowed in New Regime for salaried
-
-    // 3. CALCULATE TAX
-    // OLD REGIME
-    let taxOld = 0;
-    if (taxableOld <= 500000) {
-      taxOld = 0; // 87A rebate
-    } else {
-      let basicExemption = age >= 80 ? 500000 : (age >= 60 ? 300000 : 250000);
-      if (taxableOld > basicExemption) {
-        if (taxableOld <= 500000) {
-          taxOld += (taxableOld - basicExemption) * 0.05;
-        } else if (taxableOld <= 1000000) {
-          taxOld += (500000 - basicExemption) * 0.05;
-          taxOld += (taxableOld - 500000) * 0.20;
-        } else {
-          taxOld += (500000 - basicExemption) * 0.05;
-          taxOld += (1000000 - 500000) * 0.20;
-          taxOld += (taxableOld - 1000000) * 0.30;
-        }
-      }
-    }
-
-    // NEW REGIME (Budget 2024 Slabs)
-    let taxNew = 0;
-    if (taxableNew <= 700000) {
-      taxNew = 0; // 87A rebate
-    } else {
-      if (taxableNew > 300000) {
-        taxNew += (Math.min(taxableNew, 700000) - 300000) * 0.05;
-      }
-      if (taxableNew > 700000) {
-        taxNew += (Math.min(taxableNew, 1000000) - 700000) * 0.10;
-      }
-      if (taxableNew > 1000000) {
-        taxNew += (Math.min(taxableNew, 1200000) - 1000000) * 0.15;
-      }
-      if (taxableNew > 1200000) {
-        taxNew += (Math.min(taxableNew, 1500000) - 1200000) * 0.20;
-      }
-      if (taxableNew > 1500000) {
-        taxNew += (taxableNew - 1500000) * 0.30;
-      }
-      
-      // Marginal Relief for 87A (New Regime)
-      if (taxableNew > 700000 && taxableNew <= 727777) {
-        const taxExceeding7L = taxableNew - 700000;
-        if (taxNew > taxExceeding7L) {
-          taxNew = taxExceeding7L;
-        }
-      }
-    }
-
-    // 4. ADD CESS (4%)
-    const finalTaxOld = taxOld > 0 ? taxOld * 1.04 : 0;
-    const finalTaxNew = taxNew > 0 ? taxNew * 1.04 : 0;
+    const resNew = computeIncomeTax({ year: taxYear, regime: 'new', age: ageBand, salary: grossIncome });
+    const resOld = computeIncomeTax({ year: taxYear, regime: 'old', age: ageBand, salary: grossIncome, deductions: oldDeductions });
 
     return {
-      taxableOld,
-      taxableNew,
-      totalOldDeductions,
-      sdNew,
-      finalTaxOld,
-      finalTaxNew,
-      diff: Math.abs(finalTaxOld - finalTaxNew),
-      betterRegime: finalTaxOld < finalTaxNew ? 'old' : 'new'
+      taxableOld: resOld.taxableIncome,
+      taxableNew: resNew.taxableIncome,
+      totalOldDeductions: resOld.standardDeduction + resOld.deductions,
+      sdNew: resNew.standardDeduction,
+      sdOld: resOld.standardDeduction,
+      finalTaxOld: resOld.totalTax,
+      finalTaxNew: resNew.totalTax,
+      resNew,
+      resOld,
+      diff: Math.abs(resOld.totalTax - resNew.totalTax),
+      betterRegime: resOld.totalTax < resNew.totalTax ? 'old' : 'new'
     };
-  }, [grossIncome, age, deduction80c, deduction80ccd, deduction80d, hraExemption, homeLoanInterest, otherDeductions]);
+  }, [taxYear, grossIncome, age, deduction80c, deduction80ccd, deduction80d, hraExemption, homeLoanInterest, otherDeductions]);
 
   // Selected regime stats
   const activeTax = regime === 'new' ? calculations.finalTaxNew : calculations.finalTaxOld;
@@ -132,7 +80,7 @@ export default function IncomeTaxCalculator() {
   // Chart Data
   const comparisonData = [
     { name: 'Old Regime', tax: Math.round(calculations.finalTaxOld) },
-    { name: 'New Regime (2024)', tax: Math.round(calculations.finalTaxNew) }
+    { name: 'New Regime', tax: Math.round(calculations.finalTaxNew) }
   ];
 
   const pieData = [
@@ -172,7 +120,7 @@ export default function IncomeTaxCalculator() {
         <header className="tax-hero-gradient text-white py-12 px-4 rounded-b-[40px] mb-10 text-center">
           <div className="max-w-4xl mx-auto">
             <div className="tax-badge bg-emerald-500/20 text-emerald-300 mb-4 border border-emerald-500/30">
-              ⚡ UPDATED FOR BUDGET 2024-2025
+              ✓ FY 2026-27 (AY 2027-28) · Budget 2026 rules
             </div>
             <h1 className="text-3xl md:text-5xl font-black mb-4">Income Tax Calculator</h1>
             <p className="text-lg text-blue-200 font-medium">Compare Old vs. New Regime instantly using the latest Govt slabs and standard deductions.</p>
@@ -200,6 +148,14 @@ export default function IncomeTaxCalculator() {
                   <span className="text-blue-600 font-black">{formatCurrency(grossIncome)}</span>
                   <span>₹5Cr</span>
                 </div>
+              </div>
+
+              {/* Tax year */}
+              <div>
+                <label htmlFor="tax-year" className="text-xs font-bold text-slate-400 uppercase tracking-wider block mb-3">Financial Year</label>
+                <select id="tax-year" value={taxYear} onChange={(e) => setTaxYear(e.target.value as TaxYear)} className="w-full p-3 rounded-xl border border-slate-200 font-bold text-slate-700">
+                  {TAX_YEARS.map((y) => <option key={y} value={y}>{y}</option>)}
+                </select>
               </div>
 
               {/* Age Selection */}
@@ -255,7 +211,7 @@ export default function IncomeTaxCalculator() {
                 <span className="text-3xl">🏆</span>
                 <div>
                   <h3 className={`text-lg font-black ${calculations.betterRegime === 'new' ? 'text-emerald-800' : 'text-blue-800'}`}>
-                    {calculations.betterRegime === 'new' ? 'New Tax Regime (2024)' : 'Old Tax Regime'} is better!
+                    {calculations.betterRegime === 'new' ? 'New Tax Regime' : 'Old Tax Regime'} is better!
                   </h3>
                   <p className={`text-sm font-medium ${calculations.betterRegime === 'new' ? 'text-emerald-700' : 'text-blue-700'}`}>
                     You save <strong>{formatCurrency(calculations.diff)}</strong> by choosing this regime.
@@ -268,7 +224,7 @@ export default function IncomeTaxCalculator() {
               {/* Regime Selector */}
               <div className="flex bg-slate-100 rounded-xl p-1 gap-1 mb-8">
                 <button onClick={() => setRegime('new')} className={`flex-1 py-3 text-sm font-black rounded-lg transition-all ${regime === 'new' ? 'bg-white text-emerald-600 shadow-sm border border-emerald-100' : 'text-slate-500'}`}>
-                  New Regime (2024)
+                  New Regime
                 </button>
                 <button onClick={() => setRegime('old')} className={`flex-1 py-3 text-sm font-black rounded-lg transition-all ${regime === 'old' ? 'bg-white text-blue-600 shadow-sm border border-blue-100' : 'text-slate-500'}`}>
                   Old Regime
@@ -288,7 +244,7 @@ export default function IncomeTaxCalculator() {
               <div className="grid grid-cols-2 gap-4 mb-8">
                 <div className="bg-slate-50 border border-slate-100 rounded-xl p-4 text-center">
                   <p className="text-[10px] font-bold text-slate-400 uppercase mb-1">Standard Deduction</p>
-                  <p className="text-xl font-black text-slate-800">{formatCurrency(regime === 'new' ? calculations.sdNew : 50000)}</p>
+                  <p className="text-xl font-black text-slate-800">{formatCurrency(regime === 'new' ? calculations.sdNew : calculations.sdOld)}</p>
                 </div>
                 <div className="bg-slate-50 border border-slate-100 rounded-xl p-4 text-center">
                   <p className="text-[10px] font-bold text-slate-400 uppercase mb-1">Effective Rate</p>
@@ -337,14 +293,35 @@ export default function IncomeTaxCalculator() {
 
         {/* Informational Content below */}
         <div className="max-w-6xl mx-auto px-4 pb-12">
+          <section className="tax-glass p-6 md:p-8 mb-8" aria-labelledby="slab-heading">
+            <h2 id="slab-heading" className="text-2xl font-black text-slate-900 mb-2">Income tax slabs for {taxYear}</h2>
+            <p className="text-sm text-slate-600 mb-4">Budget 2026 (1 February 2026) kept the slabs and rates of both regimes unchanged for FY 2026-27, so they match FY 2025-26 (Finance Act 2025). The Income-tax Act, 2025 applies from 1 April 2026.</p>
+            <div className="grid md:grid-cols-2 gap-6 text-sm">
+              <table className="w-full border-collapse">
+                <caption className="text-left font-bold text-slate-800 mb-2">New regime (default)</caption>
+                <thead><tr><th className="border p-2 bg-slate-100 text-left">Taxable income</th><th className="border p-2 bg-slate-100">Rate</th></tr></thead>
+                <tbody>
+                  {[['Up to ₹4 lakh','Nil'],['₹4–8 lakh','5%'],['₹8–12 lakh','10%'],['₹12–16 lakh','15%'],['₹16–20 lakh','20%'],['₹20–24 lakh','25%'],['Above ₹24 lakh','30%']].map(([a,b]) => <tr key={a}><td className="border p-2">{a}</td><td className="border p-2 text-center">{b}</td></tr>)}
+                </tbody>
+              </table>
+              <table className="w-full border-collapse">
+                <caption className="text-left font-bold text-slate-800 mb-2">Old regime (below 60)</caption>
+                <thead><tr><th className="border p-2 bg-slate-100 text-left">Taxable income</th><th className="border p-2 bg-slate-100">Rate</th></tr></thead>
+                <tbody>
+                  {[['Up to ₹2.5 lakh','Nil'],['₹2.5–5 lakh','5%'],['₹5–10 lakh','20%'],['Above ₹10 lakh','30%']].map(([a,b]) => <tr key={a}><td className="border p-2">{a}</td><td className="border p-2 text-center">{b}</td></tr>)}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-slate-500 mt-4">Method: standard deduction (₹75,000 new / ₹50,000 old, salaried and pensioners), slab tax, Section 87A rebate (new regime: up to ₹60,000 when taxable income ≤ ₹12 lakh, with marginal relief; old regime: up to ₹12,500 when ≤ ₹5 lakh), surcharge above ₹50 lakh with marginal relief (new regime capped at 25%), then 4% health and education cess. Special-rate income (capital gains, lottery) is not included. General information, not tax advice; check <a className="underline" href="https://www.incometaxindia.gov.in" rel="noopener">incometaxindia.gov.in</a> before filing.</p>
+          </section>
           <CalculatorContentWrapper
-            title="Understanding Budget 2024 Tax Slabs"
-            description="The July 2024 Union Budget made the New Tax Regime more attractive for salaried taxpayers. The standard deduction was increased from ₹50,000 to ₹75,000, and the tax slabs were adjusted to offer more relief. The Old Regime remained unchanged, continuing to offer deductions like 80C, 80D, and HRA."
+            title="Old vs New Tax Regime for FY 2026-27"
+            description="The new regime is the default. It offers lower slab rates, a ₹75,000 standard deduction for salaried people and pensioners, and no tax up to ₹12 lakh of taxable income (about ₹12.75 lakh salary) thanks to the Section 87A rebate. In exchange, most deductions such as 80C, 80D, HRA and home-loan interest are not allowed. The old regime keeps those deductions but has higher rates."
             benefits={[
-              "Identify instantly which tax regime saves you more money.",
-              "Accurately calculate tax with the latest Budget 2024 slabs and ₹75k standard deduction.",
-              "See exactly how your 80C and HRA deductions impact your Old Regime tax.",
-              "Calculations include marginal relief for Section 87A and 4% Health & Education cess."
+              "Compare both regimes side by side for FY 2026-27 or FY 2025-26.",
+              "Applies the ₹12 lakh rebate with marginal relief, the surcharge with marginal relief, and the 4% cess.",
+              "See exactly how 80C, 80D, NPS, HRA and home-loan interest change your old-regime tax.",
+              "Uses one tested tax engine shared across MoneyCal's tax tools."
             ]}
             howToSteps={[
               { step: "Enter Gross Income", details: "Input your total salary and other income before any deductions." },
@@ -354,17 +331,18 @@ export default function IncomeTaxCalculator() {
             ]}
             examples={[]}
             tips={[
-              "The new ₹75,000 standard deduction is only for salaried individuals and pensioners in the New Regime.",
-              "Under the New Regime, income up to ₹7,00,000 is tax-free due to the Section 87A rebate.",
+              "The ₹75,000 standard deduction (new regime) applies only to salary and pension income.",
+              "Under the new regime, no tax is payable when taxable income is up to ₹12 lakh, thanks to the Section 87A rebate. The rebate does not cover special-rate income such as capital gains.",
               "If you have high deductions (Rent, Home Loan, 80C), the Old Regime might still be better."
             ]}
             mistakes={[]}
             faqs={[
-              { question: "What are the New Tax Regime slabs for 2024-25?", answer: "0-3L: 0%, 3-7L: 5%, 7-10L: 10%, 10-12L: 15%, 12-15L: 20%, >15L: 30%." },
-              { question: "Is the standard deduction available in the New Regime?", answer: "Yes, it has been increased to ₹75,000 for FY 2024-25 under the New Regime." }
+              { question: "What are the new tax regime slabs for FY 2026-27?", answer: "Up to ₹4 lakh: nil; ₹4–8 lakh: 5%; ₹8–12 lakh: 10%; ₹12–16 lakh: 15%; ₹16–20 lakh: 20%; ₹20–24 lakh: 25%; above ₹24 lakh: 30%. Budget 2026 kept these unchanged from FY 2025-26." },
+              { question: "Is income up to ₹12 lakh tax-free in the new regime?", answer: "Yes. If taxable income is ₹12 lakh or less, the Section 87A rebate (up to ₹60,000) cancels the tax. For salaried people the ₹75,000 standard deduction means a salary of up to ₹12.75 lakh pays no tax. Just above ₹12 lakh, marginal relief limits tax to the income above ₹12 lakh." },
+              { question: "Is the standard deduction available in the new regime?", answer: "Yes. Salaried individuals and pensioners get ₹75,000 under the new regime and ₹50,000 under the old regime." }
             ]}
             relatedCalculators={[]}
-            lastUpdated="2024-07-25"
+            lastUpdated="2026-12-06"
             calculatorId="income-tax-calculator"
           />
         </div>

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Tax Planning Strategies | MoneyCal India',
   description: "Explore Tax Planning Strategies on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/taxation/tax-planning-strategies'
+    canonical: 'https://moneycal.in/learn/taxation/tax-planning-strategies/'
   }
 };
 

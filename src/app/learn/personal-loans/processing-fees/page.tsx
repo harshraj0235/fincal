@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Processing Fees | MoneyCal India',
   description: "Explore Processing Fees on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/personal-loans/processing-fees'
+    canonical: 'https://moneycal.in/learn/personal-loans/processing-fees/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'ITCEligibility Checker Page | MoneyCal India',
   description: "Explore ITCEligibility Checker Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/itceligibility-checker-page'
+    canonical: 'https://moneycal.in/gst/itceligibility-checker-page/'
   }
 };
 

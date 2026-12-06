@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Time Zone Converter | MoneyCal India',
   description: "Explore Time Zone Converter on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/time-zone-converter'
+    canonical: 'https://moneycal.in/tools/time-zone-converter/'
   }
 };
 

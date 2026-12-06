@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'CSVTo Tax Summary Tool | MoneyCal India',
   description: "Explore CSVTo Tax Summary Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/csvto-tax-summary-tool'
+    canonical: 'https://moneycal.in/tax-tools/csvto-tax-summary-tool/'
   }
 };
 

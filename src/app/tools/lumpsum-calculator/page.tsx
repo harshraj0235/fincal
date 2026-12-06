@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Lumpsum Calculator | MoneyCal India',
   description: "Explore Lumpsum Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/lumpsum-calculator'
+    canonical: 'https://moneycal.in/tools/lumpsum-calculator/'
   }
 };
 

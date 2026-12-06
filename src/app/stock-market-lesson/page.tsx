@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Stock Market Lesson | MoneyCal India',
   description: "Explore Stock Market Lesson on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/stock-market-lesson'
+    canonical: 'https://moneycal.in/stock-market-lesson/'
   }
 };
 

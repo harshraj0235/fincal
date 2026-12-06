@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Debt Payoff Calculator | MoneyCal India',
   description: "Explore Debt Payoff Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/debt-payoff-calculator'
+    canonical: 'https://moneycal.in/debt-payoff-calculator/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Emi On Credit Card | MoneyCal India',
   description: "Explore Emi On Credit Card on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-cards/emi-on-credit-card'
+    canonical: 'https://moneycal.in/learn/credit-cards/emi-on-credit-card/'
   }
 };
 

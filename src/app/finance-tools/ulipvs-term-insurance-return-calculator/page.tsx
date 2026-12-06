@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'ULIPVs Term Insurance Return Calculator | MoneyCal India',
   description: "Explore ULIPVs Term Insurance Return Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/ulipvs-term-insurance-return-calculator'
+    canonical: 'https://moneycal.in/finance-tools/ulipvs-term-insurance-return-calculator/'
   }
 };
 

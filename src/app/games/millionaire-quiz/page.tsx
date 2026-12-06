@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Millionaire Quiz | MoneyCal India',
   description: "Explore Millionaire Quiz on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/games/millionaire-quiz'
+    canonical: 'https://moneycal.in/games/millionaire-quiz/'
   }
 };
 

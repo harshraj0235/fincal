@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Fixed Deposits Guide | MoneyCal India',
   description: "Explore Fixed Deposits Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/savings-bank/fixed-deposits-guide'
+    canonical: 'https://moneycal.in/learn/savings-bank/fixed-deposits-guide/'
   }
 };
 

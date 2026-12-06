@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Life Insurance Calculator | MoneyCal India',
   description: "Explore Life Insurance Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/insurance/life-insurance-calculator'
+    canonical: 'https://moneycal.in/insurance/life-insurance-calculator/'
   }
 };
 

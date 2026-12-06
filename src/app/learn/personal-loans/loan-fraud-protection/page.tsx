@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Loan Fraud Protection | MoneyCal India',
   description: "Explore Loan Fraud Protection on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/personal-loans/loan-fraud-protection'
+    canonical: 'https://moneycal.in/learn/personal-loans/loan-fraud-protection/'
   }
 };
 

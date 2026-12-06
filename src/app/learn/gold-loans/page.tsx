@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Gold Loans - Learn Finance | MoneyCal India',
   description: 'Learn everything about gold loans with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/gold-loans'
+    canonical: 'https://moneycal.in/learn/gold-loans/'
   }
 };
 

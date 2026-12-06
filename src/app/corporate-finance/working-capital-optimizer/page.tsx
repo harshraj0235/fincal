@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'WorkingCapitalOptimizer | MoneyCal India',
   description: 'Free online WorkingCapitalOptimizer tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/corporate-finance/working-capital-optimizer',
+    canonical: 'https://moneycal.in/corporate-finance/working-capital-optimizer/',
   }
 };
 

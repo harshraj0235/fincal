@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Money Mindset Psychology | MoneyCal India',
   description: "Explore Money Mindset Psychology on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/behavioural/money-mindset-psychology'
+    canonical: 'https://moneycal.in/learn/behavioural/money-mindset-psychology/'
   }
 };
 

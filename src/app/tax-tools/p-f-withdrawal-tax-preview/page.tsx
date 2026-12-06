@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'P F Withdrawal Tax Preview | MoneyCal India',
   description: 'Use our free P F Withdrawal Tax Preview to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/p-f-withdrawal-tax-preview'
+    canonical: 'https://moneycal.in/tax-tools/p-f-withdrawal-tax-preview/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Vrat Upavas Calendar | MoneyCal India',
   description: 'Use our free Vrat Upavas Calendar to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/festival-tools/vrat-upavas-calendar'
+    canonical: 'https://moneycal.in/festival-tools/vrat-upavas-calendar/'
   }
 };
 

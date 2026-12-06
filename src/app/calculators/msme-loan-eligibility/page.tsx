@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'MSMELoanEligibilityChecker | MoneyCal India',
   description: 'Free online MSMELoanEligibilityChecker tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/calculators/msme-loan-eligibility',
+    canonical: 'https://moneycal.in/calculators/msme-loan-eligibility/',
   }
 };
 

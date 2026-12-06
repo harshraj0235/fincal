@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Senior Citizen Schemes | MoneyCal India',
   description: "Explore Senior Citizen Schemes on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/savings-bank/senior-citizen-schemes'
+    canonical: 'https://moneycal.in/learn/savings-bank/senior-citizen-schemes/'
   }
 };
 

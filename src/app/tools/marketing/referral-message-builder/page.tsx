@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Referral Message Builder | MoneyCal India',
   description: "Explore Referral Message Builder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/marketing/referral-message-builder'
+    canonical: 'https://moneycal.in/tools/marketing/referral-message-builder/'
   }
 };
 

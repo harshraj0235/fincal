@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Asset Allocation Tool | MoneyCal India',
   description: "Explore Asset Allocation Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/asset-allocation-tool'
+    canonical: 'https://moneycal.in/finance-tools/asset-allocation-tool/'
   }
 };
 

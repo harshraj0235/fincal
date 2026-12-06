@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Festival & Muhurat Tools | MoneyCal',
   description: 'Find auspicious dates, panchang details, and plan your festival budget easily.',
   alternates: {
-    canonical: 'https://moneycal.in/festival-tools'
+    canonical: 'https://moneycal.in/festival-tools/'
   }
 };
 

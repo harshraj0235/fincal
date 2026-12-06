@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Home Insurance Estimator | MoneyCal India',
   description: "Explore Home Insurance Estimator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/insurance/home-insurance-estimator'
+    canonical: 'https://moneycal.in/insurance/home-insurance-estimator/'
   }
 };
 

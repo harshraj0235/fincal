@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'BreakEvenCalculator | MoneyCal India',
   description: 'Free online BreakEvenCalculator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/corporate-finance/break-even-calculator',
+    canonical: 'https://moneycal.in/corporate-finance/break-even-calculator/',
   }
 };
 

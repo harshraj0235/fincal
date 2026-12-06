@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'High Interest Savings | MoneyCal India',
   description: "Explore High Interest Savings on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/savings-bank/high-interest-savings'
+    canonical: 'https://moneycal.in/learn/savings-bank/high-interest-savings/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Collateral Vs Non Collateral | MoneyCal India',
   description: "Explore Collateral Vs Non Collateral on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/education-loans/collateral-vs-non-collateral'
+    canonical: 'https://moneycal.in/learn/education-loans/collateral-vs-non-collateral/'
   }
 };
 

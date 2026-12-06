@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Double Tax Relief Tool | MoneyCal India',
   description: 'Use our free Double Tax Relief Tool to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/double-tax-relief-tool'
+    canonical: 'https://moneycal.in/tax-tools/double-tax-relief-tool/'
   }
 };
 

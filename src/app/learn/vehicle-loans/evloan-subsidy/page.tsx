@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'EVLoan Subsidy | MoneyCal India',
   description: "Explore EVLoan Subsidy on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/evloan-subsidy'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/evloan-subsidy/'
   }
 };
 

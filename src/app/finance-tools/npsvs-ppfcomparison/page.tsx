@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'NPSVs PPFComparison | MoneyCal India',
   description: "Explore NPSVs PPFComparison on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/npsvs-ppfcomparison'
+    canonical: 'https://moneycal.in/finance-tools/npsvs-ppfcomparison/'
   }
 };
 

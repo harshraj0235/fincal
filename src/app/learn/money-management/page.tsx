@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Money Management - Learn Finance | MoneyCal India',
   description: 'Learn everything about money management with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/money-management'
+    canonical: 'https://moneycal.in/learn/money-management/'
   }
 };
 

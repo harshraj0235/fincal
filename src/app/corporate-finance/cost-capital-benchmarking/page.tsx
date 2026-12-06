@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'CostOfCapitalBenchmarking | MoneyCal India',
   description: 'Free online CostOfCapitalBenchmarking tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/corporate-finance/cost-capital-benchmarking',
+    canonical: 'https://moneycal.in/corporate-finance/cost-capital-benchmarking/',
   }
 };
 

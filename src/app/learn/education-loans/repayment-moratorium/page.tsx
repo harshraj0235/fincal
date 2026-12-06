@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Repayment Moratorium | MoneyCal India',
   description: "Explore Repayment Moratorium on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/education-loans/repayment-moratorium'
+    canonical: 'https://moneycal.in/learn/education-loans/repayment-moratorium/'
   }
 };
 

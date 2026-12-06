@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'SIPTracker With Goal Thermometer | MoneyCal India',
   description: "Explore SIPTracker With Goal Thermometer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/siptracker-with-goal-thermometer'
+    canonical: 'https://moneycal.in/finance-tools/siptracker-with-goal-thermometer/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Eligibility Documents | MoneyCal India',
   description: "Explore Eligibility Documents on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/education-loans/eligibility-documents'
+    canonical: 'https://moneycal.in/learn/education-loans/eligibility-documents/'
   }
 };
 

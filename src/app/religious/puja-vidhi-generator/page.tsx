@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Puja Vidhi Generator | MoneyCal India',
   description: "Explore Puja Vidhi Generator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/religious/puja-vidhi-generator'
+    canonical: 'https://moneycal.in/religious/puja-vidhi-generator/'
   }
 };
 

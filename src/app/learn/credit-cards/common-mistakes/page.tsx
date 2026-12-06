@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Common Mistakes | MoneyCal India',
   description: "Explore Common Mistakes on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-cards/common-mistakes'
+    canonical: 'https://moneycal.in/learn/credit-cards/common-mistakes/'
   }
 };
 

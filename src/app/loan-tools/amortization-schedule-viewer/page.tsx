@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Amortization Schedule Viewer | MoneyCal India',
   description: 'Use our free Amortization Schedule Viewer to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/loan-tools/amortization-schedule-viewer'
+    canonical: 'https://moneycal.in/loan-tools/amortization-schedule-viewer/'
   }
 };
 

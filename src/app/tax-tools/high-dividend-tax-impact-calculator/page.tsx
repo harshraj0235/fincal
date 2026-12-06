@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'High Dividend Tax Impact Calculator | MoneyCal India',
   description: 'Use our free High Dividend Tax Impact Calculator to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/high-dividend-tax-impact-calculator'
+    canonical: 'https://moneycal.in/tax-tools/high-dividend-tax-impact-calculator/'
   }
 };
 

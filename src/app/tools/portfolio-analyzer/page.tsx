@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Portfolio Analyzer | MoneyCal India',
   description: "Explore Portfolio Analyzer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/portfolio-analyzer'
+    canonical: 'https://moneycal.in/tools/portfolio-analyzer/'
   }
 };
 

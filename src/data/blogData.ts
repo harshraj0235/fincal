@@ -65058,7 +65058,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: "quote",
             content: "A well-organized debt management strategy can save Indian families lakhs of rupees in interest payments over the loan tenure.",
-            author: "Certified Financial Planner"
+            author: "MoneyCal Editorial Team"
           },
           {
             type: "heading",
@@ -68596,7 +68596,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: "quote",
             content: "An emergency fund isn't an investment—it's insurance. The peace of mind it provides is worth more than the potential returns from risky investments.",
-            author: "Certified Financial Planner, Mumbai"
+            author: "MoneyCal Editorial Team"
           },
           {
             type: "heading",

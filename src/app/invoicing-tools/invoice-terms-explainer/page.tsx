@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'InvoiceTermsExplainer | MoneyCal India',
   description: 'Free online InvoiceTermsExplainer tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/invoice-terms-explainer',
+    canonical: 'https://moneycal.in/invoicing-tools/invoice-terms-explainer/',
   }
 };
 

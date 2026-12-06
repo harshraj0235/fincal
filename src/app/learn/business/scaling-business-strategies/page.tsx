@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Scaling Business Strategies | MoneyCal India',
   description: "Explore Scaling Business Strategies on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/business/scaling-business-strategies'
+    canonical: 'https://moneycal.in/learn/business/scaling-business-strategies/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Fixed Vs Floating Rates | MoneyCal India',
   description: "Explore Fixed Vs Floating Rates on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/fixed-vs-floating-rates'
+    canonical: 'https://moneycal.in/learn/loans/fixed-vs-floating-rates/'
   }
 };
 

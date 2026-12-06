@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'How Banks Evaluate | MoneyCal India',
   description: "Explore How Banks Evaluate on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/how-banks-evaluate'
+    canonical: 'https://moneycal.in/learn/loans/how-banks-evaluate/'
   }
 };
 

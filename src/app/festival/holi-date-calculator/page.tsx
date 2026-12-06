@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Holi Date Calculator | MoneyCal India',
   description: "Explore Holi Date Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/holi-date-calculator'
+    canonical: 'https://moneycal.in/festival/holi-date-calculator/'
   }
 };
 

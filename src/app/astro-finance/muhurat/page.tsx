@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'AstroFinanceMuhuratCalculator | MoneyCal India',
   description: 'Free online AstroFinanceMuhuratCalculator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/astro-finance/muhurat',
+    canonical: 'https://moneycal.in/astro-finance/muhurat/',
   }
 };
 

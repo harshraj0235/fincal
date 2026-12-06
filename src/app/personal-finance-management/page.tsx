@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Personal Finance Management | MoneyCal India',
   description: "Explore Personal Finance Management on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/personal-finance-management'
+    canonical: 'https://moneycal.in/personal-finance-management/'
   }
 };
 

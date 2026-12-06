@@ -2,62 +2,77 @@ import { MetadataRoute } from 'next';
 import { calculatorCategories } from '@/data/calculatorData';
 import { discoverMetadata } from '@/data/discover/metadata';
 import { guides } from '@/data/guides';
+import { contentRegistry } from '@/cms-content/contentRegistry';
+import { governmentSchemes } from '@/data/governmentSchemesData';
+import { allIpoData } from '@/services/ipoApi';
+import { loadAllBlogData } from '@/data/lazyBlogData';
 
 const BASE_URL = 'https://moneycal.in';
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  // Static Routes
-  const staticRoutes = [
-    '',
-    '/calculators',
-    '/tools',
-    '/finance-tools',
-    '/tax-tools',
-    '/gst-tools',
-    '/ipo',
-    '/gold-rate',
-    '/silver-rate',
-    '/learn',
-    '/blog',
-    '/news',
-    '/discover',
-    '/games',
-    '/government-schemes'
-  ].map((route) => ({
-    url: `${BASE_URL}${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'daily' as const,
-    priority: route === '' ? 1 : 0.8,
-  }));
+// Date the tool and hub pages were last reviewed. Update when a tool's formula or content changes,
+// rather than stamping every URL with the build time (Google ignores lastmod that always changes).
+const SITE_REVIEWED = new Date('2026-12-06');
 
-  // Calculators & Tools
-  const calculatorRoutes = calculatorCategories.flatMap((cat) =>
-    cat.calculators.map((calc) => {
+/** Absolute URL with the trailing slash that next.config (trailingSlash: true) serves. */
+function abs(path: string): string {
+  const clean = path.split('#')[0].split('?')[0];
+  if (clean === '' || clean === '/') return `${BASE_URL}/`;
+  const withLead = clean.startsWith('/') ? clean : `/${clean}`;
+  return `${BASE_URL}${withLead.endsWith('/') ? withLead : `${withLead}/`}`;
+}
+
+function toDate(value: unknown): Date {
+  const d = value ? new Date(String(value)) : null;
+  return d && !Number.isNaN(d.getTime()) && d <= new Date() ? d : SITE_REVIEWED;
+}
+
+type Entry = MetadataRoute.Sitemap[number];
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const entries = new Map<string, Entry>();
+  const add = (path: string, lastModified: Date, changeFrequency: Entry['changeFrequency'], priority: number) => {
+    const url = abs(path);
+    if (!entries.has(url)) entries.set(url, { url, lastModified, changeFrequency, priority });
+  };
+
+  // Hubs
+  [
+    '', '/calculators', '/tools', '/finance-tools', '/tax-tools', '/gst-tools', '/loan-tools', '/bank-tools',
+    '/insurance-tools', '/gold-tools', '/ipo', '/gold-rate', '/silver-rate', '/learn', '/blog', '/news',
+    '/discover', '/government-schemes', '/about-us', '/contact-us', '/editorial-policy', '/disclaimer',
+  ].forEach((p) => add(p, SITE_REVIEWED, 'daily', p === '' ? 1 : 0.8));
+
+  // Calculators and tools
+  calculatorCategories.forEach((cat) =>
+    cat.calculators.forEach((calc) => {
       const urlPath = calc.url || `/calculators/${calc.id}`;
-      return {
-        url: `${BASE_URL}${urlPath}`,
-        lastModified: new Date(),
-        changeFrequency: 'weekly' as const,
-        priority: 0.9,
-      };
+      if (/^https?:/.test(urlPath)) return;
+      add(urlPath, SITE_REVIEWED, 'monthly', 0.9);
     })
   );
 
-  // Discover Articles
-  const discoverRoutes = discoverMetadata.map((article) => ({
-    url: `${BASE_URL}/discover/${article.slug}`,
-    lastModified: article.date ? new Date(article.date) : new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
-  }));
+  // Editor-approved guides from the growth engine
+  guides.forEach((g) => add(`/guides/${g.slug}`, toDate(g.updated_at), 'monthly', 0.8));
 
-  // Editor-approved guides from the growth engine (real modification dates, trailing slash to match next.config).
-  const guideRoutes = guides.map((g) => ({
-    url: `${BASE_URL}/guides/${g.slug}/`,
-    lastModified: new Date(g.updated_at),
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
+  // News
+  contentRegistry.forEach((a) => add(`/news/${a.slug}`, toDate(a.datePublished), 'weekly', 0.7));
 
-  return [...staticRoutes, ...calculatorRoutes, ...discoverRoutes, ...guideRoutes];
+  // Government schemes
+  (governmentSchemes as Array<{ slug?: string; lastUpdated?: string }>).forEach((s) => {
+    if (s?.slug) add(`/government-schemes/${s.slug}`, toDate(s.lastUpdated), 'monthly', 0.7);
+  });
+
+  // IPOs
+  allIpoData.forEach((ipo) => ipo?.slug && add(`/ipo/${ipo.slug}`, SITE_REVIEWED, 'weekly', 0.6));
+
+  // Discover
+  discoverMetadata.forEach((a) => add(`/discover/${a.slug}`, toDate(a.date), 'weekly', 0.6));
+
+  // Blog (finance posts; astrology posts are left out of the sitemap)
+  const posts = await loadAllBlogData();
+  posts.forEach((p: { slug?: string; date?: string; updatedAt?: string }) => {
+    if (p?.slug) add(`/blog/${p.slug}`, toDate(p.updatedAt || p.date), 'monthly', 0.5);
+  });
+
+  return [...entries.values()];
 }

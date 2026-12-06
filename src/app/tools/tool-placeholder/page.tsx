@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Tool Placeholder | MoneyCal India',
   description: "Explore Tool Placeholder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/tool-placeholder'
+    canonical: 'https://moneycal.in/tools/tool-placeholder/'
   }
 };
 

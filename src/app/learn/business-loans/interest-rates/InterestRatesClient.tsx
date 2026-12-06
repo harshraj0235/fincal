@@ -31,7 +31,7 @@ const InterestRates: React.FC = () => {
   };
 
   const lessonData = {
-    title: "Business Loan Interest Rates 2024 - Compare Business Loan Interest Rates in India | MoneyCal",
+    title: "Business Loan Interest Rates - Compare Business Loan Interest Rates in India | MoneyCal",
     category: "business-loans",
     currentLesson: "interest-rates",
     breadcrumb: ['Learn', 'Business Loans', 'Interest Rates']

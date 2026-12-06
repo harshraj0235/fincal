@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Emotional Investing | MoneyCal India',
   description: "Explore Emotional Investing on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/behavioural/emotional-investing'
+    canonical: 'https://moneycal.in/learn/behavioural/emotional-investing/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Not Found404 | MoneyCal India',
   description: "Explore Not Found404 on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/not-found404'
+    canonical: 'https://moneycal.in/not-found404/'
   }
 };
 

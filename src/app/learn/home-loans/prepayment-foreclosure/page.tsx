@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Prepayment Foreclosure | MoneyCal India',
   description: "Explore Prepayment Foreclosure on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans/prepayment-foreclosure'
+    canonical: 'https://moneycal.in/learn/home-loans/prepayment-foreclosure/'
   }
 };
 

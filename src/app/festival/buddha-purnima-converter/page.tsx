@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Buddha Purnima Converter | MoneyCal India',
   description: "Explore Buddha Purnima Converter on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/buddha-purnima-converter'
+    canonical: 'https://moneycal.in/festival/buddha-purnima-converter/'
   }
 };
 

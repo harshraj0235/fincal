@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Recurring Invoice Scheduler | MoneyCal India',
   description: 'Use our free Recurring Invoice Scheduler to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/invoice-generator-business/recurring-invoice-scheduler'
+    canonical: 'https://moneycal.in/invoice-generator-business/recurring-invoice-scheduler/'
   }
 };
 

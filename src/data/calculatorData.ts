@@ -87,7 +87,7 @@ export const calculatorCategories: CalculatorCategory[] = [
     name: 'Loan Calculators',
     description: 'Calculate EMIs, compare loans, and plan your borrowing with our comprehensive loan calculators',
     calculators: [
-      { id: 'loan-calculator', name: 'Advanced Loan Calculator 2024', description: 'India\'s most intelligent loan Calculator with EMI calculation, prepayment planning, loan comparison & AI insights. Export to PDF/Excel', keywords: ['loan Calculator india', 'emi calculator', 'loan prepayment calculator', 'loan comparison tool', 'best loan Calculator 2024', 'loan emi Calculator with prepayment', 'amortization schedule', 'home loan calculator', 'personal loan calculator'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'home-loan-calculator', 'personal-loan-calculator', 'loan-prepayment-calculator'] },
+      { id: 'loan-calculator', name: 'Advanced Loan Calculator', description: 'India\'s most intelligent loan Calculator with EMI calculation, prepayment planning, loan comparison & AI insights. Export to PDF/Excel', keywords: ['loan Calculator india', 'emi calculator', 'loan prepayment calculator', 'loan comparison tool', 'loan emi Calculator with prepayment', 'amortization schedule', 'home loan calculator', 'personal loan calculator'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'home-loan-calculator', 'personal-loan-calculator', 'loan-prepayment-calculator'] },
       {
         id: 'emi-calculator',
         name: 'EMI Calculator',
@@ -616,7 +616,7 @@ export const calculatorCategories: CalculatorCategory[] = [
       },
       {
         id: 'gratuity-calculator',
-        name: 'Gratuity Calculator (New Labour Code 2025)',
+        name: 'Gratuity Calculator (Code on Social Security)',
         description: 'Calculate gratuity amount based on salary and service period under the New Labour Code 2025 rules. Find your eligibility and tax exemptions.',
         keywords: ['gratuity calculator india', 'new labour code 2025 gratuity', 'gratuity eligibility calculator', 'tax free gratuity limit', 'how to calculate gratuity'],
         category: 'Salary & Government Calculators',

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy | MoneyCal India',
   description: "Explore Privacy Policy on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/privacy-policy'
+    canonical: 'https://moneycal.in/privacy-policy/'
   }
 };
 

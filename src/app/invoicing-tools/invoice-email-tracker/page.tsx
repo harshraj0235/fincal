@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'InvoiceEmailTracker | MoneyCal India',
   description: 'Free online InvoiceEmailTracker tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/invoice-email-tracker',
+    canonical: 'https://moneycal.in/invoicing-tools/invoice-email-tracker/',
   }
 };
 

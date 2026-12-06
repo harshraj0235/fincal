@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Financial Habits | MoneyCal India',
   description: "Explore Financial Habits on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/money-management/financial-habits'
+    canonical: 'https://moneycal.in/learn/money-management/financial-habits/'
   }
 };
 

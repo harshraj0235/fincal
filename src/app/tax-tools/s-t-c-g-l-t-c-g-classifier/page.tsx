@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'S T C G L T C G Classifier | MoneyCal India',
   description: 'Use our free S T C G L T C G Classifier to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/s-t-c-g-l-t-c-g-classifier'
+    canonical: 'https://moneycal.in/tax-tools/s-t-c-g-l-t-c-g-classifier/'
   }
 };
 

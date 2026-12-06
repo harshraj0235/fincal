@@ -36,9 +36,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  alternates: {
-    canonical: 'https://moneycal.in',
-  },
 };
 
 import { Header } from "@/components/Header";

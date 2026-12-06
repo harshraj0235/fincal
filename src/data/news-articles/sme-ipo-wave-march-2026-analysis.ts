@@ -127,7 +127,7 @@ export const smeIpoWave2026: NewsGuideSection = {
             name: "रोहित मल्होत्रा",
             title: "आईपीओ एनालिस्ट, मनीकैल रिसर्च",
             bio: "रोहित पिछले 8 वर्षों से केवल प्राइमरी मार्केट्स (IPO) को ट्रैक कर रहे हैं। उन्होंने 500 से अधिक आईपीओ का डेटा-आधारित विश्लेषण किया है।",
-            credentials: ["Certified Financial Planner (CFP)", "Market Data Scientist"],
+            credentials: ["Market Data Scientist"],
             image: "/images/authors/rohit.jpg"
         },
         expertQuotes: [

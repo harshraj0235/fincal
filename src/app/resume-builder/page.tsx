@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Resume Builder | MoneyCal India',
   description: "Explore Resume Builder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/resume-builder'
+    canonical: 'https://moneycal.in/resume-builder/'
   }
 };
 

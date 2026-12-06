@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Choose Best Loan | MoneyCal India',
   description: "Explore Choose Best Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans/choose-best-loan'
+    canonical: 'https://moneycal.in/learn/home-loans/choose-best-loan/'
   }
 };
 

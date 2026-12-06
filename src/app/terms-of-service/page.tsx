@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Terms Of Service | MoneyCal India',
   description: "Explore Terms Of Service on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/terms-of-service'
+    canonical: 'https://moneycal.in/terms-of-service/'
   }
 };
 

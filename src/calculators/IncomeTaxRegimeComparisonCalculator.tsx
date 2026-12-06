@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, useEffect } from 'react';
+import { taxOnTaxableIncome, STANDARD_DEDUCTION } from '@/lib/tax/incomeTax';
 import Link from 'next/link';
 import { formatCurrency } from '@/utils/calculatorUtils';
 import { Sliders, DollarSign, FileText, HelpCircle } from 'lucide-react';
@@ -50,7 +51,7 @@ export const IncomeTaxRegimeComparisonCalculator: React.FC = () => {
     
     // Calculate taxable income for both regimes
     const oldRegimeTaxableInc = Math.max(0, annualIncome - totalDeductions);
-    const newRegimeTaxableInc = Math.max(0, annualIncome - 50000); // Standard deduction in new regime
+    const newRegimeTaxableInc = Math.max(0, annualIncome - STANDARD_DEDUCTION.new); // ₹75,000 in the new regime
     
     setOldRegimeTaxableIncome(oldRegimeTaxableInc);
     setNewRegimeTaxableIncome(newRegimeTaxableInc);
@@ -82,283 +83,13 @@ export const IncomeTaxRegimeComparisonCalculator: React.FC = () => {
     otherDeductions
   ]);
   
-  // Calculate tax for old regime
-  const calculateTaxOldRegime = (taxableIncome: number, ageGroup: 'below60' | '60to80' | 'above80') => {
-    let tax = 0;
-    let remainingIncome = taxableIncome;
-    const slabs: Array<{label: string; amount: number; rate: number; tax: number}> = [];
-    
-    if (ageGroup === 'below60') {
-      // For individuals below 60 years
-      if (remainingIncome > 0) {
-        const slabAmount = Math.min(remainingIncome, 250000);
-        slabs.push({
-          label: '0 - 2.5L',
-          amount: slabAmount,
-          rate: 0,
-          tax: 0
-        });
-        remainingIncome -= slabAmount;
-      }
-      
-      if (remainingIncome > 0) {
-        const slabAmount = Math.min(remainingIncome, 250000);
-        const slabTax = slabAmount * 0.05;
-        slabs.push({
-          label: '2.5L - 5L',
-          amount: slabAmount,
-          rate: 5,
-          tax: slabTax
-        });
-        tax += slabTax;
-        remainingIncome -= slabAmount;
-      }
-      
-      if (remainingIncome > 0) {
-        const slabAmount = Math.min(remainingIncome, 500000);
-        const slabTax = slabAmount * 0.2;
-        slabs.push({
-          label: '5L - 10L',
-          amount: slabAmount,
-          rate: 20,
-          tax: slabTax
-        });
-        tax += slabTax;
-        remainingIncome -= slabAmount;
-      }
-      
-      if (remainingIncome > 0) {
-        const slabTax = remainingIncome * 0.3;
-        slabs.push({
-          label: 'Above 10L',
-          amount: remainingIncome,
-          rate: 30,
-          tax: slabTax
-        });
-        tax += slabTax;
-      }
-    } else if (ageGroup === '60to80') {
-      // For senior citizens (60-80 years)
-      if (remainingIncome > 0) {
-        const slabAmount = Math.min(remainingIncome, 300000);
-        slabs.push({
-          label: '0 - 3L',
-          amount: slabAmount,
-          rate: 0,
-          tax: 0
-        });
-        remainingIncome -= slabAmount;
-      }
-      
-      if (remainingIncome > 0) {
-        const slabAmount = Math.min(remainingIncome, 200000);
-        const slabTax = slabAmount * 0.05;
-        slabs.push({
-          label: '3L - 5L',
-          amount: slabAmount,
-          rate: 5,
-          tax: slabTax
-        });
-        tax += slabTax;
-        remainingIncome -= slabAmount;
-      }
-      
-      if (remainingIncome > 0) {
-        const slabAmount = Math.min(remainingIncome, 500000);
-        const slabTax = slabAmount * 0.2;
-        slabs.push({
-          label: '5L - 10L',
-          amount: slabAmount,
-          rate: 20,
-          tax: slabTax
-        });
-        tax += slabTax;
-        remainingIncome -= slabAmount;
-      }
-      
-      if (remainingIncome > 0) {
-        const slabTax = remainingIncome * 0.3;
-        slabs.push({
-          label: 'Above 10L',
-          amount: remainingIncome,
-          rate: 30,
-          tax: slabTax
-        });
-        tax += slabTax;
-      }
-    } else {
-      // For super senior citizens (above 80 years)
-      if (remainingIncome > 0) {
-        const slabAmount = Math.min(remainingIncome, 500000);
-        slabs.push({
-          label: '0 - 5L',
-          amount: slabAmount,
-          rate: 0,
-          tax: 0
-        });
-        remainingIncome -= slabAmount;
-      }
-      
-      if (remainingIncome > 0) {
-        const slabAmount = Math.min(remainingIncome, 500000);
-        const slabTax = slabAmount * 0.2;
-        slabs.push({
-          label: '5L - 10L',
-          amount: slabAmount,
-          rate: 20,
-          tax: slabTax
-        });
-        tax += slabTax;
-        remainingIncome -= slabAmount;
-      }
-      
-      if (remainingIncome > 0) {
-        const slabTax = remainingIncome * 0.3;
-        slabs.push({
-          label: 'Above 10L',
-          amount: remainingIncome,
-          rate: 30,
-          tax: slabTax
-        });
-        tax += slabTax;
-      }
-    }
-    
-    // Calculate surcharge if applicable
-    let surcharge = 0;
-    if (taxableIncome > 5000000 && taxableIncome <= 10000000) {
-      surcharge = tax * 0.1;
-    } else if (taxableIncome > 10000000 && taxableIncome <= 20000000) {
-      surcharge = tax * 0.15;
-    } else if (taxableIncome > 20000000 && taxableIncome <= 50000000) {
-      surcharge = tax * 0.25;
-    } else if (taxableIncome > 50000000) {
-      surcharge = tax * 0.37;
-    }
-    
-    // Calculate cess (4% of tax + surcharge)
-    const cess = (tax + surcharge) * 0.04;
-    
-    // Total tax
-    const totalTax = tax + surcharge + cess;
-    
-    return {
-      slabs,
-      tax,
-      surcharge,
-      cess,
-      totalTax
-    };
-  };
-  
-  // Calculate tax for new regime
-  const calculateTaxNewRegime = (taxableIncome: number) => {
-    let tax = 0;
-    let remainingIncome = taxableIncome;
-    const slabs: Array<{label: string; amount: number; rate: number; tax: number}> = [];
-    
-    // New regime tax slabs (FY 2023-24)
-    if (remainingIncome > 0) {
-      const slabAmount = Math.min(remainingIncome, 300000);
-      slabs.push({
-        label: '0 - 3L',
-        amount: slabAmount,
-        rate: 0,
-        tax: 0
-      });
-      remainingIncome -= slabAmount;
-    }
-    
-    if (remainingIncome > 0) {
-      const slabAmount = Math.min(remainingIncome, 300000);
-      const slabTax = slabAmount * 0.05;
-      slabs.push({
-        label: '3L - 6L',
-        amount: slabAmount,
-        rate: 5,
-        tax: slabTax
-      });
-      tax += slabTax;
-      remainingIncome -= slabAmount;
-    }
-    
-    if (remainingIncome > 0) {
-      const slabAmount = Math.min(remainingIncome, 300000);
-      const slabTax = slabAmount * 0.1;
-      slabs.push({
-        label: '6L - 9L',
-        amount: slabAmount,
-        rate: 10,
-        tax: slabTax
-      });
-      tax += slabTax;
-      remainingIncome -= slabAmount;
-    }
-    
-    if (remainingIncome > 0) {
-      const slabAmount = Math.min(remainingIncome, 300000);
-      const slabTax = slabAmount * 0.15;
-      slabs.push({
-        label: '9L - 12L',
-        amount: slabAmount,
-        rate: 15,
-        tax: slabTax
-      });
-      tax += slabTax;
-      remainingIncome -= slabAmount;
-    }
-    
-    if (remainingIncome > 0) {
-      const slabAmount = Math.min(remainingIncome, 300000);
-      const slabTax = slabAmount * 0.2;
-      slabs.push({
-        label: '12L - 15L',
-        amount: slabAmount,
-        rate: 20,
-        tax: slabTax
-      });
-      tax += slabTax;
-      remainingIncome -= slabAmount;
-    }
-    
-    if (remainingIncome > 0) {
-      const slabTax = remainingIncome * 0.3;
-      slabs.push({
-        label: 'Above 15L',
-        amount: remainingIncome,
-        rate: 30,
-        tax: slabTax
-      });
-      tax += slabTax;
-    }
-    
-    // Calculate surcharge if applicable
-    let surcharge = 0;
-    if (taxableIncome > 5000000 && taxableIncome <= 10000000) {
-      surcharge = tax * 0.1;
-    } else if (taxableIncome > 10000000 && taxableIncome <= 20000000) {
-      surcharge = tax * 0.15;
-    } else if (taxableIncome > 20000000 && taxableIncome <= 50000000) {
-      surcharge = tax * 0.25;
-    } else if (taxableIncome > 50000000) {
-      surcharge = tax * 0.37;
-    }
-    
-    // Calculate cess (4% of tax + surcharge)
-    const cess = (tax + surcharge) * 0.04;
-    
-    // Total tax
-    const totalTax = tax + surcharge + cess;
-    
-    return {
-      slabs,
-      tax,
-      surcharge,
-      cess,
-      totalTax
-    };
-  };
-  
+  // Both regimes use the shared, tested engine (src/lib/tax/incomeTax.ts): slabs, 87A rebate with
+  // marginal relief, surcharge with marginal relief and 4% cess for FY 2026-27.
+  const calculateTaxOldRegime = (taxableIncome: number, ageGroup: 'below60' | '60to80' | 'above80') =>
+    taxOnTaxableIncome(taxableIncome, 'old', ageGroup);
+
+  const calculateTaxNewRegime = (taxableIncome: number) => taxOnTaxableIncome(taxableIncome, 'new');
+
   return (
     <>
     <SEOHelmet
@@ -772,7 +503,7 @@ export const IncomeTaxRegimeComparisonCalculator: React.FC = () => {
                   <li>Beneficial for those with significant investments and deductions</li>
                   <li>Includes deductions under Sections 80C, 80D, 80G, etc.</li>
                   <li>Allows HRA exemption and home loan interest deduction</li>
-                  <li>Standard deduction of ₹50,000 for salaried individuals</li>
+                  <li>Standard deduction of ₹50,000 for salaried individuals and pensioners</li>
                 </ul>
               </div>
               
@@ -782,7 +513,7 @@ export const IncomeTaxRegimeComparisonCalculator: React.FC = () => {
                   <li>Lower tax rates but most deductions and exemptions are not available</li>
                   <li>Beneficial for those with minimal investments or deductions</li>
                   <li>Simpler tax structure with more slabs</li>
-                  <li>Only standard deduction of ₹50,000 is allowed</li>
+                  <li>Standard deduction of ₹75,000; no tax up to ₹12 lakh taxable income (87A rebate)</li>
                   <li>No deductions for HRA, home loan interest, or investments</li>
                 </ul>
               </div>

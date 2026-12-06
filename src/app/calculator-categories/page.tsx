@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Calculator Categories | MoneyCal India',
   description: "Explore Calculator Categories on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/calculator-categories'
+    canonical: 'https://moneycal.in/calculator-categories/'
   }
 };
 

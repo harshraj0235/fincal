@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Mudra Loan | MoneyCal India',
   description: "Explore Mudra Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/business-loans/mudra-loan'
+    canonical: 'https://moneycal.in/learn/business-loans/mudra-loan/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTR3BAuto Prep | MoneyCal India',
   description: "Explore GSTR3BAuto Prep on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstr3bauto-prep'
+    canonical: 'https://moneycal.in/gst/gstr3bauto-prep/'
   }
 };
 

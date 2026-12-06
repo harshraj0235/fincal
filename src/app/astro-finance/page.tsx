@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Astro Finance | MoneyCal India',
   description: "Explore Astro Finance on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/astro-finance'
+    canonical: 'https://moneycal.in/astro-finance/'
   }
 };
 

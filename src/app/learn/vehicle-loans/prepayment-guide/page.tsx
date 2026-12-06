@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Prepayment Guide | MoneyCal India',
   description: "Explore Prepayment Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/prepayment-guide'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/prepayment-guide/'
   }
 };
 

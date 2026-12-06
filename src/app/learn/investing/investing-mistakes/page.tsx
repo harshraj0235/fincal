@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Investing Mistakes | MoneyCal India',
   description: "Explore Investing Mistakes on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/investing/investing-mistakes'
+    canonical: 'https://moneycal.in/learn/investing/investing-mistakes/'
   }
 };
 

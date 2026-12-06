@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Trader Turnover Estimator I T R | MoneyCal India',
   description: 'Use our free Trader Turnover Estimator I T R to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/trader-turnover-estimator-i-t-r'
+    canonical: 'https://moneycal.in/tax-tools/trader-turnover-estimator-i-t-r/'
   }
 };
 

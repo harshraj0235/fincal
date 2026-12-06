@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Credit Score - Learn Finance | MoneyCal India',
   description: 'Learn everything about credit score with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-score'
+    canonical: 'https://moneycal.in/learn/credit-score/'
   }
 };
 

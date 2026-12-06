@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Credit Cards - Learn Finance | MoneyCal India',
   description: 'Learn everything about credit cards with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-cards'
+    canonical: 'https://moneycal.in/learn/credit-cards/'
   }
 };
 

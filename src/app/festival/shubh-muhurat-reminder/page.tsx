@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Shubh Muhurat Reminder | MoneyCal India',
   description: "Explore Shubh Muhurat Reminder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/shubh-muhurat-reminder'
+    canonical: 'https://moneycal.in/festival/shubh-muhurat-reminder/'
   }
 };
 

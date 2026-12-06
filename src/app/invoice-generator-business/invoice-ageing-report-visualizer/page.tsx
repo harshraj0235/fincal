@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Invoice Ageing Report Visualizer | MoneyCal India',
   description: 'Use our free Invoice Ageing Report Visualizer to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/invoice-generator-business/invoice-ageing-report-visualizer'
+    canonical: 'https://moneycal.in/invoice-generator-business/invoice-ageing-report-visualizer/'
   }
 };
 

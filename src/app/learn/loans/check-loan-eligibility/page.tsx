@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Check Loan Eligibility | MoneyCal India',
   description: "Explore Check Loan Eligibility on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/check-loan-eligibility'
+    canonical: 'https://moneycal.in/learn/loans/check-loan-eligibility/'
   }
 };
 

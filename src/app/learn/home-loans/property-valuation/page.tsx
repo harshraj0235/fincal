@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Property Valuation | MoneyCal India',
   description: "Explore Property Valuation on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans/property-valuation'
+    canonical: 'https://moneycal.in/learn/home-loans/property-valuation/'
   }
 };
 

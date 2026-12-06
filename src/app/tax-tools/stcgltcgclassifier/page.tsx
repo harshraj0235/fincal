@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'STCGLTCGClassifier | MoneyCal India',
   description: "Explore STCGLTCGClassifier on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/stcgltcgclassifier'
+    canonical: 'https://moneycal.in/tax-tools/stcgltcgclassifier/'
   }
 };
 

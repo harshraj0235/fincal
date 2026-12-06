@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'SIPSimplifier | MoneyCal India',
   description: "Explore SIPSimplifier on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/sipsimplifier'
+    canonical: 'https://moneycal.in/sipsimplifier/'
   }
 };
 

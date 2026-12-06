@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Eligibility Criteria | MoneyCal India',
   description: "Explore Eligibility Criteria on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-cards/eligibility-criteria'
+    canonical: 'https://moneycal.in/learn/credit-cards/eligibility-criteria/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Health Insurance Estimator | MoneyCal India',
   description: "Explore Health Insurance Estimator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/insurance/health-insurance-estimator'
+    canonical: 'https://moneycal.in/insurance/health-insurance-estimator/'
   }
 };
 

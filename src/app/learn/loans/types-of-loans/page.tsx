@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Types Of Loans | MoneyCal India',
   description: "Explore Types Of Loans on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/types-of-loans'
+    canonical: 'https://moneycal.in/learn/loans/types-of-loans/'
   }
 };
 

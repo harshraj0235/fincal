@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Dealer Vs Bank | MoneyCal India',
   description: "Explore Dealer Vs Bank on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/dealer-vs-bank'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/dealer-vs-bank/'
   }
 };
 

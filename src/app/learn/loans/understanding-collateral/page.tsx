@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Understanding Collateral | MoneyCal India',
   description: "Explore Understanding Collateral on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/understanding-collateral'
+    canonical: 'https://moneycal.in/learn/loans/understanding-collateral/'
   }
 };
 

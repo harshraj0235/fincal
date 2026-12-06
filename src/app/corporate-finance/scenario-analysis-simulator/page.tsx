@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'ScenarioAnalysisSimulator | MoneyCal India',
   description: 'Free online ScenarioAnalysisSimulator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/corporate-finance/scenario-analysis-simulator',
+    canonical: 'https://moneycal.in/corporate-finance/scenario-analysis-simulator/',
   }
 };
 

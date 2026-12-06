@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTDue Date Tracker | MoneyCal India',
   description: "Explore GSTDue Date Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstdue-date-tracker'
+    canonical: 'https://moneycal.in/gst/gstdue-date-tracker/'
   }
 };
 

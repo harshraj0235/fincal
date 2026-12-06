@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Easter Date Tool | MoneyCal India',
   description: "Explore Easter Date Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/easter-date-tool'
+    canonical: 'https://moneycal.in/festival/easter-date-tool/'
   }
 };
 

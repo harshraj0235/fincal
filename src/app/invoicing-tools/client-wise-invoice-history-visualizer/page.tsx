@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'ClientWiseInvoiceHistoryVisualizer | MoneyCal India',
   description: 'Free online ClientWiseInvoiceHistoryVisualizer tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/client-wise-invoice-history-visualizer',
+    canonical: 'https://moneycal.in/invoicing-tools/client-wise-invoice-history-visualizer/',
   }
 };
 

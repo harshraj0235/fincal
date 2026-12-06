@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'What Is Gold Loan | MoneyCal India',
   description: "Explore What Is Gold Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/gold-loans/what-is-gold-loan'
+    canonical: 'https://moneycal.in/learn/gold-loans/what-is-gold-loan/'
   }
 };
 

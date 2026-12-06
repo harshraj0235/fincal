@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Maha Shivratri Duration | MoneyCal India',
   description: "Explore Maha Shivratri Duration on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/maha-shivratri-duration'
+    canonical: 'https://moneycal.in/festival/maha-shivratri-duration/'
   }
 };
 

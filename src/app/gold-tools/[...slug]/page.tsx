@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${formattedTitle} | MoneyCal India`,
     description: `Use our free ${formattedTitle} online.  provided by MoneyCal for fast, accurate results.`,
     alternates: {
-      canonical: `https://moneycal.in/gold-tools/${slugArray.join('/')}`
+      canonical: `https://moneycal.in/gold-tools/${slugArray.join('/')}/`
     }
   };
 }

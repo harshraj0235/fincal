@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Index Fund Return Comparison | MoneyCal India',
   description: "Explore Index Fund Return Comparison on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/index-fund-return-comparison'
+    canonical: 'https://moneycal.in/finance-tools/index-fund-return-comparison/'
   }
 };
 

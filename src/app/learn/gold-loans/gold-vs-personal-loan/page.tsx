@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Gold Vs Personal Loan | MoneyCal India',
   description: "Explore Gold Vs Personal Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/gold-loans/gold-vs-personal-loan'
+    canonical: 'https://moneycal.in/learn/gold-loans/gold-vs-personal-loan/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Net Worth Calculator | MoneyCal India',
   description: "Explore Net Worth Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/net-worth-calculator'
+    canonical: 'https://moneycal.in/net-worth-calculator/'
   }
 };
 

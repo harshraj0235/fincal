@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Application Process | MoneyCal India',
   description: "Explore Application Process on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/application-process'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/application-process/'
   }
 };
 

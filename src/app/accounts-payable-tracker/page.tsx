@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Accounts Payable Tracker | MoneyCal India',
   description: "Explore Accounts Payable Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/accounts-payable-tracker'
+    canonical: 'https://moneycal.in/accounts-payable-tracker/'
   }
 };
 

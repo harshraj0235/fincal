@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'New Vs Used Car Loan | MoneyCal India',
   description: "Explore New Vs Used Car Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/new-vs-used-car-loan'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/new-vs-used-car-loan/'
   }
 };
 

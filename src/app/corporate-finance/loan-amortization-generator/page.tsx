@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'LoanAmortizationGenerator | MoneyCal India',
   description: 'Free online LoanAmortizationGenerator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/corporate-finance/loan-amortization-generator',
+    canonical: 'https://moneycal.in/corporate-finance/loan-amortization-generator/',
   }
 };
 

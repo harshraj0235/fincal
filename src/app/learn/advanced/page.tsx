@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Advanced Finance - Learn Finance | MoneyCal India',
   description: 'Learn everything about advanced finance with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/advanced'
+    canonical: 'https://moneycal.in/learn/advanced/'
   }
 };
 

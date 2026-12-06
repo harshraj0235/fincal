@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Mutual Fund Portfolio Rebalancer | MoneyCal India',
   description: "Explore Mutual Fund Portfolio Rebalancer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/mutual-fund-portfolio-rebalancer'
+    canonical: 'https://moneycal.in/finance-tools/mutual-fund-portfolio-rebalancer/'
   }
 };
 

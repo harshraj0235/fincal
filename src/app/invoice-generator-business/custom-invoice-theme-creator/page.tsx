@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Custom Invoice Theme Creator | MoneyCal India',
   description: 'Use our free Custom Invoice Theme Creator to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/invoice-generator-business/custom-invoice-theme-creator'
+    canonical: 'https://moneycal.in/invoice-generator-business/custom-invoice-theme-creator/'
   }
 };
 

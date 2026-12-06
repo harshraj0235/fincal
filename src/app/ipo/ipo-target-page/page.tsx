@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Ipo Target Page | MoneyCal India',
   description: "Explore Ipo Target Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/ipo/ipo-target-page'
+    canonical: 'https://moneycal.in/ipo/ipo-target-page/'
   }
 };
 

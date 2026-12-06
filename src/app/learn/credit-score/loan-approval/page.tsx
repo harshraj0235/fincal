@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Loan Approval | MoneyCal India',
   description: "Explore Loan Approval on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-score/loan-approval'
+    canonical: 'https://moneycal.in/learn/credit-score/loan-approval/'
   }
 };
 

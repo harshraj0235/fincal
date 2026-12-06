@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Guru Purnima Calendar | MoneyCal India',
   description: "Explore Guru Purnima Calendar on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/guru-purnima-calendar'
+    canonical: 'https://moneycal.in/festival/guru-purnima-calendar/'
   }
 };
 

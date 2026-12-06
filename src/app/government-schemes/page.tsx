@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Government Schemes | MoneyCal India',
   description: "Explore Government Schemes on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/government-schemes'
+    canonical: 'https://moneycal.in/government-schemes/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Loan EMICalculator | MoneyCal India',
   description: "Explore Loan EMICalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/loan-emicalculator'
+    canonical: 'https://moneycal.in/tools/loan-emicalculator/'
   }
 };
 

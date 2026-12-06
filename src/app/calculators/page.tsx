@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: 'Use India\'s most trusted free SIP calculator, EMI calculator, Income Tax calculator, PPF, NPS, FD, Home Loan, GST and 200+ other financial calculators. Instant results, bank-grade accuracy, no signup required.',
   keywords: 'financial calculator, emi calculator, sip calculator, income tax calculator, ppf calculator, nps calculator, fd calculator, gst calculator, home loan calculator, mutual fund calculator, india',
   alternates: {
-    canonical: 'https://moneycal.in/calculators'
+    canonical: 'https://moneycal.in/calculators/'
   },
   openGraph: {
     title: 'Free Financial Calculators India 2026 | MoneyCal',

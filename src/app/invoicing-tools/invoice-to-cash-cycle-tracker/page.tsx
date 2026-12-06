@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'InvoiceToCashCycleTracker | MoneyCal India',
   description: 'Free online InvoiceToCashCycleTracker tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/invoice-to-cash-cycle-tracker',
+    canonical: 'https://moneycal.in/invoicing-tools/invoice-to-cash-cycle-tracker/',
   }
 };
 

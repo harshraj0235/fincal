@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Fixed Vs Floating | MoneyCal India',
   description: "Explore Fixed Vs Floating on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans/fixed-vs-floating'
+    canonical: 'https://moneycal.in/learn/home-loans/fixed-vs-floating/'
   }
 };
 

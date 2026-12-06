@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Financial Education Hub | MoneyCal India',
   description: "Explore Financial Education Hub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/financial-education-hub'
+    canonical: 'https://moneycal.in/financial-education-hub/'
   }
 };
 

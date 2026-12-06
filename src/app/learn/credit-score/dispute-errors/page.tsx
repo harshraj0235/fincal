@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Dispute Errors | MoneyCal India',
   description: "Explore Dispute Errors on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-score/dispute-errors'
+    canonical: 'https://moneycal.in/learn/credit-score/dispute-errors/'
   }
 };
 

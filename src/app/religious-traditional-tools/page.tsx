@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Religious Traditional Tools | MoneyCal India',
   description: "Explore Religious Traditional Tools on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/religious-traditional-tools'
+    canonical: 'https://moneycal.in/religious-traditional-tools/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'ELSSVs PPFReturn Visualizer | MoneyCal India',
   description: "Explore ELSSVs PPFReturn Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/elssvs-ppfreturn-visualizer'
+    canonical: 'https://moneycal.in/finance-tools/elssvs-ppfreturn-visualizer/'
   }
 };
 

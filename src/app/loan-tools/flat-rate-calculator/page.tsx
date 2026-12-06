@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Flat Rate Calculator | MoneyCal India',
   description: 'Use our free Flat Rate Calculator to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/loan-tools/flat-rate-calculator'
+    canonical: 'https://moneycal.in/loan-tools/flat-rate-calculator/'
   }
 };
 

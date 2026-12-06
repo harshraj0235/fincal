@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Festival Clash Checker | MoneyCal India',
   description: "Explore Festival Clash Checker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/festival-clash-checker'
+    canonical: 'https://moneycal.in/festival/festival-clash-checker/'
   }
 };
 

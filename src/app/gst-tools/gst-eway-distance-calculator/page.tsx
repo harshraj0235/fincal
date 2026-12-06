@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTEWay Distance Calculator | MoneyCal India',
   description: "Explore GSTEWay Distance Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gsteway-distance-calculator'
+    canonical: 'https://moneycal.in/gst/gsteway-distance-calculator/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'GSTTaxAutoFillInvoiceTool | MoneyCal India',
   description: 'Free online GSTTaxAutoFillInvoiceTool tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/gst-tax-auto-fill-invoice-tool',
+    canonical: 'https://moneycal.in/invoicing-tools/gst-tax-auto-fill-invoice-tool/',
   }
 };
 

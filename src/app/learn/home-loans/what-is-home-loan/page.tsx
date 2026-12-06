@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'What Is Home Loan | MoneyCal India',
   description: "Explore What Is Home Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans/what-is-home-loan'
+    canonical: 'https://moneycal.in/learn/home-loans/what-is-home-loan/'
   }
 };
 

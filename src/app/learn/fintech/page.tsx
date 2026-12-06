@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'FinTech & Digital Payments - Learn Finance | MoneyCal India',
   description: 'Learn everything about fintech & digital payments with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/fintech'
+    canonical: 'https://moneycal.in/learn/fintech/'
   }
 };
 

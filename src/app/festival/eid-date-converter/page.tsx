@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Eid Date Converter | MoneyCal India',
   description: "Explore Eid Date Converter on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/eid-date-converter'
+    canonical: 'https://moneycal.in/festival/eid-date-converter/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Silo Post | MoneyCal India',
   description: "Explore Silo Post on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/silo-post'
+    canonical: 'https://moneycal.in/silo-post/'
   }
 };
 

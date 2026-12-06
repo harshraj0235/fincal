@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'ReceivablesVsPayablesDashboard | MoneyCal India',
   description: 'Free online ReceivablesVsPayablesDashboard tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/receivables-vs-payables-dashboard',
+    canonical: 'https://moneycal.in/invoicing-tools/receivables-vs-payables-dashboard/',
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'What Is Credit Card | MoneyCal India',
   description: "Explore What Is Credit Card on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-cards/what-is-credit-card'
+    canonical: 'https://moneycal.in/learn/credit-cards/what-is-credit-card/'
   }
 };
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Derivatives Trading | MoneyCal India',
   description: "Explore Derivatives Trading on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/advanced/derivatives-trading'
+    canonical: 'https://moneycal.in/learn/advanced/derivatives-trading/'
   }
 };
 
