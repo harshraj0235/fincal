@@ -1,35 +1,27 @@
-import React from 'react';
-import { Metadata } from 'next';
-import ToolPlaceholderClient from '@/app/tools/tool-placeholder/ToolPlaceholderClient';
+import type { Metadata } from 'next';
+import GoldToolPage from '../gold-tool-page/GoldToolPage';
+import { goldTools, findGoldTool } from '@/data/goldTools';
 
-type Props = {
-  params: { slug: string[] }
-};
+// One page per tool in src/data/goldTools.ts. Any other path is a 404 (no placeholder pages).
+export const dynamicParams = false;
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const slugArray = params.slug || [];
-  const lastSlug = slugArray[slugArray.length - 1] || 'Tool';
-  const formattedTitle = lastSlug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
-  
+export function generateStaticParams() {
+  return goldTools.map((t) => ({ slug: [t.slug] }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const tool = findGoldTool(slug[slug.length - 1]);
+  if (!tool) return {};
+  const url = `https://moneycal.in/gold-tools/${tool.slug}/`;
   return {
-    title: `${formattedTitle} | MoneyCal India`,
-    description: `Use our free ${formattedTitle} online.  provided by MoneyCal for fast, accurate results.`,
-    alternates: {
-      canonical: `https://moneycal.in/gold-tools/${slugArray.join('/')}/`
-    }
+    title: tool.seo?.title ?? tool.name,
+    description: tool.seo?.description ?? tool.description,
+    alternates: { canonical: url },
   };
 }
 
-export default function DynamicHubToolPage({ params }: Props) {
-  const slugArray = params.slug || [];
-  const lastSlug = slugArray[slugArray.length - 1] || 'Tool';
-  const formattedTitle = lastSlug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
-
-  return (
-    <>
-      <ToolPlaceholderClient />
-      {/* We pass the formattedTitle as a hidden SEO element or modify ToolPlaceholderClient later to accept it */}
-      <h1 className="sr-only">{formattedTitle} - Gold Tool</h1>
-    </>
-  );
+export default async function Page({ params }: { params: Promise<{ slug: string[] }> }) {
+  const { slug } = await params;
+  return <GoldToolPage slug={slug[slug.length - 1]} />;
 }

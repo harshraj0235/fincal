@@ -1,7 +1,4 @@
+# Cloudflare Pages project config. The site is a static export: `npx next build` writes it to out/.
 name = "moneycal-next"
-pages_build_output_dir = ".vercel/output/static"
+pages_build_output_dir = "out"
 compatibility_date = "2024-09-23"
-compatibility_flags = ["nodejs_compat"]
-
-[vars]
-NEXT_PUBLIC_SITE_URL = "https://moneycal.in"

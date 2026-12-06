@@ -1,0 +1,14 @@
+[
+  { "source": "/calculators/take-home-salary-calculator/", "destination": "/calculators/ctc-calculator/", "why": "The take-home salary page had no calculator; the CTC calculator computes TDS itself." },
+  { "source": "/ipo/ipo-hub/", "destination": "/ipo/", "why": "Component folder exposed as a page; the IPO dashboard is the real page." },
+  { "source": "/ipo/ipo-detail/", "destination": "/ipo/", "why": "Component folder exposed as a page." },
+  { "source": "/ipo/ipo-target-page/", "destination": "/ipo/", "why": "Component folder exposed as a page." },
+  { "source": "/calculators/programmatic-emi-dispatcher/", "destination": "/calculators/emi-calculator/", "why": "Unindexed test page under a placeholder title." },
+  { "source": "/calculators/programmatic-sip-dispatcher/", "destination": "/calculators/sip-calculator/", "why": "Unindexed test page under a placeholder title." },
+  { "source": "/calculators/programmatic-income-tax-dispatcher/", "destination": "/tools/income-tax-calculator/", "why": "Unindexed test page under a placeholder title." },
+  { "source": "/calculators/programmatic-master-dispatcher/", "destination": "/calculators/", "why": "Unindexed test page under a placeholder title." },
+  { "source": "/hi/news/:category/:slug/", "destination": "/news/:slug/", "why": "Old news URLs had a category segment and a Hindi copy." },
+  { "source": "/news/:category/:slug/", "destination": "/news/:slug/", "why": "Old news URLs had a category segment." },
+  { "source": "/hi/", "destination": "/", "why": "The Hindi copy of the site was retired." },
+  { "source": "/hi/*", "destination": "/:splat", "why": "The Hindi copy of the site was retired." }
+]

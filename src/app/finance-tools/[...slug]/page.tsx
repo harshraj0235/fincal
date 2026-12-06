@@ -1,35 +1,14 @@
-import React from 'react';
-import { Metadata } from 'next';
-import ToolPlaceholderClient from '@/app/tools/tool-placeholder/ToolPlaceholderClient';
+import { notFound } from 'next/navigation';
 
-type Props = {
-  params: { slug: string[] }
-};
+// This catch-all used to render a generic placeholder calculator for any URL under /finance-tools/, titled after
+// whatever the URL said. Real tools have their own folders; unknown paths are now a 404, and indexed legacy
+// URLs are redirected to their real tool by src/data/redirects/legacy-redirects.json.
+export const dynamicParams = false;
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const slugArray = params.slug || [];
-  const lastSlug = slugArray[slugArray.length - 1] || 'Tool';
-  const formattedTitle = lastSlug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
-  
-  return {
-    title: `${formattedTitle} | MoneyCal India`,
-    description: `Use our free ${formattedTitle} online.  provided by MoneyCal for fast, accurate results.`,
-    alternates: {
-      canonical: `https://moneycal.in/finance-tools/${slugArray.join('/')}/`
-    }
-  };
+export function generateStaticParams(): { slug: string[] }[] {
+  return [];
 }
 
-export default function DynamicHubToolPage({ params }: Props) {
-  const slugArray = params.slug || [];
-  const lastSlug = slugArray[slugArray.length - 1] || 'Tool';
-  const formattedTitle = lastSlug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
-
-  return (
-    <>
-      <ToolPlaceholderClient />
-      {/* We pass the formattedTitle as a hidden SEO element or modify ToolPlaceholderClient later to accept it */}
-      <h1 className="sr-only">{formattedTitle} - Finance Tool</h1>
-    </>
-  );
+export default function Page() {
+  notFound();
 }
