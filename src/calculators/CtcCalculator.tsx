@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useMemo } from 'react';
 import SEOHelmet from '@/components/SEOHelmet';
+import { computeIncomeTax, DEFAULT_TAX_YEAR } from '@/lib/tax/incomeTax';
 
 export const CtcCalculator: React.FC = () => {
   const [annualCtc, setAnnualCtc] = useState<number>(1000000);
@@ -9,7 +10,8 @@ export const CtcCalculator: React.FC = () => {
   const [includeEmployerPf, setIncludeEmployerPf] = useState<boolean>(true);
   const [includeGratuity, setIncludeGratuity] = useState<boolean>(true);
   const [professionalTax, setProfessionalTax] = useState<number>(200); // monthly
-  const [estimatedTds, setEstimatedTds] = useState<number>(0); // monthly
+  const [estimatedTds, setEstimatedTds] = useState<number>(0); // monthly, used only in manual mode
+  const [tdsMode, setTdsMode] = useState<'new' | 'old' | 'manual'>('new');
 
   const calculations = useMemo(() => {
     // Top-down calculation
@@ -27,8 +29,8 @@ export const CtcCalculator: React.FC = () => {
     // Let's assume Basic is calculated as a % of Gross Salary for simplicity.
     
     // Approximating Gross Salary
-    let pfMultiplier = includeEmployerPf ? 0.12 : 0;
-    let gratuityMultiplier = includeGratuity ? 0.0481 : 0;
+    const pfMultiplier = includeEmployerPf ? 0.12 : 0;
+    const gratuityMultiplier = includeGratuity ? 0.0481 : 0;
     
     // Fixed CTC = Gross + (Gross * Basic% * pfMultiplier) + (Gross * Basic% * gratuityMultiplier)
     const basicRatio = basicPercent / 100;
@@ -43,7 +45,15 @@ export const CtcCalculator: React.FC = () => {
     // Deductions from Gross to get In-hand
     const annualEmployeePf = includeEmployerPf ? annualEmployerPf : 0; // Usually same as employer PF
     const annualPt = professionalTax * 12;
-    const annualTds = estimatedTds * 12;
+    // Income tax for the year from the shared FY 2026-27 engine (rebate, surcharge and cess included).
+    // Taxable salary includes variable pay. Old regime: employee PF counts under 80C (cap ₹1.5L) and
+    // professional tax is deductible u/s 16(iii); neither is allowed in the new regime.
+    const annualTax = tdsMode === 'manual' ? estimatedTds * 12 : computeIncomeTax({
+      regime: tdsMode,
+      salary: annualGross + variablePay,
+      deductions: tdsMode === 'old' ? Math.min(annualEmployeePf, 150000) + annualPt : 0,
+    }).totalTax;
+    const annualTds = annualTax;
     
     const totalAnnualDeductions = annualEmployeePf + annualPt + annualTds;
     const annualInHand = annualGross - totalAnnualDeductions;
@@ -70,9 +80,9 @@ export const CtcCalculator: React.FC = () => {
       monthlyEmployeePf,
       monthlyInHand,
       monthlyPt: professionalTax,
-      monthlyTds: estimatedTds
+      monthlyTds: Math.round(annualTds / 12)
     };
-  }, [annualCtc, variablePay, basicPercent, includeEmployerPf, includeGratuity, professionalTax, estimatedTds]);
+  }, [annualCtc, variablePay, basicPercent, includeEmployerPf, includeGratuity, professionalTax, estimatedTds, tdsMode]);
 
   const formatCurrency = (amount: number) => {
     return new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(amount);
@@ -185,16 +195,34 @@ export const CtcCalculator: React.FC = () => {
                 </tr>
                 <tr>
                   <td className="py-3 pr-2 font-medium">
-                    <label htmlFor="estimatedTds">Est. Monthly TDS (Income Tax)</label>
+                    <label htmlFor="tdsMode">Income Tax (TDS)</label>
                   </td>
                   <td className="py-3">
-                    <input 
-                      id="estimatedTds"
-                      type="number" 
-                      value={estimatedTds} 
-                      onChange={(e) => setEstimatedTds(Number(e.target.value) || 0)}
+                    <select
+                      id="tdsMode"
+                      value={tdsMode}
+                      onChange={(e) => setTdsMode(e.target.value as 'new' | 'old' | 'manual')}
                       className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-[#3498db]"
-                    />
+                    >
+                      <option value="new">Auto: new regime ({DEFAULT_TAX_YEAR})</option>
+                      <option value="old">Auto: old regime ({DEFAULT_TAX_YEAR})</option>
+                      <option value="manual">Enter monthly TDS myself</option>
+                    </select>
+                    {tdsMode === 'manual' && (
+                      <input
+                        id="estimatedTds"
+                        type="number"
+                        aria-label="Monthly TDS"
+                        value={estimatedTds}
+                        onChange={(e) => setEstimatedTds(Number(e.target.value) || 0)}
+                        className="w-full mt-2 p-2 border border-gray-300 rounded focus:outline-none focus:border-[#3498db]"
+                      />
+                    )}
+                    {tdsMode !== 'manual' && (
+                      <p className="text-xs text-gray-500 mt-1">
+                        Annual tax on salary incl. variable pay, spread over 12 months. Old regime counts only employee PF (80C) and professional tax; add HRA, 80D or home-loan interest in the income tax calculator.
+                      </p>
+                    )}
                   </td>
                 </tr>
               </tbody>

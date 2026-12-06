@@ -32,10 +32,14 @@ const nextConfig: NextConfig = {
         destination: r.destination,
         permanent: true,
       })),
+      // The take-home salary page had no calculator; the CTC to in-hand calculator now computes TDS itself.
+      { source: "/calculators/take-home-salary-calculator", destination: "/calculators/ctc-calculator/", permanent: true },
       // Fallbacks for legacy URLs not in live-urls.json.
+      // Pattern rules; growth/redirects.mjs leaves out entries these already cover.
+      { source: "/hi/news/:category/:slug", destination: "/news/:slug", permanent: true },
+      { source: "/news/:category/:slug", destination: "/news/:slug", permanent: true },
       { source: "/hi", destination: "/", permanent: true },
       { source: "/hi/:path*", destination: "/:path*", permanent: true },
-      { source: "/news/:category/:slug", destination: "/news/:slug", permanent: true },
     ];
   },
 };

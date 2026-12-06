@@ -110,6 +110,8 @@ const PropertyInvestmentCalculator = dynamic(() => import('@/calculators/Propert
 const PropertyRegistrationCalculator = dynamic(() => import('@/calculators/PropertyRegistrationCalculator'), { ssr: false });
 const RCMApplicabilityChecker = dynamic(() => import('@/calculators/RCMApplicabilityChecker'), { ssr: false });
 const RdCalculator = dynamic(() => import('@/calculators/RdCalculator'), { ssr: false });
+const SwpCalculator = dynamic(() => import('@/calculators/SwpCalculator'), { ssr: false });
+const StockAverageCalculator = dynamic(() => import('@/calculators/StockAverageCalculator'), { ssr: false });
 const RentVsBuyAdvancedCalculator = dynamic(() => import('@/calculators/RentVsBuyAdvancedCalculator'), { ssr: false });
 const RentVsBuyCalculator = dynamic(() => import('@/calculators/RentVsBuyCalculator'), { ssr: false });
 const RetirementCalculator = dynamic(() => import('@/calculators/RetirementCalculator'), { ssr: false });
@@ -172,6 +174,7 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'crowdfunding-investment-portal': return <CrowdfundingInvestmentPortal />;
       case 'crypto-tax-estimator': return <CryptoTaxEstimator />;
       case 'ctc-calculator': return <CtcCalculator />;
+      case 'take-home-salary-calculator': return <CtcCalculator />;
       case 'currency-converter': return <CurrencyConverter />;
       case 'da-arrears-calculator': return <DaArrearsCalculator />;
       case 'debt-equity-calculator': return <DebtEquityCalculator />;
@@ -248,6 +251,8 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'property-registration-calculator': return <PropertyRegistrationCalculator />;
       case 'r-c-m-applicability-checker': return <RCMApplicabilityChecker />;
       case 'rd-calculator': return <RdCalculator />;
+      case 'swp-calculator': return <SwpCalculator />;
+      case 'stock-average-calculator': return <StockAverageCalculator />;
       case 'rent-vs-buy-advanced-calculator': return <RentVsBuyAdvancedCalculator />;
       case 'rent-vs-buy-calculator': return <RentVsBuyCalculator />;
       case 'retirement-calculator': return <RetirementCalculator />;

@@ -1,6 +1,19 @@
 # Formula & financial-data review queue
 
-Nothing in this file has been applied to the site. Each item needs owner approval, a cited primary source, and test vectors before it ships (see `approval-matrix.md`).
+Each item needs owner approval, a cited primary source, and test vectors before it ships (see `approval-matrix.md`).
+
+## Status (2026-12-06, owner-approved in session)
+
+| Item | Status | Where |
+|---|---|---|
+| FR-1 income tax slabs | **Applied.** One tested engine, `src/lib/tax/incomeTax.ts` (golden vectors in `growth/test/tax-module.test.mjs`), used by the income tax calculator, regime comparison, old-vs-new helper, tax calculator, tax-saving calculator, advance tax engine, CTC/in-hand calculator, tax-year slider and the income-tax-basics lesson. Surcharge with marginal relief added. | FY 2026-27 slabs unchanged by Budget 2026 (Business Today, HDFC Bank, Bajaj Finserv reports, Feb 2026). Confirm against the Finance Act 2026 text when convenient. |
+| FR-2 gratuity content | **Applied** (content only; the 15/26 formula was already correct). Central-government ceiling ₹25L from 1 Jan 2024 (DoP&PW OM 30.05.2024), ₹20L exemption for non-covered employees, government ¼-per-half-year formula, Code on Social Security from 21 Nov 2025, fixed-term gratuity after 1 year. | `src/calculators/GratuityCalculator.tsx` |
+| FR-3 EPF rate | Open. | |
+| FR-4 SIP claims | **Partly applied.** First-person CFP claim removed, 15-15-15 example reworded as an assumption. Category return table still needs a dated source. | `src/calculators/SipCalculator.tsx` |
+| FR-5 stale years | **Applied** to tool names and three business-loan page titles. | |
+| FR-6 TDS thresholds | **Applied.** Finance Act 2025 thresholds (194J ₹50k, 194-I ₹50k/month, 194A ₹50k / ₹1L seniors, 194H ₹20k at 2%, 194 ₹10k) in the TDS calculator; FD/RD/NSC copy updated; savings-account calculator no longer shows TDS on savings interest (shows taxable interest after 80TTA instead). | `TdsCalculator.tsx`, `FdCalculator.tsx`, `RdCalculator.tsx`, `NscCalculator.tsx`, `SavingsAccountCalculator.tsx` |
+| FR-7 author credentials | **Applied.** Unverifiable "Certified Financial Planner" author lines replaced with "MoneyCal Editorial Team"; CFP items removed from credential lists. Other unverified bio claims (e.g. "Former Labour Ministry Consultant", "Outlook Money contributor") were in the same lists; only add back credentials the person can evidence. | blog and news data files |
+
 
 ## FR-1 · Income Tax Calculator: new-regime slabs are FY 2024-25 (critical)
 

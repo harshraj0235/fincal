@@ -110,18 +110,19 @@ const HelpCenter: React.FC = () => {
       question: 'How to calculate income tax for FY 2024-25 (AY 2025-26)?',
       answer: `<strong>Using Our Income Tax Calculator:</strong><br/><br/>
       1. Visit <a href="/calculators/income-tax-calculator" class="text-blue-600 underline">Income Tax Calculator</a><br/>
-      2. Choose tax regime: Old or New (updated for Budget 2024)<br/>
+      2. Choose tax regime: Old or New (FY 2026-27 rules)<br/>
       3. Enter your total income (salary, business, rental, capital gains)<br/>
       4. Add deductions (80C, 80D, HRA, etc.) for old regime<br/>
       5. View tax liability, effective tax rate, and tax savings<br/><br/>
-      <strong>New Regime (Default for FY 2024-25):</strong><br/>
-      • 0-3 lakh: Nil<br/>
-      • 3-6 lakh: 5%<br/>
-      • 6-9 lakh: 10%<br/>
-      • 9-12 lakh: 15%<br/>
-      • 12-15 lakh: 20%<br/>
-      • Above 15 lakh: 30%<br/><br/>
-      <strong>Rebate:</strong> Income up to ₹7 lakh = Zero tax (Section 87A)<br/><br/>
+      <strong>New Regime (default, FY 2026-27):</strong><br/>
+      • 0-4 lakh: Nil<br/>
+      • 4-8 lakh: 5%<br/>
+      • 8-12 lakh: 10%<br/>
+      • 12-16 lakh: 15%<br/>
+      • 16-20 lakh: 20%<br/>
+      • 20-24 lakh: 25%<br/>
+      • Above 24 lakh: 30%<br/><br/>
+      <strong>Rebate:</strong> Taxable income up to ₹12 lakh = zero tax (Section 87A); salaried people also get a ₹75,000 standard deduction<br/><br/>
       <strong>Old Regime:</strong> Higher rates but allows deductions (80C, 80D, HRA, etc.)`
     },
     {

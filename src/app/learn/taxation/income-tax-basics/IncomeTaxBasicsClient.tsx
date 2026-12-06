@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 
 import { motion } from 'framer-motion';
+import { computeIncomeTax, slabTable } from '@/lib/tax/incomeTax';
 import { 
   ArrowRight, ArrowLeft, Calculator, TrendingUp, DollarSign,
   CheckCircle, XCircle, AlertTriangle, Lightbulb, Target,
@@ -15,35 +16,11 @@ const IncomeTaxBasics: React.FC = () => {
   const [deductions80C, setDeductions80C] = useState(150000);
   const [homeLoanInterest, setHomeLoanInterest] = useState(0);
 
-  // Calculate tax for Old Regime
-  const calculateOldRegimeTax = () => {
-    const taxableIncome = annualIncome - deductions80C - homeLoanInterest - 50000; // 50K standard deduction
-    let tax = 0;
-    
-    if (taxableIncome <= 250000) tax = 0;
-    else if (taxableIncome <= 500000) tax = (taxableIncome - 250000) * 0.05;
-    else if (taxableIncome <= 1000000) tax = 12500 + (taxableIncome - 500000) * 0.20;
-    else tax = 112500 + (taxableIncome - 1000000) * 0.30;
-    
-    // Add 4% cess
-    return tax * 1.04;
-  };
+  // FY 2026-27 rules from the shared, tested tax module (rebate, surcharge and 4% cess included).
+  const calculateOldRegimeTax = () =>
+    computeIncomeTax({ regime: 'old', salary: annualIncome, deductions: Math.min(deductions80C, 150000) + Math.min(homeLoanInterest, 200000) }).totalTax;
 
-  // Calculate tax for New Regime
-  const calculateNewRegimeTax = () => {
-    const taxableIncome = annualIncome - 50000; // Only 50K standard deduction
-    let tax = 0;
-    
-    if (taxableIncome <= 300000) tax = 0;
-    else if (taxableIncome <= 700000) tax = (taxableIncome - 300000) * 0.05;
-    else if (taxableIncome <= 1000000) tax = 20000 + (taxableIncome - 700000) * 0.10;
-    else if (taxableIncome <= 1200000) tax = 50000 + (taxableIncome - 1000000) * 0.15;
-    else if (taxableIncome <= 1500000) tax = 80000 + (taxableIncome - 1200000) * 0.20;
-    else tax = 140000 + (taxableIncome - 1500000) * 0.30;
-    
-    // Add 4% cess
-    return tax * 1.04;
-  };
+  const calculateNewRegimeTax = () => computeIncomeTax({ regime: 'new', salary: annualIncome }).totalTax;
 
   const oldRegimeTax = calculateOldRegimeTax();
   const newRegimeTax = calculateNewRegimeTax();
@@ -110,7 +87,7 @@ const IncomeTaxBasics: React.FC = () => {
               </h3>
               <ul className="space-y-2">
                 {[
-                  'Understand tax slabs for FY 2024-25 (Old vs New Regime)',
+                  'Understand tax slabs for FY 2026-27 (Old vs New Regime)',
                   'Calculate your tax liability using interactive calculator',
                   'Choose the RIGHT regime for your situation (save ₹20K-50K annually)',
                   'Learn all deductions under Section 80C, 80D, HRA, etc.',
@@ -229,7 +206,7 @@ const IncomeTaxBasics: React.FC = () => {
             className="mb-12 bg-white rounded-2xl p-8 shadow-lg overflow-x-auto"
           >
             <h2 className="text-3xl font-bold text-gray-900 mb-6">
-              📊 Tax Slabs FY 2024-25 (Complete Breakdown)
+              📊 Tax Slabs FY 2026-27 (Complete Breakdown)
             </h2>
 
             <div className="grid md:grid-cols-2 gap-6 mb-6">
@@ -287,48 +264,20 @@ const IncomeTaxBasics: React.FC = () => {
                   New Regime (नया नियम)
                 </h3>
                 <div className="space-y-3">
-                  <div className="bg-white rounded-lg p-4">
-                    <div className="flex justify-between items-center">
-                      <span className="font-semibold text-gray-700">₹0 - ₹3 Lakh</span>
-                      <span className="bg-green-600 text-white px-3 py-1 rounded-full font-bold">0%</span>
+                  {slabTable('FY 2026-27', 'new').map((row) => (
+                    <div key={row.from} className="bg-white rounded-lg p-4">
+                      <div className="flex justify-between items-center">
+                        <span className="font-semibold text-gray-700">
+                          {row.to === Infinity ? `Above ₹${row.from / 100000} Lakh` : `₹${row.from / 100000}L - ₹${row.to / 100000} Lakh`}
+                        </span>
+                        <span className="bg-green-600 text-white px-3 py-1 rounded-full font-bold">{Math.round(row.rate * 100)}%</span>
+                      </div>
+                      {row.to !== Infinity && row.rate > 0 && (
+                        <p className="text-xs text-gray-600 mt-1">Tax: ₹{((row.to - row.from) * row.rate).toLocaleString('en-IN')} max in this slab</p>
+                      )}
                     </div>
-                    <p className="text-xs text-gray-600 mt-1">No tax (₹50K higher than old!)</p>
-                  </div>
-                  <div className="bg-white rounded-lg p-4">
-                    <div className="flex justify-between items-center">
-                      <span className="font-semibold text-gray-700">₹3L - ₹7 Lakh</span>
-                      <span className="bg-yellow-500 text-white px-3 py-1 rounded-full font-bold">5%</span>
-                    </div>
-                    <p className="text-xs text-gray-600 mt-1">Tax: ₹20,000 max in this slab</p>
-                  </div>
-                  <div className="bg-white rounded-lg p-4">
-                    <div className="flex justify-between items-center">
-                      <span className="font-semibold text-gray-700">₹7L - ₹10 Lakh</span>
-                      <span className="bg-yellow-600 text-white px-3 py-1 rounded-full font-bold">10%</span>
-                    </div>
-                    <p className="text-xs text-gray-600 mt-1">Tax: ₹30,000 max in this slab</p>
-                  </div>
-                  <div className="bg-white rounded-lg p-4">
-                    <div className="flex justify-between items-center">
-                      <span className="font-semibold text-gray-700">₹10L - ₹12 Lakh</span>
-                      <span className="bg-orange-500 text-white px-3 py-1 rounded-full font-bold">15%</span>
-                    </div>
-                    <p className="text-xs text-gray-600 mt-1">Tax: ₹30,000 max in this slab</p>
-                  </div>
-                  <div className="bg-white rounded-lg p-4">
-                    <div className="flex justify-between items-center">
-                      <span className="font-semibold text-gray-700">₹12L - ₹15 Lakh</span>
-                      <span className="bg-orange-600 text-white px-3 py-1 rounded-full font-bold">20%</span>
-                    </div>
-                    <p className="text-xs text-gray-600 mt-1">Tax: ₹60,000 max in this slab</p>
-                  </div>
-                  <div className="bg-white rounded-lg p-4">
-                    <div className="flex justify-between items-center">
-                      <span className="font-semibold text-gray-700">Above ₹15 Lakh</span>
-                      <span className="bg-red-600 text-white px-3 py-1 rounded-full font-bold">30%</span>
-                    </div>
-                    <p className="text-xs text-gray-600 mt-1">Highest tax bracket</p>
-                  </div>
+                  ))}
+                  <p className="text-xs text-gray-600">Section 87A rebate: no tax if taxable income is up to ₹12 lakh (₹12.75 lakh salary after the ₹75,000 standard deduction).</p>
                 </div>
 
                 <div className="mt-4 bg-red-100 rounded-lg p-4">
@@ -337,7 +286,7 @@ const IncomeTaxBasics: React.FC = () => {
                     <li>• NO Section 80C deductions</li>
                     <li>• NO HRA exemption</li>
                     <li>• NO Home Loan interest</li>
-                    <li>• ONLY ₹50K standard deduction</li>
+                    <li>• ONLY ₹75K standard deduction (salaried)</li>
                   </ul>
                 </div>
               </div>
@@ -492,9 +441,9 @@ const IncomeTaxBasics: React.FC = () => {
                   color: 'blue'
                 },
                 {
-                  situation: `My income is < ₹7L and I don't invest much`,
+                  situation: `My income is up to ₹12.75L (salaried) and I don't invest much`,
                   regime: 'NEW REGIME',
-                  reason: 'New regime has higher exemption limit (₹3L vs ₹2.5L). Lower tax rates in ₹3-7L bracket.',
+                  reason: 'Under the new regime, the 87A rebate makes tax nil up to ₹12 lakh taxable income, and the ₹75,000 standard deduction applies.',
                   color: 'green'
                 },
                 {

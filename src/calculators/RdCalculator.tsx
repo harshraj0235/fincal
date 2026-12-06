@@ -23,7 +23,7 @@ const FAQ_DATA = [
   { question: "Is RD compounding quarterly in India?", answer: "Yes, standard bank RDs in India compound interest on a quarterly basis, although the installments are paid monthly. Our RD calculator uses this exact quarterly compounding formula." },
   { question: "Can I change my monthly RD installment amount?", answer: "No, in a standard Recurring Deposit, the monthly installment amount is fixed at the time of opening the account. If you want flexibility, you can opt for a 'Flexi RD' or 'iWish' deposit where you can vary the monthly amount." },
   { question: "What happens if I miss an RD installment?", answer: "Banks generally allow a grace period of a few days. If you miss the installment completely for the month, the bank will charge a penalty (usually ₹1.5 to ₹2 per ₹100 per month). If you miss 6 consecutive installments, the account may be closed prematurely." },
-  { question: "Is RD interest taxable?", answer: "Yes, the interest earned on an RD is fully taxable as per your income tax slab. Banks will deduct TDS at 10% if the interest earned across all your FDs and RDs in that bank exceeds ₹40,000 (₹50,000 for Senior Citizens) in a financial year." }
+  { question: "Is RD interest taxable?", answer: "Yes, the interest earned on an RD is fully taxable as per your income tax slab. Banks deduct TDS at 10% if the interest earned across all your FDs and RDs in that bank exceeds ₹50,000 (₹1,00,000 for senior citizens) in a financial year (thresholds from 1 April 2025)." }
 ];
 
 export const RdCalculator: React.FC = () => {
@@ -292,7 +292,7 @@ export const RdCalculator: React.FC = () => {
             Is RD interest tax-free? <strong>No.</strong> The interest you earn on your Recurring Deposit is fully taxable under the head "Income from Other Sources".
           </p>
           <p>
-            <strong>TDS (Tax Deducted at Source):</strong> If the total interest earned from all your FDs and RDs in a specific bank exceeds ₹40,000 in a financial year (₹50,000 for Senior Citizens), the bank is required by law to deduct a 10% TDS.
+            <strong>TDS (Tax Deducted at Source):</strong> If the total interest earned from all your FDs and RDs in a specific bank exceeds ₹50,000 in a financial year (₹1,00,000 for senior citizens, from 1 April 2025), the bank is required by law to deduct a 10% TDS.
           </p>
           <p>
             <em>How to avoid TDS?</em> If your total gross annual income (including the RD interest) is below the basic tax exemption limit (₹3 Lakh under the new regime), you can submit <strong>Form 15G</strong> (for non-seniors) or <strong>Form 15H</strong> (for senior citizens) to the bank. This acts as a declaration that your tax liability is nil, and the bank will not deduct TDS.

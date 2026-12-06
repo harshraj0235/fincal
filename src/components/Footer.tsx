@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
         { name: 'TDS Calculator', href: '/calculators/tds-calculator' },
         { name: 'Capital Gains Tax', href: '/calculators/capital-gains-tax-calculator' },
         { name: 'Section 80C Calculator', href: '/calculators/section-80c-calculator' },
-        { name: 'Salary Calculator', href: '/calculators/take-home-salary-calculator' },
+        { name: 'Salary Calculator', href: '/calculators/ctc-calculator' },
         { name: 'GST Tools Hub', href: '/gst-tools' },
         { name: 'Tax Tools Hub', href: '/tax-tools' },
       ]

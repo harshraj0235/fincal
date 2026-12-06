@@ -1,4 +1,5 @@
 import { CalculatorConfig } from '../types';
+import { taxOnTaxableIncome } from '@/lib/tax/incomeTax';
 
 export const advanceTaxConfig: CalculatorConfig = {
   id: 'advance-tax-calculator',
@@ -149,42 +150,9 @@ export const advanceTaxConfig: CalculatorConfig = {
       solveFor: 'grossTax',
       dependencies: ['totalIncome', 'taxRegime'],
       fn: (v) => {
-        let tax = 0;
-        const inc = v.totalIncome;
-        if (v.taxRegime === 1) { // New
-          if (inc > 1500000) {
-            tax += (inc - 1500000) * 0.30;
-            tax += 300000 * 0.20 + 300000 * 0.15 + 300000 * 0.10 + 300000 * 0.05;
-          } else if (inc > 1200000) {
-            tax += (inc - 1200000) * 0.20;
-            tax += 300000 * 0.15 + 300000 * 0.10 + 300000 * 0.05;
-          } else if (inc > 900000) {
-            tax += (inc - 900000) * 0.15;
-            tax += 300000 * 0.10 + 300000 * 0.05;
-          } else if (inc > 600000) {
-            tax += (inc - 600000) * 0.10;
-            tax += 300000 * 0.05;
-          } else if (inc > 300000) {
-            tax += (inc - 300000) * 0.05;
-          }
-          if (inc <= 700000) tax = 0;
-        } else { // Old
-          if (inc > 1000000) {
-            tax += (inc - 1000000) * 0.30;
-            tax += 500000 * 0.20;
-            tax += 250000 * 0.05;
-          } else if (inc > 500000) {
-            tax += (inc - 500000) * 0.20;
-            tax += 250000 * 0.05;
-          } else if (inc > 250000) {
-            tax += (inc - 250000) * 0.05;
-          }
-          if (inc <= 500000) tax = 0;
-        }
-        if (tax > 0) {
-          tax *= 1.04; // Cess
-        }
-        return tax;
+        // FY 2026-27 rules from the shared, tested tax module: slabs, 87A rebate (with marginal relief),
+        // surcharge (with marginal relief) and 4% cess.
+        return taxOnTaxableIncome(v.totalIncome, v.taxRegime === 1 ? 'new' : 'old').totalTax;
       }
     },
     {

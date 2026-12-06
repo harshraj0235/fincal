@@ -46,7 +46,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   calculatorCategories.forEach((cat) =>
     cat.calculators.forEach((calc) => {
       const urlPath = calc.url || `/calculators/${calc.id}`;
-      if (/^https?:/.test(urlPath)) return;
+      if (/^https?:/.test(urlPath) || calc.id === 'take-home-salary-calculator') return; // redirected to ctc-calculator
       add(urlPath, SITE_REVIEWED, 'monthly', 0.9);
     })
   );

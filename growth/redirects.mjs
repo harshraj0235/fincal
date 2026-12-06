@@ -61,7 +61,7 @@ function best(slug, candidates, min = 0.5) {
   return score >= min ? top : null;
 }
 
-export function buildRedirects() {
+export function buildRedirects({ raw = false } = {}) {
   const routes = appRoutes();
   const matchRoute = routeMatcher(routes);
   const staticRoutes = routes.filter((r) => !r.includes('['));
@@ -183,7 +183,34 @@ export function buildRedirects() {
     redirects.push({ source: p, destination: dest });
   }
   redirects.sort((a, b) => a.source.localeCompare(b.source));
-  return { redirects, unresolved };
+  return { redirects: raw ? redirects : compact(redirects), unresolved };
+}
+
+/**
+ * Drop entries that next.config.ts's pattern rules already produce, keeping the list (and per-request
+ * matching cost) small:  /hi/:path* -> /:path*  and  /news/:category/:slug (and its /hi/ form) -> /news/:slug.
+ */
+export function compact(redirects) {
+  const explicit = new Map(redirects.map((r) => [r.source, r.destination]));
+  const byPattern = (src) => {
+    const news = src.match(/^(?:\/hi)?\/news\/[^/]+\/([^/]+)\/$/);
+    if (news) return `/news/${news[1]}/`;
+    if (src.startsWith('/hi/')) {
+      const en = src.slice(3);
+      return explicit.get(en) ?? en; // /hi/x -> /x, then x's own redirect (one more hop) if it has one
+    }
+    return null;
+  };
+  return redirects.filter((r) => {
+    if (r.source.startsWith('/hi/')) {
+      const en = r.source.slice(3);
+      // Keep /hi/ entries whose English path also redirects, so they resolve in one hop.
+      if (r.destination === en) return false;
+      if (/^\/news\/[^/]+\/[^/]+\/$/.test(en) && byPattern(r.source) === r.destination) return false;
+      return true;
+    }
+    return byPattern(r.source) !== r.destination;
+  });
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
