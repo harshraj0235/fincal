@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './RCMApplicabilityCheckerPageClient';
 
 export const metadata: Metadata = {
-  title: 'RCMApplicability Checker Page | MoneyCal India',
-  description: "Explore RCMApplicability Checker Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "RCM Applicability Checker",
+  description: "Check if Reverse Charge Mechanism (RCM) applies to your transaction. Understand your GST liability and compliance requirements.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/rcmapplicability-checker-page'
+    canonical: 'https://moneycal.in/gst-tools/rcm-applicability-checker/'
   }
 };
 

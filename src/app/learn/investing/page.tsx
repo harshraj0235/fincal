@@ -4,10 +4,10 @@ import Link from 'next/link';
 import { BookOpen, ChevronRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Investing & Wealth - Learn Finance | MoneyCal India',
+  title: 'Investing & Wealth - Learn Finance',
   description: 'Learn everything about investing & wealth with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/investing'
+    canonical: 'https://moneycal.in/learn/investing/'
   }
 };
 

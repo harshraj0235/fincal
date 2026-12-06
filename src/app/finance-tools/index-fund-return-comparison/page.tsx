@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './IndexFundReturnComparisonClient';
 
 export const metadata: Metadata = {
-  title: 'Index Fund Return Comparison | MoneyCal India',
-  description: "Explore Index Fund Return Comparison on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Index Fund Return Comparison",
+  description: "Compare index fund returns and performance. Analyze expense ratios, tracking errors, and risk metrics to choose the best index fund.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/index-fund-return-comparison'
+    canonical: 'https://moneycal.in/finance-tools/index-fund-return-comparison/'
   }
 };
 

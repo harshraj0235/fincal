@@ -2,7 +2,6 @@
 import React, { useState, useRef } from 'react';
 import { User, Mail, Phone, Globe, MapPin, Download, Copy, CheckCircle, Layout, Palette, Eye, Briefcase, ExternalLink, Smartphone, Sparkles, Camera } from "lucide-react";
 import { motion, AnimatePresence } from 'framer-motion';
-import html2canvas from 'html2canvas';
 
 
 /* ─────────────────────────────────────────────────────────────────────────── */
@@ -72,7 +71,7 @@ export const EmailSignatureGenerator: React.FC = () => {
         if (!sigRef.current) return;
         setExporting(true);
         try {
-            const canvas = await html2canvas(sigRef.current, { backgroundColor: null, scale: 3 });
+            const canvas = await (await import('html2canvas')).default(sigRef.current, { backgroundColor: null, scale: 3 });
             const link = document.createElement('a');
             link.download = `email-signature-${Date.now()}.png`;
             link.href = canvas.toDataURL('image/png');

@@ -2,7 +2,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { motion, AnimatePresence } from 'framer-motion';
 import {
   Menu,
   Search,
@@ -189,9 +188,9 @@ export const Header: React.FC<HeaderProps> = () => {
               <IndianRupee className="w-5 h-5 text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-bold bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">
+              <span className="block text-xl font-bold bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">
                 MoneyCal
-              </h1>
+              </span>
             </div>
           </Link>
 
@@ -223,14 +222,10 @@ export const Header: React.FC<HeaderProps> = () => {
                   </Link>
 
                   {/* Desktop Dropdown */}
-                  <AnimatePresence>
+                  <>
                     {hasSubmenu && isDropdownOpen === item.name && (
-                      <motion.div
-                        initial={{ opacity: 0, y: 8 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: 8 }}
-                        transition={{ duration: 0.15 }}
-                        className={`absolute top-full left-0 mt-1 bg-white dark:bg-gray-900 rounded-xl shadow-xl border border-gray-100 dark:border-gray-700 py-2 
+                      <div
+                        className={`mc-fade absolute top-full left-0 mt-1 bg-white dark:bg-gray-900 rounded-xl shadow-xl border border-gray-100 dark:border-gray-700 py-2 
                           ${item.name === 'Learn' ? 'w-[420px] grid grid-cols-2 gap-0' 
                           : (item.name === 'Calculators' || item.name === 'Tools') ? 'w-[380px] grid grid-cols-2 gap-0'
                           : 'w-56'}`}
@@ -247,9 +242,9 @@ export const Header: React.FC<HeaderProps> = () => {
                             {subItem.name}
                           </Link>
                         ))}
-                      </motion.div>
+                      </div>
                     )}
-                  </AnimatePresence>
+                  </>
                 </div>
               );
             })}
@@ -311,13 +306,10 @@ export const Header: React.FC<HeaderProps> = () => {
       </div>
 
       {/* Search Overlay */}
-      <AnimatePresence>
+      <>
         {isSearchOpen && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            className="bg-white border-t border-gray-100 shadow-lg"
+          <div
+            className="mc-fade bg-white border-t border-gray-100 shadow-lg"
           >
             <div className="max-w-5xl mx-auto px-4 py-6">
               <div className="flex items-center justify-between mb-4">
@@ -331,34 +323,27 @@ export const Header: React.FC<HeaderProps> = () => {
               </div>
               <SearchBar onClose={() => setIsSearchOpen(false)} />
             </div>
-          </motion.div>
+          </div>
         )}
-      </AnimatePresence>
+      </>
 
       {/* ═══════════════════════════════════════════════ */}
       {/* PREMIUM MOBILE NAVIGATION                      */}
       {/* ═══════════════════════════════════════════════ */}
-      <AnimatePresence>
+      <>
         {isMobileMenuOpen && (
           <>
             {/* Backdrop */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="fixed inset-0 bg-black/40 backdrop-blur-sm z-40 xl:hidden"
+            <div
+              className="mc-fade fixed inset-0 bg-black/40 backdrop-blur-sm z-40 xl:hidden"
               style={{ touchAction: 'manipulation' }}
               onClick={() => { setIsMobileMenuOpen(false); setExpandedMobileSection(null); }}
               onTouchEnd={(e) => { e.preventDefault(); setIsMobileMenuOpen(false); setExpandedMobileSection(null); }}
             />
 
             {/* Slide-in Panel */}
-            <motion.div
-              initial={{ x: '-100%' }}
-              animate={{ x: 0 }}
-              exit={{ x: '-100%' }}
-              transition={{ type: 'spring', stiffness: 350, damping: 35 }}
-              className="fixed left-0 top-16 h-[calc(100vh-4rem)] w-full max-w-[340px] bg-white z-50 xl:hidden shadow-2xl flex flex-col"
+            <div
+              className="mc-slide fixed left-0 top-16 h-[calc(100vh-4rem)] w-full max-w-[340px] bg-white z-50 xl:hidden shadow-2xl flex flex-col"
             >
               {/* Scrollable Content */}
               <div className="flex-1 overflow-y-auto overscroll-contain" style={{ WebkitOverflowScrolling: 'touch' }}>
@@ -429,14 +414,10 @@ export const Header: React.FC<HeaderProps> = () => {
                       <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform duration-200 ${expandedMobileSection === 'calculators' ? 'rotate-180' : ''
                         }`} />
                     </button>
-                    <AnimatePresence>
+                    <>
                       {expandedMobileSection === 'calculators' && (
-                        <motion.div
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: 'auto', opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.2 }}
-                          className="overflow-hidden"
+                        <div
+                          className="mc-fade overflow-hidden"
                         >
                           <div className="pl-5 pr-2 py-2 space-y-0.5">
                             {[
@@ -465,9 +446,9 @@ export const Header: React.FC<HeaderProps> = () => {
                               All Calculators →
                             </Link>
                           </div>
-                        </motion.div>
+                        </div>
                       )}
-                    </AnimatePresence>
+                    </>
                   </div>
 
                   {/* ── TOOLS (Expandable) ── */}
@@ -487,14 +468,10 @@ export const Header: React.FC<HeaderProps> = () => {
                       <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform duration-200 ${expandedMobileSection === 'tools' ? 'rotate-180' : ''
                         }`} />
                     </button>
-                    <AnimatePresence>
+                    <>
                       {expandedMobileSection === 'tools' && (
-                        <motion.div
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: 'auto', opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.2 }}
-                          className="overflow-hidden"
+                        <div
+                          className="mc-fade overflow-hidden"
                         >
                           <div className="pl-5 pr-2 py-2 space-y-0.5">
                             {[
@@ -524,9 +501,9 @@ export const Header: React.FC<HeaderProps> = () => {
                               All 200+ Tools →
                             </Link>
                           </div>
-                        </motion.div>
+                        </div>
                       )}
-                    </AnimatePresence>
+                    </>
                   </div>
 
                   {/* Divider */}
@@ -587,14 +564,10 @@ export const Header: React.FC<HeaderProps> = () => {
                           }`} />
                       </div>
                     </button>
-                    <AnimatePresence>
+                    <>
                       {expandedMobileSection === 'learn' && (
-                        <motion.div
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: 'auto', opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.2 }}
-                          className="overflow-hidden"
+                        <div
+                          className="mc-fade overflow-hidden"
                         >
                           <div className="pl-3 pr-2 py-2 grid grid-cols-2 gap-1">
                             {[
@@ -640,9 +613,9 @@ export const Header: React.FC<HeaderProps> = () => {
                               All Learn Topics →
                             </Link>
                           </div>
-                        </motion.div>
+                        </div>
                       )}
-                    </AnimatePresence>
+                    </>
                   </div>
 
                   {/* Divider */}
@@ -688,10 +661,10 @@ export const Header: React.FC<HeaderProps> = () => {
                   About MoneyCal.in · Privacy · Terms
                 </Link>
               </div>
-            </motion.div>
+            </div>
           </>
         )}
-      </AnimatePresence>
+      </>
     </header>
   );
 };

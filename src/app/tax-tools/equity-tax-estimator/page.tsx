@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import EquityTaxEstimator from './EquityTaxEstimator';
 
 export const metadata: Metadata = {
-  title: 'Equity Tax Estimator | MoneyCal India',
+  title: 'Equity Tax Estimator',
   description: 'Use our free Equity Tax Estimator to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/equity-tax-estimator'
+    canonical: 'https://moneycal.in/tax-tools/equity-tax-estimator/'
   }
 };
 

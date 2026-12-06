@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './WriteBlogClient';
 
 export const metadata: Metadata = {
-  title: 'Write Blog | MoneyCal India',
-  description: "Explore Write Blog on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Write for Our Finance Blog",
+  description: "We publish articles that provide valuable insights, practical advice, and expert analysis on personal finance, investing, taxation, retirement planning…",
   alternates: {
-    canonical: 'https://moneycal.in/write-blog'
+    canonical: 'https://moneycal.in/write-blog/'
   }
 };
 

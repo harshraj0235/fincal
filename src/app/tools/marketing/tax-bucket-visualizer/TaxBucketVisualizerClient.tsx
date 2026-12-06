@@ -7,7 +7,6 @@ import {
     Building2
 } from 'lucide-react';
 import { motion } from 'framer-motion';
-import html2canvas from 'html2canvas';
 
 
 /* ─────────────────────────────────────────────────────────────────────────── */
@@ -71,7 +70,7 @@ export const TaxBucketVisualizer: React.FC = () => {
         if (!canvasRef.current) return;
         setIsExporting(true);
         try {
-            const canvas = await html2canvas(canvasRef.current, { scale: 2, useCORS: true });
+            const canvas = await (await import('html2canvas')).default(canvasRef.current, { scale: 2, useCORS: true });
             const link = document.createElement('a');
             link.download = `moneycal-tax-buckets-${Date.now()}.png`;
             link.href = canvas.toDataURL('image/png');

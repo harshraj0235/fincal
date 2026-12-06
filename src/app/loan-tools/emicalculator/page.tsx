@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './EMICalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'EMICalculator | MoneyCal India',
+  title: 'EMICalculator',
   description: "Explore EMICalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/loan-tools/emicalculator'
+    canonical: 'https://moneycal.in/loan-tools/emicalculator/'
   }
 };
 

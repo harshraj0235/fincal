@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ParsiNewYear from './ParsiNewYear';
 
 export const metadata: Metadata = {
-  title: 'Parsi New Year | MoneyCal India',
+  title: 'Parsi New Year',
   description: 'Use our free Parsi New Year to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/festival-tools/parsi-new-year'
+    canonical: 'https://moneycal.in/festival-tools/parsi-new-year/'
   }
 };
 

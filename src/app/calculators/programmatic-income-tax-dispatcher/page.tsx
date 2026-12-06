@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ProgrammaticIncomeTaxDispatcherClient';
 
 export const metadata: Metadata = {
-  title: 'Programmatic Income Tax Dispatcher | MoneyCal India',
+  title: 'Programmatic Income Tax Dispatcher',
   description: "Explore Programmatic Income Tax Dispatcher on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/calculators/programmatic-income-tax-dispatcher'
+    canonical: 'https://moneycal.in/calculators/programmatic-income-tax-dispatcher/'
   }
 };
 

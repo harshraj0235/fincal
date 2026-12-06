@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './PFvsNPSTaxGrowthComparisonClient';
 
 export const metadata: Metadata = {
-  title: 'PFvs NPSTax Growth Comparison | MoneyCal India',
-  description: "Explore PFvs NPSTax Growth Comparison on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "PF vs NPS Tax & Growth Comparison",
+  description: "Compare EPF and NPS to find the best retirement planning option for your financial goals",
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/pfvs-npstax-growth-comparison'
+    canonical: 'https://moneycal.in/tax-tools/pfvs-npstax-growth-comparison/'
   }
 };
 

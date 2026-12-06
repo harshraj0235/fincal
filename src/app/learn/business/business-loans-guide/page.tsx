@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './BusinessLoansGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Business Loans Guide | MoneyCal India',
-  description: "Explore Business Loans Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Business Loans Guide",
+  description: "MUDRA (Micro Units Development & Refinance Agency) = Govt scheme for small businesses. 3 categories: Shishu (up to ₹50K), Kishore (₹50K-₹5L), Tarun…",
   alternates: {
-    canonical: 'https://moneycal.in/learn/business/business-loans-guide'
+    canonical: 'https://moneycal.in/learn/business/business-loans-guide/'
   }
 };
 

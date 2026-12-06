@@ -4,10 +4,10 @@ import Link from 'next/link';
 import { BookOpen, ChevronRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Savings Bank - Learn Finance | MoneyCal India',
+  title: 'Savings Bank - Learn Finance',
   description: 'Learn everything about savings bank with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/savings-bank'
+    canonical: 'https://moneycal.in/learn/savings-bank/'
   }
 };
 

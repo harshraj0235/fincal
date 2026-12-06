@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CarInsuranceCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Car Insurance Calculator | MoneyCal India',
+  title: 'Car Insurance Calculator',
   description: "Explore Car Insurance Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/insurance/car-insurance-calculator'
+    canonical: 'https://moneycal.in/insurance/car-insurance-calculator/'
   }
 };
 

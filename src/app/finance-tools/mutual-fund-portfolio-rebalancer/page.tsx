@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MutualFundPortfolioRebalancerClient';
 
 export const metadata: Metadata = {
-  title: 'Mutual Fund Portfolio Rebalancer | MoneyCal India',
-  description: "Explore Mutual Fund Portfolio Rebalancer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Mutual Fund Portfolio Rebalancer",
+  description: "Rebalance your mutual fund portfolio to maintain optimal asset allocation and maximize returns.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/mutual-fund-portfolio-rebalancer'
+    canonical: 'https://moneycal.in/finance-tools/mutual-fund-portfolio-rebalancer/'
   }
 };
 

@@ -2,8 +2,19 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowRight, BookOpen, IndianRupee, FileText, Globe, Landmark, Newspaper, Search, Shield, X, Sparkles, Plus, Mic, ArrowUp } from "lucide-react";
-import { calculatorCategories } from '@/data/calculatorData';
-import { resourcesList, toolsList } from '@/data/homeSearchData';
+import type { calculatorCategories as CalculatorCategories } from '@/data/calculatorData';
+import type { resourcesList as ResourcesList, toolsList as ToolsList } from '@/data/homeSearchData';
+
+type SearchSource = { calculatorCategories: typeof CalculatorCategories; toolsList: typeof ToolsList; resourcesList: typeof ResourcesList };
+
+// The calculator list is large, so it is loaded only when someone starts using search.
+let searchSourcePromise: Promise<SearchSource> | null = null;
+const loadSearchSource = () =>
+  (searchSourcePromise ??= Promise.all([import('@/data/calculatorData'), import('@/data/homeSearchData')]).then(([c, h]) => ({
+    calculatorCategories: c.calculatorCategories,
+    toolsList: h.toolsList,
+    resourcesList: h.resourcesList,
+  })));
 
 interface SearchBarProps {
   variant?: 'default' | 'compact' | 'hero';
@@ -32,7 +43,7 @@ const typeBadgeClasses: Record<SearchItem['type'], string> = {
   discover: 'bg-indigo-50 text-indigo-700',
 };
 
-const typeIcon: Record<SearchItem['type'], JSX.Element> = {
+const typeIcon: Record<SearchItem['type'], React.JSX.Element> = {
   calculator: <IndianRupee className="h-5 w-5" />,
   hub: <Globe className="h-5 w-5" />,
   blog: <BookOpen className="h-5 w-5" />,
@@ -80,8 +91,18 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   const [isLoadingExtras, setIsLoadingExtras] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const navigate = useRouter();
+  const [source, setSource] = useState<SearchSource | null>(null);
+
+  useEffect(() => {
+    if (source || searchTerm.trim().length === 0) return;
+    let mounted = true;
+    loadSearchSource().then((data) => { if (mounted) setSource(data); });
+    return () => { mounted = false; };
+  }, [searchTerm, source]);
 
   const baseItems = useMemo<SearchItem[]>(() => {
+    if (!source) return [];
+    const { calculatorCategories, toolsList, resourcesList } = source;
     const calculatorItems = calculatorCategories.flatMap((category) =>
       category.calculators.map((calc) => ({
         id: `calc-${calc.id}`,
@@ -195,7 +216,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
       },
     ];
     return [...calculatorItems, ...toolHubItems, ...resourceHubItems, ...navigationItems];
-  }, []);
+  }, [source]);
 
   useEffect(() => {
     if (searchTerm.trim().length < 2 || extraItems.length > 0) return;
@@ -338,6 +359,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           type="text"
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
+          onFocus={() => { void loadSearchSource(); }}
           placeholder={variant === 'hero' ? "Ask anything" : "Search tools, articles, guides..."}
           className={inputClasses}
           aria-label="Search MoneyCal site"

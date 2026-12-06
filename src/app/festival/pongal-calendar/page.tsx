@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './PongalCalendarClient';
 
 export const metadata: Metadata = {
-  title: 'Pongal Calendar | MoneyCal India',
-  description: "Explore Pongal Calendar on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Pongal 2026",
+  description: "Complete 4-day Pongal calendar for Chennai: Bhogi, Thai Pongal, Mattu Pongal & Kaanum Pongal with exact Makar Sankranti time, Punya Kaal & sunrise timings.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/pongal-calendar'
+    canonical: 'https://moneycal.in/festival/pongal-calendar/'
   }
 };
 

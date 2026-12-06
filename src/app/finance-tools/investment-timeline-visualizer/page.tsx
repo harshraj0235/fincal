@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './InvestmentTimelineVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'Investment Timeline Visualizer | MoneyCal India',
-  description: "Explore Investment Timeline Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Investment Timeline Visualizer",
+  description: "Visualize your investment journey and plan your financial milestones. Track your wealth growth, set goals, and see your path to financial freedom with…",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/investment-timeline-visualizer'
+    canonical: 'https://moneycal.in/finance-tools/investment-timeline-visualizer/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './AdvancedTradingStrategiesClient';
 
 export const metadata: Metadata = {
-  title: 'Advanced Trading Strategies | MoneyCal India',
+  title: 'Advanced Trading Strategies',
   description: "Explore Advanced Trading Strategies on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/advanced-trading-strategies'
+    canonical: 'https://moneycal.in/advanced-trading-strategies/'
   }
 };
 

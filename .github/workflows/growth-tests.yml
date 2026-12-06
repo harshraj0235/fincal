@@ -1,0 +1,29 @@
+name: Growth engine tests
+
+on:
+  pull_request:
+    paths: ["growth/**", "content/drafts/**", "src/lib/**", "src/app/**", "src/data/redirects/**", "live-urls.json", ".github/workflows/growth-*.yml"]
+  push:
+    branches: [main]
+    paths: ["growth/**", "src/lib/**", "src/app/**", "src/data/redirects/**", "live-urls.json"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: growth/package-lock.json
+      - run: npm ci --prefix growth --no-audit --no-fund
+      - run: npm test --prefix growth
+      - name: Legacy redirects are up to date and point at served pages
+        run: node growth/redirects.mjs --check
+      - name: Show which drafts would publish
+        run: node growth/publish.mjs --check

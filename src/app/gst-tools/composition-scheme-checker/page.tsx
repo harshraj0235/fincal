@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CompositionSchemeCheckerPageClient';
 
 export const metadata: Metadata = {
-  title: 'Composition Scheme Checker Page | MoneyCal India',
-  description: "Explore Composition Scheme Checker Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Composition Scheme Eligibility Checker",
+  description: "Check if you're eligible for GST Composition Scheme. Calculate tax savings and understand benefits & limitations.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/composition-scheme-checker-page'
+    canonical: 'https://moneycal.in/gst-tools/composition-scheme-checker/'
   }
 };
 

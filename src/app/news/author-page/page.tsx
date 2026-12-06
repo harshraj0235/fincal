@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './AuthorPageClient';
 
 export const metadata: Metadata = {
-  title: 'Author Page | MoneyCal India',
+  title: 'Author Page',
   description: "Explore Author Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/news/author-page'
+    canonical: 'https://moneycal.in/news/author-page/'
   }
 };
 

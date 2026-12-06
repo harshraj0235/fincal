@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ExcelToolsPageClient';
 
 export const metadata: Metadata = {
-  title: 'Excel Tools Page | MoneyCal India',
-  description: "Explore Excel Tools Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "100+ Free Excel Tools",
+  description: "Build, customize, and download Excel sheets for every need. SEO-optimized, device-friendly, and easy for everyone!",
   alternates: {
-    canonical: 'https://moneycal.in/excel-tools-page'
+    canonical: 'https://moneycal.in/excel-tools-page/'
   }
 };
 

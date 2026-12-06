@@ -90,7 +90,7 @@ const epfoInterestRate2026: NewsGuideSection = {
             name: "Saurabh Kumar",
             title: "Social Security & Retirement Planning Analyst",
             bio: "सौरभ कुमार श्रम कानूनों और रिटायरमेंट फंड प्रबंधन के विशेषज्ञ हैं।",
-            credentials: ["Certified Financial Planner", "Former Labour Ministry Consultant"]
+            credentials: []
         },
         expertQuotes: [
             { quote: "ईपीएफओ ने एक बार फिर साबित किया है कि यह सोशल सिक्योरिटी का सबसे भरोसेमंद प्लेटफॉर्म है। 8.25% की दर आज के बाजार में मिलना मुश्किल है।", expert: "निरंजन दास", title: "Chartered Accountant" }

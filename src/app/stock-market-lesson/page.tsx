@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './StockMarketLessonClient';
 
 export const metadata: Metadata = {
-  title: 'Stock Market Lesson | MoneyCal India',
-  description: "Explore Stock Market Lesson on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "What is Stock Market?",
+  description: "Learn the basic definition of stock market and understand its importance in the financial world.",
   alternates: {
-    canonical: 'https://moneycal.in/stock-market-lesson'
+    canonical: 'https://moneycal.in/stock-market-lesson/'
   }
 };
 

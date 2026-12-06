@@ -18,8 +18,6 @@ import SEOHelmet from '@/components/SEOHelmet';
 import WhatsAppBanner from '@/components/WhatsAppBanner';
 
 import CalculatorSchema from '@/components/CalculatorSchema';
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 
 // Types
 interface AmortizationRow {
@@ -248,9 +246,9 @@ export const LoanAmortizationGenerator: React.FC = () => {
 
   const downloadPDF = async () => {
     if (!resultsRef.current) return;
-    const canvas = await html2canvas(resultsRef.current);
+    const canvas = await (await import('html2canvas')).default(resultsRef.current);
     const imgData = canvas.toDataURL('image/png');
-    const pdf = new jsPDF('p', 'mm', 'a4');
+    const pdf = new (await import('jspdf')).default('p', 'mm', 'a4');
     const imgProps = pdf.getImageProperties(imgData);
     const pdfWidth = pdf.internal.pageSize.getWidth();
     const pdfHeight = (imgProps.height * pdfWidth) / imgProps.width;

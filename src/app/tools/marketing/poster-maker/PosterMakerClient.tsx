@@ -5,7 +5,6 @@ import {
     CheckCircle, RefreshCcw, Camera,
     Star, Target, Trophy, Download, Type, Palette, Image as ImageIcon, IndianRupee } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import html2canvas from 'html2canvas';
 
 
 /* ─────────────────────────────────────────────────────────────────────────── */
@@ -100,7 +99,7 @@ export const PosterMaker: React.FC = () => {
         setIsExporting(true);
 
         try {
-            const canvas = await html2canvas(canvasRef.current, {
+            const canvas = await (await import('html2canvas')).default(canvasRef.current, {
                 useCORS: true,
                 scale: 2,
                 backgroundColor: null,

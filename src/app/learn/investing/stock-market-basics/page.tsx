@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './StockMarketBasicsClient';
 
 export const metadata: Metadata = {
-  title: 'Stock Market Basics | MoneyCal India',
-  description: "Explore Stock Market Basics on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Stock Market Basics for Indians",
+  description: "The stock market is a marketplace where shares (ownership pieces) of publicly listed companiesare bought and sold.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/investing/stock-market-basics'
+    canonical: 'https://moneycal.in/learn/investing/stock-market-basics/'
   }
 };
 

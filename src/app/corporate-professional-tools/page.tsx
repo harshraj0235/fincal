@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CorporateProfessionalToolsClient';
 
 export const metadata: Metadata = {
-  title: 'Corporate Professional Tools | MoneyCal India',
-  description: "Explore Corporate Professional Tools on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Corporate & Professional Festival Tools",
+  description: "Professional festival solutions for businesses! Corporate Diwali wishes templates, office gift ideas, HR tools, employee engagement, bonus calculators…",
   alternates: {
-    canonical: 'https://moneycal.in/corporate-professional-tools'
+    canonical: 'https://moneycal.in/corporate-professional-tools/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GSTPenaltyInterestCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'GSTPenalty Interest Calculator | MoneyCal India',
-  description: "Explore GSTPenalty Interest Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GST Penalty & Interest Calculator",
+  description: "Estimate interest for delay and late fees. Always verify current rates on the GST portal.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstpenalty-interest-calculator'
+    canonical: 'https://moneycal.in/gst-tools/gst-penalty-interest-calculator/'
   }
 };
 

@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# growth engine
+/growth/node_modules
+/growth/data/.cycle.lock
+/growth/data/private/

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './RealEstateInvestmentClient';
 
 export const metadata: Metadata = {
-  title: 'Real Estate Investment | MoneyCal India',
+  title: 'Real Estate Investment',
   description: "Explore Real Estate Investment on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/advanced/real-estate-investment'
+    canonical: 'https://moneycal.in/learn/advanced/real-estate-investment/'
   }
 };
 

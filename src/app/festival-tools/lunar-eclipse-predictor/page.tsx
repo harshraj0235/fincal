@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import LunarEclipsePredictor from './LunarEclipsePredictor';
 
 export const metadata: Metadata = {
-  title: 'Lunar Eclipse Predictor | MoneyCal India',
+  title: 'Lunar Eclipse Predictor',
   description: 'Use our free Lunar Eclipse Predictor to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/festival-tools/lunar-eclipse-predictor'
+    canonical: 'https://moneycal.in/festival-tools/lunar-eclipse-predictor/'
   }
 };
 

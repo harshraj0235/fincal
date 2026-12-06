@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GKTopicPageClient';
 
 export const metadata: Metadata = {
-  title: 'GKTopic Page | MoneyCal India',
+  title: 'GKTopic Page',
   description: "Explore GKTopic Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/gk/gktopic-page'
+    canonical: 'https://moneycal.in/gk/gktopic-page/'
   }
 };
 

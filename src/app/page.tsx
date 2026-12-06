@@ -14,9 +14,9 @@ import { Metadata } from 'next';
 // ───────────────────────────────────────────────────────────────────────
 // SEO Data
 // ───────────────────────────────────────────────────────────────────────
-const PAGE_TITLE = 'MoneyCal — Free SIP Calculator, EMI Calculator, Income Tax Calculator India 2025-26 | 200+ Financial Tools';
-const PAGE_DESCRIPTION = 'MoneyCal is India\'s #1 free financial calculator & AI assistant. Use SIP calculator, EMI calculator, income tax calculator 2025-26, gold rate today, IPO GMP, mutual fund returns, PPF, NPS, FD calculator & 200+ tools. Free forever, no login required.';
-const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2025-26, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2026, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2026, financial literacy India, AI financial assistant, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
+const PAGE_TITLE = 'MoneyCal — Free SIP Calculator, EMI Calculator, Income Tax Calculator FY 2026-27 | 200+ Financial Tools';
+const PAGE_DESCRIPTION = 'Free financial calculators for India: SIP calculator, EMI calculator, income tax calculator (FY 2026-27), gold rate today, IPO GMP, mutual fund returns, PPF, NPS, FD calculator & 200+ tools. Free forever, no login required.';
+const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2026-27, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2026, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2026, financial literacy India, AI financial assistant, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
 
 import { discoverMetadata } from '@/data/discover/metadata';
 const trendingArticles = discoverMetadata.slice(0, 3);
@@ -31,10 +31,10 @@ export const metadata: Metadata = {
 };
 
 const FAQ_ITEMS = [
-  { question: 'MoneyCal क्या है?', answer: 'MoneyCal भारत का #1 free AI-powered financial platform है। यहाँ 200+ calculators (SIP, EMI, Income Tax, PPF, NPS, FD, etc.), financial tools, learning courses, और AI assistant — सब कुछ एक ही जगह मिलता है। पूरी तरह free, no login required।' },
+  { question: 'MoneyCal क्या है?', answer: 'MoneyCal भारत के लिए एक free financial calculator platform है। यहाँ 200+ calculators (SIP, EMI, Income Tax, PPF, NPS, FD, etc.), financial tools, learning courses, और AI assistant — सब कुछ एक ही जगह मिलता है। पूरी तरह free, no login required।' },
   { question: 'SIP Calculator कैसे use करें?', answer: 'MoneyCal का SIP Calculator use करना बहुत आसान है — बस monthly investment amount, expected return rate, और investment period डालें। Calculator आपको total invested amount, estimated returns, और final corpus दिखाएगा। Step-up SIP option भी available है।' },
   { question: 'EMI Calculator से Home Loan की EMI कैसे calculate करें?', answer: 'EMI Calculator में Loan Amount, Interest Rate (annual), और Loan Tenure (years/months) enter करें। Calculator instantly आपकी monthly EMI, total interest payable, और total payment amount दिखाएगा। Home, Car, Personal — किसी भी loan type के लिए काम करता है।' },
-  { question: 'Income Tax Calculator 2025-26 कैसे काम करता है?', answer: 'अपनी annual salary, HRA, other income, और deductions (80C, 80D, etc.) enter करें। Calculator Old vs New Tax Regime दोनों में tax compare करके बताएगा कि कौन सा regime आपके लिए बेहतर है। Budget 2025-26 के latest slabs के according updated है।' },
+  { question: 'Income Tax Calculator 2026-27 कैसे काम करता है?', answer: 'अपनी annual salary, HRA, other income, और deductions (80C, 80D, etc.) enter करें। Calculator Old vs New Tax Regime दोनों में tax compare करके बताएगा कि कौन सा regime आपके लिए बेहतर है। FY 2026-27 के slabs (Budget 2026 में बदले नहीं गए) के according updated है।' },
   { question: 'क्या MoneyCal पूरी तरह free है?', answer: 'हाँ, MoneyCal 100% free है! सभी 200+ calculators, tools, AI assistant, learning courses, और resources बिना कोई registration या payment के use कर सकते हैं। कोई hidden charges नहीं हैं।' },
   { question: 'Gold Rate Today कैसे check करें?', answer: 'MoneyCal पर Gold Rate Today page पर जाएं — यहाँ 22K और 24K gold rates, सभी major cities के rates, historical price charts, और gold investment calculator मिलेगा। Silver rates भी available हैं।' },
   { question: 'IPO GMP 2026 कैसे track करें?', answer: 'MoneyCal के IPO Dashboard पर current और upcoming IPOs, Grey Market Premium (GMP), allotment status, listing date, और lot size की जानकारी real-time मिलती है। IPO reviews और analysis भी available है।' },
@@ -47,7 +47,7 @@ const FAQ_ITEMS = [
 const POPULAR_CALCULATORS = [
   { id: 'sip-calculator', name: 'SIP Calculator', desc: 'Calculate mutual fund SIP returns, wealth growth & step-up SIP', icon: TrendingUp, color: 'from-emerald-500 to-teal-600', searches: '4.5L+/mo' },
   { id: 'emi-calculator', name: 'EMI Calculator', desc: 'Home loan, car loan, personal loan EMI & interest breakdown', icon: IndianRupee, color: 'from-blue-500 to-indigo-600', searches: '3.5L+/mo' },
-  { id: 'income-tax-calculator', name: 'Income Tax Calculator', desc: 'Old vs New Regime comparison, tax saving tips FY 2025-26', icon: Landmark, color: 'from-red-500 to-rose-600', searches: '2L+/mo' },
+  { id: 'income-tax-calculator', name: 'Income Tax Calculator', desc: 'Old vs New Regime comparison, tax saving tips FY 2026-27', icon: Landmark, color: 'from-red-500 to-rose-600', searches: '2L+/mo' },
   { id: 'mutual-fund-returns-calculator', name: 'Mutual Fund Calculator', desc: 'Calculate expected returns, CAGR & compare fund performance', icon: BarChart3, color: 'from-purple-500 to-violet-600', searches: '1.5L+/mo' },
   { id: 'ppf-calculator', name: 'PPF Calculator', desc: 'Public Provident Fund maturity amount & yearly interest', icon: PiggyBank, color: 'from-amber-500 to-orange-600', searches: '1L+/mo' },
   { id: 'fd-calculator', name: 'FD Calculator', desc: 'Fixed Deposit maturity, interest payout & compare bank rates', icon: Banknote, color: 'from-green-500 to-emerald-600', searches: '90K+/mo' },
@@ -125,7 +125,7 @@ const ORG_SCHEMA = {
   name: 'MoneyCal',
   url: 'https://moneycal.in',
   logo: 'https://moneycal.in/logo.png',
-  description: 'India\'s #1 free financial calculator platform with 200+ tools',
+  description: 'Free financial calculators and guides for India',
   sameAs: [
     'https://twitter.com/moneycal_in',
   ],
@@ -172,7 +172,7 @@ export default function Home() {
 
             {/* Sub-heading */}
             <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed mb-8">
-              Income Tax Calculator 2025-26, Mutual Fund Returns, PPF, NPS, FD Calculator, Gold Rate Today, IPO GMP —{' '}
+              Income Tax Calculator 2026-27, Mutual Fund Returns, PPF, NPS, FD Calculator, Gold Rate Today, IPO GMP —{' '}
               <strong className="text-gray-800">सब कुछ एक जगह, 100% Free</strong>। AI-powered answers in Hindi & English।
             </p>
 
@@ -190,7 +190,7 @@ export default function Home() {
             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8 mt-8">
               {[
                 { icon: Calculator, label: '200+ Tools' },
-                { icon: Users, label: '10L+ Users' },
+                { icon: Users, label: 'English & Hindi' },
                 { icon: Shield, label: '100% Free' },
                 { icon: Sparkles, label: 'AI Powered' },
               ].map((badge) => (

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GSTEWayDistanceCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'GSTEWay Distance Calculator | MoneyCal India',
-  description: "Explore GSTEWay Distance Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "E-Way Bill Distance & Validity",
+  description: "Select source and destination PIN codes to estimate distance and the e-way bill validity days. Toggle ODC if applicable.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gsteway-distance-calculator'
+    canonical: 'https://moneycal.in/gst-tools/gst-eway-distance-calculator/'
   }
 };
 

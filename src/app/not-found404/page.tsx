@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './NotFound404Client';
 
 export const metadata: Metadata = {
-  title: 'Not Found404 | MoneyCal India',
+  title: 'Not Found404',
   description: "Explore Not Found404 on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/not-found404'
+    canonical: 'https://moneycal.in/not-found404/'
   }
 };
 

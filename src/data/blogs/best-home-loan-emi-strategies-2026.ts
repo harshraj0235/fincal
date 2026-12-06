@@ -191,14 +191,7 @@ export const bestHomeLoanEMIStrategies2026: BlogPost = {
       "name": "MoneyCal Home Loan Calculator",
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Web Browser",
-      "url": "/calculators/home-loan-calculator",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": 4.9,
-        "reviewCount": 2480,
-        "bestRating": 5,
-        "worstRating": 1
-      }
+      "url": "/calculators/home-loan-calculator"
     },
     {
       "@context": "https://schema.org",

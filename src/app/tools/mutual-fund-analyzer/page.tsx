@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MutualFundAnalyzerClient';
 
 export const metadata: Metadata = {
-  title: 'Mutual Fund Analyzer | MoneyCal India',
-  description: "Explore Mutual Fund Analyzer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Mutual Fund Performance Analyzer",
+  description: "Analyze your mutual fund performance, calculate returns, expenses, and get data-driven recommendations for better investment decisions.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/mutual-fund-analyzer'
+    canonical: 'https://moneycal.in/tools/mutual-fund-analyzer/'
   }
 };
 

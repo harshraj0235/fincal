@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ToolsPracticalApplicationClient';
 
 export const metadata: Metadata = {
-  title: 'Tools Practical Application | MoneyCal India',
+  title: 'Tools Practical Application',
   description: "Explore Tools Practical Application on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools-practical-application'
+    canonical: 'https://moneycal.in/tools-practical-application/'
   }
 };
 

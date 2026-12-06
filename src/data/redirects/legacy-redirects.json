@@ -1,0 +1,3878 @@
+[
+ {
+  "source": "/blog/category/banking/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/calculators/cagr-calculator/",
+  "destination": "/cagrcalculator/"
+ },
+ {
+  "source": "/calculators/car-loan-emi-calculator/",
+  "destination": "/calculators/car-loan-calculator/"
+ },
+ {
+  "source": "/calculators/green-energy-investment-calculator/",
+  "destination": "/calculators/"
+ },
+ {
+  "source": "/calculators/home-loan-emi-calculator/",
+  "destination": "/calculators/home-loan-calculator/"
+ },
+ {
+  "source": "/calculators/hra-calculator/",
+  "destination": "/calculators/hra-exemption-calculator/"
+ },
+ {
+  "source": "/calculators/intrinsic-value-calculator/",
+  "destination": "/intrinsic-value-calculator/"
+ },
+ {
+  "source": "/calculators/loan-eligibility/",
+  "destination": "/loan-tools/loan-affordability-calculator/"
+ },
+ {
+  "source": "/calculators/pe-ratio-calculator/",
+  "destination": "/calculators/"
+ },
+ {
+  "source": "/calculators/personal-loan-emi-calculator/",
+  "destination": "/calculators/personal-loan-calculator/"
+ },
+ {
+  "source": "/calculators/property-calculator/",
+  "destination": "/calculators/property-calculators/"
+ },
+ {
+  "source": "/calculators/stock-screener/",
+  "destination": "/stock-screener/"
+ },
+ {
+  "source": "/category/advisor-marketing-tools/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/banking-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/business-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/fintech-payments/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/insurance-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/investment-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/investments-wealth-management/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/loan-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/math-education-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/personal-finance/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/property-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/real-estate-tax-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/retirement-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/salary-government-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/category/tax-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/discover/aaj-ka-rashifal-dhan-labh-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/aamir-khan-3rd-marriage-fake-news-busted/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/aamir-khan-gauri-spratt-age-gap-friendship/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/aamir-khan-third-marriage-announcement-gossip/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/aamir-khan-third-marriage-convoy-secret-guests/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/abhishek-sharma-insane-knock/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ajay-devgn-new-suspense-thriller-movie-announcement/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/akshaye-khanna-bollywood-journey-transformation/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alia-bhatt-spy-universe-transformation/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alia-bhatt-transformation-alpha-action/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-box-office/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-ending-explained/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-ending-hrithik-roshan-kabir-cameo/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-hollywood-inspiration-la-femme-nikita/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-movie-review-alia-bhatt-3-surprise-cameos-yrf-spy-universe/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-movie-review-spy-thriller/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-movie-review/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-movie-shooting-locations-kashmir-rajasthan/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-twitter-review/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-vfx-delay/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/alpha-vs-pathaan-tiger/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/analysis-of-maruti-suzuki-market-performance/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/analysis-of-maruti-suzukis-market-performance/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/anthropic-claude-pro-india-subscription-price-features/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/apple-iphone-ultra-features-price-leak-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/argentina-england-messi-switzerland-football-rivalry/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/argentina-vs-cape-verde-world-cup-thriller/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/asia-cup-ind-vs-pak-live-match/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/assam-ongc-gas-leak-panic/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/avengers-doomsday-marvel-villain-robert-downey/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/bat-rabies-canadian-boy-death-awareness-first-aid-guide/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/bcci-india-squad-jemimah-rodrigues-inside-story/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/bcci-squad-changes-rohit-sharma/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/before-watching-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/bobby-deol-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/bobby-deol-fateh-singh-villain-roles/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/boost-defenders-vs-amo-sharks-thriller-scl-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/bukayo-saka-brand-endorsements/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/cancer-horoscope-today-sudden-financial-gains/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/climate-change-rain-bursts-pattern/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/cm-claims-viral-video-fake-mask/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/cote-divoire-vs-norway-shock-result/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/cristiano-ronaldo-age-fitness-diet-workout/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/cyclospora-parasite-outbreak-symptoms-prevention/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/dallas-stadium-arab-fan-turnout-shaking-world-cup-egypt/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/dax-impact-global-investment-trends/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/delhi-police-operation-kavach-drug-crackdown/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/dhamaal-4-announcement/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/dhamaal-4-movie-analysis/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/dhamaal-4-movie/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/diljit-dosanjh-new-movie-satluj/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/divya-khosla-kumar-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/egypt-vs-australia-live-reactions-fan-memes-shock/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/england-india-pitch-warning/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/england-vs-australia-cricket-field-fight/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/england-vs-india-cricket-players-endorsements/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/epfo-accounts-interest-credit/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/erling-haaland-viral-goal-new-record/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/foreign-players-ipl-advantage-international/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/france-vs-spain-football-upset/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/france-vs-sweden-tactical-shock/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/gatta-kusthi-movie-review-regional/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/gauri-spratt-does-not-like-aamir-khan-movies/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/gautam-gambhir-team-india-shocking-decision/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/geetu-mohandas-yash-creative-duo-behind-toxic/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/gold-analysis-investment-strategies-india/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/gold-prices-and-investment-trends/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/how-to-watch-odyssey-hindi-dubbed-online/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/icc-womens-t20-world-cup-records-broken/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/imd-alert-heavy-rain-6-states/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/imd-heavy-rain-heatwave-alert-june/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/imd-red-alert-heavy-rain-15-states/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/imd-weather-red-alert-heavy-rain/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/india-extreme-weather-split-floods-heatwave/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/india-ireland-t20-new-era-begins/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/india-secret-strategy-england-t20/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/indian-fighter-pilots-diet-routine-sukhoi-rafale/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/indore-loco-pilot-stops-train-for-samosa-video/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/indore-monsoon-wedding-viral-video-waterlogged-mandap/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/iphone-17-pro-max-camera-specs-leak-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/iphone-18-pro-leak-features-price/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/iphone-18-release-date-leaks-features-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/iphone-ultra-first-look-leak/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ishan-kishan-t20-ranking-warning/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/jacqueline-fernandez-viral-video-debate/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/jasleen-royal-inaam-viral-trend/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/jiohotstar-impact-analysis/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/jos-buttler-news-cricket-update-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/jos-buttler-steps-down/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/junaid-ira-khan-reaction-aamir-third-marriage/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/kabir-cameo-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/karim-hafez-cross-exposes-australia-socceroos-defense/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/kark-rashi-weekly-horoscope-hindi/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/kerala-lottery-karunya-plus-math/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/kiran-rao-reena-dutta-reaction-aamir-third-marriage/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/lakr-vs-washington-freedom-mlc-2026-scorecard/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/libra-horoscope-weekly-july-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/live-bracket-update-egypt-lionel-messi-round-of-16/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/lok-sabha-erupts-nda-leaders-controversy-velumani/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/luca-zidane-algeria-goalkeeper/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/mega-wedding-rumors-srh-kavya-maran-anirudh-sun-tv/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/mexico-vs-ecuador-aftermath/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/mexico-vs-england-world-cup-highlights/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/mikel-merino-spain-knocks-out-portugal-ronaldo/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/mohamed-salah-fitness-truth-egypt-vs-australia/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/moises-henriques-portugal-twist/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/monsoon-2026-heavy-rain-alert-states/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/monsoon-weather-tomorrow-red-alert/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ms-dhoni-birthday-fans-tribute-unseen/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ms-dhoni-birthday-viral-video-thala-celebration/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ms-dhoni-viral-video-thala-latest-look/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/mumbai-peacocks-viral-video/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nagaland-lottery-sambad-1-crore-winner/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nagarjuna-movie-update-sikandar/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nat-sciver-brunt-historical-cricket-record/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nayanthara-kiara-advani-toxic-ladies-teaser/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nayanthara-toxic-look-revealed/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nestory-irankunda-spark-australia-teenage-sensation-egypt/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/netflix-obsession-breaking-records-india/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/neymar-jr-comeback-goal-update/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nolan-odyssey-movie-release-date-india-fans/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nothing-4b-first-look-leaked-glyph-india-launch/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nothing-4b-unboxing-features-iphone-killer/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nothing-phone-4b-leak-specs-india-launch/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/nta-exam-updates-july-ugc-net-neet/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/obsession-movie-netflix-ending-explained-clues/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-bollywood-superstar-cast-cameo-leak/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-cast-revealed-tom-holland-zendaya/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-christopher-nolan-hindi-dubbed-ott/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-full-movie-story-leak-mythology/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-movie-2026-hindi-dubbed-vegamovies/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-movie-download-filmyzilla-1080p-hindi/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-movie-ending-explained-twists/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-movie-hindi-dubbed-download-telegram/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-movie-monsters-magic-box-office/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-movie-review-post-credit-scene/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-movie-vs-ramayana-trending-india/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-official-trailer-breakdown-most-expensive/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/odyssey-where-to-watch-online-netflix-prime/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/omar-marmoush-mohamed-salah-egyptian-duo-tearing-australia/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/oneplus-europe/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ott-vs-theatrical-strategy-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/patrick-beach-goalkeeper-gamble-australia-world-cup/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/pixel-11-pro-hidden-features-leaked-price/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/portugal-vs-spain-live-stream-india-guide/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/portugal-vs-spain-live-streaming-india-ott/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/portugal-vs-spain-ronaldo-last-dance-roberto-martinez/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/portugal-vs-spain-world-cup-ronaldo/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/pritam-and-pedro-2026-movie-suspense-review/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/pritam-and-pedro-cast-ott-rajkumar-hirani-web-series/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/pritam-pedro-series-review/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/project-alpha-serum-explained/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/pune-murder-case-shocking-turn/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ram-temple-donation-controversy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/raul-jimenez-renaissance/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ravi-basrur-magic-music-bgm-yash-toxic-movie/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ronaldo-world-cup-career-ends-clear-conscience/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/rrb-group-d-general-science-preparation-strategy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/rrb-group-d-results-2026-guide/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/ruben-vargas-swiss-midfielder/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/samit-dravid-batting-highlights-future-star/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/sams-odisha-admission-2026-waiting-list/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/shah-rukh-khan-bungalow-petition/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/shani-gochar-2026-lucky-zodiac-signs/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/sharad-pawar-maharashtra-politics-ncp-meeting/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/share-price-impact-market-fluctuations/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/sharvari-durga-yrf-spy-universe-star/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/shiv-rawail-director-alpha-action-spectacle/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/shpageeza-cricket-league-rashid-khan/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/shreyas-iyer-captaincy-debut-record/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/sita-durga-sisterhood-mission-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/smartphone-battery-health-app-accubattery/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/strawberry-moon-spiritual-meaning/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/sudden-monsoon-school-holidays-viral-truth/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/sumona-chakravarti-new-look-viral-photos/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/surya-mangal-yuti-planetary-transit-effects/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/switzerland-vs-algeria-world-cup-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/t20-rule-change-icc-new-update-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/tactical-shift-coach-popovic-rebuild-australia-midfield-egypt/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/takeda-dengue-vaccine-launch-india/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/taylor-swift-travis-kelce-wedding-news/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/tom-banton-t20-explosive-batting-ipl-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-1970-goa-underworld-aesthetic/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-box-office-collection-1200-crore-budget/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-cast-nayanthara-kiara-huma/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-gun-scene-controversy-a-rating/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-hollywood-action-director-jj-perry/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-raya-to-ravan-ramayan-nitesh-tiwari/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-release-date-4-festivals-strategy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-tabaahi-song-yash-kiara-chemistry/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/toxic-movie-yash-double-role-theory-villain/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/trending-old-money-aesthetic-tshirts/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/trump-balogun-red-card-controversy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/unstoppable-performance-match-saving-heroics/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/usa-crashes-out-world-cup-belgium-4-1/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/usa-vs-belgium-mikel-merino-world-cup/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/usa-vs-belgium-world-cup-2026-thriller-outrage/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/usa-vs-belgium-world-cup-heartbreak-matt-freese/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/vaibhav-sooryavanshi-prodigy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/vande-bharat-running-through-waterlogged-tracks-mumbai/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/venus-transit-shukra-gochar-july-2026-astrology/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/virat-kohli-lookalike-in-lucknow-mall-kartik-sharma/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/welcome-to-the-jungle-akshay-kumar-twist/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/welcome-to-the-jungle-release-date-akshay-kumar/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/west-indies-australia-power-hitting/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/who-is-emam-ashour-egyptian-midfielder-world-cup/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/who-is-gauri-spratt-aamir-khan-third-wife/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/who-is-lahiru-udara-sri-lanka-cricket-west-indies-188-runs/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/who-is-luke-wood-cricket-hero-villain/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/wi-vs-nz-2nd-odi-jayden-lennox-5-wickets/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/windy-app-weather-update-online/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/wipro-results-analysis/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yash-toxic-behind-the-action-international-team/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yash-toxic-movie-budget-global-distribution-syndication/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yash-toxic-movie-goa-1940-plot-leak/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yash-toxic-movie-mega-star-cast-roles-decoded/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yash-toxic-movie-raya-release-date-box-office/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yash-toxic-movie-release-date-updates-clash/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yash-toxic-movie-teaser-backlash-fan-division-analysis/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yash-toxic-teaser-hidden-easter-eggs-cinematic-universe/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/yrf-spy-universe-doomed-alpha-box-office/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/zim-vs-ban-highlights-full-match-report/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/discover/zimbabwe-vs-england-cricket-upcoming-fixtures/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/excel-tools/personal-budget-template/",
+  "destination": "/blog/personal-budget-template/"
+ },
+ {
+  "source": "/exceltool/ai-powered-excel-tools-data-analysis-guide/",
+  "destination": "/blog/ai-powered-excel-tools-data-analysis-guide/"
+ },
+ {
+  "source": "/exceltool/best-excel-templates-for-family-budgeting-in-india/",
+  "destination": "/blog/best-excel-templates-for-family-budgeting-in-india/"
+ },
+ {
+  "source": "/exceltool/best-practices-for-managing-multiple-loans-in-one-excel-sheet/",
+  "destination": "/blog/best-practices-for-managing-multiple-loans-in-one-excel-sheet/"
+ },
+ {
+  "source": "/exceltool/big-data-processing-excel-ai-tools-data-cleaning-guide/",
+  "destination": "/blog/big-data-processing-excel-ai-tools-data-cleaning-guide/"
+ },
+ {
+  "source": "/exceltool/difference-between-reducing-and-flat-rate-emi-calculators/",
+  "destination": "/blog/difference-between-reducing-and-flat-rate-emi-calculators/"
+ },
+ {
+  "source": "/exceltool/excel-budgeting-forecasting-templates-tools-guide/",
+  "destination": "/blog/excel-budgeting-forecasting-templates-tools-guide/"
+ },
+ {
+  "source": "/exceltool/excel-financial-reporting-automation-datarails-vena-guide/",
+  "destination": "/blog/excel-financial-reporting-automation-datarails-vena-guide/"
+ },
+ {
+  "source": "/exceltool/excel-power-bi-integration-dashboard-visualization-guide/",
+  "destination": "/blog/excel-power-bi-integration-dashboard-visualization-guide/"
+ },
+ {
+  "source": "/exceltool/excelmatic-roi-calculator-financial-analysis-guide/",
+  "destination": "/blog/excelmatic-roi-calculator-financial-analysis-guide/"
+ },
+ {
+  "source": "/exceltool/how-to-calculate-home-loan-emi-in-excel/",
+  "destination": "/blog/how-to-calculate-home-loan-emi-in-excel/"
+ },
+ {
+  "source": "/exceltool/how-to-compare-personal-loan-offers-using-excel/",
+  "destination": "/blog/how-to-compare-personal-loan-offers-using-excel/"
+ },
+ {
+  "source": "/exceltool/how-to-create-a-monthly-budget-in-excel/",
+  "destination": "/blog/how-to-create-a-monthly-budget-in-excel/"
+ },
+ {
+  "source": "/exceltool/how-to-track-your-daily-expenses-using-excel/",
+  "destination": "/blog/how-to-track-your-daily-expenses-using-excel/"
+ },
+ {
+  "source": "/exceltool/month-end-close-automation-excel-finance-team-guide/",
+  "destination": "/blog/month-end-close-automation-excel-finance-team-guide/"
+ },
+ {
+  "source": "/exceltool/simple-ways-to-automate-your-savings-with-excel/",
+  "destination": "/blog/simple-ways-to-automate-your-savings-with-excel/"
+ },
+ {
+  "source": "/exceltool/smart-financial-models-excel-ai-automation-guide/",
+  "destination": "/blog/smart-financial-models-excel-ai-automation-guide/"
+ },
+ {
+  "source": "/exceltool/step-by-step-guide-prepaying-your-home-loan-with-excel-analysis/",
+  "destination": "/blog/step-by-step-guide-prepaying-your-home-loan-with-excel-analysis/"
+ },
+ {
+  "source": "/exceltool/top-10-budgeting-mistakes-indians-make-and-how-to-fix-them/",
+  "destination": "/blog/top-10-budgeting-mistakes-indians-make-and-how-to-fix-them/"
+ },
+ {
+  "source": "/exceltool/top-excel-addons-predictive-analytics-trend-forecasting/",
+  "destination": "/blog/top-excel-addons-predictive-analytics-trend-forecasting/"
+ },
+ {
+  "source": "/gst-tools/composition-scheme-eligibility-checker/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/gst-tools/gst-einvoice-qr-validator/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/gst-tools/gst-refund-eligibility-checker/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/gst-tools/gstr-3b-deadline-calculator/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/gst-tools/gstr-3b-preparation/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/blog/category/banking/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/calculators/cagr-calculator/",
+  "destination": "/cagrcalculator/"
+ },
+ {
+  "source": "/hi/calculators/car-loan-emi-calculator/",
+  "destination": "/calculators/car-loan-calculator/"
+ },
+ {
+  "source": "/hi/calculators/green-energy-investment-calculator/",
+  "destination": "/calculators/"
+ },
+ {
+  "source": "/hi/calculators/home-loan-emi-calculator/",
+  "destination": "/calculators/home-loan-calculator/"
+ },
+ {
+  "source": "/hi/calculators/hra-calculator/",
+  "destination": "/calculators/hra-exemption-calculator/"
+ },
+ {
+  "source": "/hi/calculators/intrinsic-value-calculator/",
+  "destination": "/intrinsic-value-calculator/"
+ },
+ {
+  "source": "/hi/calculators/loan-eligibility/",
+  "destination": "/loan-tools/loan-affordability-calculator/"
+ },
+ {
+  "source": "/hi/calculators/pe-ratio-calculator/",
+  "destination": "/calculators/"
+ },
+ {
+  "source": "/hi/calculators/personal-loan-emi-calculator/",
+  "destination": "/calculators/personal-loan-calculator/"
+ },
+ {
+  "source": "/hi/calculators/property-calculator/",
+  "destination": "/calculators/property-calculators/"
+ },
+ {
+  "source": "/hi/calculators/stock-screener/",
+  "destination": "/stock-screener/"
+ },
+ {
+  "source": "/hi/category/advisor-marketing-tools/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/banking-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/business-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/fintech-payments/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/insurance-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/investment-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/investments-wealth-management/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/loan-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/math-education-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/personal-finance/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/property-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/real-estate-tax-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/retirement-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/salary-government-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/category/tax-calculators/",
+  "destination": "/calculator-categories/"
+ },
+ {
+  "source": "/hi/discover/aaj-ka-rashifal-dhan-labh-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/aamir-khan-3rd-marriage-fake-news-busted/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/aamir-khan-gauri-spratt-age-gap-friendship/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/aamir-khan-third-marriage-announcement-gossip/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/aamir-khan-third-marriage-convoy-secret-guests/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/abhishek-sharma-insane-knock/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ajay-devgn-new-suspense-thriller-movie-announcement/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/akshaye-khanna-bollywood-journey-transformation/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alia-bhatt-spy-universe-transformation/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alia-bhatt-transformation-alpha-action/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-box-office/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-ending-explained/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-ending-hrithik-roshan-kabir-cameo/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-hollywood-inspiration-la-femme-nikita/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-movie-review-alia-bhatt-3-surprise-cameos-yrf-spy-universe/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-movie-review-spy-thriller/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-movie-review/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-movie-shooting-locations-kashmir-rajasthan/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-twitter-review/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-vfx-delay/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/alpha-vs-pathaan-tiger/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/analysis-of-maruti-suzuki-market-performance/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/analysis-of-maruti-suzukis-market-performance/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/anthropic-claude-pro-india-subscription-price-features/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/apple-iphone-ultra-features-price-leak-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/argentina-england-messi-switzerland-football-rivalry/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/argentina-vs-cape-verde-world-cup-thriller/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/asia-cup-ind-vs-pak-live-match/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/assam-ongc-gas-leak-panic/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/avengers-doomsday-marvel-villain-robert-downey/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/bat-rabies-canadian-boy-death-awareness-first-aid-guide/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/bcci-india-squad-jemimah-rodrigues-inside-story/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/bcci-squad-changes-rohit-sharma/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/before-watching-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/bobby-deol-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/bobby-deol-fateh-singh-villain-roles/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/boost-defenders-vs-amo-sharks-thriller-scl-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/bukayo-saka-brand-endorsements/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/cancer-horoscope-today-sudden-financial-gains/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/climate-change-rain-bursts-pattern/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/cm-claims-viral-video-fake-mask/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/cote-divoire-vs-norway-shock-result/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/cristiano-ronaldo-age-fitness-diet-workout/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/cyclospora-parasite-outbreak-symptoms-prevention/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/dallas-stadium-arab-fan-turnout-shaking-world-cup-egypt/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/dax-impact-global-investment-trends/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/delhi-police-operation-kavach-drug-crackdown/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/dhamaal-4-announcement/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/dhamaal-4-movie-analysis/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/dhamaal-4-movie/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/diljit-dosanjh-new-movie-satluj/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/divya-khosla-kumar-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/egypt-vs-australia-live-reactions-fan-memes-shock/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/england-india-pitch-warning/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/england-vs-australia-cricket-field-fight/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/england-vs-india-cricket-players-endorsements/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/epfo-accounts-interest-credit/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/erling-haaland-viral-goal-new-record/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/foreign-players-ipl-advantage-international/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/france-vs-spain-football-upset/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/france-vs-sweden-tactical-shock/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/gatta-kusthi-movie-review-regional/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/gauri-spratt-does-not-like-aamir-khan-movies/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/gautam-gambhir-team-india-shocking-decision/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/geetu-mohandas-yash-creative-duo-behind-toxic/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/gold-analysis-investment-strategies-india/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/gold-prices-and-investment-trends/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/icc-womens-t20-world-cup-records-broken/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/imd-alert-heavy-rain-6-states/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/imd-heavy-rain-heatwave-alert-june/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/imd-red-alert-heavy-rain-15-states/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/imd-weather-red-alert-heavy-rain/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/india-extreme-weather-split-floods-heatwave/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/india-ireland-t20-new-era-begins/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/india-secret-strategy-england-t20/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/indian-fighter-pilots-diet-routine-sukhoi-rafale/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/indore-loco-pilot-stops-train-for-samosa-video/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/indore-monsoon-wedding-viral-video-waterlogged-mandap/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/iphone-17-pro-max-camera-specs-leak-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/iphone-18-pro-leak-features-price/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/iphone-18-release-date-leaks-features-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/iphone-ultra-first-look-leak/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ishan-kishan-t20-ranking-warning/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/jacqueline-fernandez-viral-video-debate/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/jasleen-royal-inaam-viral-trend/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/jiohotstar-impact-analysis/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/jos-buttler-news-cricket-update-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/jos-buttler-steps-down/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/junaid-ira-khan-reaction-aamir-third-marriage/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/kabir-cameo-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/karim-hafez-cross-exposes-australia-socceroos-defense/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/kark-rashi-weekly-horoscope-hindi/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/kerala-lottery-karunya-plus-math/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/kiran-rao-reena-dutta-reaction-aamir-third-marriage/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/lakr-vs-washington-freedom-mlc-2026-scorecard/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/libra-horoscope-weekly-july-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/live-bracket-update-egypt-lionel-messi-round-of-16/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/lok-sabha-erupts-nda-leaders-controversy-velumani/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/luca-zidane-algeria-goalkeeper/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/mega-wedding-rumors-srh-kavya-maran-anirudh-sun-tv/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/mexico-vs-ecuador-aftermath/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/mexico-vs-england-world-cup-highlights/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/mikel-merino-spain-knocks-out-portugal-ronaldo/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/mohamed-salah-fitness-truth-egypt-vs-australia/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/moises-henriques-portugal-twist/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/monsoon-2026-heavy-rain-alert-states/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/monsoon-weather-tomorrow-red-alert/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ms-dhoni-birthday-fans-tribute-unseen/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ms-dhoni-birthday-viral-video-thala-celebration/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ms-dhoni-viral-video-thala-latest-look/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/mumbai-peacocks-viral-video/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nagaland-lottery-sambad-1-crore-winner/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nagarjuna-movie-update-sikandar/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nat-sciver-brunt-historical-cricket-record/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nayanthara-kiara-advani-toxic-ladies-teaser/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nayanthara-toxic-look-revealed/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nestory-irankunda-spark-australia-teenage-sensation-egypt/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/netflix-obsession-breaking-records-india/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/neymar-jr-comeback-goal-update/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nolan-odyssey-movie-release-date-india-fans/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nothing-4b-first-look-leaked-glyph-india-launch/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nothing-4b-unboxing-features-iphone-killer/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nothing-phone-4b-leak-specs-india-launch/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/nta-exam-updates-july-ugc-net-neet/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/obsession-movie-netflix-ending-explained-clues/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-bollywood-superstar-cast-cameo-leak/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-cast-revealed-tom-holland-zendaya/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-full-movie-story-leak-mythology/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-movie-ending-explained-twists/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-movie-monsters-magic-box-office/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-movie-review-post-credit-scene/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-movie-vs-ramayana-trending-india/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-official-trailer-breakdown-most-expensive/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/odyssey-where-to-watch-online-netflix-prime/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/omar-marmoush-mohamed-salah-egyptian-duo-tearing-australia/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/oneplus-europe/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ott-vs-theatrical-strategy-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/patrick-beach-goalkeeper-gamble-australia-world-cup/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/pixel-11-pro-hidden-features-leaked-price/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/portugal-vs-spain-live-stream-india-guide/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/portugal-vs-spain-live-streaming-india-ott/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/portugal-vs-spain-ronaldo-last-dance-roberto-martinez/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/portugal-vs-spain-world-cup-ronaldo/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/pritam-and-pedro-2026-movie-suspense-review/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/pritam-and-pedro-cast-ott-rajkumar-hirani-web-series/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/pritam-pedro-series-review/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/project-alpha-serum-explained/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/pune-murder-case-shocking-turn/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ram-temple-donation-controversy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/raul-jimenez-renaissance/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ravi-basrur-magic-music-bgm-yash-toxic-movie/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ronaldo-world-cup-career-ends-clear-conscience/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/rrb-group-d-general-science-preparation-strategy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/rrb-group-d-results-2026-guide/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/ruben-vargas-swiss-midfielder/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/samit-dravid-batting-highlights-future-star/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/sams-odisha-admission-2026-waiting-list/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/shah-rukh-khan-bungalow-petition/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/shani-gochar-2026-lucky-zodiac-signs/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/sharad-pawar-maharashtra-politics-ncp-meeting/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/share-price-impact-market-fluctuations/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/sharvari-durga-yrf-spy-universe-star/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/shiv-rawail-director-alpha-action-spectacle/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/shpageeza-cricket-league-rashid-khan/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/shreyas-iyer-captaincy-debut-record/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/sita-durga-sisterhood-mission-alpha/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/smartphone-battery-health-app-accubattery/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/strawberry-moon-spiritual-meaning/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/sudden-monsoon-school-holidays-viral-truth/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/sumona-chakravarti-new-look-viral-photos/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/surya-mangal-yuti-planetary-transit-effects/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/switzerland-vs-algeria-world-cup-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/t20-rule-change-icc-new-update-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/tactical-shift-coach-popovic-rebuild-australia-midfield-egypt/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/takeda-dengue-vaccine-launch-india/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/taylor-swift-travis-kelce-wedding-news/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/tom-banton-t20-explosive-batting-ipl-2026/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-1970-goa-underworld-aesthetic/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-box-office-collection-1200-crore-budget/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-cast-nayanthara-kiara-huma/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-gun-scene-controversy-a-rating/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-hollywood-action-director-jj-perry/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-raya-to-ravan-ramayan-nitesh-tiwari/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-release-date-4-festivals-strategy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-tabaahi-song-yash-kiara-chemistry/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/toxic-movie-yash-double-role-theory-villain/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/trending-old-money-aesthetic-tshirts/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/trump-balogun-red-card-controversy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/unstoppable-performance-match-saving-heroics/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/usa-crashes-out-world-cup-belgium-4-1/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/usa-vs-belgium-mikel-merino-world-cup/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/usa-vs-belgium-world-cup-2026-thriller-outrage/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/usa-vs-belgium-world-cup-heartbreak-matt-freese/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/vaibhav-sooryavanshi-prodigy/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/vande-bharat-running-through-waterlogged-tracks-mumbai/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/venus-transit-shukra-gochar-july-2026-astrology/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/virat-kohli-lookalike-in-lucknow-mall-kartik-sharma/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/welcome-to-the-jungle-akshay-kumar-twist/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/welcome-to-the-jungle-release-date-akshay-kumar/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/west-indies-australia-power-hitting/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/who-is-emam-ashour-egyptian-midfielder-world-cup/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/who-is-gauri-spratt-aamir-khan-third-wife/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/who-is-lahiru-udara-sri-lanka-cricket-west-indies-188-runs/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/who-is-luke-wood-cricket-hero-villain/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/wi-vs-nz-2nd-odi-jayden-lennox-5-wickets/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/windy-app-weather-update-online/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/wipro-results-analysis/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yash-toxic-behind-the-action-international-team/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yash-toxic-movie-budget-global-distribution-syndication/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yash-toxic-movie-goa-1940-plot-leak/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yash-toxic-movie-mega-star-cast-roles-decoded/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yash-toxic-movie-raya-release-date-box-office/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yash-toxic-movie-release-date-updates-clash/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yash-toxic-movie-teaser-backlash-fan-division-analysis/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yash-toxic-teaser-hidden-easter-eggs-cinematic-universe/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/yrf-spy-universe-doomed-alpha-box-office/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/zim-vs-ban-highlights-full-match-report/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/discover/zimbabwe-vs-england-cricket-upcoming-fixtures/",
+  "destination": "/discover/"
+ },
+ {
+  "source": "/hi/excel-tools/personal-budget-template/",
+  "destination": "/blog/personal-budget-template/"
+ },
+ {
+  "source": "/hi/exceltool/ai-powered-excel-tools-data-analysis-guide/",
+  "destination": "/blog/ai-powered-excel-tools-data-analysis-guide/"
+ },
+ {
+  "source": "/hi/exceltool/best-excel-templates-for-family-budgeting-in-india/",
+  "destination": "/blog/best-excel-templates-for-family-budgeting-in-india/"
+ },
+ {
+  "source": "/hi/exceltool/best-practices-for-managing-multiple-loans-in-one-excel-sheet/",
+  "destination": "/blog/best-practices-for-managing-multiple-loans-in-one-excel-sheet/"
+ },
+ {
+  "source": "/hi/exceltool/big-data-processing-excel-ai-tools-data-cleaning-guide/",
+  "destination": "/blog/big-data-processing-excel-ai-tools-data-cleaning-guide/"
+ },
+ {
+  "source": "/hi/exceltool/difference-between-reducing-and-flat-rate-emi-calculators/",
+  "destination": "/blog/difference-between-reducing-and-flat-rate-emi-calculators/"
+ },
+ {
+  "source": "/hi/exceltool/excel-budgeting-forecasting-templates-tools-guide/",
+  "destination": "/blog/excel-budgeting-forecasting-templates-tools-guide/"
+ },
+ {
+  "source": "/hi/exceltool/excel-financial-reporting-automation-datarails-vena-guide/",
+  "destination": "/blog/excel-financial-reporting-automation-datarails-vena-guide/"
+ },
+ {
+  "source": "/hi/exceltool/excel-power-bi-integration-dashboard-visualization-guide/",
+  "destination": "/blog/excel-power-bi-integration-dashboard-visualization-guide/"
+ },
+ {
+  "source": "/hi/exceltool/excelmatic-roi-calculator-financial-analysis-guide/",
+  "destination": "/blog/excelmatic-roi-calculator-financial-analysis-guide/"
+ },
+ {
+  "source": "/hi/exceltool/how-to-calculate-home-loan-emi-in-excel/",
+  "destination": "/blog/how-to-calculate-home-loan-emi-in-excel/"
+ },
+ {
+  "source": "/hi/exceltool/how-to-compare-personal-loan-offers-using-excel/",
+  "destination": "/blog/how-to-compare-personal-loan-offers-using-excel/"
+ },
+ {
+  "source": "/hi/exceltool/how-to-create-a-monthly-budget-in-excel/",
+  "destination": "/blog/how-to-create-a-monthly-budget-in-excel/"
+ },
+ {
+  "source": "/hi/exceltool/how-to-track-your-daily-expenses-using-excel/",
+  "destination": "/blog/how-to-track-your-daily-expenses-using-excel/"
+ },
+ {
+  "source": "/hi/exceltool/month-end-close-automation-excel-finance-team-guide/",
+  "destination": "/blog/month-end-close-automation-excel-finance-team-guide/"
+ },
+ {
+  "source": "/hi/exceltool/simple-ways-to-automate-your-savings-with-excel/",
+  "destination": "/blog/simple-ways-to-automate-your-savings-with-excel/"
+ },
+ {
+  "source": "/hi/exceltool/smart-financial-models-excel-ai-automation-guide/",
+  "destination": "/blog/smart-financial-models-excel-ai-automation-guide/"
+ },
+ {
+  "source": "/hi/exceltool/step-by-step-guide-prepaying-your-home-loan-with-excel-analysis/",
+  "destination": "/blog/step-by-step-guide-prepaying-your-home-loan-with-excel-analysis/"
+ },
+ {
+  "source": "/hi/exceltool/top-10-budgeting-mistakes-indians-make-and-how-to-fix-them/",
+  "destination": "/blog/top-10-budgeting-mistakes-indians-make-and-how-to-fix-them/"
+ },
+ {
+  "source": "/hi/exceltool/top-excel-addons-predictive-analytics-trend-forecasting/",
+  "destination": "/blog/top-excel-addons-predictive-analytics-trend-forecasting/"
+ },
+ {
+  "source": "/hi/gst-tools/composition-scheme-eligibility-checker/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/gst-tools/gst-einvoice-qr-validator/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/gst-tools/gst-refund-eligibility-checker/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/gst-tools/gstr-3b-deadline-calculator/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/gst-tools/gstr-3b-preparation/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/insurance-niche/cyber-insurance-freelancers-2026-data-breach-legal-costs/",
+  "destination": "/insurance-tools/"
+ },
+ {
+  "source": "/hi/insurance-niche/ev-battery-replacement-insurance-clauses-india-2026/",
+  "destination": "/insurance-tools/"
+ },
+ {
+  "source": "/hi/insurance-niche/gig-worker-health-insurance-swiggy-zomato-2026-eligibility/",
+  "destination": "/insurance-tools/"
+ },
+ {
+  "source": "/hi/land-records/bhulekh-mp-2026-verify-land-ownership-online/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/land-records/bhulekh-up-2026-search-land-records-by-name/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/land-records/bihar-bhumi-2026-check-jamabandi-and-khatiyan/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/learn/advanced-specialised-finance/",
+  "destination": "/learn/advanced/"
+ },
+ {
+  "source": "/hi/learn/advanced-specialised-finance/alternative-investments-india-aif-pms-gold-bonds-sovereign-bonds-invoice-discounting-2025/",
+  "destination": "/learn/advanced/alternative-investments/"
+ },
+ {
+  "source": "/hi/learn/advanced-specialised-finance/commodities-trading-india-gold-silver-crude-oil-mcx-ncdex-guide-2025/",
+  "destination": "/learn/advanced/commodities-trading/"
+ },
+ {
+  "source": "/hi/learn/advanced-specialised-finance/cryptocurrency-investment-bitcoin-ethereum-tax-regulations-india-2025/",
+  "destination": "/learn/advanced/cryptocurrency-guide/"
+ },
+ {
+  "source": "/hi/learn/advanced-specialised-finance/derivatives-trading-futures-options-nifty-bank-nifty-hedging-india-2025/",
+  "destination": "/learn/advanced/derivatives-trading/"
+ },
+ {
+  "source": "/hi/learn/advanced-specialised-finance/estate-planning-inheritance-tax-wealth-transfer-family-office-india-2025/",
+  "destination": "/learn/advanced/estate-planning-inheritance/"
+ },
+ {
+  "source": "/hi/learn/advanced-specialised-finance/global-investing-us-stocks-international-mutual-funds-liberalized-remittance-scheme-india-2025/",
+  "destination": "/learn/advanced/global-investing/"
+ },
+ {
+  "source": "/hi/learn/advanced-specialised-finance/real-estate-investment-india-residential-commercial-reits-property-guide-2025/",
+  "destination": "/learn/advanced/real-estate-investment/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance-money-psychology/",
+  "destination": "/learn/behavioural/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance-money-psychology/emotional-investing-fear-greed-panic-selling-fomo-india-2025/",
+  "destination": "/learn/behavioural/emotional-investing/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance-money-psychology/financial-independence-fire-movement-early-retirement-india-2025/",
+  "destination": "/learn/behavioural/financial-independence/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance-money-psychology/investing-biases-cognitive-errors-herd-mentality-confirmation-bias-india-2025/",
+  "destination": "/learn/behavioural/investing-biases/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance-money-psychology/money-habits-discipline-delayed-gratification-compound-effect-india-2025/",
+  "destination": "/learn/behavioural/money-habits/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance-money-psychology/money-mindset-psychology-scarcity-vs-abundance-wealth-india-2025/",
+  "destination": "/learn/behavioural/money-mindset-psychology/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance-money-psychology/money-relationships-family-finance-couples-money-management-india-2025/",
+  "destination": "/learn/behavioural/money-relationships/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance-money-psychology/wealth-building-strategies-get-rich-slow-consistency-patience-india-2025/",
+  "destination": "/learn/behavioural/wealth-building-strategies/"
+ },
+ {
+  "source": "/hi/learn/behavioural-finance/",
+  "destination": "/learn/behavioural/"
+ },
+ {
+  "source": "/hi/learn/budgeting/",
+  "destination": "/learn/money-management/"
+ },
+ {
+  "source": "/hi/learn/business-finance-entrepreneurship/",
+  "destination": "/learn/business/"
+ },
+ {
+  "source": "/hi/learn/business-finance-entrepreneurship/business-financial-statements-profit-loss-balance-sheet-cash-flow-india-guide/",
+  "destination": "/learn/business/business-financial-statements/"
+ },
+ {
+  "source": "/hi/learn/business-finance-entrepreneurship/business-loans-india-mudra-msme-working-capital-term-loan-guide-2025/",
+  "destination": "/learn/business/business-loans-guide/"
+ },
+ {
+  "source": "/hi/learn/business-finance-entrepreneurship/business-registration-india-sole-proprietorship-llp-private-limited-company-guide-2025/",
+  "destination": "/learn/business/business-registration-guide/"
+ },
+ {
+  "source": "/hi/learn/business-finance-entrepreneurship/cash-flow-management-business-receivables-payables-working-capital-india/",
+  "destination": "/learn/business/cash-flow-management/"
+ },
+ {
+  "source": "/hi/learn/business-finance-entrepreneurship/gst-compliance-india-registration-filing-returns-input-credit-composition-scheme-2025/",
+  "destination": "/learn/business/gstcompliance-guide/"
+ },
+ {
+  "source": "/hi/learn/business-finance-entrepreneurship/scaling-business-strategies-india-hiring-automation-expansion-profitability-2025/",
+  "destination": "/learn/business/scaling-business-strategies/"
+ },
+ {
+  "source": "/hi/learn/business-finance-entrepreneurship/startup-funding-india-seed-angel-vc-bootstrapping-complete-guide-2025/",
+  "destination": "/learn/business/startup-funding-guide/"
+ },
+ {
+  "source": "/hi/learn/business-loans/emi-calculator/",
+  "destination": "/learn/business-loans/emicalculator/"
+ },
+ {
+  "source": "/hi/learn/business-loans/msme-loan-guide/",
+  "destination": "/learn/business-loans/msmeloan-guide/"
+ },
+ {
+  "source": "/hi/learn/compliance/",
+  "destination": "/learn/taxation/"
+ },
+ {
+  "source": "/hi/learn/digital-payments/",
+  "destination": "/learn/fintech/"
+ },
+ {
+  "source": "/hi/learn/education-loans/emi-calculator/",
+  "destination": "/learn/education-loans/emicalculator/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/",
+  "destination": "/learn/fintech/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/best-fintech-apps-india-cred-jupiter-fi-niyo-salary-accounts-2025/",
+  "destination": "/learn/fintech/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/buy-now-pay-later-bnpl-lazypay-simpl-zestmoney-india-guide-2025/",
+  "destination": "/learn/fintech/buy-now-pay-later-guide/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/cryptocurrency-blockchain-basics-bitcoin-ethereum-india-legal-guide-2025/",
+  "destination": "/learn/fintech/cryptocurrency-basics/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/digital-wallets-paytm-phonepe-amazon-pay-google-pay-india-complete-guide/",
+  "destination": "/learn/fintech/digital-wallets-guide/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/online-banking-net-banking-mobile-banking-complete-guide-india-2025/",
+  "destination": "/learn/fintech/online-banking-guide/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/payment-security-cyber-fraud-prevention-upi-scams-india-2025/",
+  "destination": "/learn/fintech/payment-security-guide/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/qr-code-payments-bharat-qr-scan-and-pay-merchant-upi-india-complete-guide/",
+  "destination": "/learn/fintech/qrcode-payments/"
+ },
+ {
+  "source": "/hi/learn/fintech-digital-payments/upi-complete-guide-gpay-phonepe-paytm-limit-charges-india-2025/",
+  "destination": "/learn/fintech/upicomplete-guide/"
+ },
+ {
+  "source": "/hi/learn/home-loans/cibil-score-impact/",
+  "destination": "/learn/home-loans/cibilscore-impact/"
+ },
+ {
+  "source": "/hi/learn/home-loans/emi-calculator-guide/",
+  "destination": "/learn/home-loans/emicalculator-guide/"
+ },
+ {
+  "source": "/hi/learn/insurance-retirement/",
+  "destination": "/learn/insurance/"
+ },
+ {
+  "source": "/hi/learn/insurance-retirement/epf-employee-provident-fund-withdrawal-interest-rate-pf-balance-india/",
+  "destination": "/learn/insurance/epfguide/"
+ },
+ {
+  "source": "/hi/learn/insurance-retirement/health-insurance-india-5-lakh-cover-family-floater-portability/",
+  "destination": "/learn/insurance/health-insurance-guide/"
+ },
+ {
+  "source": "/hi/learn/insurance-retirement/nps-national-pension-system-tier-1-tier-2-tax-benefits-india/",
+  "destination": "/learn/insurance/npsguide/"
+ },
+ {
+  "source": "/hi/learn/insurance-retirement/ppf-public-provident-fund-15-year-lock-in-tax-free-returns-india/",
+  "destination": "/learn/insurance/ppfguide/"
+ },
+ {
+  "source": "/hi/learn/insurance-retirement/retirement-planning-india-corpus-calculation-60-years-goal/",
+  "destination": "/learn/insurance/retirement-planning/"
+ },
+ {
+  "source": "/hi/learn/insurance-retirement/term-insurance-complete-guide-1-crore-cover-india/",
+  "destination": "/learn/insurance/term-insurance-guide/"
+ },
+ {
+  "source": "/hi/learn/insurance-retirement/will-estate-planning-india-succession-nomination-inheritance-tax/",
+  "destination": "/learn/insurance/will-estate-planning/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/",
+  "destination": "/learn/investing/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/asset-allocation-equity-debt-gold-diversification-india/",
+  "destination": "/learn/investing/asset-allocation/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/direct-vs-regular-mutual-funds-expense-ratio-comparison-india/",
+  "destination": "/learn/investing/direct-vs-regular/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/index-funds-etfs-nifty-sensex-passive-investing-india/",
+  "destination": "/learn/investing/index-funds-etfs/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/investing-mistakes-to-avoid-panic-selling-timing-market-india/",
+  "destination": "/learn/investing/investing-mistakes/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/mutual-funds-complete-guide-sip-nav-expense-ratio-india/",
+  "destination": "/learn/investing/mutual-funds-guide/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/nism-certification-investment-advisor-mutual-fund-india/",
+  "destination": "/learn/investing/mutual-funds-guide/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/sip-systematic-investment-plan-strategy-india-wealth-building/",
+  "destination": "/learn/investing/sipmastery/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/stock-market-basics-shares-nse-bse-demat-india/",
+  "destination": "/learn/investing/stock-market-basics/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/taxation-on-investments-ltcg-stcg-equity-debt-india/",
+  "destination": "/learn/investing/tax-on-investments/"
+ },
+ {
+  "source": "/hi/learn/investing-wealth/value-investing-vs-growth-investing-warren-buffett-strategy-india/",
+  "destination": "/learn/investing/value-vs-growth/"
+ },
+ {
+  "source": "/hi/learn/loans/check-eligibility/",
+  "destination": "/learn/loans/check-loan-eligibility/"
+ },
+ {
+  "source": "/hi/learn/loans/cibil-score-impact/",
+  "destination": "/learn/loans/cibilscore-impact/"
+ },
+ {
+  "source": "/hi/learn/loans/emi-calculator-complete-guide-india/",
+  "destination": "/learn/loans/emicalculator-complete-guide/"
+ },
+ {
+  "source": "/hi/learn/loans/repayment-options/",
+  "destination": "/learn/loans/loan-repayment-options/"
+ },
+ {
+  "source": "/hi/learn/money-management/budgeting-how-to-track-income-expenses-india/",
+  "destination": "/learn/money-management/budgeting-guide/"
+ },
+ {
+  "source": "/hi/learn/money-management/building-emergency-fund-india-6-12-months/",
+  "destination": "/learn/money-management/building-emergency-fund/"
+ },
+ {
+  "source": "/hi/learn/money-management/cash-flow-net-worth-assets-vs-liabilities-india/",
+  "destination": "/learn/money-management/cash-flow-net-worth/"
+ },
+ {
+  "source": "/hi/learn/money-management/financial-habits-saving-first-spending-later-discipline/",
+  "destination": "/learn/money-management/financial-habits/"
+ },
+ {
+  "source": "/hi/learn/money-management/financial-mistakes-to-avoid-impulse-spending-india/",
+  "destination": "/learn/money-management/common-mistakes/"
+ },
+ {
+  "source": "/hi/learn/money-management/reviewing-adjusting-budget-monthly-quarterly-annual/",
+  "destination": "/learn/money-management/budgeting-guide/"
+ },
+ {
+  "source": "/hi/learn/money-management/setting-financial-goals-short-medium-long-term/",
+  "destination": "/learn/money-management/setting-financial-goals/"
+ },
+ {
+  "source": "/hi/learn/money-management/what-is-money-income-expenses-wealth/",
+  "destination": "/learn/money-management/what-is-money/"
+ },
+ {
+  "source": "/hi/learn/money-psychology/",
+  "destination": "/learn/behavioural/"
+ },
+ {
+  "source": "/hi/learn/personal-loans/cibil-score-impact/",
+  "destination": "/learn/personal-loans/cibilscore-impact/"
+ },
+ {
+  "source": "/hi/learn/retirement/",
+  "destination": "/learn/insurance/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/",
+  "destination": "/learn/savings-bank/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/bank-charges-hidden-fees-minimum-balance-penalty-india/",
+  "destination": "/learn/savings-bank/bank-charges/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/fixed-deposits-fd-interest-rates-tax-ladder-strategy-india/",
+  "destination": "/learn/savings-bank/fixed-deposits-guide/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/high-interest-savings-accounts-digital-banks-india-comparison/",
+  "destination": "/learn/savings-bank/high-interest-savings/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/maximizing-bank-savings-returns-strategies-india-2025/",
+  "destination": "/learn/savings-bank/maximizing-returns/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/recurring-deposits-rd-vs-sip-monthly-savings-india/",
+  "destination": "/learn/savings-bank/recurring-deposits/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/senior-citizen-savings-schemes-scss-pmvvy-india-benefits/",
+  "destination": "/learn/savings-bank/senior-citizen-schemes/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/sweep-in-accounts-auto-sweep-facility-banks-india/",
+  "destination": "/learn/savings-bank/sweep-in-accounts/"
+ },
+ {
+  "source": "/hi/learn/savings-bank-products/types-of-savings-accounts-zero-balance-salary-india/",
+  "destination": "/learn/savings-bank/types-of-savings-accounts/"
+ },
+ {
+  "source": "/hi/learn/specialised-finance/",
+  "destination": "/learn/advanced/"
+ },
+ {
+  "source": "/hi/learn/startup/",
+  "destination": "/learn/business/"
+ },
+ {
+  "source": "/hi/learn/tax/",
+  "destination": "/learn/taxation/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/",
+  "destination": "/learn/taxation/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/advance-tax-payment-due-dates-calculation-penalty-india/",
+  "destination": "/learn/taxation/advance-tax-guide/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/capital-gains-tax-ltcg-stcg-equity-debt-property-india-2025/",
+  "destination": "/learn/taxation/capital-gains-tax/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/income-tax-basics-india-slabs-old-vs-new-regime-2025/",
+  "destination": "/learn/taxation/income-tax-basics/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/itr-filing-complete-guide-online-income-tax-return-india-2025/",
+  "destination": "/learn/taxation/itrfiling-guide/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/section-80c-deductions-ppf-elss-insurance-tax-saving-1-5-lakh-india/",
+  "destination": "/learn/taxation/section80cguide/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/tax-planning-strategies-minimize-liability-legally-india-2025/",
+  "destination": "/learn/taxation/tax-planning-strategies/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/tax-planning-strategies-minimize-tax-liability-legally-india/",
+  "destination": "/learn/taxation/tax-planning-strategies/"
+ },
+ {
+  "source": "/hi/learn/taxation-compliance/tds-tax-deducted-at-source-certificate-claim-refund-india/",
+  "destination": "/learn/taxation/tdsexplained/"
+ },
+ {
+  "source": "/hi/learn/vehicle-loans/emi-calculator/",
+  "destination": "/learn/vehicle-loans/emicalculator/"
+ },
+ {
+  "source": "/hi/learn/vehicle-loans/ev-loan-subsidy/",
+  "destination": "/learn/vehicle-loans/evloan-subsidy/"
+ },
+ {
+  "source": "/hi/learn/wealth/",
+  "destination": "/learn/investing/"
+ },
+ {
+  "source": "/hi/macro-trends/bse-sensex-100000-prediction-2026-analysis/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/macro-trends/india-demographic-dividend-update-2026-economic-impact/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/macro-trends/india-gdp-7-percent-growth-2026-sectors-to-watch/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/msme-subsidies/mudra-loan-tarun-category-updates-2026/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/msme-subsidies/pmegp-loan-subsidy-2026-rural-manufacturing/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/msme-subsidies/stand-up-india-loan-woman-entrepreneurs-2026/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/news/banking/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/business-analysis/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/business/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/crypto/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/economy/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/fintech/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/gold/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/insurance/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/investment/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/markets/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/real-estate/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/regulations/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/savings/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/security/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/startups/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/stock-market/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/tax/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/tech-business/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/tech/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/technology/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/news/wealth/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/religious-tools/puja-vidhi-generator/",
+  "destination": "/festival-tools/"
+ },
+ {
+  "source": "/hi/scam-diagnostics/digital-arrest-scam-fake-customs-verify-police-warrants/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/scam-diagnostics/pig-butchering-scam-recovery-investigation-2026/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/scam-diagnostics/upi-qr-code-scam-prevention-recovery-2026/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/scholarships/nmms-scholarship-results-2026-state-wise-merit-list/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/scholarships/nsp-scholarship-2025-26-central-sector-scheme-cut-off/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/scholarships/pm-yasasvi-scholarship-2026-entrance-test-syllabus/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/hi/series/corporate-wealth-masterclass/",
+  "destination": "/learn/"
+ },
+ {
+  "source": "/hi/stock-market/advanced-trading-strategies/",
+  "destination": "/advanced-trading-strategies/"
+ },
+ {
+  "source": "/hi/stock-market/case-studies-market-psychology/",
+  "destination": "/case-studies-market-psychology/"
+ },
+ {
+  "source": "/hi/stock-market/core-market-concepts/",
+  "destination": "/core-market-concepts/"
+ },
+ {
+  "source": "/hi/stock-market/fundamental-analysis/",
+  "destination": "/fundamental-analysis/"
+ },
+ {
+  "source": "/hi/stock-market/stock-market-basics/",
+  "destination": "/stock-market-basics/"
+ },
+ {
+  "source": "/hi/stock-market/technical-analysis/",
+  "destination": "/technical-analysis/"
+ },
+ {
+  "source": "/hi/stock-market/tools-practical-application/",
+  "destination": "/tools-practical-application/"
+ },
+ {
+  "source": "/hi/taxation-2026/crypto-tax-india-2026-tds-and-offset-rules/",
+  "destination": "/tax-tools/"
+ },
+ {
+  "source": "/hi/taxation-2026/new-tax-regime-slabs-2026-financial-year-changes/",
+  "destination": "/tax-tools/"
+ },
+ {
+  "source": "/hi/taxation-2026/sgb-secondary-market-tax-calculator-2026-ltcg-impact/",
+  "destination": "/tax-tools/"
+ },
+ {
+  "source": "/hi/tools/business-card/",
+  "destination": "/tools/digital-business-card-creator/"
+ },
+ {
+  "source": "/hi/tools/competitive-analysis/",
+  "destination": "/tools/competitive-analysis-cheat-sheet/"
+ },
+ {
+  "source": "/hi/tools/composition-scheme-checker/",
+  "destination": "/gst-tools/composition-scheme-checker/"
+ },
+ {
+  "source": "/hi/tools/composition-scheme-eligibility-checker/",
+  "destination": "/gst-tools/composition-scheme-checker/"
+ },
+ {
+  "source": "/hi/tools/discount-profit/",
+  "destination": "/tools/discount-profit-calculator/"
+ },
+ {
+  "source": "/hi/tools/emi-affordability/",
+  "destination": "/loan-tools/loan-affordability-calculator/"
+ },
+ {
+  "source": "/hi/tools/feedback-form/",
+  "destination": "/tools/simple-feedback-form-generator/"
+ },
+ {
+  "source": "/hi/tools/gst-amount-calculator/",
+  "destination": "/gst-tools/gst-amount-calculator/"
+ },
+ {
+  "source": "/hi/tools/gst-einvoice-qr-validator/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/tools/gst-eway-distance-calculator/",
+  "destination": "/gst-tools/gst-eway-distance-calculator/"
+ },
+ {
+  "source": "/hi/tools/gst-hsn-sac-finder/",
+  "destination": "/gst-tools/gst-hsn-sac-finder/"
+ },
+ {
+  "source": "/hi/tools/gst-invoice-generator/",
+  "destination": "/gst-tools/gst-invoice-generator/"
+ },
+ {
+  "source": "/hi/tools/gst-liability-calculator/",
+  "destination": "/gst-tools/gst-liability-calculator/"
+ },
+ {
+  "source": "/hi/tools/gst-rate-impact-analyzer/",
+  "destination": "/gst-tools/gst-rate-impact-analyzer/"
+ },
+ {
+  "source": "/hi/tools/gst-refund-checker/",
+  "destination": "/gst-tools/gst-refund-checker/"
+ },
+ {
+  "source": "/hi/tools/gst-refund-eligibility-checker/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/tools/gst-slab-calculator/",
+  "destination": "/gst-tools/gst-slab-calculator/"
+ },
+ {
+  "source": "/hi/tools/gst-slab-finder/",
+  "destination": "/gst-tools/gst-slab-finder/"
+ },
+ {
+  "source": "/hi/tools/gst-turnover-tracker/",
+  "destination": "/gst-tools/gst-turnover-tracker/"
+ },
+ {
+  "source": "/hi/tools/gstr-1-deadline-calculator/",
+  "destination": "/gst-tools/gstr-1-deadline-calculator/"
+ },
+ {
+  "source": "/hi/tools/gstr-3b-deadline-calculator/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/hi/tools/hsn-sac-finder/",
+  "destination": "/gst-tools/hsn-sac-finder/"
+ },
+ {
+  "source": "/hi/tools/itc-eligibility-checker/",
+  "destination": "/gst-tools/itc-eligibility-checker/"
+ },
+ {
+  "source": "/hi/tools/loan-emi-calculator/",
+  "destination": "/calculators/emi-calculator/"
+ },
+ {
+  "source": "/hi/tools/marketing/roi-comparison-designer/",
+  "destination": "/calculators/roi-comparison-designer/"
+ },
+ {
+  "source": "/hi/tools/marketing/sip-delay-visualizer/",
+  "destination": "/calculators/sip-delay-visualizer/"
+ },
+ {
+  "source": "/hi/tools/meeting-notes/",
+  "destination": "/tools/meeting-agenda-note-taker/"
+ },
+ {
+  "source": "/hi/tools/persona-builder/",
+  "destination": "/tools/customer-persona-builder/"
+ },
+ {
+  "source": "/hi/tools/price-tag/",
+  "destination": "/tools/price-tag-label-creator/"
+ },
+ {
+  "source": "/hi/tools/product-comparison/",
+  "destination": "/tools/product-comparison-matrix/"
+ },
+ {
+  "source": "/hi/tools/proposal-template/",
+  "destination": "/tools/offer-proposal-template-builder/"
+ },
+ {
+  "source": "/hi/tools/qr-generator/",
+  "destination": "/tools/qrcode-generator/"
+ },
+ {
+  "source": "/hi/tools/rcm-applicability-checker/",
+  "destination": "/gst-tools/rcm-applicability-checker/"
+ },
+ {
+  "source": "/hi/tools/reverse-gst-calculator/",
+  "destination": "/gst-tools/reverse-gst-calculator/"
+ },
+ {
+  "source": "/hi/tools/sales-script/",
+  "destination": "/tools/sales-script-assistant/"
+ },
+ {
+  "source": "/hi/tools/sales-tracker/",
+  "destination": "/tools/sales-performance-tracker/"
+ },
+ {
+  "source": "/hi/tools/sip-calculator/",
+  "destination": "/calculators/sip-calculator/"
+ },
+ {
+  "source": "/hi/tools/stock-checker/",
+  "destination": "/tools/real-time-stock-checker/"
+ },
+ {
+  "source": "/hi/tools/timezone-converter/",
+  "destination": "/tools/time-zone-converter/"
+ },
+ {
+  "source": "/hi/trading-terminals/fno-options-trading-2026-delta-gamma-exposure-guide/",
+  "destination": "/stock-market/"
+ },
+ {
+  "source": "/hi/trading-terminals/mcx-commodity-trading-2026-gold-crude-setup/",
+  "destination": "/stock-market/"
+ },
+ {
+  "source": "/hi/trading-terminals/nifty-50-scalping-setup-2026-vwap-rsi-1min-chart/",
+  "destination": "/stock-market/"
+ },
+ {
+  "source": "/hi/web-stories/akasa-air-expansion-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/dhanwel-seeds-ipo-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/earn-passive-income-online-2026-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/earn-rental-income-without-property-2026-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/fairfax-india-investment-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/india-japan-partnership-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/irfc-ofs-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/lic-dividend-deadline-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/market-updates-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/rbi-nri-deposits-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/rupee-weakness-nifty-volatility-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/sbi-mutual-fund-ipo-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/sip-vs-stocks-passive-income-india-2026-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/start-investing-with-500-rupees-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/top-7-monthly-income-investments-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/web-stories/zepto-ipo-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/hi/youth-banking/hdfc-digisave-youth-account-2026-no-minimum-balance/",
+  "destination": "/bank-tools/"
+ },
+ {
+  "source": "/hi/youth-banking/idfc-first-bank-student-loan-2026-low-emi-approval/",
+  "destination": "/bank-tools/"
+ },
+ {
+  "source": "/hi/youth-banking/sbi-student-credit-card-2026-no-income-proof-apply/",
+  "destination": "/bank-tools/"
+ },
+ {
+  "source": "/insurance-niche/cyber-insurance-freelancers-2026-data-breach-legal-costs/",
+  "destination": "/insurance-tools/"
+ },
+ {
+  "source": "/insurance-niche/ev-battery-replacement-insurance-clauses-india-2026/",
+  "destination": "/insurance-tools/"
+ },
+ {
+  "source": "/insurance-niche/gig-worker-health-insurance-swiggy-zomato-2026-eligibility/",
+  "destination": "/insurance-tools/"
+ },
+ {
+  "source": "/land-records/bhulekh-mp-2026-verify-land-ownership-online/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/land-records/bhulekh-up-2026-search-land-records-by-name/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/land-records/bihar-bhumi-2026-check-jamabandi-and-khatiyan/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/learn/advanced-specialised-finance/",
+  "destination": "/learn/advanced/"
+ },
+ {
+  "source": "/learn/advanced-specialised-finance/alternative-investments-india-aif-pms-gold-bonds-sovereign-bonds-invoice-discounting-2025/",
+  "destination": "/learn/advanced/alternative-investments/"
+ },
+ {
+  "source": "/learn/advanced-specialised-finance/commodities-trading-india-gold-silver-crude-oil-mcx-ncdex-guide-2025/",
+  "destination": "/learn/advanced/commodities-trading/"
+ },
+ {
+  "source": "/learn/advanced-specialised-finance/cryptocurrency-investment-bitcoin-ethereum-tax-regulations-india-2025/",
+  "destination": "/learn/advanced/cryptocurrency-guide/"
+ },
+ {
+  "source": "/learn/advanced-specialised-finance/derivatives-trading-futures-options-nifty-bank-nifty-hedging-india-2025/",
+  "destination": "/learn/advanced/derivatives-trading/"
+ },
+ {
+  "source": "/learn/advanced-specialised-finance/estate-planning-inheritance-tax-wealth-transfer-family-office-india-2025/",
+  "destination": "/learn/advanced/estate-planning-inheritance/"
+ },
+ {
+  "source": "/learn/advanced-specialised-finance/global-investing-us-stocks-international-mutual-funds-liberalized-remittance-scheme-india-2025/",
+  "destination": "/learn/advanced/global-investing/"
+ },
+ {
+  "source": "/learn/advanced-specialised-finance/real-estate-investment-india-residential-commercial-reits-property-guide-2025/",
+  "destination": "/learn/advanced/real-estate-investment/"
+ },
+ {
+  "source": "/learn/behavioural-finance-money-psychology/",
+  "destination": "/learn/behavioural/"
+ },
+ {
+  "source": "/learn/behavioural-finance-money-psychology/emotional-investing-fear-greed-panic-selling-fomo-india-2025/",
+  "destination": "/learn/behavioural/emotional-investing/"
+ },
+ {
+  "source": "/learn/behavioural-finance-money-psychology/financial-independence-fire-movement-early-retirement-india-2025/",
+  "destination": "/learn/behavioural/financial-independence/"
+ },
+ {
+  "source": "/learn/behavioural-finance-money-psychology/investing-biases-cognitive-errors-herd-mentality-confirmation-bias-india-2025/",
+  "destination": "/learn/behavioural/investing-biases/"
+ },
+ {
+  "source": "/learn/behavioural-finance-money-psychology/money-habits-discipline-delayed-gratification-compound-effect-india-2025/",
+  "destination": "/learn/behavioural/money-habits/"
+ },
+ {
+  "source": "/learn/behavioural-finance-money-psychology/money-mindset-psychology-scarcity-vs-abundance-wealth-india-2025/",
+  "destination": "/learn/behavioural/money-mindset-psychology/"
+ },
+ {
+  "source": "/learn/behavioural-finance-money-psychology/money-relationships-family-finance-couples-money-management-india-2025/",
+  "destination": "/learn/behavioural/money-relationships/"
+ },
+ {
+  "source": "/learn/behavioural-finance-money-psychology/wealth-building-strategies-get-rich-slow-consistency-patience-india-2025/",
+  "destination": "/learn/behavioural/wealth-building-strategies/"
+ },
+ {
+  "source": "/learn/behavioural-finance/",
+  "destination": "/learn/behavioural/"
+ },
+ {
+  "source": "/learn/budgeting/",
+  "destination": "/learn/money-management/"
+ },
+ {
+  "source": "/learn/business-finance-entrepreneurship/",
+  "destination": "/learn/business/"
+ },
+ {
+  "source": "/learn/business-finance-entrepreneurship/business-financial-statements-profit-loss-balance-sheet-cash-flow-india-guide/",
+  "destination": "/learn/business/business-financial-statements/"
+ },
+ {
+  "source": "/learn/business-finance-entrepreneurship/business-loans-india-mudra-msme-working-capital-term-loan-guide-2025/",
+  "destination": "/learn/business/business-loans-guide/"
+ },
+ {
+  "source": "/learn/business-finance-entrepreneurship/business-registration-india-sole-proprietorship-llp-private-limited-company-guide-2025/",
+  "destination": "/learn/business/business-registration-guide/"
+ },
+ {
+  "source": "/learn/business-finance-entrepreneurship/cash-flow-management-business-receivables-payables-working-capital-india/",
+  "destination": "/learn/business/cash-flow-management/"
+ },
+ {
+  "source": "/learn/business-finance-entrepreneurship/gst-compliance-india-registration-filing-returns-input-credit-composition-scheme-2025/",
+  "destination": "/learn/business/gstcompliance-guide/"
+ },
+ {
+  "source": "/learn/business-finance-entrepreneurship/scaling-business-strategies-india-hiring-automation-expansion-profitability-2025/",
+  "destination": "/learn/business/scaling-business-strategies/"
+ },
+ {
+  "source": "/learn/business-finance-entrepreneurship/startup-funding-india-seed-angel-vc-bootstrapping-complete-guide-2025/",
+  "destination": "/learn/business/startup-funding-guide/"
+ },
+ {
+  "source": "/learn/business-loans/emi-calculator/",
+  "destination": "/learn/business-loans/emicalculator/"
+ },
+ {
+  "source": "/learn/business-loans/msme-loan-guide/",
+  "destination": "/learn/business-loans/msmeloan-guide/"
+ },
+ {
+  "source": "/learn/compliance/",
+  "destination": "/learn/taxation/"
+ },
+ {
+  "source": "/learn/digital-payments/",
+  "destination": "/learn/fintech/"
+ },
+ {
+  "source": "/learn/education-loans/emi-calculator/",
+  "destination": "/learn/education-loans/emicalculator/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/",
+  "destination": "/learn/fintech/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/best-fintech-apps-india-cred-jupiter-fi-niyo-salary-accounts-2025/",
+  "destination": "/learn/fintech/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/buy-now-pay-later-bnpl-lazypay-simpl-zestmoney-india-guide-2025/",
+  "destination": "/learn/fintech/buy-now-pay-later-guide/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/cryptocurrency-blockchain-basics-bitcoin-ethereum-india-legal-guide-2025/",
+  "destination": "/learn/fintech/cryptocurrency-basics/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/digital-wallets-paytm-phonepe-amazon-pay-google-pay-india-complete-guide/",
+  "destination": "/learn/fintech/digital-wallets-guide/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/online-banking-net-banking-mobile-banking-complete-guide-india-2025/",
+  "destination": "/learn/fintech/online-banking-guide/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/payment-security-cyber-fraud-prevention-upi-scams-india-2025/",
+  "destination": "/learn/fintech/payment-security-guide/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/qr-code-payments-bharat-qr-scan-and-pay-merchant-upi-india-complete-guide/",
+  "destination": "/learn/fintech/qrcode-payments/"
+ },
+ {
+  "source": "/learn/fintech-digital-payments/upi-complete-guide-gpay-phonepe-paytm-limit-charges-india-2025/",
+  "destination": "/learn/fintech/upicomplete-guide/"
+ },
+ {
+  "source": "/learn/home-loans/cibil-score-impact/",
+  "destination": "/learn/home-loans/cibilscore-impact/"
+ },
+ {
+  "source": "/learn/home-loans/emi-calculator-guide/",
+  "destination": "/learn/home-loans/emicalculator-guide/"
+ },
+ {
+  "source": "/learn/insurance-retirement/",
+  "destination": "/learn/insurance/"
+ },
+ {
+  "source": "/learn/insurance-retirement/epf-employee-provident-fund-withdrawal-interest-rate-pf-balance-india/",
+  "destination": "/learn/insurance/epfguide/"
+ },
+ {
+  "source": "/learn/insurance-retirement/health-insurance-india-5-lakh-cover-family-floater-portability/",
+  "destination": "/learn/insurance/health-insurance-guide/"
+ },
+ {
+  "source": "/learn/insurance-retirement/nps-national-pension-system-tier-1-tier-2-tax-benefits-india/",
+  "destination": "/learn/insurance/npsguide/"
+ },
+ {
+  "source": "/learn/insurance-retirement/ppf-public-provident-fund-15-year-lock-in-tax-free-returns-india/",
+  "destination": "/learn/insurance/ppfguide/"
+ },
+ {
+  "source": "/learn/insurance-retirement/retirement-planning-india-corpus-calculation-60-years-goal/",
+  "destination": "/learn/insurance/retirement-planning/"
+ },
+ {
+  "source": "/learn/insurance-retirement/term-insurance-complete-guide-1-crore-cover-india/",
+  "destination": "/learn/insurance/term-insurance-guide/"
+ },
+ {
+  "source": "/learn/insurance-retirement/will-estate-planning-india-succession-nomination-inheritance-tax/",
+  "destination": "/learn/insurance/will-estate-planning/"
+ },
+ {
+  "source": "/learn/investing-wealth/",
+  "destination": "/learn/investing/"
+ },
+ {
+  "source": "/learn/investing-wealth/asset-allocation-equity-debt-gold-diversification-india/",
+  "destination": "/learn/investing/asset-allocation/"
+ },
+ {
+  "source": "/learn/investing-wealth/direct-vs-regular-mutual-funds-expense-ratio-comparison-india/",
+  "destination": "/learn/investing/direct-vs-regular/"
+ },
+ {
+  "source": "/learn/investing-wealth/index-funds-etfs-nifty-sensex-passive-investing-india/",
+  "destination": "/learn/investing/index-funds-etfs/"
+ },
+ {
+  "source": "/learn/investing-wealth/investing-mistakes-to-avoid-panic-selling-timing-market-india/",
+  "destination": "/learn/investing/investing-mistakes/"
+ },
+ {
+  "source": "/learn/investing-wealth/mutual-funds-complete-guide-sip-nav-expense-ratio-india/",
+  "destination": "/learn/investing/mutual-funds-guide/"
+ },
+ {
+  "source": "/learn/investing-wealth/nism-certification-investment-advisor-mutual-fund-india/",
+  "destination": "/learn/investing/mutual-funds-guide/"
+ },
+ {
+  "source": "/learn/investing-wealth/sip-systematic-investment-plan-strategy-india-wealth-building/",
+  "destination": "/learn/investing/sipmastery/"
+ },
+ {
+  "source": "/learn/investing-wealth/stock-market-basics-shares-nse-bse-demat-india/",
+  "destination": "/learn/investing/stock-market-basics/"
+ },
+ {
+  "source": "/learn/investing-wealth/taxation-on-investments-ltcg-stcg-equity-debt-india/",
+  "destination": "/learn/investing/tax-on-investments/"
+ },
+ {
+  "source": "/learn/investing-wealth/value-investing-vs-growth-investing-warren-buffett-strategy-india/",
+  "destination": "/learn/investing/value-vs-growth/"
+ },
+ {
+  "source": "/learn/loans/check-eligibility/",
+  "destination": "/learn/loans/check-loan-eligibility/"
+ },
+ {
+  "source": "/learn/loans/cibil-score-impact/",
+  "destination": "/learn/loans/cibilscore-impact/"
+ },
+ {
+  "source": "/learn/loans/emi-calculator-complete-guide-india/",
+  "destination": "/learn/loans/emicalculator-complete-guide/"
+ },
+ {
+  "source": "/learn/loans/repayment-options/",
+  "destination": "/learn/loans/loan-repayment-options/"
+ },
+ {
+  "source": "/learn/money-management/budgeting-how-to-track-income-expenses-india/",
+  "destination": "/learn/money-management/budgeting-guide/"
+ },
+ {
+  "source": "/learn/money-management/building-emergency-fund-india-6-12-months/",
+  "destination": "/learn/money-management/building-emergency-fund/"
+ },
+ {
+  "source": "/learn/money-management/cash-flow-net-worth-assets-vs-liabilities-india/",
+  "destination": "/learn/money-management/cash-flow-net-worth/"
+ },
+ {
+  "source": "/learn/money-management/financial-habits-saving-first-spending-later-discipline/",
+  "destination": "/learn/money-management/financial-habits/"
+ },
+ {
+  "source": "/learn/money-management/financial-mistakes-to-avoid-impulse-spending-india/",
+  "destination": "/learn/money-management/common-mistakes/"
+ },
+ {
+  "source": "/learn/money-management/reviewing-adjusting-budget-monthly-quarterly-annual/",
+  "destination": "/learn/money-management/budgeting-guide/"
+ },
+ {
+  "source": "/learn/money-management/setting-financial-goals-short-medium-long-term/",
+  "destination": "/learn/money-management/setting-financial-goals/"
+ },
+ {
+  "source": "/learn/money-management/what-is-money-income-expenses-wealth/",
+  "destination": "/learn/money-management/what-is-money/"
+ },
+ {
+  "source": "/learn/money-psychology/",
+  "destination": "/learn/behavioural/"
+ },
+ {
+  "source": "/learn/personal-loans/cibil-score-impact/",
+  "destination": "/learn/personal-loans/cibilscore-impact/"
+ },
+ {
+  "source": "/learn/retirement/",
+  "destination": "/learn/insurance/"
+ },
+ {
+  "source": "/learn/savings-bank-products/",
+  "destination": "/learn/savings-bank/"
+ },
+ {
+  "source": "/learn/savings-bank-products/bank-charges-hidden-fees-minimum-balance-penalty-india/",
+  "destination": "/learn/savings-bank/bank-charges/"
+ },
+ {
+  "source": "/learn/savings-bank-products/fixed-deposits-fd-interest-rates-tax-ladder-strategy-india/",
+  "destination": "/learn/savings-bank/fixed-deposits-guide/"
+ },
+ {
+  "source": "/learn/savings-bank-products/high-interest-savings-accounts-digital-banks-india-comparison/",
+  "destination": "/learn/savings-bank/high-interest-savings/"
+ },
+ {
+  "source": "/learn/savings-bank-products/maximizing-bank-savings-returns-strategies-india-2025/",
+  "destination": "/learn/savings-bank/maximizing-returns/"
+ },
+ {
+  "source": "/learn/savings-bank-products/recurring-deposits-rd-vs-sip-monthly-savings-india/",
+  "destination": "/learn/savings-bank/recurring-deposits/"
+ },
+ {
+  "source": "/learn/savings-bank-products/senior-citizen-savings-schemes-scss-pmvvy-india-benefits/",
+  "destination": "/learn/savings-bank/senior-citizen-schemes/"
+ },
+ {
+  "source": "/learn/savings-bank-products/sweep-in-accounts-auto-sweep-facility-banks-india/",
+  "destination": "/learn/savings-bank/sweep-in-accounts/"
+ },
+ {
+  "source": "/learn/savings-bank-products/types-of-savings-accounts-zero-balance-salary-india/",
+  "destination": "/learn/savings-bank/types-of-savings-accounts/"
+ },
+ {
+  "source": "/learn/specialised-finance/",
+  "destination": "/learn/advanced/"
+ },
+ {
+  "source": "/learn/startup/",
+  "destination": "/learn/business/"
+ },
+ {
+  "source": "/learn/tax/",
+  "destination": "/learn/taxation/"
+ },
+ {
+  "source": "/learn/taxation-compliance/",
+  "destination": "/learn/taxation/"
+ },
+ {
+  "source": "/learn/taxation-compliance/advance-tax-payment-due-dates-calculation-penalty-india/",
+  "destination": "/learn/taxation/advance-tax-guide/"
+ },
+ {
+  "source": "/learn/taxation-compliance/capital-gains-tax-ltcg-stcg-equity-debt-property-india-2025/",
+  "destination": "/learn/taxation/capital-gains-tax/"
+ },
+ {
+  "source": "/learn/taxation-compliance/income-tax-basics-india-slabs-old-vs-new-regime-2025/",
+  "destination": "/learn/taxation/income-tax-basics/"
+ },
+ {
+  "source": "/learn/taxation-compliance/itr-filing-complete-guide-online-income-tax-return-india-2025/",
+  "destination": "/learn/taxation/itrfiling-guide/"
+ },
+ {
+  "source": "/learn/taxation-compliance/section-80c-deductions-ppf-elss-insurance-tax-saving-1-5-lakh-india/",
+  "destination": "/learn/taxation/section80cguide/"
+ },
+ {
+  "source": "/learn/taxation-compliance/tax-planning-strategies-minimize-liability-legally-india-2025/",
+  "destination": "/learn/taxation/tax-planning-strategies/"
+ },
+ {
+  "source": "/learn/taxation-compliance/tax-planning-strategies-minimize-tax-liability-legally-india/",
+  "destination": "/learn/taxation/tax-planning-strategies/"
+ },
+ {
+  "source": "/learn/taxation-compliance/tds-tax-deducted-at-source-certificate-claim-refund-india/",
+  "destination": "/learn/taxation/tdsexplained/"
+ },
+ {
+  "source": "/learn/vehicle-loans/emi-calculator/",
+  "destination": "/learn/vehicle-loans/emicalculator/"
+ },
+ {
+  "source": "/learn/vehicle-loans/ev-loan-subsidy/",
+  "destination": "/learn/vehicle-loans/evloan-subsidy/"
+ },
+ {
+  "source": "/learn/wealth/",
+  "destination": "/learn/investing/"
+ },
+ {
+  "source": "/macro-trends/bse-sensex-100000-prediction-2026-analysis/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/macro-trends/india-demographic-dividend-update-2026-economic-impact/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/macro-trends/india-gdp-7-percent-growth-2026-sectors-to-watch/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/msme-subsidies/mudra-loan-tarun-category-updates-2026/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/msme-subsidies/pmegp-loan-subsidy-2026-rural-manufacturing/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/msme-subsidies/stand-up-india-loan-woman-entrepreneurs-2026/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/news/banking/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/business-analysis/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/business/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/crypto/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/economy/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/fintech/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/gold/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/insurance/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/investment/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/markets/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/real-estate/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/regulations/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/savings/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/security/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/startups/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/stock-market/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/tax/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/tech-business/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/tech/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/technology/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/news/wealth/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/religious-tools/puja-vidhi-generator/",
+  "destination": "/festival-tools/"
+ },
+ {
+  "source": "/scam-diagnostics/digital-arrest-scam-fake-customs-verify-police-warrants/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/scam-diagnostics/pig-butchering-scam-recovery-investigation-2026/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/scam-diagnostics/upi-qr-code-scam-prevention-recovery-2026/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/scholarships/nmms-scholarship-results-2026-state-wise-merit-list/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/scholarships/nsp-scholarship-2025-26-central-sector-scheme-cut-off/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/scholarships/pm-yasasvi-scholarship-2026-entrance-test-syllabus/",
+  "destination": "/government-schemes/"
+ },
+ {
+  "source": "/series/corporate-wealth-masterclass/",
+  "destination": "/learn/"
+ },
+ {
+  "source": "/stock-market/advanced-trading-strategies/",
+  "destination": "/advanced-trading-strategies/"
+ },
+ {
+  "source": "/stock-market/case-studies-market-psychology/",
+  "destination": "/case-studies-market-psychology/"
+ },
+ {
+  "source": "/stock-market/core-market-concepts/",
+  "destination": "/core-market-concepts/"
+ },
+ {
+  "source": "/stock-market/fundamental-analysis/",
+  "destination": "/fundamental-analysis/"
+ },
+ {
+  "source": "/stock-market/stock-market-basics/",
+  "destination": "/stock-market-basics/"
+ },
+ {
+  "source": "/stock-market/technical-analysis/",
+  "destination": "/technical-analysis/"
+ },
+ {
+  "source": "/stock-market/tools-practical-application/",
+  "destination": "/tools-practical-application/"
+ },
+ {
+  "source": "/taxation-2026/crypto-tax-india-2026-tds-and-offset-rules/",
+  "destination": "/tax-tools/"
+ },
+ {
+  "source": "/taxation-2026/new-tax-regime-slabs-2026-financial-year-changes/",
+  "destination": "/tax-tools/"
+ },
+ {
+  "source": "/taxation-2026/sgb-secondary-market-tax-calculator-2026-ltcg-impact/",
+  "destination": "/tax-tools/"
+ },
+ {
+  "source": "/tools/business-card/",
+  "destination": "/tools/digital-business-card-creator/"
+ },
+ {
+  "source": "/tools/competitive-analysis/",
+  "destination": "/tools/competitive-analysis-cheat-sheet/"
+ },
+ {
+  "source": "/tools/composition-scheme-checker/",
+  "destination": "/gst-tools/composition-scheme-checker/"
+ },
+ {
+  "source": "/tools/composition-scheme-eligibility-checker/",
+  "destination": "/gst-tools/composition-scheme-checker/"
+ },
+ {
+  "source": "/tools/discount-profit/",
+  "destination": "/tools/discount-profit-calculator/"
+ },
+ {
+  "source": "/tools/emi-affordability/",
+  "destination": "/loan-tools/loan-affordability-calculator/"
+ },
+ {
+  "source": "/tools/feedback-form/",
+  "destination": "/tools/simple-feedback-form-generator/"
+ },
+ {
+  "source": "/tools/gst-amount-calculator/",
+  "destination": "/gst-tools/gst-amount-calculator/"
+ },
+ {
+  "source": "/tools/gst-einvoice-qr-validator/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/tools/gst-eway-distance-calculator/",
+  "destination": "/gst-tools/gst-eway-distance-calculator/"
+ },
+ {
+  "source": "/tools/gst-hsn-sac-finder/",
+  "destination": "/gst-tools/gst-hsn-sac-finder/"
+ },
+ {
+  "source": "/tools/gst-invoice-generator/",
+  "destination": "/gst-tools/gst-invoice-generator/"
+ },
+ {
+  "source": "/tools/gst-liability-calculator/",
+  "destination": "/gst-tools/gst-liability-calculator/"
+ },
+ {
+  "source": "/tools/gst-rate-impact-analyzer/",
+  "destination": "/gst-tools/gst-rate-impact-analyzer/"
+ },
+ {
+  "source": "/tools/gst-refund-checker/",
+  "destination": "/gst-tools/gst-refund-checker/"
+ },
+ {
+  "source": "/tools/gst-refund-eligibility-checker/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/tools/gst-slab-calculator/",
+  "destination": "/gst-tools/gst-slab-calculator/"
+ },
+ {
+  "source": "/tools/gst-slab-finder/",
+  "destination": "/gst-tools/gst-slab-finder/"
+ },
+ {
+  "source": "/tools/gst-turnover-tracker/",
+  "destination": "/gst-tools/gst-turnover-tracker/"
+ },
+ {
+  "source": "/tools/gstr-1-deadline-calculator/",
+  "destination": "/gst-tools/gstr-1-deadline-calculator/"
+ },
+ {
+  "source": "/tools/gstr-3b-deadline-calculator/",
+  "destination": "/gst-tools/"
+ },
+ {
+  "source": "/tools/hsn-sac-finder/",
+  "destination": "/gst-tools/hsn-sac-finder/"
+ },
+ {
+  "source": "/tools/itc-eligibility-checker/",
+  "destination": "/gst-tools/itc-eligibility-checker/"
+ },
+ {
+  "source": "/tools/loan-emi-calculator/",
+  "destination": "/calculators/emi-calculator/"
+ },
+ {
+  "source": "/tools/marketing/roi-comparison-designer/",
+  "destination": "/calculators/roi-comparison-designer/"
+ },
+ {
+  "source": "/tools/marketing/sip-delay-visualizer/",
+  "destination": "/calculators/sip-delay-visualizer/"
+ },
+ {
+  "source": "/tools/meeting-notes/",
+  "destination": "/tools/meeting-agenda-note-taker/"
+ },
+ {
+  "source": "/tools/persona-builder/",
+  "destination": "/tools/customer-persona-builder/"
+ },
+ {
+  "source": "/tools/price-tag/",
+  "destination": "/tools/price-tag-label-creator/"
+ },
+ {
+  "source": "/tools/product-comparison/",
+  "destination": "/tools/product-comparison-matrix/"
+ },
+ {
+  "source": "/tools/proposal-template/",
+  "destination": "/tools/offer-proposal-template-builder/"
+ },
+ {
+  "source": "/tools/qr-generator/",
+  "destination": "/tools/qrcode-generator/"
+ },
+ {
+  "source": "/tools/rcm-applicability-checker/",
+  "destination": "/gst-tools/rcm-applicability-checker/"
+ },
+ {
+  "source": "/tools/reverse-gst-calculator/",
+  "destination": "/gst-tools/reverse-gst-calculator/"
+ },
+ {
+  "source": "/tools/sales-script/",
+  "destination": "/tools/sales-script-assistant/"
+ },
+ {
+  "source": "/tools/sales-tracker/",
+  "destination": "/tools/sales-performance-tracker/"
+ },
+ {
+  "source": "/tools/sip-calculator/",
+  "destination": "/calculators/sip-calculator/"
+ },
+ {
+  "source": "/tools/stock-checker/",
+  "destination": "/tools/real-time-stock-checker/"
+ },
+ {
+  "source": "/tools/timezone-converter/",
+  "destination": "/tools/time-zone-converter/"
+ },
+ {
+  "source": "/trading-terminals/fno-options-trading-2026-delta-gamma-exposure-guide/",
+  "destination": "/stock-market/"
+ },
+ {
+  "source": "/trading-terminals/mcx-commodity-trading-2026-gold-crude-setup/",
+  "destination": "/stock-market/"
+ },
+ {
+  "source": "/trading-terminals/nifty-50-scalping-setup-2026-vwap-rsi-1min-chart/",
+  "destination": "/stock-market/"
+ },
+ {
+  "source": "/web-stories/akasa-air-expansion-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/dhanwel-seeds-ipo-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/earn-passive-income-online-2026-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/earn-rental-income-without-property-2026-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/fairfax-india-investment-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/india-japan-partnership-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/irfc-ofs-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/lic-dividend-deadline-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/market-updates-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/rbi-nri-deposits-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/rupee-weakness-nifty-volatility-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/sbi-mutual-fund-ipo-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/sip-vs-stocks-passive-income-india-2026-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/start-investing-with-500-rupees-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/top-7-monthly-income-investments-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/web-stories/zepto-ipo-story/",
+  "destination": "/news/"
+ },
+ {
+  "source": "/youth-banking/hdfc-digisave-youth-account-2026-no-minimum-balance/",
+  "destination": "/bank-tools/"
+ },
+ {
+  "source": "/youth-banking/idfc-first-bank-student-loan-2026-low-emi-approval/",
+  "destination": "/bank-tools/"
+ },
+ {
+  "source": "/youth-banking/sbi-student-credit-card-2026-no-income-proof-apply/",
+  "destination": "/bank-tools/"
+ }
+]

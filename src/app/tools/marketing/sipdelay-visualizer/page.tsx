@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './SIPDelayVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'SIPDelay Visualizer | MoneyCal India',
+  title: 'SIPDelay Visualizer',
   description: "Explore SIPDelay Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/marketing/sipdelay-visualizer'
+    canonical: 'https://moneycal.in/tools/marketing/sipdelay-visualizer/'
   }
 };
 

@@ -1,6 +1,6 @@
 "use client";
 import React, { useState, useEffect } from 'react';
-import { MessageSquare, ThumbsUp, ThumbsDown, Megaphone, Users } from 'lucide-react';
+import { MessageSquare, ThumbsUp, ThumbsDown, Megaphone, Users, ChevronRight } from 'lucide-react';
 
 const TaxSentimentTracker: React.FC = () => {
   const [bullish, setBullish] = useState(65);

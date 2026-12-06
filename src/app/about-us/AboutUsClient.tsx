@@ -63,8 +63,7 @@ const AboutUs: React.FC = () => {
               </p>
               <p className="mb-4">
                 Starting with just 10 calculators, we've grown to offer <strong>over 100 comprehensive financial tools</strong>
-                covering everything from GST to retirement planning. Today, we serve <strong>over 1 million users monthly</strong>,
-                helping them make informed financial decisions with confidence.
+                covering everything from GST to retirement planning, to help people make informed financial decisions with confidence.
               </p>
               <p>
                 Our platform is completely <strong>free, with no registration required</strong>, because we believe financial

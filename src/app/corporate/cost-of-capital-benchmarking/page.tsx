@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CostOfCapitalBenchmarkingClient';
 
 export const metadata: Metadata = {
-  title: 'Cost Of Capital Benchmarking | MoneyCal India',
+  title: 'Cost Of Capital Benchmarking',
   description: "Explore Cost Of Capital Benchmarking on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/corporate/cost-of-capital-benchmarking'
+    canonical: 'https://moneycal.in/corporate/cost-of-capital-benchmarking/'
   }
 };
 

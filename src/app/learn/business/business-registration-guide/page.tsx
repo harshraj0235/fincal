@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './BusinessRegistrationGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Business Registration Guide | MoneyCal India',
-  description: "Explore Business Registration Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Business Registration",
+  description: "Sole: ₹0 cost, unlimited liability, owner = business, easiest compliance, suitable for freelancers.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/business/business-registration-guide'
+    canonical: 'https://moneycal.in/learn/business/business-registration-guide/'
   }
 };
 

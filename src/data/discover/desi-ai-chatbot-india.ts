@@ -3,7 +3,7 @@ import { DiscoverArticle } from './types';
 export const desiAiChatbotIndia: DiscoverArticle = {
     id: 'desi-ai-chatbot-india',
     slug: 'desi-ai-chatbot-india',
-    title: 'This New Desi AI Chatbot Is Replacing Indian Customer Care Executives At A Scary Pace!',
+    title: 'Indian AI Chatbots in Customer Care: What They Mean for Jobs and Banking',
     snippet: 'A massive shift is happening across Indian tech and banking sectors as homegrown AI chatbots achieve human-like conversation capabilities. Discover how this viral AI trend is cutting corporate costs by 80% and what it means for white-collar jobs in India.',
     coverImage: '/images/discover/top-business-trends-exploding.png',
     author: 'MoneyCal Team',

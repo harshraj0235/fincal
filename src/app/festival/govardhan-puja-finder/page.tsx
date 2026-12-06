@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GovardhanPujaFinderClient';
 
 export const metadata: Metadata = {
-  title: 'Govardhan Puja Finder | MoneyCal India',
-  description: "Explore Govardhan Puja Finder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Govardhan Puja 2026",
+  description: "Find exact Govardhan Puja date, Annakut muhurat & Krishna worship timings!",
   alternates: {
-    canonical: 'https://moneycal.in/festival/govardhan-puja-finder'
+    canonical: 'https://moneycal.in/festival/govardhan-puja-finder/'
   }
 };
 

@@ -2,7 +2,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Download, Image as ImageIcon, Type, Palette, Layout, Save, Share2, Sparkles, TrendingUp, Shield, Landmark, Calculator, ArrowRight, CheckCircle, Zap, RefreshCcw, Camera, IndianRupee } from "lucide-react";
 import { motion, AnimatePresence } from 'framer-motion';
-import html2canvas from 'html2canvas';
 
 
 /* ─────────────────────────────────────────────────────────────────────────── */
@@ -103,7 +102,7 @@ export const PromoDesigner: React.FC = () => {
         setIsExporting(true);
 
         try {
-            const canvas = await html2canvas(canvasRef.current, {
+            const canvas = await (await import('html2canvas')).default(canvasRef.current, {
                 useCORS: true,
                 scale: 2, // Higher resolution
                 backgroundColor: null,

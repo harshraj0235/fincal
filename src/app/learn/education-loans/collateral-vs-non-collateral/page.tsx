@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CollateralVsNonCollateralClient';
 
 export const metadata: Metadata = {
-  title: 'Collateral Vs Non Collateral | MoneyCal India',
-  description: "Explore Collateral Vs Non Collateral on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Collateral vs Non-Collateral Education Loan | कोलैटरल बनाम नॉन-कोलैटरल",
+  description: "Complete guide: When collateral needed, acceptable securities, non-collateral options",
   alternates: {
-    canonical: 'https://moneycal.in/learn/education-loans/collateral-vs-non-collateral'
+    canonical: 'https://moneycal.in/learn/education-loans/collateral-vs-non-collateral/'
   }
 };
 

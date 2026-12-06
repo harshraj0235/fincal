@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CustomerPersonaBuilderClient';
 
 export const metadata: Metadata = {
-  title: 'Customer Persona Builder | MoneyCal India',
-  description: "Explore Customer Persona Builder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Customer Persona Builder",
+  description: "Create detailed customer personas to understand your target audience better. Build comprehensive buyer profiles for effective marketing and business…",
   alternates: {
-    canonical: 'https://moneycal.in/tools/customer-persona-builder'
+    canonical: 'https://moneycal.in/tools/customer-persona-builder/'
   }
 };
 

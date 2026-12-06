@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CategoryPageClient';
 
 export const metadata: Metadata = {
-  title: 'Category Page | MoneyCal India',
+  title: 'Category Page',
   description: "Explore Category Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/category-page'
+    canonical: 'https://moneycal.in/category-page/'
   }
 };
 

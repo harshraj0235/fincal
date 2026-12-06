@@ -31,7 +31,7 @@ const FAQ_DATA = [
   { question: "What is a Fixed Deposit (FD)?", answer: "A Fixed Deposit (FD) is a secure financial instrument offered by banks and NBFCs in India which provides investors a higher rate of interest than a regular savings account, until the given maturity date. It requires a one-time lump sum deposit." },
   { question: "How does compounding affect my FD?", answer: "Quarterly compounding yields higher returns than annual compounding because interest is reinvested 4 times a year, increasing your Effective Annual Rate (EAR). In India, most banks compound FD interest quarterly." },
   { question: "What is the Senior Citizen FD Rate?", answer: "Banks in India offer a premium interest rate to Senior Citizens (individuals aged 60 and above). This is usually 0.50% to 0.75% higher than the regular FD rates. Super Senior Citizens (80+) sometimes get an even higher rate." },
-  { question: "Is FD interest taxable?", answer: "Yes, the interest earned on Fixed Deposits is fully taxable as 'Income from Other Sources' according to your income tax slab. Banks deduct TDS at 10% if the interest exceeds ₹40,000 (₹50,000 for Senior Citizens) in a financial year, unless Form 15G/15H is submitted." },
+  { question: "Is FD interest taxable?", answer: "Yes, the interest earned on Fixed Deposits is fully taxable as 'Income from Other Sources' according to your income tax slab. Banks deduct TDS at 10% if the interest exceeds ₹50,000 (₹1,00,000 for senior citizens) in a financial year (thresholds from 1 April 2025), unless Form 15G/15H is submitted." },
   { question: "Can I withdraw my FD before maturity?", answer: "Yes, premature withdrawal of FD is allowed, but banks usually charge a penalty of 0.5% to 1% on the interest rate. The interest paid will be for the period the deposit was held, minus the penalty." }
 ];
 
@@ -144,8 +144,9 @@ export const FdCalculator: React.FC<FdSEOProps> = ({
           </p>
           <p>To ensure tax compliance, banks deduct <strong>TDS (Tax Deducted at Source) at 10%</strong> if your total interest from all FDs in that bank exceeds:</p>
           <ul>
-            <li><strong>₹40,000</strong> in a financial year for regular individuals.</li>
-            <li><strong>₹50,000</strong> in a financial year for Senior Citizens.</li>
+            <li><strong>₹50,000</strong> in a financial year for regular individuals.</li>
+            <li><strong>₹1,00,000</strong> in a financial year for senior citizens.</li>
+            <li>(Thresholds raised from 1 April 2025; earlier ₹40,000 and ₹50,000.)</li>
           </ul>
           <p>
             If your total annual income (including the FD interest) is below the taxable limit (e.g., below the ₹3 Lakh basic exemption limit, or zero tax due to Section 87A rebate), you can submit <strong>Form 15G (for individuals below 60)</strong> or <strong>Form 15H (for senior citizens)</strong> to the bank at the start of the financial year. This instructs the bank not to deduct any TDS.

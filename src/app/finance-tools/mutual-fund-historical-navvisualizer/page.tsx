@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MutualFundHistoricalNAVVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'Mutual Fund Historical NAVVisualizer | MoneyCal India',
+  title: 'Mutual Fund Historical NAVVisualizer',
   description: "Explore Mutual Fund Historical NAVVisualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/mutual-fund-historical-navvisualizer'
+    canonical: 'https://moneycal.in/finance-tools/mutual-fund-historical-navvisualizer/'
   }
 };
 

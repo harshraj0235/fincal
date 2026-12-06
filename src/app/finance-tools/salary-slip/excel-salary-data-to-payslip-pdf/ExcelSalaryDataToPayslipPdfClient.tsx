@@ -2,8 +2,6 @@
 import React, { useRef, useState } from 'react';
 
 import * as XLSX from 'xlsx';
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 
 type Rec = { name: string; month: string; basic: number; hra: number; allowances: number; deductions: number; net: number };
 
@@ -42,11 +40,11 @@ const ExcelSalaryDataToPayslipPdf: React.FC = () => {
   const exportPDF = async () => {
     if (!slipRef.current || records.length === 0) return;
     setStatus('Rendering PDF...');
-    const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4', compress: true });
+    const pdf = new (await import('jspdf')).default({ orientation: 'portrait', unit: 'mm', format: 'a4', compress: true });
     for (let i = 0; i < records.length; i++) {
       setCurrentIndex(i);
       await new Promise(r => setTimeout(r, 150));
-      const canvas = await html2canvas(slipRef.current, { scale: 2, backgroundColor: '#ffffff' });
+      const canvas = await (await import('html2canvas')).default(slipRef.current, { scale: 2, backgroundColor: '#ffffff' });
       const imgData = canvas.toDataURL('image/png', 1.0);
       const pdfWidth = 210;
       const imgHeight = (canvas.height * pdfWidth) / canvas.width;

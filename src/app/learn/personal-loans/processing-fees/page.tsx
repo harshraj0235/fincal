@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ProcessingFeesClient';
 
 export const metadata: Metadata = {
-  title: 'Processing Fees | MoneyCal India',
-  description: "Explore Processing Fees on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Personal Loan Processing Fees in India",
+  description: "Complete guide to understanding processing fees, hidden charges, and how to minimize your loan costs",
   alternates: {
-    canonical: 'https://moneycal.in/learn/personal-loans/processing-fees'
+    canonical: 'https://moneycal.in/learn/personal-loans/processing-fees/'
   }
 };
 

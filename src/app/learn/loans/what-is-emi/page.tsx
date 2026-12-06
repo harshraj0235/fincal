@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './WhatIsEMIClient';
 
 export const metadata: Metadata = {
-  title: 'What Is EMI | MoneyCal India',
+  title: 'What Is EMI',
   description: "Explore What Is EMI on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/what-is-emi'
+    canonical: 'https://moneycal.in/learn/loans/what-is-emi/'
   }
 };
 

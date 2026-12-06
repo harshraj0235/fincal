@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './HowCalculatedClient';
 
 export const metadata: Metadata = {
-  title: 'How Calculated | MoneyCal India',
+  title: 'How Calculated',
   description: "Explore How Calculated on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-score/how-calculated'
+    canonical: 'https://moneycal.in/learn/credit-score/how-calculated/'
   }
 };
 

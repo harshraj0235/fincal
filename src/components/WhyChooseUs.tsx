@@ -36,8 +36,8 @@ export const WhyChooseUs: React.FC<WhyChooseUsProps> = ({ language = 'en', compa
     },
     {
       icon: Users,
-      title: 'Trusted by Millions',
-      description: 'Join 1M+ users making smarter financial decisions',
+      title: 'Built for India',
+      description: 'Indian tax rules, schemes and rates, explained in English and Hindi',
       color: 'from-teal-400 to-cyan-500'
     },
     {

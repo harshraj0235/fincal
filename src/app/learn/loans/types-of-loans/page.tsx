@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './TypesOfLoansClient';
 
 export const metadata: Metadata = {
-  title: 'Types Of Loans | MoneyCal India',
-  description: "Explore Types Of Loans on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Types of Loans in India",
+  description: "India offers a wide variety of loans for every financial need — from buying a home to funding education, starting a business, or covering emergencies.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/types-of-loans'
+    canonical: 'https://moneycal.in/learn/loans/types-of-loans/'
   }
 };
 

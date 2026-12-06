@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './BihuDateCalendarClient';
 
 export const metadata: Metadata = {
-  title: 'Bihu Date Calendar | MoneyCal India',
+  title: 'Bihu Date Calendar',
   description: "Explore Bihu Date Calendar on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/bihu-date-calendar'
+    canonical: 'https://moneycal.in/festival/bihu-date-calendar/'
   }
 };
 

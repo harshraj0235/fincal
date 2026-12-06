@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './BudgetChallengeClient';
 
 export const metadata: Metadata = {
-  title: 'Budget Challenge | MoneyCal India',
+  title: 'Budget Challenge',
   description: "Explore Budget Challenge on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/games/budget-challenge'
+    canonical: 'https://moneycal.in/games/budget-challenge/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ITRFormTypeHelperClient';
 
 export const metadata: Metadata = {
-  title: 'ITRForm Type Helper | MoneyCal India',
-  description: "Explore ITRForm Type Helper on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "ITR Form Type Helper",
+  description: "Choose the right ITR form based on your income sources and circumstances",
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/itrform-type-helper'
+    canonical: 'https://moneycal.in/tax-tools/itrform-type-helper/'
   }
 };
 

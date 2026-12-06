@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './StockMarketBasicsClient';
 
 export const metadata: Metadata = {
-  title: 'Stock Market Basics | MoneyCal India',
+  title: 'Stock Market Basics',
   description: "Explore Stock Market Basics on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/stock-market-basics'
+    canonical: 'https://moneycal.in/stock-market-basics/'
   }
 };
 

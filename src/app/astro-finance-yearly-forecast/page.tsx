@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './AstroFinanceYearlyForecastClient';
 
 export const metadata: Metadata = {
-  title: 'Astro Finance Yearly Forecast | MoneyCal India',
-  description: "Explore Astro Finance Yearly Forecast on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Financial Yearly Forecast",
+  description: "Get your comprehensive 2025 financial forecast with monthly breakdowns and detailed predictions",
   alternates: {
-    canonical: 'https://moneycal.in/astro-finance-yearly-forecast'
+    canonical: 'https://moneycal.in/astro-finance-yearly-forecast/'
   }
 };
 

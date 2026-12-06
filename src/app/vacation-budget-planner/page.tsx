@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './VacationBudgetPlannerClient';
 
 export const metadata: Metadata = {
-  title: 'Vacation Budget Planner | MoneyCal India',
-  description: "Explore Vacation Budget Planner on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Vacation Budget Planner",
+  description: "Plan and track your vacation expenses with our comprehensive budget planner. Calculate costs for flights, accommodation, food, activities, and more.",
   alternates: {
-    canonical: 'https://moneycal.in/vacation-budget-planner'
+    canonical: 'https://moneycal.in/vacation-budget-planner/'
   }
 };
 

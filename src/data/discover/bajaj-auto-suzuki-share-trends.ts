@@ -3,7 +3,7 @@ import { DiscoverArticle } from './types';
 export const bajajAutoSuzukiShareTrends: DiscoverArticle = {
     id: 'bajaj-auto-suzuki-share-trends',
     slug: 'bajaj-auto-suzuki-share-trends',
-    title: 'Bajaj Auto vs Suzuki: The Shocking New EV Launch That Will Destroy The Competition!',
+    title: 'Bajaj Auto vs Suzuki: New EV Launches and What They Mean for the Shares',
     snippet: 'The Indian two-wheeler war just took a massive turn. A surprise regulatory update and fresh production plans have sent both stock volumes soaring today. Find out which auto giant is actually winning the Indian middle-class market this quarter.',
     coverImage: '/images/discover/ev-auto-war.png',
     author: 'MoneyCal Team',

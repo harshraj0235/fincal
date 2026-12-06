@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './AstroFinanceClient';
 
 export const metadata: Metadata = {
-  title: 'Astro Finance | MoneyCal India',
-  description: "Explore Astro Finance on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Astro-Finance Insights Hub",
+  description: "Discover how astrology and finance intersect to help you make smarter money decisions. Explore personalized financial horoscopes, zodiac-based investment…",
   alternates: {
-    canonical: 'https://moneycal.in/astro-finance'
+    canonical: 'https://moneycal.in/astro-finance/'
   }
 };
 

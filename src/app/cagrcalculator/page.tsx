@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CAGRCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'CAGRCalculator | MoneyCal India',
-  description: "Explore CAGRCalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "CAGR Calculator",
+  description: "Compound Annual Growth Rate (CAGR) is a financial metric that measures the mean annual growth rate of an investment over a specified time period longer…",
   alternates: {
-    canonical: 'https://moneycal.in/cagrcalculator'
+    canonical: 'https://moneycal.in/cagrcalculator/'
   }
 };
 

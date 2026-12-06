@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import LoanAmortizationGenerator from './LoanAmortizationGeneratorClient';
 
 export const metadata: Metadata = {
-  title: 'LoanAmortizationGenerator | MoneyCal India',
+  title: 'LoanAmortizationGenerator',
   description: 'Free online LoanAmortizationGenerator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/corporate-finance/loan-amortization-generator',
+    canonical: 'https://moneycal.in/corporate-finance/loan-amortization-generator/',
   }
 };
 

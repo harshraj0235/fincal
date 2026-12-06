@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './PublicHolidayFinderClient';
 
 export const metadata: Metadata = {
-  title: 'Public Holiday Finder | MoneyCal India',
-  description: "Explore Public Holiday Finder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Public Holiday Finder - All Indian States",
+  description: "Complete State-wise Public, Bank & Regional Holiday Calendar for India | Find Government & Bank Closure Dates",
   alternates: {
-    canonical: 'https://moneycal.in/festival/public-holiday-finder'
+    canonical: 'https://moneycal.in/festival/public-holiday-finder/'
   }
 };
 

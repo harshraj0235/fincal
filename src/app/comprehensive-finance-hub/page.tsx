@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ComprehensiveFinanceHubClient';
 
 export const metadata: Metadata = {
-  title: 'Comprehensive Finance Hub | MoneyCal India',
-  description: "Explore Comprehensive Finance Hub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "India's Complete Finance Platform | MoneyCal",
+  description: "Everything you need for financial success - from personal finance to investment strategies, loan planning to tax optimization.",
   alternates: {
-    canonical: 'https://moneycal.in/comprehensive-finance-hub'
+    canonical: 'https://moneycal.in/comprehensive-finance-hub/'
   }
 };
 

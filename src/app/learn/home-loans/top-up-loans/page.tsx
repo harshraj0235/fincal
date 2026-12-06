@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './TopUpLoansClient';
 
 export const metadata: Metadata = {
-  title: 'Top Up Loans | MoneyCal India',
+  title: 'Top Up Loans',
   description: "Explore Top Up Loans on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans/top-up-loans'
+    canonical: 'https://moneycal.in/learn/home-loans/top-up-loans/'
   }
 };
 

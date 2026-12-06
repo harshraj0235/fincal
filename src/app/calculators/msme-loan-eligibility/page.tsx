@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import MSMELoanEligibilityChecker from './MSMELoanEligibilityCheckerClient';
 
 export const metadata: Metadata = {
-  title: 'MSMELoanEligibilityChecker | MoneyCal India',
+  title: 'MSMELoanEligibilityChecker',
   description: 'Free online MSMELoanEligibilityChecker tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/calculators/msme-loan-eligibility',
+    canonical: 'https://moneycal.in/calculators/msme-loan-eligibility/',
   }
 };
 

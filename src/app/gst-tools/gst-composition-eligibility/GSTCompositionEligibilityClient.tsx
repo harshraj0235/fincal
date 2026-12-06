@@ -6,8 +6,6 @@ import { useRouter } from 'next/navigation';
 import WhatsAppBanner from '@/components/WhatsAppBanner';
 
 import { ArrowLeft, ShieldCheck, Info, Download, Link as LinkIcon } from 'lucide-react';
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 
 type BusinessType = 'trader_or_manufacturer' | 'restaurant' | 'service_provider';
 type StateCategory = 'normal' | 'special_category';
@@ -67,9 +65,9 @@ const GSTCompositionEligibility: React.FC = () => {
 
   const downloadPDF = async () => {
     if (!resultsRef.current) return;
-    const canvas = await html2canvas(resultsRef.current, { scale: 2, useCORS: true, allowTaint: true });
+    const canvas = await (await import('html2canvas')).default(resultsRef.current, { scale: 2, useCORS: true, allowTaint: true });
     const imgData = canvas.toDataURL('image/png');
-    const pdf = new jsPDF('p', 'mm', 'a4');
+    const pdf = new (await import('jspdf')).default('p', 'mm', 'a4');
     const imgWidth = 210;
     const pageHeight = 295;
     const imgHeight = (canvas.height * imgWidth) / canvas.width;

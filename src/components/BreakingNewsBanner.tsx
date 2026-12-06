@@ -44,7 +44,7 @@ export const BreakingNewsBanner: React.FC = () => {
 
           {/* News Content - Clickable */}
           <Link
-            href={`/news/${currentNews.category}/${currentNews.slug}`}
+            href={`/news/${currentNews.slug}/`}
             className="flex-1 min-w-0"
           >
             <p className="font-bold text-sm sm:text-base truncate hover:underline">

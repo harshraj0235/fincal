@@ -5,8 +5,6 @@ import WhatsAppBanner from '@/components/WhatsAppBanner';
 
 import { ArrowLeft, AlertTriangle, Download } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
 
 // Simplified assumptions (adjust if rules change):
 // Interest: 18% p.a. for delayed tax payment -> (tax * 18% * days/365)
@@ -33,9 +31,9 @@ const GSTPenaltyInterestCalculator: React.FC = () => {
 
   const downloadPDF = async () => {
     if (!resultsRef.current) return;
-    const canvas = await html2canvas(resultsRef.current, { scale: 2, useCORS: true, allowTaint: true });
+    const canvas = await (await import('html2canvas')).default(resultsRef.current, { scale: 2, useCORS: true, allowTaint: true });
     const imgData = canvas.toDataURL('image/png');
-    const pdf = new jsPDF('p', 'mm', 'a4');
+    const pdf = new (await import('jspdf')).default('p', 'mm', 'a4');
     const imgWidth = 210; const pageHeight = 295; const imgHeight = (canvas.height * imgWidth) / canvas.width;
     let heightLeft = imgHeight; let position = 0;
     pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);

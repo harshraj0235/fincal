@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ETFVsMutualFundComparisonClient';
 
 export const metadata: Metadata = {
-  title: 'ETFVs Mutual Fund Comparison | MoneyCal India',
+  title: 'ETFVs Mutual Fund Comparison',
   description: "Explore ETFVs Mutual Fund Comparison on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/etfvs-mutual-fund-comparison'
+    canonical: 'https://moneycal.in/finance-tools/etfvs-mutual-fund-comparison/'
   }
 };
 

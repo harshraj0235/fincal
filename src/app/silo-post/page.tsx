@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './SiloPostClient';
 
 export const metadata: Metadata = {
-  title: 'Silo Post | MoneyCal India',
+  title: 'Silo Post',
   description: "Explore Silo Post on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/silo-post'
+    canonical: 'https://moneycal.in/silo-post/'
   }
 };
 

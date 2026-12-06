@@ -194,11 +194,6 @@ export const generateProductSchema = () => {
       "price": "0",
       "priceCurrency": "INR",
       "availability": "https://schema.org/InStock"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "1250"
     }
   };
 };

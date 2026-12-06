@@ -2,7 +2,7 @@ import { DiscoverArticle } from './types';
 
 export const indiaSmallBusinessesNotGettingLoansShockingData: DiscoverArticle = {
   id: "india-small-businesses-not-getting-loans-shocking-data",
-  title: "Shocking Report: Most Businesses Still Can’t Get Loans",
+  title: "Why Most Small Businesses in India Still Struggle to Get Loans",
   slug: "india-small-businesses-not-getting-loans-shocking-data",
   snippet: "Despite India's massive digital boom, a shocking new report reveals that 86% of small businesses still cannot access bank loans, leaving a ₹25 lakh crore credit gap.",
   coverImage: '/images/discover/top-business-trends-exploding.png',

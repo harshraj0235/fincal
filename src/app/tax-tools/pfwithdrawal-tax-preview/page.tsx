@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './PFWithdrawalTaxPreviewClient';
 
 export const metadata: Metadata = {
-  title: 'PFWithdrawal Tax Preview | MoneyCal India',
-  description: "Explore PFWithdrawal Tax Preview on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "PF Withdrawal Tax Preview",
+  description: "Calculate tax implications and TDS rates for your Provident Fund withdrawals. Plan your PF exit strategy with our comprehensive tax preview tool.",
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/pfwithdrawal-tax-preview'
+    canonical: 'https://moneycal.in/tax-tools/pfwithdrawal-tax-preview/'
   }
 };
 

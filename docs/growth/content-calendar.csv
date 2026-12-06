@@ -1,0 +1,10 @@
+window,topic,type,primary_source,notes
+"Every RBI MPC (bi-monthly)","Repo rate decision → EMI/FD impact explainer","news-explainer + tool update","rbi.org.in","Engine picks up from RBI feed; update EMI/FD tool copy only if rates change"
+"Quarter-end (Mar/Jun/Sep/Dec)","Small savings rates (PPF, SSY, SCSS, NSC, KVP, POMIS) for next quarter","tool freshness","Ministry of Finance / PIB","PPF/SSY/SCSS calculators default rates — approval required"
+"Jan–Feb","Union Budget: what changes for salaried taxpayers","news-explainer + income tax tool","indiabudget.gov.in, Finance Bill","Tax formula changes need approval + vectors"
+"Mar","Last-minute tax saving (80C/80D/NPS) — old vs new regime decision","evergreen update","incometaxindia.gov.in",""
+"Apr","New FY: what changes from 1 April","news-explainer","Finance Act, CBDT",""
+"Jun–Jul","ITR filing season: which ITR form, deadlines, refunds","evergreen update","incometax.gov.in",""
+"Jun / Sep / Dec / Mar (15th)","Advance tax instalments","evergreen + calculator","incometaxindia.gov.in",""
+"Annually (EPFO notification)","EPF interest rate for the FY","tool freshness","epfindia.gov.in","EPF calculator default — approval required"
+"Oct–Nov","Dhanteras/Diwali gold buying: costs, GST, making charges, SGB/ETF alternatives","evergreen","RBI (SGB), CBIC (GST)","No price predictions"

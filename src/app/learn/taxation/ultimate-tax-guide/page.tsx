@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './UltimateTaxGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Ultimate Tax Guide | MoneyCal India',
+  title: 'Ultimate Tax Guide',
   description: "Explore Ultimate Tax Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/taxation/ultimate-tax-guide'
+    canonical: 'https://moneycal.in/learn/taxation/ultimate-tax-guide/'
   }
 };
 

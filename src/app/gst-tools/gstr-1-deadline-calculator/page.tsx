@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './Gstr1DeadlineCalculatorPageClient';
 
 export const metadata: Metadata = {
-  title: 'Gstr1Deadline Calculator Page | MoneyCal India',
-  description: "Explore Gstr1Deadline Calculator Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GSTR-1 Deadline Calculator India - GST Return Filing Date, Penalty, Interest Calculator",
+  description: "Calculate your GSTR-1 filing deadline, penalties, and interest charges. Stay compliant with GST return filing requirements for 2025.",
   alternates: {
-    canonical: 'https://moneycal.in/gstr1deadline-calculator-page'
+    canonical: 'https://moneycal.in/gst-tools/gstr-1-deadline-calculator/'
   }
 };
 

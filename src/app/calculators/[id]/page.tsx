@@ -3,6 +3,32 @@ import { Metadata } from 'next';
 import { getCalculatorById, calculatorCategories } from '@/data/calculatorData';
 import ClientCalculatorDispatcher from './ClientCalculatorDispatcher';
 import { notFound } from 'next/navigation';
+import Link from 'next/link';
+import { amountText, LOAN_KINDS, loanSlug, type LoanKind } from '@/lib/finance/loanScenarios';
+
+// Calculators that belong to a topic cluster link to its hub (and, for loans, to that loan type's EMI pages).
+const CLUSTER: Record<string, { href: string; label: string; loan?: LoanKind }> = {
+  'emi-calculator': { href: '/loans/', label: 'EMI tables for home, personal and car loans' },
+  'home-loan-calculator': { href: '/loans/', label: 'Home loan EMI tables', loan: 'home' },
+  'personal-loan-calculator': { href: '/loans/', label: 'Personal loan EMI tables', loan: 'personal' },
+  'car-loan-calculator': { href: '/loans/', label: 'Car loan EMI tables', loan: 'car' },
+  'prepayment-calculator': { href: '/loans/', label: 'Loan EMI tables and prepayment examples', loan: 'home' },
+  'loan-affordability-calculator': { href: '/loans/', label: 'Loan EMI tables' },
+  'income-tax-regime-comparison-calculator': { href: '/income-tax/', label: 'Income tax by salary, both regimes' },
+  'hra-exemption-calculator': { href: '/income-tax/', label: 'Income tax slabs and calculators' },
+  'section-80c-calculator': { href: '/income-tax/', label: 'Income tax slabs and calculators' },
+  'advance-tax-calculator': { href: '/income-tax/', label: 'Income tax slabs and calculators' },
+  'tds-calculator': { href: '/income-tax/', label: 'Income tax slabs and calculators' },
+  'ctc-calculator': { href: '/salary/', label: 'In-hand salary by CTC' },
+  'salary-calculator': { href: '/salary/', label: 'In-hand salary by CTC' },
+  'gratuity-calculator': { href: '/salary/', label: 'Salary calculators and in-hand pay by CTC' },
+  'epf-calculator': { href: '/salary/', label: 'Salary calculators and in-hand pay by CTC' },
+  'sip-calculator': { href: '/mutual-funds/', label: 'SIP growth tables from ₹500 to ₹50,000 a month' },
+  'step-up-sip-calculator': { href: '/mutual-funds/', label: 'SIP and step-up SIP growth tables' },
+  'swp-calculator': { href: '/mutual-funds/', label: 'SIP and lump sum growth tables' },
+  'inflation-adjusted-sip-calculator': { href: '/mutual-funds/', label: 'SIP growth tables with inflation-adjusted values' },
+  'mutual-fund-returns-calculator': { href: '/mutual-funds/', label: 'SIP and lump sum growth tables' },
+};
 
 export async function generateStaticParams() {
   const ids: { id: string }[] = [];
@@ -27,12 +53,12 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     description,
     keywords,
     alternates: {
-      canonical: `https://moneycal.in/calculators/${resolvedParams.id}`
+      canonical: `https://moneycal.in/calculators/${resolvedParams.id}/`
     },
     openGraph: {
       title,
       description,
-      url: `https://moneycal.in/calculators/${resolvedParams.id}`,
+      url: `https://moneycal.in/calculators/${resolvedParams.id}/`,
       siteName: 'MoneyCal India',
       locale: 'en_IN',
       type: 'website',
@@ -102,8 +128,39 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
     };
   }
 
+  // 4. Breadcrumb + related tools: server-rendered links so every calculator connects to its neighbours.
+  const pageUrl = `https://moneycal.in/calculators/${resolvedParams.id}/`;
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://moneycal.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://moneycal.in/calculators/" },
+      { "@type": "ListItem", "position": 3, "name": calculator.name, "item": pageUrl }
+    ]
+  };
+  const category = calculatorCategories.find((c) => c.calculators.some((x) => x.id === calculator.id));
+  const relatedIds = (calculator.relatedCalculators && calculator.relatedCalculators.length > 0)
+    ? calculator.relatedCalculators
+    : (category?.calculators ?? []).map((x) => x.id);
+  const related = relatedIds
+    .filter((id) => id !== calculator.id)
+    .map((id) => getCalculatorById(id))
+    .filter((x): x is NonNullable<typeof x> => Boolean(x))
+    .slice(0, 6);
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <nav aria-label="Breadcrumb" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 text-sm text-gray-500">
+        <ol className="flex flex-wrap items-center gap-1">
+          <li><Link href="/" className="hover:text-blue-700">Home</Link></li>
+          <li aria-hidden="true">›</li>
+          <li><Link href="/calculators/" className="hover:text-blue-700">Calculators</Link></li>
+          <li aria-hidden="true">›</li>
+          <li aria-current="page" className="text-gray-700">{calculator.name}</li>
+        </ol>
+      </nav>
       {/* Inject JSON-LD Schemas */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
@@ -111,6 +168,36 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
       
       {/* Client Component mounting the actual React tool */}
       <ClientCalculatorDispatcher calculatorId={resolvedParams.id} />
+      {CLUSTER[calculator.id] && (
+        <section aria-labelledby="worked-examples" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+          <h2 id="worked-examples" className="text-xl font-bold text-gray-900 mb-2">Worked examples</h2>
+          <p className="mb-3"><Link href={CLUSTER[calculator.id].href} className="text-blue-700 underline">{CLUSTER[calculator.id].label}</Link></p>
+          {CLUSTER[calculator.id].loan && (
+            <ul className="flex flex-wrap gap-2">
+              {LOAN_KINDS[CLUSTER[calculator.id].loan!].lakhs.map((l) => (
+                <li key={l}><Link href={`/loans/${loanSlug(CLUSTER[calculator.id].loan!, l)}/`} className="block px-3 py-1 rounded-full border border-gray-300 text-sm hover:bg-gray-100">EMI on {amountText(l)}</Link></li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
+      {related.length > 0 && (
+        <section aria-labelledby="related-calculators" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+          <h2 id="related-calculators" className="text-xl font-bold text-gray-900 mb-4">
+            Related calculators{category ? ` in ${category.name}` : ''}
+          </h2>
+          <ul className="grid sm:grid-cols-2 gap-3">
+            {related.map((r) => (
+              <li key={r.id}>
+                <Link href={`/calculators/${r.id}/`} className="block p-4 bg-white rounded-xl border border-gray-200 hover:border-blue-300">
+                  <span className="font-semibold text-gray-900">{r.name}</span>
+                  <span className="block text-sm text-gray-600 mt-1 line-clamp-2">{r.description}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </>
   );
 }

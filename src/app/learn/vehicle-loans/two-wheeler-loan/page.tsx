@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './TwoWheelerLoanClient';
 
 export const metadata: Metadata = {
-  title: 'Two Wheeler Loan | MoneyCal India',
-  description: "Explore Two Wheeler Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Two Wheeler Loan India | बाइक लोन गाइड",
+  description: "Complete guide to bike and scooter loans: interest rates, eligibility, EMI, documents, instant approval",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/two-wheeler-loan'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/two-wheeler-loan/'
   }
 };
 

@@ -47,9 +47,9 @@ export const taxationUpdates: TaxationUpdate[] = [
     excerptHindi: '2026 में नई व्यवस्था के लिए अपडेटेड टैक्स स्लैब, बढ़ी हुई मानक कटौती और शून्य-टैक्स सीमा।',
     effectiveDate: '2026-04-01',
     keyChanges: [
-      'Standard Deduction increased to ₹75,000 for salaried individuals',
-      'Zero tax for income up to ₹7,75,000 including standard deduction',
-      'Revised slabs: 0-3L (Nil), 3-7L (5%), 7-10L (10%)'
+      'Standard deduction of ₹75,000 for salaried individuals and pensioners',
+      'No tax for salary up to ₹12,75,000 (₹12 lakh after the standard deduction) through the Section 87A rebate',
+      'Slabs: up to ₹4L nil, ₹4–8L 5%, ₹8–12L 10%, ₹12–16L 15%, ₹16–20L 20%, ₹20–24L 25%, above ₹24L 30%'
     ],
     keywords: ['new tax regime 2026', 'income tax slabs 2026-27', 'standard deduction 2026'],
     faqSchema: [

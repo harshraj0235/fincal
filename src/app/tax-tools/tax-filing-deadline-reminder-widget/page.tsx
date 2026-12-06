@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import TaxFilingDeadlineReminderWidget from './TaxFilingDeadlineReminderWidget';
 
 export const metadata: Metadata = {
-  title: 'Tax Filing Deadline Reminder Widget | MoneyCal India',
+  title: 'Tax Filing Deadline Reminder Widget',
   description: 'Use our free Tax Filing Deadline Reminder Widget to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/tax-filing-deadline-reminder-widget'
+    canonical: 'https://moneycal.in/tax-tools/tax-filing-deadline-reminder-widget/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MonthlyBudgetTrackerClient';
 
 export const metadata: Metadata = {
-  title: 'Monthly Budget Tracker | MoneyCal India',
+  title: 'Monthly Budget Tracker',
   description: "Explore Monthly Budget Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/monthly-budget-tracker'
+    canonical: 'https://moneycal.in/monthly-budget-tracker/'
   }
 };
 

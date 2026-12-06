@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './FinTechAppsGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Fin Tech Apps Guide | MoneyCal India',
+  title: 'Fin Tech Apps Guide',
   description: "Explore Fin Tech Apps Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/fintech/fin-tech-apps-guide'
+    canonical: 'https://moneycal.in/learn/fintech/fin-tech-apps-guide/'
   }
 };
 

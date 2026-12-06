@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MutualFundExpenseRatioCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Mutual Fund Expense Ratio Calculator | MoneyCal India',
-  description: "Explore Mutual Fund Expense Ratio Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Mutual Fund Expense Ratio Calculator",
+  description: "Calculate the impact of expense ratios on mutual fund returns and compare different fund costs.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/mutual-fund-expense-ratio-calculator'
+    canonical: 'https://moneycal.in/finance-tools/mutual-fund-expense-ratio-calculator/'
   }
 };
 

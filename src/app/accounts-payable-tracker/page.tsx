@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './AccountsPayableTrackerClient';
 
 export const metadata: Metadata = {
-  title: 'Accounts Payable Tracker | MoneyCal India',
+  title: 'Accounts Payable Tracker',
   description: "Explore Accounts Payable Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/accounts-payable-tracker'
+    canonical: 'https://moneycal.in/accounts-payable-tracker/'
   }
 };
 

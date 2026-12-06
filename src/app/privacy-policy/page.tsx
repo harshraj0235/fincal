@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './PrivacyPolicyClient';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | MoneyCal India',
-  description: "Explore Privacy Policy on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Privacy Policy",
+  description: "At MoneyCal (\"we,\" \"our,\" or \"us\"), we are committed to protecting your privacy and ensuring the security of your personal information.",
   alternates: {
-    canonical: 'https://moneycal.in/privacy-policy'
+    canonical: 'https://moneycal.in/privacy-policy/'
   }
 };
 

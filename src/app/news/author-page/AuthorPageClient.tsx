@@ -133,7 +133,7 @@ const AuthorPage: React.FC = () => {
           {paginatedArticles.map((article) => (
             <Link
               key={article.id}
-              href={`/news/${article.category}/${article.slug}`}
+              href={`/news/${article.slug}/`}
               className="block bg-white rounded-lg sm:rounded-xl overflow-hidden shadow-md hover:shadow-2xl active:shadow-sm transition-all hover:-translate-y-2 active:scale-95 border border-neutral-200 hover:border-blue-400 group"
             >
               <div className="relative overflow-hidden">

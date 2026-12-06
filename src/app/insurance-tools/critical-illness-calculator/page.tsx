@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import CriticalIllnessCalculator from './CriticalIllnessCalculator';
 
 export const metadata: Metadata = {
-  title: 'Critical Illness Calculator | MoneyCal India',
+  title: 'Critical Illness Calculator',
   description: 'Use our free Critical Illness Calculator to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/insurance-tools/critical-illness-calculator'
+    canonical: 'https://moneycal.in/insurance-tools/critical-illness-calculator/'
   }
 };
 

@@ -1,0 +1,126 @@
+[
+  {
+    "source": "/cheque-bounce-charges-calculator",
+    "destination": "/calculators/cheque-bounce-charges-calculator/"
+  },
+  {
+    "source": "/corporate-finance/f-x-exposure-risk-calculator",
+    "destination": "/corporate-finance/fx-exposure-risk-calculator/"
+  },
+  {
+    "source": "/corporate-finance/m-a-synergy-estimator",
+    "destination": "/corporate-finance/ma-synergy-estimator/"
+  },
+  {
+    "source": "/corporate/:slug(break-even-calculator|business-valuation-calculator|capital-structure-analyzer|cost-of-capital-benchmarking|dividend-policy-impact-tool|loan-amortization-generator|scenario-analysis-simulator|working-capital-optimizer)",
+    "destination": "/corporate-finance/:slug/"
+  },
+  {
+    "source": "/corporate/fxexposure-risk-calculator",
+    "destination": "/corporate-finance/fx-exposure-risk-calculator/"
+  },
+  {
+    "source": "/corporate/masynergy-estimator",
+    "destination": "/corporate-finance/ma-synergy-estimator/"
+  },
+  {
+    "source": "/insurance-tools/u-l-i-p-calculator",
+    "destination": "/insurance/ulipcalculator/"
+  },
+  {
+    "source": "/insurance/:slug(car-insurance-calculator|comparison-guide|critical-illness-calculator|health-insurance-estimator|home-insurance-estimator|portfolio-dashboard|term-insurance-planner|travel-insurance-selector|two-wheeler-tracker)",
+    "destination": "/insurance-tools/:slug/"
+  },
+  {
+    "source": "/invoice-generator-business/:slug(client-payment-behavior-score-tool|client-wise-invoice-history-visualizer|custom-invoice-generator|custom-invoice-theme-creator|invoice-ageing-report-visualizer|invoice-dispute-tracker|invoice-due-date-tracker|invoice-email-tracker|invoice-item-library|invoice-terms-explainer|invoice-to-cash-cycle-tracker|multi-currency-invoice-generator|outstanding-receivable-heatmap|partial-payment-invoice-tracker|payment-reminder-tool|receivables-vs-payables-dashboard|recurring-invoice-scheduler|time-vs-billable-hours-graph)",
+    "destination": "/invoicing-tools/:slug/"
+  },
+  {
+    "source": "/invoice-generator-business/g-s-t-inclusive-invoice-builder",
+    "destination": "/invoicing-tools/gst-inclusive-invoice-builder/"
+  },
+  {
+    "source": "/invoice-generator-business/g-s-t-tax-auto-fill-invoice-tool",
+    "destination": "/invoicing-tools/gst-tax-auto-fill-invoice-tool/"
+  },
+  {
+    "source": "/invoice-generator-business/p-o-to-invoice-converter",
+    "destination": "/invoicing-tools/po-to-invoice-converter/"
+  },
+  {
+    "source": "/invoicing-tools/gstinclusive-invoice-builder",
+    "destination": "/invoicing-tools/gst-inclusive-invoice-builder/"
+  },
+  {
+    "source": "/invoicing-tools/gsttax-auto-fill-invoice-tool",
+    "destination": "/invoicing-tools/gst-tax-auto-fill-invoice-tool/"
+  },
+  {
+    "source": "/invoicing-tools/poto-invoice-converter",
+    "destination": "/invoicing-tools/po-to-invoice-converter/"
+  },
+  {
+    "source": "/tax-tools/80-c-deduction-bucket-visualizer",
+    "destination": "/tax-tools/80cdeduction-bucket-visualizer/"
+  },
+  {
+    "source": "/tax-tools/c-s-v-to-tax-summary-tool",
+    "destination": "/tax-tools/csvto-tax-summary-tool/"
+  },
+  {
+    "source": "/tax-tools/e-l-s-s-lockin-vs-tax-benefit-visualizer",
+    "destination": "/tax-tools/elsslockin-vs-tax-benefit-visualizer/"
+  },
+  {
+    "source": "/tax-tools/h-r-avs-l-t-a-tax-comparison-tool",
+    "destination": "/tax-tools/hravs-ltatax-comparison-tool/"
+  },
+  {
+    "source": "/tax-tools/i-t-r-form-type-helper",
+    "destination": "/tax-tools/itrform-type-helper/"
+  },
+  {
+    "source": "/tax-tools/n-p-s-tax-benefit-vs-growth-estimator",
+    "destination": "/tax-tools/npstax-benefit-vs-growth-estimator/"
+  },
+  {
+    "source": "/tax-tools/offset-l-t-c-g-with-annual-exemptions-tool",
+    "destination": "/tax-tools/offset-ltcgwith-annual-exemptions-tool/"
+  },
+  {
+    "source": "/tax-tools/p-f-withdrawal-tax-preview",
+    "destination": "/tax-tools/pfwithdrawal-tax-preview/"
+  },
+  {
+    "source": "/tax-tools/p-fvs-n-p-s-tax-growth-comparison",
+    "destination": "/tax-tools/pfvs-npstax-growth-comparison/"
+  },
+  {
+    "source": "/tax-tools/s-t-c-g-l-t-c-g-classifier",
+    "destination": "/tax-tools/stcgltcgclassifier/"
+  },
+  {
+    "source": "/tax-tools/section80-c-tally-analyzer",
+    "destination": "/tax-tools/section80ctally-analyzer/"
+  },
+  {
+    "source": "/tax-tools/switch-m-f-tax-calculator",
+    "destination": "/tax-tools/switch-mftax-calculator/"
+  },
+  {
+    "source": "/tax-tools/t-d-s-impact-visualizer-on-gains",
+    "destination": "/tax-tools/tdsimpact-visualizer-on-gains/"
+  },
+  {
+    "source": "/tax-tools/tax-savings-with-section54-e-c54-f",
+    "destination": "/tax-tools/tax-savings-with-section54ec54f/"
+  },
+  {
+    "source": "/tax-tools/trader-turnover-estimator-i-t-r",
+    "destination": "/tax-tools/trader-turnover-estimator-itr/"
+  },
+  {
+    "source": "/tax-tools/turnover-calculator-i-t-r",
+    "destination": "/tax-tools/turnover-calculator-itr/"
+  }
+]

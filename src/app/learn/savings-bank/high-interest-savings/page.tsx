@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './HighInterestSavingsClient';
 
 export const metadata: Metadata = {
-  title: 'High Interest Savings | MoneyCal India',
-  description: "Explore High Interest Savings on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "High-Interest Savings Accounts",
+  description: "Traditional banks (HDFC, ICICI, SBI) give only 2.7-3.5% interest on savings accounts. Why so low? Because:",
   alternates: {
-    canonical: 'https://moneycal.in/learn/savings-bank/high-interest-savings'
+    canonical: 'https://moneycal.in/learn/savings-bank/high-interest-savings/'
   }
 };
 

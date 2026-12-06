@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './StockCAGRCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Stock CAGRCalculator | MoneyCal India',
-  description: "Explore Stock CAGRCalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Stock CAGR Calculator",
+  description: "Calculate stock CAGR (Compound Annual Growth Rate) with detailed analysis. Understand long-term stock performance and growth potential.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/stock-cagrcalculator'
+    canonical: 'https://moneycal.in/finance-tools/stock-cagrcalculator/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import SeniorCitizenSavingsPlanner from './SeniorCitizenSavingsPlannerClient';
 
 export const metadata: Metadata = {
-  title: 'SeniorCitizenSavingsPlanner | MoneyCal India',
+  title: 'SeniorCitizenSavingsPlanner',
   description: 'Free online SeniorCitizenSavingsPlanner tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/calculators/senior-citizen-savings-planner',
+    canonical: 'https://moneycal.in/calculators/senior-citizen-savings-planner/',
   }
 };
 

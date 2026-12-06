@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './SwitchMFTaxCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Switch MFTax Calculator | MoneyCal India',
-  description: "Explore Switch MFTax Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Switch MF Tax Calculator",
+  description: "Calculate tax implications when switching between mutual funds including exit load and capital gains",
   alternates: {
-    canonical: 'https://moneycal.in/tax-tools/switch-mftax-calculator'
+    canonical: 'https://moneycal.in/tax-tools/switch-mftax-calculator/'
   }
 };
 

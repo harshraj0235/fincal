@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './InterestRatesClient';
 
 export const metadata: Metadata = {
-  title: 'Interest Rates | MoneyCal India',
-  description: "Explore Interest Rates on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Gold Loan Interest Rates स्वर्ण ऋण ब्याज दरें",
+  description: "Compare gold loan interest rates from top banks and NBFCs. Find the lowest rates and calculate your monthly EMI instantly!",
   alternates: {
-    canonical: 'https://moneycal.in/learn/gold-loans/interest-rates'
+    canonical: 'https://moneycal.in/learn/gold-loans/interest-rates/'
   }
 };
 

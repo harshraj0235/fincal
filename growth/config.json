@@ -1,0 +1,105 @@
+{
+  "site": "https://moneycal.in",
+  "market": "India",
+  "north_star": "1000000 monthly organic Google visits (objective, not a guarantee)",
+  "schedule": {
+    "interval_hours": 2,
+    "max_opportunities_per_run": 10,
+    "max_research_per_run": 3,
+    "max_drafts_per_run": 2,
+    "feed_max_age_days": 10
+  },
+  "publishing": {
+    "mode": "approval",
+    "auto_commit_queue": true,
+    "auto_open_pull_request": true,
+    "auto_publish_on_approval": true,
+    "auto_publish_without_review": {
+      "enabled": false,
+      "allowed_kinds": [],
+      "note": "Owner-approved allowlist for low-risk, deterministic maintenance only. Never enable for news, tax, investment or loan content."
+    }
+  },
+  "editors": [
+    "Harsh Raj"
+  ],
+  "model": {
+    "id": "claude-opus-5-5",
+    "effort_research": "high",
+    "effort_writing": "high",
+    "effort_factcheck": "high",
+    "max_searches_per_research": 8,
+    "max_searches_per_factcheck": 10
+  },
+  "quality": {
+    "min_words": 700,
+    "min_words_news": 450,
+    "max_words": 3500,
+    "min_sources": 2,
+    "min_ledger_entries": 3,
+    "min_figure_coverage": 0.9,
+    "max_title_similarity": 0.6,
+    "min_score_to_research": 45
+  },
+  "official_domains": [
+    "rbi.org.in",
+    "sebi.gov.in",
+    "incometax.gov.in",
+    "incometaxindia.gov.in",
+    "cbic-gst.gov.in",
+    "cbic.gov.in",
+    "gstcouncil.gov.in",
+    "finmin.nic.in",
+    "dea.gov.in",
+    "pib.gov.in",
+    "indiabudget.gov.in",
+    "egazette.gov.in",
+    "egazette.nic.in",
+    "epfindia.gov.in",
+    "pfrda.org.in",
+    "npscra.nsdl.co.in",
+    "irdai.gov.in",
+    "npci.org.in",
+    "indiapost.gov.in",
+    "nsiindia.gov.in",
+    "nseindia.com",
+    "bseindia.com",
+    "amfiindia.com",
+    "mospi.gov.in",
+    "labour.gov.in",
+    "doe.gov.in",
+    "uidai.gov.in",
+    "india.gov.in",
+    "myscheme.gov.in"
+  ],
+  "sources": [
+    {
+      "name": "RBI press releases",
+      "url": "https://www.rbi.org.in/pressreleases_rss.xml",
+      "tier": "official"
+    },
+    {
+      "name": "RBI notifications",
+      "url": "https://www.rbi.org.in/notifications_rss.xml",
+      "tier": "official"
+    },
+    {
+      "name": "SEBI updates",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "tier": "official"
+    },
+    {
+      "name": "PIB Ministry of Finance",
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "tier": "official"
+    }
+  ],
+  "topic_filter": {
+    "include": "tax|itr|tds|gst|emi|loan|sip|mutual fund|deposit|ppf|epf|nps|pension|gratuity|hra|salary|repo|interest|insurance|credit|upi|bank|ipo|capital gains|budget|scheme|subsidy|kyc|inflation|gold|silver|dividend|stamp duty|payment|nbfc|investor|small savings|bond|rate",
+    "exclude": "tender|recruitment|vacancy|auction of|appointment of|corrigendum|minutes of"
+  },
+  "privacy": {
+    "commit_gsc_metrics": false,
+    "note": "The GitHub repository is public. Keep false unless the repository is made private."
+  }
+}

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './HSNSACFinderPageClient';
 
 export const metadata: Metadata = {
-  title: 'HSNSACFinder Page | MoneyCal India',
-  description: "Explore HSNSACFinder Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GST HSN & SAC Code Finder -2026 Free Online Search Tool with 1000+ Codes",
+  description: "Instantly find correct HSN codes for goods and SAC codes for services. Complete database with GST rates, descriptions, examples, and filing guidance.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/hsnsacfinder-page'
+    canonical: 'https://moneycal.in/gst-tools/hsn-sac-finder/'
   }
 };
 

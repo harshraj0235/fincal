@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import InvoiceAgeingReportVisualizer from './InvoiceAgeingReportVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'InvoiceAgeingReportVisualizer | MoneyCal India',
+  title: 'InvoiceAgeingReportVisualizer',
   description: 'Free online InvoiceAgeingReportVisualizer tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/invoice-ageing-report-visualizer',
+    canonical: 'https://moneycal.in/invoicing-tools/invoice-ageing-report-visualizer/',
   }
 };
 

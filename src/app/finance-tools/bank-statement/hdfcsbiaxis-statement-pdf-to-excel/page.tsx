@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './HDFCSBIAxisStatementPdfToExcelClient';
 
 export const metadata: Metadata = {
-  title: 'HDFCSBIAxis Statement Pdf To Excel | MoneyCal India',
-  description: "Explore HDFCSBIAxis Statement Pdf To Excel on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "HDFC / SBI / Axis Statement PDF → Excel",
+  description: "Template‑aware parsing for common Indian bank statements, exported to Excel with clean columns.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/bank-statement/hdfcsbiaxis-statement-pdf-to-excel'
+    canonical: 'https://moneycal.in/finance-tools/bank-statement/hdfcsbiaxis-statement-pdf-to-excel/'
   }
 };
 

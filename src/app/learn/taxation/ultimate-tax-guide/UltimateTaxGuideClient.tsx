@@ -37,7 +37,7 @@ const translations = {
     newRegimeBadge: 'The Default',
     newRegimePoints: [
       'Lower tax rates with NO deductions (except Std Deduction).',
-      'Income up to ₹7.75 Lakh is tax-free due to rebates!',
+      'Salary up to ₹12.75 lakh is tax-free in the new regime, through the ₹75,000 standard deduction and the Section 87A rebate.',
       'Simplest way: No investment proof required.'
     ],
     calcCta: 'Calculate which is better for you',
@@ -75,7 +75,7 @@ const translations = {
     newRegimeBadge: 'डिफ़ॉल्ट',
     newRegimePoints: [
       'बिना किसी कटौती के कम टैक्स दरें (मानक कटौती को छोड़कर)।',
-      'छूट (Rebate) के कारण ₹7.75 लाख तक की आय टैक्स-मुक्त है!',
+      'नई व्यवस्था में ₹75,000 की मानक कटौती और धारा 87A की छूट से ₹12.75 लाख तक के वेतन पर कोई टैक्स नहीं।',
       'सबसे सरल तरीका: किसी निवेश प्रमाण की आवश्यकता नहीं।'
     ],
     calcCta: 'गणना करें कि आपके लिए कौन सा बेहतर है',
@@ -90,22 +90,25 @@ const translations = {
   }
 };
 
+// New tax regime, FY 2026-27 (unchanged from FY 2025-26). Source of truth: src/lib/tax/incomeTax.ts.
 const slabDataEn = [
-  { range: 'Up to ₹3,00,000', rate: '0%', note: 'Nil' },
-  { range: '₹3,00,001 - ₹7,00,000', rate: '5%', note: 'Tax rebate up to ₹7L' },
-  { range: '₹7,00,001 - ₹10,00,000', rate: '10%', note: '' },
-  { range: '₹10,00,001 - ₹12,00,000', rate: '15%', note: '' },
-  { range: '₹12,00,001 - ₹15,00,000', rate: '20%', note: '' },
-  { range: 'Above ₹15,00,000', rate: '30%', note: '' }
+  { range: 'Up to ₹4,00,000', rate: '0%', note: 'Nil' },
+  { range: '₹4,00,001 - ₹8,00,000', rate: '5%', note: 'Section 87A rebate: nil tax up to ₹12L taxable income' },
+  { range: '₹8,00,001 - ₹12,00,000', rate: '10%', note: '' },
+  { range: '₹12,00,001 - ₹16,00,000', rate: '15%', note: 'Marginal relief just above ₹12L' },
+  { range: '₹16,00,001 - ₹20,00,000', rate: '20%', note: '' },
+  { range: '₹20,00,001 - ₹24,00,000', rate: '25%', note: '' },
+  { range: 'Above ₹24,00,000', rate: '30%', note: '' }
 ];
 
 const slabDataHi = [
-  { range: '₹3,00,000 तक', rate: '0%', note: 'शून्य' },
-  { range: '₹3,00,001 - ₹7,00,000', rate: '5%', note: '₹7 लाख तक टैक्स छूट' },
-  { range: '₹7,00,001 - ₹10,00,000', rate: '10%', note: '' },
-  { range: '₹10,00,001 - ₹12,00,000', rate: '15%', note: '' },
-  { range: '₹12,00,001 - ₹15,00,000', rate: '20%', note: '' },
-  { range: '₹15,00,000 से ऊपर', rate: '30%', note: '' }
+  { range: '₹4,00,000 तक', rate: '0%', note: 'शून्य' },
+  { range: '₹4,00,001 - ₹8,00,000', rate: '5%', note: 'धारा 87A छूट: ₹12 लाख कर योग्य आय तक टैक्स शून्य' },
+  { range: '₹8,00,001 - ₹12,00,000', rate: '10%', note: '' },
+  { range: '₹12,00,001 - ₹16,00,000', rate: '15%', note: '₹12 लाख से थोड़ा ऊपर मार्जिनल रिलीफ' },
+  { range: '₹16,00,001 - ₹20,00,000', rate: '20%', note: '' },
+  { range: '₹20,00,001 - ₹24,00,000', rate: '25%', note: '' },
+  { range: '₹24,00,000 से ऊपर', rate: '30%', note: '' }
 ];
 
 const itrFormsEn = [

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CityRateDetailClient';
 
 export const metadata: Metadata = {
-  title: 'City Rate Detail | MoneyCal India',
+  title: 'City Rate Detail',
   description: "Explore City Rate Detail on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/market/city-rate-detail'
+    canonical: 'https://moneycal.in/market/city-rate-detail/'
   }
 };
 

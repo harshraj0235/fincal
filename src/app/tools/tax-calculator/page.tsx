@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './TaxCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Tax Calculator | MoneyCal India',
-  description: "Explore Tax Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Income Tax Calculator",
+  description: "Calculate your income tax liability and find the best tax-saving opportunities. Compare old vs new tax regime and get personalized recommendations for tax…",
   alternates: {
-    canonical: 'https://moneycal.in/tools/tax-calculator'
+    canonical: 'https://moneycal.in/tools/tax-calculator/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import GoldToolPage from './GoldToolPage';
 
 export const metadata: Metadata = {
-  title: 'Gold Tool Page | MoneyCal India',
+  title: 'Gold Tool Page',
   description: 'Use our free Gold Tool Page to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/gold-tools/gold-tool-page'
+    canonical: 'https://moneycal.in/gold-tools/gold-tool-page/'
   }
 };
 

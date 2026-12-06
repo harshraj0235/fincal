@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import Link from 'next/link';
-import { IndianRupee, ArrowUp, Mail, Globe, Shield, Star, TrendingUp, Clock } from "lucide-react";
+import { IndianRupee, ArrowUp, Mail, Globe, Shield, Star, Clock } from "lucide-react";
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
         { name: 'TDS Calculator', href: '/calculators/tds-calculator' },
         { name: 'Capital Gains Tax', href: '/calculators/capital-gains-tax-calculator' },
         { name: 'Section 80C Calculator', href: '/calculators/section-80c-calculator' },
-        { name: 'Salary Calculator', href: '/calculators/take-home-salary-calculator' },
+        { name: 'Salary Calculator', href: '/calculators/ctc-calculator' },
         { name: 'GST Tools Hub', href: '/gst-tools' },
         { name: 'Tax Tools Hub', href: '/tax-tools' },
       ]
@@ -127,9 +127,8 @@ export const Footer: React.FC = () => {
 
   const trustBadges = [
     { icon: Shield, text: 'No data stored' },
-    { icon: Star, text: '4.8★ Rated' },
-    { icon: TrendingUp, text: '2M+ Users/month' },
-    { icon: Clock, text: 'Updated June 2026' },
+    { icon: Star, text: 'No login needed' },
+    { icon: Clock, text: 'Tax rules: FY 2026-27' },
   ];
 
   return (
@@ -151,7 +150,7 @@ export const Footer: React.FC = () => {
               </Link>
 
               <p className="text-gray-500 text-sm leading-relaxed mb-6">
-                India's premier free financial calculator platform. 200+ tools for EMI, SIP, tax planning, investments, and more — built for Indian users. No login required.
+                Free financial calculators for India. 200+ tools for EMI, SIP, tax planning, investments, and more — built for Indian users. No login required.
               </p>
 
               {/* Trust badges */}
@@ -180,7 +179,7 @@ export const Footer: React.FC = () => {
             <div className="flex-1 bg-gradient-to-br from-blue-600 to-violet-600 rounded-3xl p-8 text-white">
               <h3 className="text-lg font-black mb-2">📧 Get Weekly Finance Tips</h3>
               <p className="text-blue-100 text-sm mb-5">
-                Join 50,000+ Indians who get our weekly newsletter with tax-saving tips, investment insights, and new calculator updates.
+                Get our weekly newsletter with tax-saving tips, investment insights, and new calculator updates.
               </p>
               <form
                 onSubmit={e => e.preventDefault()}
@@ -215,8 +214,8 @@ export const Footer: React.FC = () => {
             <span className="label">Learning Modules</span>
           </div>
           <div className="trust-bar-item">
-            <span className="number">2M+</span>
-            <span className="label">Monthly Users</span>
+            <span className="number">EN + हिं</span>
+            <span className="label">English &amp; Hindi</span>
           </div>
           <div className="trust-bar-item">
             <span className="number">100%</span>

@@ -14,7 +14,7 @@ type PaymentType = 'salary' | 'professional' | 'rent' | 'interest' | 'commission
 
 const FAQ_DATA = [
   { question: "What is TDS (Tax Deducted at Source)?", answer: "TDS is a mechanism introduced by the Government of India where the person making a payment is required to deduct a certain percentage of tax before making the full payment to the receiver. It acts as an 'advance tax' to prevent tax evasion." },
-  { question: "What are the common TDS rates in 2026-2027?", answer: "Common rates include: 10% on Professional/Technical fees (Sec 194J), 10% on Rent above ₹50K (Sec 194-I), 10% on FD Interest (Sec 194A), 5% on Commission (Sec 194H), 1% on Contractors (Sec 194C), and 1% on Crypto transfers (Sec 194S)." },
+  { question: "What are the common TDS rates in 2026-2027?", answer: "Common rates include: 10% on Professional/Technical fees (Sec 194J), 10% on Rent above ₹50K (Sec 194-I), 10% on FD Interest (Sec 194A), 2% on Commission (Sec 194H), 1% on Contractors (Sec 194C), and 1% on Crypto transfers (Sec 194S)." },
   { question: "What happens if I don't provide my PAN?", answer: "If you do not provide your Permanent Account Number (PAN) to the deductor, TDS will be deducted at a flat penal rate of 20% (or higher, depending on the section), instead of the standard 5% or 10%." },
   { question: "Can I claim a refund for TDS deducted?", answer: "Yes! TDS is not a final tax, but rather an advance tax. When you file your Income Tax Return (ITR), if your total tax liability is less than the TDS already deducted, the Income Tax Department will refund the excess amount to your bank account." },
   { question: "What is Form 16 and Form 16A?", answer: "These are TDS certificates issued by the deductor. Form 16 is specifically for TDS on Salary, issued annually by employers. Form 16A is for TDS on all other payments (like FD interest, rent, professional fees), usually issued quarterly." }
@@ -33,30 +33,31 @@ export const TdsCalculator: React.FC = () => {
   const [thresholdLimit, setThresholdLimit] = useState<number>(30000);
 
   useEffect(() => {
-    // 2026-2027 Financial Year Rules
+    // Rates and thresholds as amended by the Finance Act 2025 (effective 1 April 2025) and the
+    // Finance (No. 2) Act 2024 (194H rate 2% from 1 October 2024).
     let baseRate = 10;
     let threshold = 0;
     
     switch (paymentType) {
       case 'professional': // Sec 194J
         baseRate = 10;
-        threshold = 30000; // Annual
+        threshold = 50000; // Annual (raised from ₹30,000)
         break;
       case 'rent': // Sec 194-I
         baseRate = 10;
-        threshold = 240000; // Annual
+        threshold = 50000; // Per month or part of a month (was ₹2.4 lakh a year)
         break;
       case 'interest': // Sec 194A
         baseRate = 10;
-        threshold = 40000; // Annual (50k for Seniors)
+        threshold = 50000; // Annual for bank interest (₹1 lakh for senior citizens)
         break;
       case 'commission': // Sec 194H
-        baseRate = 5;
-        threshold = 15000; // Annual
+        baseRate = 2; // Reduced from 5% w.e.f. 1 October 2024
+        threshold = 20000; // Annual (raised from ₹15,000)
         break;
       case 'dividend': // Sec 194
         baseRate = 10;
-        threshold = 5000; // Annual
+        threshold = 10000; // Annual (raised from ₹5,000)
         break;
       case 'contractor': // Sec 194C
         baseRate = 1; // 1% Individual/HUF, 2% Others
@@ -298,25 +299,25 @@ export const TdsCalculator: React.FC = () => {
                   <td className="border border-gray-300 p-2 font-semibold">Professional or Technical Fees</td>
                   <td className="border border-gray-300 p-2 text-center">Sec 194J</td>
                   <td className="border border-gray-300 p-2 text-center">10%</td>
-                  <td className="border border-gray-300 p-2 text-right">₹30,000</td>
+                  <td className="border border-gray-300 p-2 text-right">₹50,000</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 p-2 font-semibold">Interest on Securities / FDs</td>
                   <td className="border border-gray-300 p-2 text-center">Sec 194A</td>
                   <td className="border border-gray-300 p-2 text-center">10%</td>
-                  <td className="border border-gray-300 p-2 text-right">₹40,000 (₹50K Seniors)</td>
+                  <td className="border border-gray-300 p-2 text-right">₹50,000 (₹1 lakh seniors)</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 p-2 font-semibold">Rent (Land, Building, Furniture)</td>
                   <td className="border border-gray-300 p-2 text-center">Sec 194-I</td>
                   <td className="border border-gray-300 p-2 text-center">10%</td>
-                  <td className="border border-gray-300 p-2 text-right">₹2,40,000</td>
+                  <td className="border border-gray-300 p-2 text-right">₹50,000 per month</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 p-2 font-semibold">Commission or Brokerage</td>
                   <td className="border border-gray-300 p-2 text-center">Sec 194H</td>
-                  <td className="border border-gray-300 p-2 text-center">5%</td>
-                  <td className="border border-gray-300 p-2 text-right">₹15,000</td>
+                  <td className="border border-gray-300 p-2 text-center">2%</td>
+                  <td className="border border-gray-300 p-2 text-right">₹20,000</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 p-2 font-semibold">Payments to Contractors</td>

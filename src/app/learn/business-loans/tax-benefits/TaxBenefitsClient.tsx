@@ -4,7 +4,7 @@ import LearnLayout from '@/components/learn/LearnLayout';
 
 const TaxBenefits: React.FC = () => {
   const lessonData = {
-    title: "Business Loan Tax Benefits 2024 - Interest Deduction Under Section 37(1) | MoneyCal",
+    title: "Business Loan Tax Benefits - Interest Deduction Under Section 37(1) | MoneyCal",
     category: "business-loans",
     currentLesson: "tax-benefits",
     breadcrumb: ['Learn', 'Business Loans', 'Tax Benefits']

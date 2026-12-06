@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ChhatPujaArghyaClient';
 
 export const metadata: Metadata = {
-  title: 'Chhat Puja Arghya | MoneyCal India',
-  description: "Explore Chhat Puja Arghya on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Chhath Puja 2026 Arghya Time",
+  description: "Find exact Sandhya Arghya (sunset) & Usha Arghya (sunrise) timings for Patna! Complete 4-day Chhath Puja schedule with precise offering times to Surya…",
   alternates: {
-    canonical: 'https://moneycal.in/festival/chhat-puja-arghya'
+    canonical: 'https://moneycal.in/festival/chhat-puja-arghya/'
   }
 };
 

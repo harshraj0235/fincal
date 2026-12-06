@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './InvoiceItemLibraryClient';
 
 export const metadata: Metadata = {
-  title: 'Invoice Item Library | MoneyCal India',
-  description: "Explore Invoice Item Library on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Invoice Item Library",
+  description: "Manage your invoice items with auto-complete functionality. Create, organize, and reuse invoice items with smart suggestions and categorization for…",
   alternates: {
-    canonical: 'https://moneycal.in/invoicing-tools/invoice-item-library'
+    canonical: 'https://moneycal.in/invoicing-tools/invoice-item-library/'
   }
 };
 

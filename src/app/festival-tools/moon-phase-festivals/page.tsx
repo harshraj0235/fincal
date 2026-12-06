@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import MoonPhaseFestivals from './MoonPhaseFestivals';
 
 export const metadata: Metadata = {
-  title: 'Moon Phase Festivals | MoneyCal India',
+  title: 'Moon Phase Festivals',
   description: 'Use our free Moon Phase Festivals to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/festival-tools/moon-phase-festivals'
+    canonical: 'https://moneycal.in/festival-tools/moon-phase-festivals/'
   }
 };
 

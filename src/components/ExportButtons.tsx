@@ -1,9 +1,6 @@
 "use client";
 import React from 'react';
 import { Download } from 'lucide-react';
-import jsPDF from 'jspdf';
-import autoTable from 'jspdf-autotable';
-import * as XLSX from 'xlsx';
 import { formatCurrency } from '@/utils/calculatorUtils';
 
 interface ExportButtonsProps {
@@ -15,7 +12,9 @@ interface ExportButtonsProps {
 
 export const ExportButtons: React.FC<ExportButtonsProps> = ({ data, filename, title, columns }) => {
 
-  const handleExportPDF = () => {
+  // PDF and Excel libraries load only when someone exports.
+  const handleExportPDF = async () => {
+    const [{ default: jsPDF }, { default: autoTable }] = await Promise.all([import('jspdf'), import('jspdf-autotable')]);
     const doc = new jsPDF();
     
     // Add Title
@@ -51,7 +50,8 @@ export const ExportButtons: React.FC<ExportButtonsProps> = ({ data, filename, ti
     doc.save(`${filename}.pdf`);
   };
 
-  const handleExportExcel = () => {
+  const handleExportExcel = async () => {
+    const XLSX = await import('xlsx');
     // Format data for Excel
     const excelData = data.map(row => {
       const newRow: any = {};

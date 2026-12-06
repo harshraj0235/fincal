@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import AstroFinanceMuhuratCalculator from './AstroFinanceMuhuratCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'AstroFinanceMuhuratCalculator | MoneyCal India',
+  title: 'AstroFinanceMuhuratCalculator',
   description: 'Free online AstroFinanceMuhuratCalculator tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/astro-finance/muhurat',
+    canonical: 'https://moneycal.in/astro-finance/muhurat/',
   }
 };
 

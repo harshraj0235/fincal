@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './EmergencyFundCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Emergency Fund Calculator | MoneyCal India',
-  description: "Explore Emergency Fund Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Emergency Fund Calculator",
+  description: "Build your financial safety net with our comprehensive emergency fund calculator. Get personalized recommendations and create a plan for financial…",
   alternates: {
-    canonical: 'https://moneycal.in/tools/emergency-fund-calculator'
+    canonical: 'https://moneycal.in/tools/emergency-fund-calculator/'
   }
 };
 

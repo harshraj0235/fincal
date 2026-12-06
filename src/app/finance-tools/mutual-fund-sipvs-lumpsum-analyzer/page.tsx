@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MutualFundSIPvsLumpsumAnalyzerClient';
 
 export const metadata: Metadata = {
-  title: 'Mutual Fund SIPvs Lumpsum Analyzer | MoneyCal India',
+  title: 'Mutual Fund SIPvs Lumpsum Analyzer',
   description: "Explore Mutual Fund SIPvs Lumpsum Analyzer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/mutual-fund-sipvs-lumpsum-analyzer'
+    canonical: 'https://moneycal.in/finance-tools/mutual-fund-sipvs-lumpsum-analyzer/'
   }
 };
 

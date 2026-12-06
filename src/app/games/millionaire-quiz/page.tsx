@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MillionaireQuizClient';
 
 export const metadata: Metadata = {
-  title: 'Millionaire Quiz | MoneyCal India',
+  title: 'Millionaire Quiz',
   description: "Explore Millionaire Quiz on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/games/millionaire-quiz'
+    canonical: 'https://moneycal.in/games/millionaire-quiz/'
   }
 };
 

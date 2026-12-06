@@ -3,7 +3,7 @@ import { DiscoverArticle } from './types';
 export const eighthCpcArrearsCalculation: DiscoverArticle = {
     id: '8th-cpc-arrears-calculation',
     slug: '8th-cpc-arrears-calculation',
-    title: 'The Truth About the 8th CPC Arrears Calculation That No One Is Telling You',
+    title: '8th Pay Commission Arrears: How the Calculation Works',
     snippet: 'Debunking the viral WhatsApp rumors about the 8th Central Pay Commission arrears and breaking down the real math behind the expected payouts for 2026.',
     coverImage: '/images/discover/8th-cpc-arrears.png',
     author: 'Financial Desk',

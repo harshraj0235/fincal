@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MudraLoanClient';
 
 export const metadata: Metadata = {
-  title: 'Mudra Loan | MoneyCal India',
-  description: "Explore Mudra Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Mudra Loan Scheme (PMMY) | मुद्रा लोन योजना",
+  description: "Pradhan Mantri MUDRA Yojana - Up to ₹10 lakh without collateral | Government scheme for micro businesses",
   alternates: {
-    canonical: 'https://moneycal.in/learn/business-loans/mudra-loan'
+    canonical: 'https://moneycal.in/learn/business-loans/mudra-loan/'
   }
 };
 

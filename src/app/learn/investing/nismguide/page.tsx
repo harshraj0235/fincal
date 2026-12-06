@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './NISMGuideClient';
 
 export const metadata: Metadata = {
-  title: 'NISMGuide | MoneyCal India',
+  title: 'NISMGuide',
   description: "Explore NISMGuide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/investing/nismguide'
+    canonical: 'https://moneycal.in/learn/investing/nismguide/'
   }
 };
 

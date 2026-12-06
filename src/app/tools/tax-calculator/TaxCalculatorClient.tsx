@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import { taxOnTaxableIncome, STANDARD_DEDUCTION } from '@/lib/tax/incomeTax';
 import { IndianRupee, DollarSign, FileText, TrendingUp, CheckCircle, Zap, Receipt, PiggyBank, Target } from 'lucide-react';
 
 
@@ -66,40 +67,18 @@ const TaxCalculator: React.FC = () => {
       return;
     }
 
-    const totalDeductions = Object.values(deductions).reduce((sum, value) => sum + value, 0);
-    const taxableIncome = Math.max(0, grossIncome - totalDeductions);
-    
-    let taxLiability = 0;
-    
-    if (regime === 'old') {
-      // Old tax regime calculation
-      if (taxableIncome <= 250000) {
-        taxLiability = 0;
-      } else if (taxableIncome <= 500000) {
-        taxLiability = (taxableIncome - 250000) * 0.05;
-      } else if (taxableIncome <= 1000000) {
-        taxLiability = 12500 + (taxableIncome - 500000) * 0.20;
-      } else {
-        taxLiability = 112500 + (taxableIncome - 1000000) * 0.30;
-      }
-    } else {
-      // New tax regime calculation
-      if (taxableIncome <= 300000) {
-        taxLiability = 0;
-      } else if (taxableIncome <= 600000) {
-        taxLiability = (taxableIncome - 300000) * 0.05;
-      } else if (taxableIncome <= 900000) {
-        taxLiability = 15000 + (taxableIncome - 600000) * 0.10;
-      } else if (taxableIncome <= 1200000) {
-        taxLiability = 45000 + (taxableIncome - 900000) * 0.15;
-      } else if (taxableIncome <= 1500000) {
-        taxLiability = 90000 + (taxableIncome - 1200000) * 0.20;
-      } else {
-        taxLiability = 150000 + (taxableIncome - 1500000) * 0.30;
-      }
-    }
-
-    const cess = taxLiability * 0.04; // 4% cess
+    // FY 2026-27 rules from the shared tax module. The new regime allows only the ₹75,000 standard deduction;
+    // the deductions entered below (HRA, 80C, 80D, home-loan interest…) apply to the old regime only.
+    const oldDeductions = Object.values(deductions).reduce((sum, value) => sum + value, 0);
+    const taxableOld = Math.max(0, grossIncome - oldDeductions);
+    const taxableNew = Math.max(0, grossIncome - STANDARD_DEDUCTION.new);
+    const totalDeductions = regime === 'old' ? oldDeductions : Math.min(STANDARD_DEDUCTION.new, grossIncome);
+    const taxableIncome = regime === 'old' ? taxableOld : taxableNew;
+    const ageBand = age >= 80 ? 'above80' : age >= 60 ? '60to80' : 'below60';
+    const computed = taxOnTaxableIncome(taxableIncome, regime, regime === 'old' ? ageBand : 'below60');
+    // Tax after the section 87A rebate, plus surcharge; cess shown separately.
+    const taxLiability = computed.tax + computed.surcharge;
+    const cess = computed.cess;
     const totalTax = taxLiability + cess;
     const netIncome = grossIncome - totalTax;
     const effectiveTaxRate = (totalTax / grossIncome) * 100;
@@ -160,8 +139,8 @@ const TaxCalculator: React.FC = () => {
     ];
 
     // Old vs New regime comparison
-    const oldRegimeTax = calculateOldRegimeTax(taxableIncome);
-    const newRegimeTax = calculateNewRegimeTax(taxableIncome);
+    const oldRegimeTax = taxOnTaxableIncome(taxableOld, 'old', ageBand).totalTax;
+    const newRegimeTax = taxOnTaxableIncome(taxableNew, 'new').totalTax;
     const savings = Math.abs(oldRegimeTax - newRegimeTax);
     const recommendation = oldRegimeTax < newRegimeTax ? 
       "Old regime is better for you" : 
@@ -188,22 +167,6 @@ const TaxCalculator: React.FC = () => {
     });
     
     setShowResults(true);
-  };
-
-  const calculateOldRegimeTax = (taxableIncome: number) => {
-    if (taxableIncome <= 250000) return 0;
-    if (taxableIncome <= 500000) return (taxableIncome - 250000) * 0.05;
-    if (taxableIncome <= 1000000) return 12500 + (taxableIncome - 500000) * 0.20;
-    return 112500 + (taxableIncome - 1000000) * 0.30;
-  };
-
-  const calculateNewRegimeTax = (taxableIncome: number) => {
-    if (taxableIncome <= 300000) return 0;
-    if (taxableIncome <= 600000) return (taxableIncome - 300000) * 0.05;
-    if (taxableIncome <= 900000) return 15000 + (taxableIncome - 600000) * 0.10;
-    if (taxableIncome <= 1200000) return 45000 + (taxableIncome - 900000) * 0.15;
-    if (taxableIncome <= 1500000) return 90000 + (taxableIncome - 1200000) * 0.20;
-    return 150000 + (taxableIncome - 1500000) * 0.30;
   };
 
   const updateDeduction = (field: keyof typeof deductions, value: number) => {

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './HealthInsuranceGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Health Insurance Guide | MoneyCal India',
-  description: "Explore Health Insurance Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Health Insurance: Protect Against Medical Bankruptcy",
+  description: "Real Stat: 60% of bankruptcies in India are due to medical expenses. One hospitalization can wipe out 10 years of savings.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/insurance/health-insurance-guide'
+    canonical: 'https://moneycal.in/learn/insurance/health-insurance-guide/'
   }
 };
 

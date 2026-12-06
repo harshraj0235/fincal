@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import POToInvoiceConverter from './POToInvoiceConverter';
 
 export const metadata: Metadata = {
-  title: 'P O To Invoice Converter | MoneyCal India',
+  title: 'P O To Invoice Converter',
   description: 'Use our free P O To Invoice Converter to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/invoice-generator-business/p-o-to-invoice-converter'
+    canonical: 'https://moneycal.in/invoice-generator-business/p-o-to-invoice-converter/'
   }
 };
 

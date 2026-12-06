@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       tags: post.tags,
     },
     alternates: {
-      canonical: `https://moneycal.in/crypto/${post.slug}`,
+      canonical: `https://moneycal.in/crypto/${post.slug}/`,
     },
   };
 }

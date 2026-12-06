@@ -1,0 +1,4848 @@
+{
+  "generated_at": "2026-12-06T06:38:45.452Z",
+  "routes": 802,
+  "coverage": {
+    "total": 6741,
+    "unmatched": 3653,
+    "byPrefix": [
+      [
+        "/hi",
+        3039
+      ],
+      [
+        "/news",
+        366
+      ],
+      [
+        "/learn",
+        100
+      ],
+      [
+        "/tools",
+        39
+      ],
+      [
+        "/web-stories",
+        32
+      ],
+      [
+        "/exceltool",
+        19
+      ],
+      [
+        "/category",
+        15
+      ],
+      [
+        "/stock-market",
+        7
+      ],
+      [
+        "/gst-tools",
+        5
+      ],
+      [
+        "/insurance-niche",
+        3
+      ],
+      [
+        "/land-records",
+        3
+      ],
+      [
+        "/macro-trends",
+        3
+      ],
+      [
+        "/msme-subsidies",
+        3
+      ],
+      [
+        "/scam-diagnostics",
+        3
+      ],
+      [
+        "/scholarships",
+        3
+      ],
+      [
+        "/taxation-2026",
+        3
+      ],
+      [
+        "/trading-terminals",
+        3
+      ],
+      [
+        "/youth-banking",
+        3
+      ],
+      [
+        "/blog",
+        1
+      ],
+      [
+        "/excel-tools",
+        1
+      ],
+      [
+        "/religious-tools",
+        1
+      ],
+      [
+        "/series",
+        1
+      ]
+    ],
+    "sample": [
+      "/hi/blog/news/",
+      "/hi/news/",
+      "/hi/news/banking/",
+      "/news/banking/ai-chatbot-banking-revolution-2026/",
+      "/hi/news/banking/ai-chatbot-banking-revolution-2026/",
+      "/news/banking/demat-account-hidden-charges-comparison-2026/",
+      "/hi/news/banking/demat-account-hidden-charges-comparison-2026/",
+      "/news/banking/digilocker-financial-integration-guide-2026/",
+      "/hi/news/banking/digilocker-financial-integration-guide-2026/",
+      "/news/banking/digital-rupee-expansion-update-2026/",
+      "/hi/news/banking/digital-rupee-expansion-update-2026/",
+      "/news/banking/neobank-vs-traditional-bank-comparison-2026/",
+      "/hi/news/banking/neobank-vs-traditional-bank-comparison-2026/",
+      "/news/banking/rbi-sandbox-innovations-2026/",
+      "/hi/news/banking/rbi-sandbox-innovations-2026/",
+      "/news/banking/zerodha-vs-groww-brokerage-comparison-2026/",
+      "/hi/news/banking/zerodha-vs-groww-brokerage-comparison-2026/",
+      "/hi/news/business/",
+      "/hi/news/business-analysis/",
+      "/news/business-analysis/banks-vs-fintech-india-financial-sector-2028/"
+    ]
+  },
+  "canonical": {
+    "trailingSlash": true,
+    "files": [
+      {
+        "file": "src/app/[slug]/page.tsx",
+        "count": 3
+      },
+      {
+        "file": "src/app/about-us/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/accounts-payable-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/accounts-receivable-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/ad-sense-verification/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/advanced-trading-strategies/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance/muhurat/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-compatibility-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-crystal-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-daily-horoscope/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-gemstone-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-horoscope/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-lucky-number-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-muhurat-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-nakshatra-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-planetary-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-yearly-forecast/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-zodiac-savings-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/astro-finance-zodiac-tips/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/author-profile-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/bank-tools/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/bank-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/banking-knowledge/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/blog/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/blog-category/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/blog-post/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/browse-all/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/cagrcalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculator-categories/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/[id]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/bank-locker-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/cheque-bounce-charges-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/msme-loan-eligibility/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/programmatic-emi-dispatcher/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/programmatic-income-tax-dispatcher/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/programmatic-master-dispatcher/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/programmatic-sip-dispatcher/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/calculators/senior-citizen-savings-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/case-studies-market-psychology/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/category-calculators/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/category-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/cheque-bounce-charges-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/comprehensive-finance-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/contact-us/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/cookie-policy/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/core-market-concepts/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/break-even-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/business-valuation-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/capital-structure-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/cost-of-capital-benchmarking/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/dividend-policy-impact-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/fxexposure-risk-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/loan-amortization-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/masynergy-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/scenario-analysis-simulator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate/working-capital-optimizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/break-even-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/business-valuation-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/capital-structure-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/cost-capital-benchmarking/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/cost-of-capital-benchmarking/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/dividend-policy-impact-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/f-x-exposure-risk-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/fx-exposure-risk-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/loan-amortization-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/m-a-synergy-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/ma-synergy-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/scenario-analysis-simulator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-finance/working-capital-optimizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/corporate-professional-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/crypto/[slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/crypto/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/crypto-article-post/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/crypto-section/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/debt-payoff-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/design-creator-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/disclaimer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/discover/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/discover-article-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/editorial-policy/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/embed-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/emisimplifier/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/excel-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/excel-tool-builder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/excel-tool-detail/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/excel-tool-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/excel-tool-post/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/excel-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/excel-tools-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/[festivalSlug]/[toolSlug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/akshaya-tritiya-muhurat/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/bhai-dooj-date-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/bihu-date-calendar/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/buddha-purnima-converter/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/chhat-puja-arghya/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/christmas-countdown/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/city-festival-widget/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/custom-festival-reminder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/dhanteras-date-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/diwali-date-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/dussehra-dates/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/easter-date-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/eid-date-converter/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/festival-clash-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/festival-countdown-clock/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/festival-monthly-list/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/festival-tool-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/ganesh-chaturthi-countdown/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/govardhan-puja-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/guru-purnima-calendar/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/holi-date-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/indian-holiday-calendar-sync/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/indian-season-calendar/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/islamic-calendar-sync/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/janmashtami-fasting/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/karwa-chouth-moonrise/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/lohri-sunrise-sunset/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/maha-shivratri-duration/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/makar-sankranti-tithi/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/nakshatra-festival/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/navratri-dates-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/onam-date-reminder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/pongal-calendar/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/public-holiday-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/raksha-bandhan-muhurat/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/ramadan-timetable/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/shubh-muhurat-reminder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/solar-lunar-converter/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival/solar-lunar-converter-new/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-date-calendar/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-finance-money/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-information-history/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-landing/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-planning-shopping/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/auspicious-marriage-days/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/hindu-panchang-year/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/lunar-eclipse-predictor/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/moon-phase-festivals/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/nakshatra-festival/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/panchang-today/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/parsi-new-year/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/purnima-amavasya/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/shubh-muhurat-reminder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/vrat-upavas-calendar/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/festival-tools/weekly-tithi-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-gpt/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-post-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/amcfee-analyzer-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/asset-allocation-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/bank-statement-pdf-to-csv/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/bank-statement-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/bank-statement-pdf-to-monthly-summary/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/bank-statement-upipdf-to-category-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/credit-card-reward-points-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/credit-card-statement-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/hdfcsbiaxis-statement-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/icicikotak-credit-card-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/multiple-bank-statements-to-consolidated-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/bank-statement/old-bank-passbook-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/crypto-vs-equity-investment-risk-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/dividend-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/elssvs-ppfreturn-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/equity-vs-debt-split-recommender/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/etfvs-mutual-fund-comparison/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/expense-ratio-impact-visual-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/fdvs-mutual-fund-return-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/five-ycagrvs-volatility-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/flexi-sipplanner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/form16/form16multiple-years-to-tax-history/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/form16/form16part-abpdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/form16/form16pdf-to-itrinput-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/form16/form16tools-suite/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/form16/salary-slip-and-form16to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/goal-based-investment-allocator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/gold-sipvs-gold-etfreturn-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/gold-vs-equity-ten-year-return-comparator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/index-fund-return-comparison/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/investment-goal-countdown-widget/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/investment-timeline-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/long-term-capital-gains-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/lumpsum-vs-sipanalyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/monthly-passive-income-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-exit-load-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-exit-load-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-expense-ratio-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-expense-ratio-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-goal-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-historical-navvisualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-overlap-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-performance-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-portfolio-rebalancer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-risk-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-sipvs-lumpsum-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-star-ratings-explorer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-switch-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-tax-efficiency-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/mutual-fund-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/nifty-vs-sensex-performance-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/npsvs-ppfcomparison/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/pdfconverters-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/portfolio-diversification-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/portfolio-rebalancing-reminder-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/real-estate-vs-stock-roitool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/real-vs-nominal-return-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/reits-vs-fdroivisualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/bonus-salary-slip-breakdown/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/excel-salary-data-to-payslip-pdf/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/government-salary-slip-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/multiple-salary-slips-to-yearly-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/old-salary-slip-to-new-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/private-company-salary-slip-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/salary-slip-batch-to-yearly-report/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/salary-slip-hraexemption-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/salary-slip-pdf-to-clean-pdf/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/salary-slip-pdf-to-csvtransactions/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/salary-slip/salary-slip-pdf-to-excel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/shareholding-pattern-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/simple-stock-valuation-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/sipdelay-loss-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/sipinflation-adjusted-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/sipmissed-payment-loss-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/sipreturn-deviation-chart/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/sipstep-up-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/siptracker-with-goal-thermometer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/sipvs-swptool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/sipwithdrawal-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/stock-cagrcalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/stock-split-adjusted-roicalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/top-sector-allocation-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/ulipvs-term-insurance-return-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/finance-tools/xirrcalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/financial-education-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/fun-engagement-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/fundamental-analysis/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/games/budget-challenge/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/games/compound-race/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/games/finance-wordle/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/games/games-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/games/millionaire-quiz/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/games/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/games/stock-simulator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gk/gkcategory-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gk/gkhub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gk/gktopic-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gk/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gold/[slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gold/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gold-rate/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gold-tools/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gold-tools/gold-tool-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gold-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/government-scheme-category-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/government-scheme-post/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/government-schemes/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/composition-scheme-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-amount-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-composition-eligibility/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-due-date-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-e-invoice-qrvalidator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-eway-distance-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-hsn-sac-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-invoice-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-itc-reconciliation/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-liability-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-penalty-interest-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-r3b-auto-prep/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-r3b-deadline-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-rate-impact-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-rcm-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-refund-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-slab-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-slab-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-tool-placeholder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gst-turnover-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/gstr-1-deadline-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/hsn-sac-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/itc-eligibility-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/rcm-applicability-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/gst-tools/reverse-gst-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/help-center/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/home-investopedia/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/influencer-profile/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/car-insurance-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/comparison-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/critical-illness-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/health-insurance-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/home-insurance-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/insurance-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/life-insurance-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/portfolio-dashboard/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/term-insurance-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/travel-insurance-selector/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/two-wheeler-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance/ulipcalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/car-insurance-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/comparison-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/critical-illness-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/health-insurance-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/home-insurance-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/life-insurance-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/portfolio-dashboard/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/term-insurance-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/travel-insurance-selector/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/two-wheeler-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/insurance-tools/u-l-i-p-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/intrinsic-value-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/investing-tools-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/investment-portfolio-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/client-payment-behavior-score-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/client-wise-invoice-history-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/custom-invoice-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/custom-invoice-theme-creator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/g-s-t-inclusive-invoice-builder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/g-s-t-tax-auto-fill-invoice-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/invoice-ageing-report-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/invoice-dispute-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/invoice-due-date-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/invoice-email-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/invoice-item-library/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/invoice-terms-explainer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/invoice-to-cash-cycle-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/multi-currency-invoice-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/outstanding-receivable-heatmap/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/p-o-to-invoice-converter/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/partial-payment-invoice-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/payment-reminder-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/receivables-vs-payables-dashboard/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/recurring-invoice-scheduler/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoice-generator-business/time-vs-billable-hours-graph/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-receivables-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/client-payment-behavior-score-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/client-wise-invoice-history-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/custom-invoice-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/custom-invoice-theme-creator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/gst-inclusive-invoice-builder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/gst-tax-auto-fill-invoice-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/gstinclusive-invoice-builder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/gsttax-auto-fill-invoice-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/invoice-ageing-report-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/invoice-dispute-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/invoice-due-date-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/invoice-email-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/invoice-item-library/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/invoice-terms-explainer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/invoice-to-cash-cycle-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/multi-currency-invoice-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/outstanding-receivable-heatmap/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/partial-payment-invoice-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/payment-reminder-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/po-to-invoice-converter/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/poto-invoice-converter/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/receivables-vs-payables-dashboard/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/recurring-invoice-scheduler/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/invoicing-tools/time-vs-billable-hours-graph/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/ipo/ipo-detail/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/ipo/ipo-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/ipo/ipo-target-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/ipo/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/advanced/alternative-investments/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/advanced/commodities-trading/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/advanced/cryptocurrency-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/advanced/derivatives-trading/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/advanced/estate-planning-inheritance/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/advanced/global-investing/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/advanced/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/advanced/real-estate-investment/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/behavioural/emotional-investing/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/behavioural/financial-independence/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/behavioural/investing-biases/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/behavioural/money-habits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/behavioural/money-mindset-psychology/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/behavioural/money-relationships/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/behavioural/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/behavioural/wealth-building-strategies/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business/business-financial-statements/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business/business-loans-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business/business-registration-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business/cash-flow-management/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business/gstcompliance-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business/scaling-business-strategies/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business/startup-funding-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/application-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/best-banks/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/business-loan-basics/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/collateral-requirements/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/documents-required/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/eligibility-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/emicalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/government-schemes/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/interest-rates/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/msmeloan-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/mudra-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/prepayment-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/startup-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/tax-benefits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/business-loans/working-capital-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/application-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/balance-transfer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/best-credit-cards/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/billing-cycle/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/certificate/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/choose-best-card/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/cibil-impact/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/closure-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/common-mistakes/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/credit-limit/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/credit-vs-debit/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/documents-required/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/eligibility-criteria/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/emi-on-credit-card/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/fraud-safety/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/interest-rates-charges/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/minimum-vs-full-payment/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/rewards-cashback/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/statement-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/types-of-credit-cards/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-cards/what-is-credit-card/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/build-from-scratch/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/check-score-free/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/common-mistakes/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/dispute-errors/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/how-calculated/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/improve-score/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/loan-approval/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/score-ranges/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/score-vs-report/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/credit-score/what-is-credit-score/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/collateral-vs-non-collateral/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/eligibility-documents/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/emicalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/interest-rates/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/repayment-moratorium/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/scholarships-alternatives/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/study-abroad/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/study-in-india/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/tax-benefits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/education-loans/what-is-education-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/buy-now-pay-later-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/cryptocurrency-basics/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/digital-wallets-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/fin-tech-apps-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/online-banking-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/payment-security-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/qrcode-payments/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/fintech/upicomplete-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/application-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/best-banks/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/documents-required/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/eligibility-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/gold-vs-personal-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/interest-rates/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/repayment-options/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/tax-benefits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/valuation-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/gold-loans/what-is-gold-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/application-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/balance-transfer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/choose-best-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/cibilscore-impact/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/co-applicant-benefits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/common-mistakes/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/documents-required/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/emicalculator-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/fixed-vs-floating/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/home-loan-eligibility/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/home-loan-insurance/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/interest-rates-explained/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/loan-to-value-ratio/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/pre-approval/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/prepayment-foreclosure/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/property-valuation/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/tax-benefits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/top-up-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/types-of-home-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/home-loans/what-is-home-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/insurance/epfguide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/insurance/health-insurance-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/insurance/npsguide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/insurance/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/insurance/ppfguide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/insurance/retirement-planning/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/insurance/term-insurance-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/insurance/will-estate-planning/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/asset-allocation/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/direct-vs-regular/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/index-funds-etfs/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/investing-mistakes/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/mutual-funds-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/nismguide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/sipmastery/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/stock-market-basics/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/tax-on-investments/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/investing/value-vs-growth/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/calculate-true-cost/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/check-loan-eligibility/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/cibilscore-impact/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/co-applicant-benefits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/common-loan-terms/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/compare-loan-offers/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/documents-required/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/emicalculator-complete-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/fixed-vs-floating-rates/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/how-banks-evaluate/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/loan-agreement-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/loan-application-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/loan-default-consequences/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/loan-repayment-options/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/loan-tenure-explained/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/secured-vs-unsecured/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/simple-vs-compound-interest/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/types-of-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/understanding-collateral/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/what-is-emi/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/loans/what-is-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/budgeting-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/building-emergency-fund/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/cash-flow-net-worth/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/common-mistakes/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/financial-habits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/reviewing-budget/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/setting-financial-goals/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/money-management/what-is-money/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/application-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/cibilscore-impact/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/debt-consolidation/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/documents-required/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/improving-approval-chances/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/instant-loan-apps/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/interest-rates-explained/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/loan-closure-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/loan-comparison-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/loan-fraud-protection/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/loan-myths-debunked/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/loan-refinancing/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/loan-rejection-reasons/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/personal-loan-eligibility/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/prepayment-options/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/processing-fees/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/repayment-strategies/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/secured-vs-unsecured/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/types-of-personal-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/personal-loans/what-is-personal-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/bank-charges/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/fixed-deposits-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/high-interest-savings/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/maximizing-returns/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/recurring-deposits/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/senior-citizen-schemes/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/sweep-in-accounts/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/savings-bank/types-of-savings-accounts/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/strategic-hub2026/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/advance-tax-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/capital-gains-tax/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/income-tax-basics/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/itrfiling-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/section80cguide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/tax-planning-strategies/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/tdsexplained/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/taxation/ultimate-tax-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/application-process/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/balance-transfer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/best-banks/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/car-loan-basics/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/dealer-vs-bank/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/documents-required/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/down-payment-strategy/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/eligibility-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/emicalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/evloan-subsidy/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/interest-rates/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/new-vs-used-car-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/prepayment-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/two-wheeler-loan/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/learn/vehicle-loans/vehicle-insurance/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/amortization-schedule-viewer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/debt-consolidation-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/debt-strategies/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/e-m-i-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/emicalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/flat-rate-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/loan-affordability-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/loan-tools-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/prepayment-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/loan-tools/refinancing-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/market/city-rate-detail/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/market/jewellery-price-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/market/market-rates-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/market/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/market-analysis/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/masterclass-lesson/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/masterclass-series/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/missed-call-banking-directory/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/money-blog/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/money-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/moneycal-gk/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/monthly-budget-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/monthly-budget-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/net-worth-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/news/author-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/news/news-article-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/news/news-category-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/news/news-home-page/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/news/news-home-page-revamped/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/news/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/news-hub/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/news-reel/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/not-found404/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/peratio-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/personal-finance/how-to-manage-personal-finances-india-beginners/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/personal-finance/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/personal-finance-management/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/privacy-policy/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/real-time-stock-portfolio-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/regional-language-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/religious/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/religious/puja-vidhi-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/religious-traditional-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/resume-builder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/schemes-finder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/seoblog-post/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/seomonetization-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/silo-post/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/silver-rate/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/simple-daily-expense-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/sipsimplifier/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/sitemap/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/stamp-duty/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/stamp-duty/state-stamp-duty-guide/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/stock-market/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/stock-market-basics/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/stock-market-lesson/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/stock-screener/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-simplifier/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/80-c-deduction-bucket-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/80cdeduction-bucket-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/[...slug]/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/bonus-shares-tax-impact-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/c-s-v-to-tax-summary-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/csvto-tax-summary-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/debt-fund-tax-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/dividend-reinvestment-tax-comparison/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/dividend-tax-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/double-tax-relief-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/e-l-s-s-lockin-vs-tax-benefit-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/elsslockin-vs-tax-benefit-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/equity-tax-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/exit-strategy-tax-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/gifted-shares-tax-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/h-r-avs-l-t-a-tax-comparison-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/high-dividend-tax-impact-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/hravs-ltatax-comparison-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/i-t-r-form-type-helper/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/intra-year-redemption-tax-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/intraday-delivery-tax-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/intraday-vs-delivery-tax-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/itrform-type-helper/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/loss-carry-forward-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/mutual-fund-exit-load-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/n-p-s-tax-benefit-vs-growth-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/npstax-benefit-vs-growth-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/offset-l-t-c-g-with-annual-exemptions-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/offset-ltcgwith-annual-exemptions-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/old-vs-new-tax-regime-helper/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/p-f-withdrawal-tax-preview/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/p-fvs-n-p-s-tax-growth-comparison/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/pfvs-npstax-growth-comparison/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/pfwithdrawal-tax-preview/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/s-t-c-g-l-t-c-g-classifier/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/section80-c-tally-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/section80ctally-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/short-term-capital-loss-benefit-estimator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/short-term-loss-offset-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/stcgltcgclassifier/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/switch-m-f-tax-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/switch-mftax-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/t-d-s-impact-visualizer-on-gains/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tax-efficient-withdrawal-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tax-filing-deadline-reminder-widget/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tax-loss-harvesting-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tax-on-bonus-shares-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tax-on-partial-selloff-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tax-savings-with-section54-e-c54-f/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tax-savings-with-section54ec54f/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tax-year-comparison-slider-tool/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/tdsimpact-visualizer-on-gains/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/trader-turnover-estimator-i-t-r/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/trader-turnover-estimator-itr/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/turnover-calculator-i-t-r/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tax-tools/turnover-calculator-itr/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/technical-analysis/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/terms-and-conditions/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/terms-of-service/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/asset-allocation/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/bank-returns-optimizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/budget-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/competitive-analysis-cheat-sheet/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/compound-interest-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/credit-score-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/customer-persona-builder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/debt-payoff-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/digital-business-card-creator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/discount-profit-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/emergency-fund-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/emiaffordability-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/expense-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/financial-goal-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/home-loan-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/income-tax-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/insurance-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/investment-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/investment-goal-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/liquid-fund-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/loan-emicalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/lumpsum-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/education-cost-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/email-signature-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/investment-risk-profiler/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/loan-savings-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/poster-maker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/referral-message-builder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/retirement-scorecard/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/roicomparison-designer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/sipdelay-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/marketing/tax-bucket-visualizer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/meeting-agenda-note-taker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/monthly-budget-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/mutual-fund-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/mutual-fund-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/net-worth-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/offer-proposal-template-builder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/personal-finance-dashboard/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/personal-loan-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/portfolio-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/price-tag-label-creator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/product-comparison-matrix/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/promo-designer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/qrcode-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/real-time-stock-checker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/retirement-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/risk-assessment/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/sales-performance-tracker/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/sales-script-assistant/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/savings-goal-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/simple-feedback-form-generator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/sipcalculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/stock-analyzer/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/tax-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/tax-saving-calculator/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/time-zone-converter/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools/tool-placeholder/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools-hub-new/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/tools-practical-application/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/top10/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/vacation-budget-planner/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/write-blog/page.tsx",
+        "count": 1
+      },
+      {
+        "file": "src/app/xirrcalculator/page.tsx",
+        "count": 1
+      }
+    ],
+    "total": 796
+  },
+  "sitemap": [
+    {
+      "id": "sitemap-no-trailing-slash",
+      "severity": "high",
+      "detail": "Sitemap URLs are emitted without a trailing slash while next.config sets trailingSlash: true, so every sitemap URL 308-redirects."
+    },
+    {
+      "id": "sitemap-fake-lastmod",
+      "severity": "medium",
+      "detail": "lastModified is set to the build time for static/calculator URLs; Google ignores lastmod that is not consistently accurate."
+    },
+    {
+      "id": "sitemap-missing-blog",
+      "severity": "medium",
+      "detail": "No detail URLs for /blog/… are generated in the sitemap."
+    },
+    {
+      "id": "sitemap-missing-news",
+      "severity": "medium",
+      "detail": "No detail URLs for /news/… are generated in the sitemap."
+    },
+    {
+      "id": "sitemap-missing-government-schemes",
+      "severity": "medium",
+      "detail": "No detail URLs for /government-schemes/… are generated in the sitemap."
+    },
+    {
+      "id": "sitemap-missing-ipo",
+      "severity": "medium",
+      "detail": "No detail URLs for /ipo/… are generated in the sitemap."
+    },
+    {
+      "id": "sitemap-missing-learn",
+      "severity": "medium",
+      "detail": "No detail URLs for /learn/… are generated in the sitemap."
+    }
+  ],
+  "staleTax": {
+    "currentFY": "FY 2026-27",
+    "files": [
+      {
+        "file": "src/calculators/AssetAllocationPlanner.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/calculators/CapitalGainsTaxCalculator.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/calculators/CryptoTaxEstimator.tsx",
+        "staleYears": [
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "file": "src/calculators/EpfCalculator.tsx",
+        "staleYears": [
+          2021,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "file": "src/calculators/HSNSACFinder.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/calculators/IncomeTaxCalculator.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/calculators/IncomeTaxRegimeComparisonCalculator.tsx",
+        "staleYears": [
+          2023
+        ]
+      },
+      {
+        "file": "src/calculators/Section80DCalculator.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/calculators/StampDutyCalculator.tsx",
+        "staleYears": [
+          2020
+        ]
+      },
+      {
+        "file": "src/calculators/TaxSavingInvestmentCalculator.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tools/income-tax-calculator/IncomeTaxCalculatorClient.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tools/marketing/tax-bucket-visualizer/TaxBucketVisualizerClient.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/equity-tax-estimator/EquityTaxEstimator.tsx",
+        "staleYears": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/equity-tax-estimator/EquityTaxEstimatorClient.tsx",
+        "staleYears": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/high-dividend-tax-impact-calculator/HighDividendTaxImpactCalculator.tsx",
+        "staleYears": [
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/high-dividend-tax-impact-calculator/HighDividendTaxImpactCalculatorClient.tsx",
+        "staleYears": [
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/old-vs-new-tax-regime-helper/OldVsNewTaxRegimeHelper.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/old-vs-new-tax-regime-helper/OldVsNewTaxRegimeHelperClient.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/tax-filing-deadline-reminder-widget/TaxFilingDeadlineReminderWidget.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/tax-filing-deadline-reminder-widget/TaxFilingDeadlineReminderWidgetClient.tsx",
+        "staleYears": [
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/tax-year-comparison-slider-tool/TaxYearComparisonSliderTool.tsx",
+        "staleYears": [
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "file": "src/app/tax-tools/tax-year-comparison-slider-tool/TaxYearComparisonSliderToolClient.tsx",
+        "staleYears": [
+          2022,
+          2023,
+          2024
+        ]
+      },
+      {
+        "file": "src/data/calculatorData.ts",
+        "staleYears": [
+          2024
+        ]
+      }
+    ]
+  },
+  "discover": {
+    "total": 646,
+    "offTopic": [
+      {
+        "slug": "odyssey-movie-2026-hindi-dubbed-vegamovies",
+        "title": "Vegamovies 2026: how to download the odyssey movie in hindi dubbed? बड़ी खबर"
+      },
+      {
+        "slug": "icc-cricket-world-cup-economic-impact",
+        "title": "आईसीसी क्रिकेट विश्व कप का आर्थिक प्रभाव"
+      },
+      {
+        "slug": "fifa-world-cup-2026-economic-impact",
+        "title": "FIFA World Cup 2026 Ka Economic Impact Local Businesses Aur Tourism Par"
+      },
+      {
+        "slug": "fifa-world-cup-2026-bracket",
+        "title": "FIFA World Cup 2026: Local Business aur Tourism par Economic Impact"
+      },
+      {
+        "slug": "bukayo-saka-brand-endorsements",
+        "title": "Bukayo Saka: Brand Endorsements Aur Unka Football Market Value Par Asar"
+      },
+      {
+        "slug": "dhamaal-4-movie",
+        "title": "Dhamaal 4 Movie: Box Office Impact and Brand Opportunities"
+      },
+      {
+        "slug": "aamir-khan-3rd-marriage-fake-news-busted",
+        "title": "Aamir Khan 3rd Marriage: क्या सच में तीसरी बार दूल्हा बन रहे हैं आमिर खान? जानिए वायरल तस्वीर की पूरी सच्चाई"
+      },
+      {
+        "slug": "argentina-england-messi-switzerland-football-rivalry",
+        "title": "Messi और अर्जेंटीना के खिलाफ क्यों खौफ में रहती हैं यूरोपीय टीमें? मैदान के बाहर की वो दुश्मनी जो मैच को बनाती है जंग"
+      },
+      {
+        "slug": "obsession-movie-netflix-ending-explained-clues",
+        "title": "Netflix पर तहलका मचा रही है ये सस्पेंस थ्रिलर फिल्म, क्लाइमेक्स का वो सच जो आधे लोगों को समझ ही नहीं आया"
+      },
+      {
+        "slug": "indore-monsoon-wedding-viral-video-waterlogged-mandap",
+        "title": "Indore Monsoon Wedding: बारिश में डूबा पूरा गार्डन, फिर दूल्हे ने दुल्हन को गोद में उठाकर लिए 7 फेरे! वीडियो जीत रहा दिल"
+      },
+      {
+        "slug": "nagarjuna-movie-update-sikandar",
+        "title": "Nagarjuna Movie Update: 'सिकंदर' में नागार्जुन का खूंखार लुक लीक! विलेन बनकर उड़ाएंगे होश?"
+      },
+      {
+        "slug": "nothing-4b-unboxing-features-iphone-killer",
+        "title": "Nothing 4b Unboxing: कम बजट में धांसू फीचर्स! क्या नथिंग का यह नया फोन iPhone को देगा टक्कर?"
+      },
+      {
+        "slug": "shpageeza-cricket-league-rashid-khan",
+        "title": "Shpageeza Cricket League: राशिद खान के देश में शुरू हुआ छक्कों का महाकुंभ, भारत में यहां देखें लाइव मैच"
+      },
+      {
+        "slug": "cristiano-ronaldo-age-fitness-diet-workout",
+        "title": "Cristiano Ronaldo Age & Fitness Secrets: How the Football Legend is Still Dominating World Cup 2026 at This Age!"
+      },
+      {
+        "slug": "cancer-horoscope-today-sudden-financial-gains",
+        "title": "Cancer Horoscope Today (கற்க ராசி பலன்): Sudden Financial Gains and Major Career Shift Predicted for This Zodiac Sign!"
+      },
+      {
+        "slug": "portugal-vs-spain-ronaldo-last-dance-roberto-martinez",
+        "title": "Stoppage-Time Heartbreak! स्पेन ने पुर्तगाल को नॉकआउट किया, क्रिस्टियानो रोनाल्डो का आखिरी वर्ल्ड कप खत्म!"
+      },
+      {
+        "slug": "trump-balogun-red-card-controversy",
+        "title": "Trump ने FIFA पर बनाया दबाव, Balogun का रेड कार्ड पलटा! फिर भी USA हारा— जानिए पूरा राजनीतिक और फुटबॉल ड्रामा!"
+      },
+      {
+        "slug": "mikel-merino-spain-knocks-out-portugal-ronaldo",
+        "title": "Mikel Merino का 90वें मिनट में गोल! स्पेन ने पुर्तगाल को 1-0 से हराया, रोनाल्डो के वर्ल्ड कप करियर का THE END!"
+      },
+      {
+        "slug": "ronaldo-world-cup-career-ends-clear-conscience",
+        "title": "Cristiano Ronaldo ने कहा \\\"I Go With a Clear Conscience\\\"— 41 साल के CR7 का वर्ल्ड कप करियर खत्म, रो पड़ी दुनिया!"
+      },
+      {
+        "slug": "zimbabwe-vs-england-cricket-upcoming-fixtures",
+        "title": "Zimbabwe vs England: दोनों टीमों के बीच नई राइवलरी! आगामी वाइट-बॉल सीरीज के शेड्यूल, स्क्वाड और हेड-टू-हेड रिकॉर्ड!"
+      },
+      {
+        "slug": "kark-rashi-weekly-horoscope-hindi",
+        "title": "कर्क राशि साप्ताहिक राशिफल: इस हफ्ते चमकेगी किस्मत, धन लाभ के प्रबल योग! जानें भाग्यशाली अंक और उपाय!"
+      },
+      {
+        "slug": "portugal-vs-spain-world-cup-ronaldo",
+        "title": "Portugal vs Spain: क्या रोनाल्डो की टीम ने स्पेन को चटाई धूल? जानें वर्ल्ड कप के इस सबसे बड़े मैच का पूरा रोमांच।"
+      },
+      {
+        "slug": "england-vs-australia-cricket-field-fight",
+        "title": "ENG vs AUS: बीच मैदान पर भिड़ गए इंग्लैंड और ऑस्ट्रेलिया के खिलाड़ी! लाइव मैच में हुआ ऐसा बवाल कि रोकने पड़े अंपायर!"
+      },
+      {
+        "slug": "aamir-khan-third-marriage-announcement-gossip",
+        "title": "Aamir Khan ने अचानक किया ऐसा बड़ा ऐलान, बॉलीवुड में मचा हड़कंप! क्या तीसरी शादी करने जा रहे हैं मिस्टर परफेक्शनिस्ट?"
+      },
+      {
+        "slug": "pritam-and-pedro-2026-movie-suspense-review",
+        "title": "Pritam and Pedro देखने से पहले जान लें ये 3 कड़वे सच! थिएटर जाने वाले दर्शकों ने फिल्म को लेकर किया ऐसा खुलासा!"
+      },
+      {
+        "slug": "aamir-khan-third-marriage-convoy-secret-guests",
+        "title": "मुंबई की भारी बारिश के बीच आमिर खान के घर पहुंचा अंबानी का काफिला! तीसरे निकाह में गुपचुप पहुंचे ये बड़े मेहमान!"
+      },
+      {
+        "slug": "kiran-rao-reena-dutta-reaction-aamir-third-marriage",
+        "title": "आमिर खान की तीसरी शादी में क्यों नहीं दिखीं किरण राव और रीना दत्ता? सामने आई बांद्रा कोर्ट मैरिज के अंदर की असली कहानी!"
+      },
+      {
+        "slug": "junaid-ira-khan-reaction-aamir-third-marriage",
+        "title": "पापा की तीसरी शादी पर कैसा था जुनैद और इरा खान का रिएक्शन? आमिर खान के घर के बाहर कैमरे में कैद हुए बच्चे!"
+      },
+      {
+        "slug": "foreign-players-ipl-advantage-international",
+        "title": "IPL में RCB बेंच से सीधे भारत के खिलाफ मैच विनर बनने की कहानी: कैसे विदेशी खिलाड़ी समझ रहे हैं हमारी कमजोरी?"
+      },
+      {
+        "slug": "live-bracket-update-egypt-lionel-messi-round-of-16",
+        "title": "Live Bracket Update: Is Egypt Booking a Blockbuster Round of 16 Clash with Lionel Messi?"
+      },
+      {
+        "slug": "yash-toxic-movie-budget-global-distribution-syndication",
+        "title": "Inside the Rs. 200 Crore Budget of Yash's Global Magnum Opus"
+      },
+      {
+        "slug": "ravi-basrur-magic-music-bgm-yash-toxic-movie",
+        "title": "Ravi Basrur's Magic: What to Expect from the Music of Yash's 'Toxic'"
+      },
+      {
+        "slug": "yash-toxic-movie-teaser-backlash-fan-division-analysis",
+        "title": "'Ladies & Ladies' Teaser Backlash: Why Fans Are Divided Over the Toxic Teaser"
+      },
+      {
+        "slug": "yash-toxic-movie-release-date-updates-clash",
+        "title": "Ugadi or August? Tracking the Exact Release Date and Clash of the Year"
+      },
+      {
+        "slug": "yash-toxic-movie-mega-star-cast-roles-decoded",
+        "title": "Who is Playing Who? Decoding the Mega Star Cast of 'Toxic: A Fairytale for Grown-Ups'"
+      },
+      {
+        "slug": "yash-toxic-movie-goa-1940-plot-leak",
+        "title": "Exclusive: Is Yash's 'Toxic' Secretly Set in 1940s Goa? Leaked Plot Details!"
+      },
+      {
+        "slug": "alpha-movie-shooting-locations-kashmir-rajasthan",
+        "title": "The Kashmir and Rajasthan Connection: All the Real-Life Locations in 'Alpha'"
+      },
+      {
+        "slug": "bobby-deol-fateh-singh-villain-roles",
+        "title": "Bobby Deol's Terrifying 'Fate Singh': Ranking His Best Villain Roles"
+      },
+      {
+        "slug": "yrf-spy-universe-doomed-alpha-box-office",
+        "title": "Is the YRF Spy Universe Doomed? The Real Reason 'Alpha' Stumbled at the Box Office"
+      },
+      {
+        "slug": "alpha-movie-review",
+        "title": "Alpha Movie Review Roundup: Why Critics are Divided on Alia Bhatt's Action Avatar"
+      },
+      {
+        "slug": "divya-khosla-kumar-alpha",
+        "title": "Fact Check: Did Divya Khosla Kumar Really Call Alpha's Box Office Numbers 'Fake'?"
+      },
+      {
+        "slug": "alpha-vs-pathaan-tiger",
+        "title": "Alpha vs. Pathaan and Tiger: How the First Female-Led Spy Film Fares"
+      },
+      {
+        "slug": "alpha-box-office",
+        "title": "Alpha Box Office: Can Alia Bhatt and Sharvari's Action Debut Break Records?"
+      },
+      {
+        "slug": "bobby-deol-alpha",
+        "title": "Alpha Character Breakdown: Is Bobby Deol the Best Villain in YRF Spy Universe?"
+      },
+      {
+        "slug": "taylor-swift-travis-kelce-wedding-news",
+        "title": "क्या टेलर स्विफ्ट ने गुपचुप रचा ली शादी? वायरल तस्वीरों का पूरा सच"
+      },
+      {
+        "slug": "alpha-movie-review-alia-bhatt-3-surprise-cameos-yrf-spy-universe",
+        "title": "Alpha Movie Review: आलिया भट्ट की 'अल्फा' में वो 3 सरप्राइज कैमियो, जिसने उड़ा दिए दर्शकों के होश!"
+      },
+      {
+        "slug": "who-is-lahiru-udara-sri-lanka-cricket-west-indies-188-runs",
+        "title": "कौन हैं लाहिरू उदारा? वेस्टइंडीज के गेंदबाजों की धज्जियां उड़ाने वाले श्रीलंकाई विकेटकीपर की पूरी कहानी"
+      },
+      {
+        "slug": "shani-gochar-2026-lucky-zodiac-signs",
+        "title": "Shani Gochar 2026: शनि देव चलेंगे सीधी चाल, इन 3 भाग्यशाली राशियों की लगने वाली है लॉटरी"
+      },
+      {
+        "slug": "ajay-devgn-new-suspense-thriller-movie-announcement",
+        "title": "Ajay Devgn New Movie: \\\"दृश्यम\\\" का रिकॉर्ड तोड़ने आ रही है अजय देवगन की नई सस्पेंस थ्रिलर"
+      },
+      {
+        "slug": "nat-sciver-brunt-historical-cricket-record",
+        "title": "Nat Sciver-Brunt: नताली साइवर-ब्रंट ने रचा इतिहास! महिला क्रिकेट में बना दिया ये अनोखा रिकॉर्ड"
+      },
+      {
+        "slug": "jos-buttler-news-cricket-update-2026",
+        "title": "Jos Buttler News: जोस बटलर ने किया बड़ा ऐलान! संन्यास की खबरों के बीच फैंस को दिया झटका"
+      },
+      {
+        "slug": "tom-banton-t20-explosive-batting-ipl-2026",
+        "title": "200+ Strike Rate! Why Tom Banton Is Currently The Most Feared T20 Batter"
+      },
+      {
+        "slug": "jos-buttler-steps-down",
+        "title": "Jos Buttler Steps Down? Major Shakeup In England Cricket Team Revealed!"
+      },
+      {
+        "slug": "who-is-luke-wood-cricket-hero-villain",
+        "title": "Who is Luke Wood? आखिर कौन हैं ल्यूक वुड, जो रातों-रात भारत-इंग्लैंड मैच के बाद गूगल पर ट्रेंड करने लगे?"
+      },
+      {
+        "slug": "india-ireland-t20-new-era-begins",
+        "title": "BIG UPDATE 🚨 New Era in Indian Cricket Begins Today – Fans React!"
+      },
+      {
+        "slug": "hurun-india-500-milestone",
+        "title": "Hurun India 500: $3.4 ट्रिलियन का माइलस्टोन, जानिए कैसे AI, डिफेंस और IPL बने भारत में वेल्थ क्रिएशन के नए बादशाह"
+      },
+      {
+        "slug": "mexico-vs-ecuador-aftermath",
+        "title": "The Unseen Drama: Why the Mexico vs Ecuador Clash Has Sparked a Massive Football Row"
+      },
+      {
+        "slug": "raul-jimenez-renaissance",
+        "title": "Why Raúl Jiménez’s Latest On-Field Display Has Left Football Pundits Speechless"
+      },
+      {
+        "slug": "financial-dangers-of-movie-piracy-scams",
+        "title": "The Hidden Financial Dangers of Movie Piracy Scams in 2026"
+      },
+      {
+        "slug": "akshaye-khanna-bollywood-journey-transformation",
+        "title": "Akshaye Khanna अचानक क्यों हो गए थे फिल्मों से गायब? अब ऐसे बदल गया है "
+      },
+      {
+        "slug": "avengers-doomsday-marvel-villain-robert-downey",
+        "title": "Avengers Doomsday में होने जा रही है इस खतरनाक विलेन की एंट्री! मार्वल फैंस के उड़े होश"
+      },
+      {
+        "slug": "libra-horoscope-weekly-july-2026",
+        "title": "तुला राशिफल (Libra Horoscope): जुलाई के इस हफ्ते में चमकेगी तुला राशि वालों की किस्मत, बस रखना होगा इस बात का ध्यान"
+      },
+      {
+        "slug": "odyssey-movie-hindi-dubbed-download-telegram",
+        "title": "The Odyssey Movie: How to download the odyssey movie in hindi dubbed? सच्चाई"
+      },
+      {
+        "slug": "odyssey-movie-download-filmyzilla-1080p-hindi",
+        "title": "Filmyzilla Leaks: how to download the odyssey movie in hindi dubbed? जानिए"
+      },
+      {
+        "slug": "how-to-watch-odyssey-hindi-dubbed-online",
+        "title": "how to download the odyssey movie in hindi dubbed? Legal OTT Release चौंकाने वाला"
+      },
+      {
+        "slug": "odyssey-christopher-nolan-hindi-dubbed-ott",
+        "title": "Nolan's Magic: how to download the odyssey movie in hindi dubbed? पूरी जानकारी"
+      },
+      {
+        "slug": "odyssey-movie-2026-hindi-dubbed-vegamovies",
+        "title": "Vegamovies 2026: how to download the odyssey movie in hindi dubbed? बड़ी खबर"
+      },
+      {
+        "slug": "aaj-ka-rashifal-dhan-labh-2026",
+        "title": "Rashifal: आज चमकेगी इन भाग्यशाली राशियों की किस्मत, होगा बड़ा धन लाभ!"
+      },
+      {
+        "slug": "diljit-dosanjh-new-movie-satluj",
+        "title": "Diljit Dosanjh की New Movie Satluj का धमाकेदार ऐलान, फैंस में बड़ा क्रेज और विवाद"
+      },
+      {
+        "slug": "france-vs-spain-football-upset",
+        "title": "France vs Spain: फुटबॉल वर्ल्ड कप में बड़ा उलटफेर, फैंस हुए हैरान!"
+      },
+      {
+        "slug": "toxic-movie-cast-nayanthara-kiara-huma",
+        "title": "Toxic Cast: Nayanthara और Kiara Advani चलाएंगी गोवा का अंडरवर्ल्ड?"
+      },
+      {
+        "slug": "odyssey-movie-review-post-credit-scene",
+        "title": "The Odyssey Movie Review: Don't Watch It Until You See This Post-Credit Scene!"
+      },
+      {
+        "slug": "toxic-movie-1970-goa-underworld-aesthetic",
+        "title": "Toxic Movie 1970s Goa: ड्रग्स, माफिया और विंटेज लग्जरी का खूंखार खेल!"
+      },
+      {
+        "slug": "toxic-movie-release-date-4-festivals-strategy",
+        "title": "Toxic Release Date: मेकर्स का मास्टरस्ट्रोक! एक साथ 4 बड़े त्योहारों पर कब्जा"
+      },
+      {
+        "slug": "odyssey-full-movie-story-leak-mythology",
+        "title": "The Odyssey Full Movie Story Leak: Is This Hollywood's Greatest Mythological Epic?"
+      },
+      {
+        "slug": "toxic-movie-hollywood-action-director-jj-perry",
+        "title": "Toxic Movie Action: John Wick के स्टंटमैन ने Yash को दिया खतरनाक लुक!"
+      },
+      {
+        "slug": "odyssey-movie-monsters-magic-box-office",
+        "title": "Monsters, Magic, and Revenge: Why The Odyssey Movie Will Break All Box Office Records!"
+      },
+      {
+        "slug": "toxic-movie-raya-to-ravan-ramayan-nitesh-tiwari",
+        "title": "Raya से लेकर Ravan तक: Yash कैसे कर रहे हैं इंडियन सिनेमा पर कब्जा!"
+      },
+      {
+        "slug": "odyssey-movie-ending-explained-twists",
+        "title": "The Odyssey Movie Ending Explained: 5 Mind-Blowing Twists You Completely Missed!"
+      },
+      {
+        "slug": "toxic-movie-gun-scene-controversy-a-rating",
+        "title": "Toxic Movie Controversy: गन सीन पर मचा बवाल, फिल्म को मिलेगी 'A' रेटिंग?"
+      },
+      {
+        "slug": "toxic-movie-yash-double-role-theory-villain",
+        "title": "Toxic Movie Leaked Story: क्या Yash खुद ही होंगे फिल्म के सबसे बड़े विलेन?"
+      },
+      {
+        "slug": "odyssey-bollywood-superstar-cast-cameo-leak",
+        "title": "Bollywood Superstar Cast in The Odyssey Movie? Leaked First Look Inside!"
+      },
+      {
+        "slug": "toxic-movie-box-office-collection-1200-crore-budget",
+        "title": "Toxic Box Office Prediction: क्या Yash की नई फिल्म ₹1200 करोड़ कमा पाएगी?"
+      },
+      {
+        "slug": "odyssey-official-trailer-breakdown-most-expensive",
+        "title": "The Odyssey Official Trailer Breakdown: Is This the Most Expensive Movie Ever Made?"
+      },
+      {
+        "slug": "toxic-movie-tabaahi-song-yash-kiara-chemistry",
+        "title": "Toxic Movie Song Tabaahi: Yash और Kiara Advani की केमिस्ट्री ने तोड़े सारे रिकॉर्ड!"
+      },
+      {
+        "slug": "odyssey-movie-vs-ramayana-trending-india",
+        "title": "Before Ramayana, Watch This? Why The Odyssey Movie Is Trending in India Today!"
+      },
+      {
+        "slug": "yash-toxic-movie-raya-release-date-box-office",
+        "title": "Yash Toxic Movie: KGF के Rocky Bhai से 100 गुना खतरनाक है Raya! 10 बड़े खुलासे"
+      },
+      {
+        "slug": "nolan-odyssey-movie-release-date-india-fans",
+        "title": "The Odyssey Movie Release Date: India Fans Go Crazy Over This Epic Action Trailer!"
+      },
+      {
+        "slug": "alpha-movie-review-spy-thriller",
+        "title": "Alpha Movie Review: फीमेल स्पाई थ्रिलर का नया बेंचमार्क या सिर्फ खोखला एक्शन?"
+      },
+      {
+        "slug": "gatta-kusthi-movie-review-regional",
+        "title": "Gatta Kusthi: क्यों यह रीजनल फिल्म पूरे देश के दर्शकों का दिल जीत रही है?"
+      },
+      {
+        "slug": "mega-wedding-rumors-srh-kavya-maran-anirudh-sun-tv",
+        "title": "💍 Mega Wedding Rumors: क्या SRH की मालकिन काव्या मारन और म्यूजिक डायरेक्टर अनिरुद्ध करने वाले हैं शादी?"
+      }
+    ],
+    "clickbait": [
+      {
+        "slug": "desi-ai-chatbot-india",
+        "title": "This New Desi AI Chatbot Is Replacing Indian Customer Care Executives At A Scary Pace!"
+      },
+      {
+        "slug": "ntpc-green-cube-highways",
+        "title": "NTPC Green vs Cube Highways: The Government’s Secret Infrastructure Boom Decoded!"
+      },
+      {
+        "slug": "bajaj-auto-suzuki-share-trends",
+        "title": "Bajaj Auto vs Suzuki: The Shocking New EV Launch That Will Destroy The Competition!"
+      },
+      {
+        "slug": "usa-vs-belgium-world-cup-2026-thriller-outrage",
+        "title": "USA vs Belgium World Cup 2026: Outrage and Drama as Shocking Result Leaves Fans Stunned!"
+      },
+      {
+        "slug": "abhishek-sharma-insane-knock",
+        "title": "Abhishek Sharma Hits Insane Knock! Former Cricketers React To This Brutal Batting."
+      },
+      {
+        "slug": "pune-murder-case-shocking-turn",
+        "title": "BIG UPDATE 🚨 Pune Murder Case Takes Shocking Turn – Blood Samples Swapped?"
+      },
+      {
+        "slug": "cm-claims-viral-video-fake-mask",
+        "title": "BIG UPDATE 🚨 Shocking Twist! \\\"That’s Not Me\\\" – CM Claims Viral Video Is Fake"
+      },
+      {
+        "slug": "8th-cpc-arrears-calculation",
+        "title": "The Truth About the 8th CPC Arrears Calculation That No One Is Telling You"
+      },
+      {
+        "slug": "caliber-xtranet-ipo-gmp",
+        "title": "Got Caliber Mining or Xtranet IPO Allotment? This Shocking GMP Drop Changes Everything!"
+      },
+      {
+        "slug": "odyssey-cast-revealed-tom-holland-zendaya",
+        "title": "The Odyssey Cast Revealed: You Won't Believe Who Is Playing Odysseus!"
+      },
+      {
+        "slug": "india-small-businesses-not-getting-loans-shocking-data",
+        "title": "Shocking Report: Most Businesses Still Can’t Get Loans"
+      },
+      {
+        "slug": "iocl-finance-manager-fraud-case",
+        "title": "SHOCKING SCAM 🚨 IOCL Finance Manager Booked in ₹1.5 Crore Corporate Fraud Case"
+      },
+      {
+        "slug": "rbi-nri-100-billion-scheme",
+        "title": "SECRET OPPORTUNITY 💸 RBI's New NRI Scheme Could Bring $100 Billion to India"
+      }
+    ]
+  },
+  "credentials": [
+    "src/calculators/SipCalculator.tsx"
+  ],
+  "tools": {
+    "rows": [
+      {
+        "id": "loan-calculator",
+        "name": "Advanced Loan Calculator 2024",
+        "url": "/calculators/loan-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": "2024"
+      },
+      {
+        "id": "emi-calculator",
+        "name": "EMI Calculator",
+        "url": "/calculators/emi-calculator",
+        "lastUpdated": "August 2026",
+        "hasMethodology": true,
+        "nameYear": ""
+      },
+      {
+        "id": "car-loan-calculator",
+        "name": "Car Loan Calculator",
+        "url": "/calculators/car-loan-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "business-loan-calculator",
+        "name": "Business Loan Calculator",
+        "url": "/calculators/business-loan-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "loan-comparison-calculator",
+        "name": "Loan Comparison Calculator",
+        "url": "/calculators/loan-comparison-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "loan-refinance-calculator",
+        "name": "Loan Refinance Calculator",
+        "url": "/calculators/loan-refinance-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "loan-tenure-converter",
+        "name": "Loan Tenure Converter",
+        "url": "/calculators/loan-tenure-converter",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "credit-card-emi-calculator",
+        "name": "Credit Card EMI Calculator",
+        "url": "/calculators/credit-card-emi-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "gold-loan-emi-calculator",
+        "name": "Gold Loan EMI Calculator",
+        "url": "/calculators/gold-loan-emi-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "bike-loan-calculator",
+        "name": "Bike Loan Calculator",
+        "url": "/calculators/bike-loan-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "loan-prepayment-calculator",
+        "name": "Loan Prepayment Calculator",
+        "url": "/calculators/loan-prepayment-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "education-loan-calculator",
+        "name": "Education Loan EMI Calculator",
+        "url": "/calculators/education-loan-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "salary-calculator",
+        "name": "Salary Calculator India",
+        "url": "/calculators/salary-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "sip-calculator",
+        "name": "SIP Calculator",
+        "url": "/calculators/sip-calculator",
+        "lastUpdated": "August 2026",
+        "hasMethodology": true,
+        "nameYear": ""
+      },
+      {
+        "id": "step-down-sip-calculator",
+        "name": "Step-Down SIP Calculator",
+        "url": "/calculators/step-down-sip-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "rd-calculator",
+        "name": "Recurring Deposit Calculator",
+        "url": "/calculators/rd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "mutual-fund-returns-calculator",
+        "name": "Mutual Fund Returns Calculator",
+        "url": "/calculators/mutual-fund-returns-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "mutual-fund-cost-calculator",
+        "name": "Mutual Fund Cost Calculator",
+        "url": "/calculators/mutual-fund-cost-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "nsc-calculator",
+        "name": "NSC Calculator",
+        "url": "/calculators/nsc-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "scss-calculator",
+        "name": "SCSS Calculator",
+        "url": "/calculators/scss-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "post-office-mis-calculator",
+        "name": "Post Office MIS Calculator",
+        "url": "/calculators/post-office-mis-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "apy-calculator",
+        "name": "APY Calculator",
+        "url": "/calculators/apy-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "ppf-calculator",
+        "name": "PPF Calculator",
+        "url": "/calculators/ppf-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "sukanya-samriddhi-calculator",
+        "name": "Sukanya Samriddhi Calculator",
+        "url": "/calculators/sukanya-samriddhi-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "nps-calculator",
+        "name": "NPS Calculator",
+        "url": "/calculators/nps-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "nps-tier2-calculator",
+        "name": "NPS Tier 2 Calculator",
+        "url": "/calculators/nps-tier2-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "post-office-schemes-calculator",
+        "name": "Post Office Schemes Calculator",
+        "url": "/calculators/post-office-schemes-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "gold-investment-calculator",
+        "name": "Gold Investment Calculator",
+        "url": "/calculators/gold-investment-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "simple-interest-calculator",
+        "name": "Simple Interest Calculator",
+        "url": "/calculators/simple-interest-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "fd-calculator",
+        "name": "FD Calculator",
+        "url": "/calculators/fd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "sbi-fd-calculator",
+        "name": "SBI FD Calculator",
+        "url": "/calculators/sbi-fd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "hdfc-fd-calculator",
+        "name": "HDFC FD Calculator",
+        "url": "/calculators/hdfc-fd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "icici-fd-calculator",
+        "name": "ICICI FD Calculator",
+        "url": "/calculators/icici-fd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "axis-fd-calculator",
+        "name": "Axis Bank FD Calculator",
+        "url": "/calculators/axis-fd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "post-office-fd-calculator",
+        "name": "Post Office FD Calculator",
+        "url": "/calculators/post-office-fd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "yes-bank-fd-calculator",
+        "name": "YES Bank FD Calculator",
+        "url": "/calculators/yes-bank-fd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "kotak-fd-calculator",
+        "name": "Kotak FD Calculator",
+        "url": "/calculators/kotak-fd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "future-value-calculator",
+        "name": "Future Value Calculator",
+        "url": "/calculators/future-value-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "rd-calculator",
+        "name": "RD Calculator",
+        "url": "/calculators/rd-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "income-tax-regime-comparison-calculator",
+        "name": "Income Tax Regime Comparison Calculator",
+        "url": "/calculators/income-tax-regime-comparison-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "advance-tax-calculator",
+        "name": "Advance Tax Calculator",
+        "url": "/calculators/advance-tax-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "gst-seller-calculator",
+        "name": "GST Calculator for Sellers",
+        "url": "/calculators/gst-seller-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "tds-calculator",
+        "name": "TDS Calculator",
+        "url": "/calculators/tds-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "capital-gains-tax-calculator",
+        "name": "Capital Gains Tax Calculator",
+        "url": "/calculators/capital-gains-tax-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "capital-gains-tax-advanced-calculator",
+        "name": "Capital Gains Tax Advanced Calculator",
+        "url": "/calculators/capital-gains-tax-advanced-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "tax-saving-investment-calculator",
+        "name": "Tax Saving Investment Calculator",
+        "url": "/calculators/tax-saving-investment-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "section-80c-calculator",
+        "name": "Section 80C Calculator",
+        "url": "/calculators/section-80c-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "section-80d-calculator",
+        "name": "Section 80D Calculator",
+        "url": "/calculators/section-80d-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "hra-exemption-calculator",
+        "name": "HRA Exemption Calculator",
+        "url": "/calculators/hra-exemption-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "tax-strategy-wizard",
+        "name": "The Sovereign Shield: Tax Strategy Wizard",
+        "url": "/calculators/tax-strategy-wizard",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "ctc-calculator",
+        "name": "CTC to In-Hand Salary Calculator",
+        "url": "/calculators/ctc-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "salary-slip-generator",
+        "name": "Salary Slip Generator (PDF)",
+        "url": "/calculators/salary-slip-generator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "da-arrears-calculator",
+        "name": "DA Arrears Calculator",
+        "url": "/calculators/da-arrears-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "gratuity-calculator",
+        "name": "Gratuity Calculator (New Labour Code 2025)",
+        "url": "/calculators/gratuity-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": "2025"
+      },
+      {
+        "id": "8th-pay-commission-calculator",
+        "name": "8th Pay Commission Salary Calculator",
+        "url": "/calculators/8th-pay-commission-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "stamp-duty-calculator",
+        "name": "Stamp Duty Calculator All States",
+        "url": "/calculators/stamp-duty-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "capital-gains-tax-calculator",
+        "name": "Capital Gains Tax Calculator 2026",
+        "url": "/calculators/capital-gains-tax-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": "2026"
+      },
+      {
+        "id": "pension-calculator",
+        "name": "Pension Calculator",
+        "url": "/calculators/pension-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "inflation-adjusted-sip-calculator",
+        "name": "Inflation-Adjusted SIP & Retirement Planner",
+        "url": "/calculators/inflation-adjusted-sip-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "human-life-value-calculator",
+        "name": "Human Life Value Calculator",
+        "url": "/calculators/human-life-value-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "nps-return-calculator",
+        "name": "NPS Return Calculator",
+        "url": "/calculators/nps-return-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "epf-calculator",
+        "name": "EPF Calculator",
+        "url": "/calculators/epf-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "profit-margin-calculator",
+        "name": "Profit Margin Calculator",
+        "url": "/calculators/profit-margin-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "inventory-turnover-calculator",
+        "name": "Inventory Turnover Calculator",
+        "url": "/calculators/inventory-turnover-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "debt-equity-calculator",
+        "name": "Debt-Equity Calculator",
+        "url": "/calculators/debt-equity-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "rent-vs-buy-calculator",
+        "name": "Rent vs Buy Calculator",
+        "url": "/calculators/rent-vs-buy-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "rent-vs-buy-advanced-calculator",
+        "name": "Rent vs Buy Advanced Calculator",
+        "url": "/calculators/rent-vs-buy-advanced-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "property-investment-calculator",
+        "name": "Property Investment Calculator",
+        "url": "/calculators/property-investment-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "stamp-duty-calculator",
+        "name": "Stamp Duty Calculator",
+        "url": "/calculators/stamp-duty-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "property-registration-calculator",
+        "name": "Property Registration Calculator",
+        "url": "/calculators/property-registration-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "property-registration-charges-calculator",
+        "name": "Property Registration Charges Calculator",
+        "url": "/calculators/property-registration-charges-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "term-insurance-calculator",
+        "name": "Term Insurance Calculator",
+        "url": "/calculators/term-insurance-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "health-insurance-calculator",
+        "name": "Health Insurance Calculator",
+        "url": "/calculators/health-insurance-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "bank-charges-analyzer",
+        "name": "Bank Charges & Penalty Analyzer",
+        "url": "/calculators/bank-charges-analyzer",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "bank-ifsc-finder",
+        "name": "Bank IFSC/MICR Finder",
+        "url": "/calculators/bank-ifsc-finder",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "atm-locator",
+        "name": "ATM Locator",
+        "url": "/calculators/atm-locator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "bank-holiday-calendar",
+        "name": "Bank Holiday Calendar",
+        "url": "/calculators/bank-holiday-calendar",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "interest-rates-comparison",
+        "name": "Interest Rates Comparison",
+        "url": "/calculators/interest-rates-comparison",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "savings-account-calculator",
+        "name": "Savings Account Calculator",
+        "url": "/calculators/savings-account-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "currency-converter",
+        "name": "Currency Converter",
+        "url": "/calculators/currency-converter",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "upi-failure-troubleshooter",
+        "name": "UPI Failure Troubleshooter",
+        "url": "/calculators/upi-failure-troubleshooter",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "credit-card-finder",
+        "name": "Credit Card Finder & Score Estimator",
+        "url": "/calculators/credit-card-finder",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "take-home-salary-calculator",
+        "name": "Take Home Salary Calculator",
+        "url": "/calculators/take-home-salary-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "step-up-sip-calculator",
+        "name": "The Step-up Wealth Multiplier",
+        "url": "/calculators/step-up-sip-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "inflation-adjusted-sip-calculator",
+        "name": "Inflation-Adjusted SIP & Retirement Planner",
+        "url": "/calculators/inflation-adjusted-sip-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "rent-vs-buy-advanced-calculator",
+        "name": "Rent vs Buy Advanced Calculator",
+        "url": "/calculators/rent-vs-buy-advanced-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "gold-etf-vs-physical-calculator",
+        "name": "Gold ETF vs Physical Gold ROI Calculator",
+        "url": "/calculators/gold-etf-vs-physical-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "income-tax-regime-comparison-calculator",
+        "name": "Income Tax Regime Comparison Calculator",
+        "url": "/calculators/income-tax-regime-comparison-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "capital-gains-tax-advanced-calculator",
+        "name": "Capital Gains Tax Advanced Calculator",
+        "url": "/calculators/capital-gains-tax-advanced-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "gst-seller-calculator",
+        "name": "GST Calculator for Sellers",
+        "url": "/calculators/gst-seller-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "virtual-card-issuer",
+        "name": "Virtual Card Issuer",
+        "url": "/calculators/virtual-card-issuer",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "bnpl-calculator",
+        "name": "Buy Now Pay Later (BNPL) Calculator",
+        "url": "/calculators/bnpl-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "p2p-lending-calculator",
+        "name": "Peer-to-Peer Lending Calculator",
+        "url": "/calculators/p2p-lending-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "xirr-tracker",
+        "name": "XIRR Tracker for Irregular Investments",
+        "url": "/calculators/xirr-tracker",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "dividend-yield-calculator",
+        "name": "Dividend Yield & Reinvestment Calculator",
+        "url": "/calculators/dividend-yield-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "asset-allocation-planner",
+        "name": "Asset Allocation Planner",
+        "url": "/calculators/asset-allocation-planner",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "risk-appetite-assessment",
+        "name": "Risk Appetite Assessment Tool",
+        "url": "/calculators/risk-appetite-assessment",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "crowdfunding-investment-portal",
+        "name": "Crowdfunding Startup Investment Portal",
+        "url": "/calculators/crowdfunding-investment-portal",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "digital-wealth-robo-advisor",
+        "name": "Digital Wealth Robo-Advisor",
+        "url": "/calculators/digital-wealth-robo-advisor",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "stable-return-fixed-income-aggregator",
+        "name": "Stable-Return Fixed-Income Aggregator",
+        "url": "/calculators/stable-return-fixed-income-aggregator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "crypto-tax-estimator",
+        "name": "Crypto Tax Estimator",
+        "url": "/calculators/crypto-tax-estimator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "nri-stock-investment-dashboard",
+        "name": "US/NRI Stock Investment Dashboard",
+        "url": "/calculators/nri-stock-investment-dashboard",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "brokerage-calculator",
+        "name": "Brokerage Calculator",
+        "url": "/calculators/brokerage-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "margin-trading-calculator",
+        "name": "Margin Trading Calculator",
+        "url": "/calculators/margin-trading-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "commodity-margin-calculator",
+        "name": "Commodity Margin Calculator",
+        "url": "/calculators/commodity-margin-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "forex-margin-calculator",
+        "name": "Forex Margin Calculator",
+        "url": "/calculators/forex-margin-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "forex-pip-calculator",
+        "name": "Forex Pip Calculator",
+        "url": "/calculators/forex-pip-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "financial-goal-calculator",
+        "name": "Financial Goal Calculator",
+        "url": "/calculators/financial-goal-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "inflation-calculator",
+        "name": "Inflation Calculator",
+        "url": "/calculators/inflation-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "interest-rate-converter",
+        "name": "Interest Rate Converter",
+        "url": "/calculators/interest-rate-converter",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "lcm-hcf-calculator",
+        "name": "LCM and HCF Calculator",
+        "url": "/calculators/lcm-hcf-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      },
+      {
+        "id": "gram-to-tola-converter",
+        "name": "Gram to Tola Converter",
+        "url": "/calculators/gram-to-tola-converter",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": ""
+      }
+    ],
+    "componentCount": 137,
+    "staleNamed": [
+      {
+        "id": "loan-calculator",
+        "name": "Advanced Loan Calculator 2024",
+        "url": "/calculators/loan-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": "2024"
+      },
+      {
+        "id": "gratuity-calculator",
+        "name": "Gratuity Calculator (New Labour Code 2025)",
+        "url": "/calculators/gratuity-calculator",
+        "lastUpdated": "",
+        "hasMethodology": false,
+        "nameYear": "2025"
+      }
+    ]
+  }
+}

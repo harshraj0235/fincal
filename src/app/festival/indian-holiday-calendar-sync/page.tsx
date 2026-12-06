@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './IndianHolidayCalendarSyncClient';
 
 export const metadata: Metadata = {
-  title: 'Indian Holiday Calendar Sync | MoneyCal India',
-  description: "Explore Indian Holiday Calendar Sync on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Indian Holiday Calendar Sync",
+  description: "Sync All 38+ Indian Festivals to Google Calendar, Outlook & Apple Calendar in One Click",
   alternates: {
-    canonical: 'https://moneycal.in/festival/indian-holiday-calendar-sync'
+    canonical: 'https://moneycal.in/festival/indian-holiday-calendar-sync/'
   }
 };
 

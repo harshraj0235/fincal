@@ -85,10 +85,10 @@ export const SipCalculator: React.FC<SipSEOProps> = ({
           <p className="text-gray-600">{subtitle || 'Calculate your mutual fund returns with our advanced SIP calculator. Includes Step-Up SIP (annual increase) and Inflation-Adjusted (real wealth) calculations to help you plan your retirement and financial goals accurately.'}</p>
           
           <div className="flex items-center gap-3 mt-4 pt-4 border-t border-gray-100">
-            <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold">CFP</div>
+            <div className="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold">MC</div>
             <div>
-              <p className="text-sm font-bold text-gray-900">Reviewed by CFP Anjali Sharma</p>
-              <p className="text-xs text-gray-500">Certified Financial Planner | Updated: July 2026</p>
+              <p className="text-sm font-bold text-gray-900">Reviewed by the MoneyCal Editorial Team</p>
+              <p className="text-xs text-gray-500">Formula checked against the standard SIP future-value method | Updated: December 2026</p>
             </div>
           </div>
         </div>
@@ -173,12 +173,12 @@ export const SipCalculator: React.FC<SipSEOProps> = ({
           </p>
 
           <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-6 my-8 not-prose">
-            <h3 className="text-xl font-bold text-emerald-900 mt-0 mb-4">Expert Guide: Wealth Creation Secrets with SIP</h3>
+            <h3 className="text-xl font-bold text-emerald-900 mt-0 mb-4">How to Get the Most from a SIP</h3>
             <p className="text-emerald-800 mb-4">
-              As a Certified Financial Planner, I emphasize to my clients that SIPs are not just about saving; they are about disciplined wealth compounding. Here is my core strategy for 2026:
+              SIPs work through disciplined, long-term compounding. These principles apply to most equity SIP investors (this is general information, not personal advice):
             </p>
             <ul className="text-emerald-800 space-y-3 list-disc pl-5">
-              <li><strong>The Rule of 15-15-15:</strong> A ₹15,000 monthly SIP, growing at 15% per annum, over 15 years, creates a corpus of exactly ₹1 Crore. Your total investment is only ₹27 Lakhs, while the wealth gained is ₹73 Lakhs.</li>
+              <li><strong>The 15-15-15 illustration:</strong> If a ₹15,000 monthly SIP earned an assumed 15% a year for 15 years, it would grow to about ₹1 crore on a total investment of ₹27 lakh. Equity returns are not guaranteed; check the calculator with a lower rate too.</li>
               <li><strong>Never Stop During a Crash:</strong> When markets correct by 10% or 20%, investors panic and stop their SIPs. This is the worst mistake you can make. Market crashes are "sales" where you get more mutual fund units for the same ₹10,000. Keep the SIP running!</li>
               <li><strong>Always Step-Up:</strong> As your salary increases, your SIP must increase. Use our Step-Up SIP feature above to model a 10% annual increase. This single habit can double your final retirement corpus compared to a flat SIP.</li>
               <li><strong>Account for Inflation:</strong> ₹1 Crore today will not have the same purchasing power 20 years from now. With a 6% inflation rate, it will only feel like ₹31 Lakhs today. Always use the "Inflation Adjusted" toggle in our calculator to see your <i>real</i> wealth.</li>

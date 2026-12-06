@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './SIPInflationAdjustedCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'SIPInflation Adjusted Calculator | MoneyCal India',
-  description: "Explore SIPInflation Adjusted Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "SIP Inflation-Adjusted Calculator",
+  description: "Calculate inflation-adjusted returns for SIP investments. Understand how inflation affects your real returns and purchasing power over time.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/sipinflation-adjusted-calculator'
+    canonical: 'https://moneycal.in/finance-tools/sipinflation-adjusted-calculator/'
   }
 };
 

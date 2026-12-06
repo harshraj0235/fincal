@@ -17,32 +17,49 @@ interface TaxYearData {
 }
 
 const TaxYearComparisonSliderTool: React.FC = () => {
-  const [currentYear, setCurrentYear] = useState<string>('2024-25');
-  const [compareYear, setCompareYear] = useState<string>('2023-24');
+  const [currentYear, setCurrentYear] = useState<string>('2026-27');
+  const [compareYear, setCompareYear] = useState<string>('2024-25');
   const [income, setIncome] = useState<number>(1000000);
   const [deductions, setDeductions] = useState<number>(150000);
   const [showDetailedBreakdown, setShowDetailedBreakdown] = useState<boolean>(false);
 
+  // New tax regime slab rates by financial year (slab tax only, before 87A rebate, surcharge and cess).
+  // FY 2025-26 onward: Finance Act 2025 (unchanged by Budget 2026). FY 2024-25: Finance (No. 2) Act 2024.
+  // FY 2023-24: Finance Act 2023. Full tax with rebate and cess: src/lib/tax/incomeTax.ts.
   const taxSlabs = {
+    '2026-27': [
+      { min: 0, max: 400000, rate: 0, surcharge: 0 },
+      { min: 400000, max: 800000, rate: 0.05, surcharge: 0 },
+      { min: 800000, max: 1200000, rate: 0.10, surcharge: 0 },
+      { min: 1200000, max: 1600000, rate: 0.15, surcharge: 0 },
+      { min: 1600000, max: 2000000, rate: 0.20, surcharge: 0 },
+      { min: 2000000, max: 2400000, rate: 0.25, surcharge: 0 },
+      { min: 2400000, max: Infinity, rate: 0.30, surcharge: 0 }
+    ],
+    '2025-26': [
+      { min: 0, max: 400000, rate: 0, surcharge: 0 },
+      { min: 400000, max: 800000, rate: 0.05, surcharge: 0 },
+      { min: 800000, max: 1200000, rate: 0.10, surcharge: 0 },
+      { min: 1200000, max: 1600000, rate: 0.15, surcharge: 0 },
+      { min: 1600000, max: 2000000, rate: 0.20, surcharge: 0 },
+      { min: 2000000, max: 2400000, rate: 0.25, surcharge: 0 },
+      { min: 2400000, max: Infinity, rate: 0.30, surcharge: 0 }
+    ],
     '2024-25': [
+      { min: 0, max: 300000, rate: 0, surcharge: 0 },
+      { min: 300000, max: 700000, rate: 0.05, surcharge: 0 },
+      { min: 700000, max: 1000000, rate: 0.10, surcharge: 0 },
+      { min: 1000000, max: 1200000, rate: 0.15, surcharge: 0 },
+      { min: 1200000, max: 1500000, rate: 0.20, surcharge: 0 },
+      { min: 1500000, max: Infinity, rate: 0.30, surcharge: 0 }
+    ],
+    '2023-24': [
       { min: 0, max: 300000, rate: 0, surcharge: 0 },
       { min: 300000, max: 600000, rate: 0.05, surcharge: 0 },
       { min: 600000, max: 900000, rate: 0.10, surcharge: 0 },
       { min: 900000, max: 1200000, rate: 0.15, surcharge: 0 },
       { min: 1200000, max: 1500000, rate: 0.20, surcharge: 0 },
       { min: 1500000, max: Infinity, rate: 0.30, surcharge: 0 }
-    ],
-    '2023-24': [
-      { min: 0, max: 250000, rate: 0, surcharge: 0 },
-      { min: 250000, max: 500000, rate: 0.05, surcharge: 0 },
-      { min: 500000, max: 1000000, rate: 0.20, surcharge: 0 },
-      { min: 1000000, max: Infinity, rate: 0.30, surcharge: 0 }
-    ],
-    '2022-23': [
-      { min: 0, max: 250000, rate: 0, surcharge: 0 },
-      { min: 250000, max: 500000, rate: 0.05, surcharge: 0 },
-      { min: 500000, max: 1000000, rate: 0.20, surcharge: 0 },
-      { min: 1000000, max: Infinity, rate: 0.30, surcharge: 0 }
     ]
   };
 
@@ -68,14 +85,22 @@ const TaxYearComparisonSliderTool: React.FC = () => {
     const effectiveRate = taxableIncome > 0 ? (taxAmount / taxableIncome) * 100 : 0;
     
     const changes = [];
-    if (year === '2024-25') {
-      changes.push('New tax regime with 6 slabs');
-      changes.push('Higher basic exemption limit');
-      changes.push('Reduced tax rates for middle income');
+    if (year === '2026-27') {
+      changes.push('Slabs unchanged by Budget 2026');
+      changes.push('Income-tax Act, 2025 applies from 1 April 2026');
+      changes.push('87A rebate: no tax up to ₹12 lakh taxable income');
+    } else if (year === '2025-26') {
+      changes.push('Seven slabs; nil up to ₹4 lakh, 25% band added');
+      changes.push('87A rebate raised to ₹60,000 (income up to ₹12 lakh)');
+      changes.push('Standard deduction ₹75,000');
+    } else if (year === '2024-25') {
+      changes.push('5% band widened to ₹3–7 lakh');
+      changes.push('Standard deduction raised to ₹75,000');
+      changes.push('87A rebate up to ₹7 lakh');
     } else if (year === '2023-24') {
-      changes.push('Standard 4-slab structure');
-      changes.push('Rebate under section 87A');
-      changes.push('Standard deduction available');
+      changes.push('New regime became the default');
+      changes.push('87A rebate up to ₹7 lakh');
+      changes.push('Standard deduction ₹50,000 allowed in new regime');
     }
 
     return {
@@ -184,9 +209,10 @@ const TaxYearComparisonSliderTool: React.FC = () => {
                     onChange={(e) => setCurrentYear(e.target.value)}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
                   >
-                    <option value="2024-25">2024-25 (New Regime)</option>
-                    <option value="2023-24">2023-24</option>
-                    <option value="2022-23">2022-23</option>
+                    <option value="2026-27">FY 2026-27</option>
+                    <option value="2025-26">FY 2025-26</option>
+                    <option value="2024-25">FY 2024-25</option>
+                    <option value="2023-24">FY 2023-24</option>
                   </select>
                 </div>
                 <div>
@@ -198,9 +224,10 @@ const TaxYearComparisonSliderTool: React.FC = () => {
                     onChange={(e) => setCompareYear(e.target.value)}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                   >
-                    <option value="2023-24">2023-24</option>
-                    <option value="2024-25">2024-25 (New Regime)</option>
-                    <option value="2022-23">2022-23</option>
+                    <option value="2026-27">FY 2026-27</option>
+                    <option value="2025-26">FY 2025-26</option>
+                    <option value="2024-25">FY 2024-25</option>
+                    <option value="2023-24">FY 2023-24</option>
                   </select>
                 </div>
               </div>

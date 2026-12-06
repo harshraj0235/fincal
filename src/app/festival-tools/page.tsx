@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './FestivalToolsClient';
 
 export const metadata: Metadata = {
-  title: 'Festival & Muhurat Tools | MoneyCal',
+  title: 'Festival & Muhurat Tools',
   description: 'Find auspicious dates, panchang details, and plan your festival budget easily.',
   alternates: {
-    canonical: 'https://moneycal.in/festival-tools'
+    canonical: 'https://moneycal.in/festival-tools/'
   }
 };
 

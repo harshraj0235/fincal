@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './HomeInvestopediaClient';
 
 export const metadata: Metadata = {
-  title: 'Home Investopedia | MoneyCal India',
+  title: 'Home Investopedia',
   description: "Explore Home Investopedia on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/home-investopedia'
+    canonical: 'https://moneycal.in/home-investopedia/'
   }
 };
 

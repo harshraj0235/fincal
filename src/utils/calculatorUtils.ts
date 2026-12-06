@@ -1,3 +1,4 @@
+import { taxOnTaxableIncome, STANDARD_DEDUCTION } from '@/lib/tax/incomeTax';
 // Format currency in Indian Rupee format
 export const formatCurrency = (amount: number): string => {
   // Format as Indian currency (with commas at thousands, lakhs, crores)
@@ -313,7 +314,7 @@ export const calculateIncomeTax = (
   taxRegime: 'old' | 'new',
   ageCategory: 'below60' | '60to80' | 'above80',
   deductions: DeductionsType,
-  selectedFY: '2024-25' | '2025-26' | '2026-27' = '2026-27'
+  selectedFY: '2025-26' | '2026-27' = '2026-27'
 ): {
   taxableIncome: number;
   totalDeductions: number;
@@ -323,20 +324,11 @@ export const calculateIncomeTax = (
   surcharge: number;
   cess: number;
   totalTax: number;
+  breakup: { standardDeduction: number; totalDeductions: number; taxBeforeCess: number; rebate87A: number; surcharge: number; cess: number };
 } => {
-  const cacheKey = `tax_${annualIncome}_${taxRegime}_${ageCategory}_${JSON.stringify(deductions)}_${selectedFY}`;
-
-  const cached = calculationCache[cacheKey];
-  if (cached) {
-    return cached as any;
-  }
-
-  // Standard Deduction logic
-  const stdDed = (selectedFY === '2026-27' || selectedFY === '2025-26' || selectedFY === '2024-25') 
-    ? (taxRegime === 'new' ? 75000 : 50000) 
-    : 50000;
-
-  // Calculate total deductions
+  // Slabs, 87A rebate with marginal relief, surcharge with marginal relief and cess all come from the
+  // tested engine in src/lib/tax/incomeTax.ts (see growth/test/tax-module.test.mjs).
+  const stdDed = Math.min(STANDARD_DEDUCTION[taxRegime], Math.max(0, annualIncome));
   let totalDeductions = stdDed;
   if (taxRegime === 'old') {
     totalDeductions += Math.min(deductions.section80C, 150000);
@@ -345,141 +337,20 @@ export const calculateIncomeTax = (
     totalDeductions += deductions.hra;
     totalDeductions += Math.min(deductions.housingLoanInterest, 200000);
   }
-
-  // Calculate taxable income
   const taxableIncome = Math.max(0, annualIncome - totalDeductions);
-
-  // Define tax slabs
-  const taxSlabs: Array<{ label: string; amount: number; rate: number; tax: number }> = [];
-  let remainingIncome = taxableIncome;
-  let totalTaxLiability = 0;
-
-  if (taxRegime === 'old') {
-    // Old regime tax slabs (Static across years for simplicity as they rarely change)
-    const exemptionLimit = ageCategory === 'above80' ? 500000 : (ageCategory === '60to80' ? 300000 : 250000);
-    
-    // Slab 1: Exemption
-    const s1 = Math.min(remainingIncome, exemptionLimit);
-    taxSlabs.push({ label: `0 - ${exemptionLimit / 100000}L`, amount: s1, rate: 0, tax: 0 });
-    remainingIncome -= s1;
-
-    // Slab 2: 5% (up to 5L)
-    if (remainingIncome > 0) {
-      const s2 = Math.min(remainingIncome, 500000 - exemptionLimit);
-      const tax = s2 * 0.05;
-      taxSlabs.push({ label: `${exemptionLimit / 100000}L - 5L`, amount: s2, rate: 5, tax });
-      totalTaxLiability += tax;
-      remainingIncome -= s2;
-    }
-
-    // Slab 3: 20% (5 - 10L)
-    if (remainingIncome > 0) {
-      const s3 = Math.min(remainingIncome, 500000);
-      const tax = s3 * 0.2;
-      taxSlabs.push({ label: `5L - 10L`, amount: s3, rate: 20, tax });
-      totalTaxLiability += tax;
-      remainingIncome -= s3;
-    }
-
-    // Slab 4: 30% (Above 10L)
-    if (remainingIncome > 0) {
-      const tax = remainingIncome * 0.3;
-      taxSlabs.push({ label: `Above 10L`, amount: remainingIncome, rate: 30, tax });
-      totalTaxLiability += tax;
-    }
-  } else {
-    // New Regime
-    if (selectedFY === '2026-27') {
-      // New Income Tax Act 2025 Slabs
-      const slabs = [
-        { limit: 400000, rate: 0, label: '0 - 4L' },
-        { limit: 400000, rate: 5, label: '4L - 8L' },
-        { limit: 400000, rate: 10, label: '8L - 12L' },
-        { limit: 400000, rate: 15, label: '12L - 16L' },
-        { limit: 400000, rate: 20, label: '16L - 20L' },
-        { limit: 400000, rate: 25, label: '20L - 24L' },
-        { limit: Infinity, rate: 30, label: 'Above 24L' }
-      ];
-      slabs.forEach(s => {
-        if (remainingIncome > 0) {
-          const amt = Math.min(remainingIncome, s.limit);
-          const tax = amt * (s.rate / 100);
-          taxSlabs.push({ label: s.label, amount: amt, rate: s.rate, tax });
-          totalTaxLiability += tax;
-          remainingIncome -= amt;
-        }
-      });
-    } else {
-      // FY 2024-25 & 2025-26 Slabs
-      const slabs = [
-        { limit: 300000, rate: 0, label: '0 - 3L' },
-        { limit: 300000, rate: 5, label: '3L - 6L' },
-        { limit: 300000, rate: 10, label: '6L - 9L' },
-        { limit: 300000, rate: 15, label: '9L - 12L' },
-        { limit: 300000, rate: 20, label: '12L - 15L' },
-        { limit: Infinity, rate: 30, label: 'Above 15L' }
-      ];
-      // Note: Fixing the logic for slabs above 12L
-      slabs.forEach((s, idx) => {
-        if (remainingIncome > 0) {
-          const limit = (idx === 2) ? 300000 : s.limit; // Manual fix for the array typo
-          const amt = Math.min(remainingIncome, limit);
-          const tax = amt * (s.rate / 100);
-          taxSlabs.push({ label: s.label, amount: amt, rate: s.rate, tax });
-          totalTaxLiability += tax;
-          remainingIncome -= amt;
-        }
-      });
-    }
-  }
-
-  // Rebate u/s 87A
-  let taxBeforeCess = totalTaxLiability;
-  let rebate87A = 0;
-  if (taxRegime === 'new') {
-    if (selectedFY === '2026-27' && annualIncome <= 1275000) {
-      rebate87A = totalTaxLiability;
-      totalTaxLiability = 0; // Effectively nil including standard deduction
-    } else if (selectedFY !== '2026-27' && annualIncome <= 775000) {
-      rebate87A = totalTaxLiability;
-      totalTaxLiability = 0;
-    }
-  } else if (taxRegime === 'old' && taxableIncome <= 500000) {
-    rebate87A = totalTaxLiability;
-    totalTaxLiability = 0; // Max rebate ₹12,500
-  }
-
-  // Calculate surcharge (High Income) - Optimized for Budget 2024/2026
-  let surcharge = 0;
-  if (taxableIncome > 5000000) {
-    const sRate = taxableIncome > 20000000 ? 0.25 : (taxableIncome > 10000000 ? 0.15 : 0.10);
-    surcharge = totalTaxLiability * sRate;
-  }
-
-  // Cess (4%)
-  const cess = (totalTaxLiability + surcharge) * 0.04;
-  const totalTax = totalTaxLiability + surcharge + cess;
-  const effectiveTaxRate = annualIncome > 0 ? (totalTax / annualIncome) * 100 : 0;
-
-  const result = {
+  const r = taxOnTaxableIncome(taxableIncome, taxRegime, ageCategory, `FY ${selectedFY}`);
+  const totalTax = r.totalTax;
+  return {
     taxableIncome,
     totalDeductions,
-    taxLiability: totalTaxLiability,
-    effectiveTaxRate,
-    taxSlabs,
-    surcharge,
-    cess,
+    taxLiability: r.tax,
+    effectiveTaxRate: annualIncome > 0 ? (totalTax / annualIncome) * 100 : 0,
+    taxSlabs: r.slabs,
+    surcharge: r.surcharge,
+    cess: r.cess,
     totalTax,
-    breakup: {
-      standardDeduction: stdDed,
-      totalDeductions: totalDeductions,
-      taxBeforeCess: taxBeforeCess,
-      rebate87A: rebate87A
-    }
+    breakup: { standardDeduction: stdDed, totalDeductions, taxBeforeCess: r.slabTax, rebate87A: r.rebate, surcharge: r.surcharge, cess: r.cess },
   };
-
-  calculationCache[cacheKey] = result;
-  return result;
 };
 
 // Clear cache when it gets too large

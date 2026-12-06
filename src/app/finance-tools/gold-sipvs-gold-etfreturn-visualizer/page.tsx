@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GoldSIPVsGoldETFReturnVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'Gold SIPVs Gold ETFReturn Visualizer | MoneyCal India',
-  description: "Explore Gold SIPVs Gold ETFReturn Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Gold SIP vs Gold ETF Return Visualizer",
+  description: "Compare Gold SIP and Gold ETF investment strategies. Analyze returns, expense ratios, and choose the optimal gold investment approach for your financial…",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/gold-sipvs-gold-etfreturn-visualizer'
+    canonical: 'https://moneycal.in/finance-tools/gold-sipvs-gold-etfreturn-visualizer/'
   }
 };
 

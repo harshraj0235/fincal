@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './QRCodePaymentsClient';
 
 export const metadata: Metadata = {
-  title: 'QRCode Payments | MoneyCal India',
-  description: "Explore QRCode Payments on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "QR Code Payments Guide",
+  description: "QR code = Quick Response code (square barcode). Merchant displays QR, you scan with UPI app (GPay/PhonePe), enter amount, pay.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/fintech/qrcode-payments'
+    canonical: 'https://moneycal.in/learn/fintech/qrcode-payments/'
   }
 };
 

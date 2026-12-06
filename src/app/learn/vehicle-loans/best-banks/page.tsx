@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './BestBanksClient';
 
 export const metadata: Metadata = {
-  title: 'Best Banks | MoneyCal India',
+  title: 'Best Banks',
   description: "Explore Best Banks on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/vehicle-loans/best-banks'
+    canonical: 'https://moneycal.in/learn/vehicle-loans/best-banks/'
   }
 };
 

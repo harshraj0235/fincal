@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './RetirementPlanningClient';
 
 export const metadata: Metadata = {
-  title: 'Retirement Planning | MoneyCal India',
-  description: "Explore Retirement Planning on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Retirement Planning",
+  description: "The 4% rule is the most popular retirement withdrawal strategy. It states: Withdraw 4% of your corpus in the first year, then adjust for inflation every…",
   alternates: {
-    canonical: 'https://moneycal.in/learn/insurance/retirement-planning'
+    canonical: 'https://moneycal.in/learn/insurance/retirement-planning/'
   }
 };
 

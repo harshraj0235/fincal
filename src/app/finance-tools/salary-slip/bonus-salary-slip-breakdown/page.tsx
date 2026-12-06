@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './BonusSalarySlipBreakdownClient';
 
 export const metadata: Metadata = {
-  title: 'Bonus Salary Slip Breakdown | MoneyCal India',
-  description: "Explore Bonus Salary Slip Breakdown on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Salary Slip Bonus → Excel Breakdown",
+  description: "Upload a salary slip PDF to auto-detect bonus, allowances, deductions, and export a structured Excel.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/salary-slip/bonus-salary-slip-breakdown'
+    canonical: 'https://moneycal.in/finance-tools/salary-slip/bonus-salary-slip-breakdown/'
   }
 };
 

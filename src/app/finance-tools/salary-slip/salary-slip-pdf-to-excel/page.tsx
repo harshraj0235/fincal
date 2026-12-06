@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './SalarySlipPdfToExcelClient';
 
 export const metadata: Metadata = {
-  title: 'Salary Slip Pdf To Excel | MoneyCal India',
-  description: "Explore Salary Slip Pdf To Excel on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Salary Slip PDF to Excel Converter",
+  description: "Drop your salary slip PDF below. Processing is instant, private, and happens in your browser. Export a clean Excel file in one click.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/salary-slip/salary-slip-pdf-to-excel'
+    canonical: 'https://moneycal.in/finance-tools/salary-slip/salary-slip-pdf-to-excel/'
   }
 };
 

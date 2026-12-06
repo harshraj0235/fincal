@@ -1,38 +1,24 @@
 "use client";
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
 
-import { motion, AnimatePresence } from 'framer-motion';
 import { Activity, Clock, CheckCircle, TrendingUp, ChevronRight } from 'lucide-react';
-import { fetchIpoData } from '@/services/ipoApi';
-import { IpoDetails, IpoResponse } from '@/types/ipo';
+import type { IpoDetails } from '@/types/ipo';
+
+/** The few fields the hub list shows; the server passes only these so the full IPO dataset stays off the client. */
+export type IpoSummary = Pick<IpoDetails, 'id' | 'slug' | 'name' | 'type' | 'status' | 'closeDate' | 'issueSize' | 'priceBand' | 'expectedGmp' | 'expectedGmpPercentage' | 'subscriptionStatus'>;
+type IpoSummaryResponse = { open: IpoSummary[]; upcoming: IpoSummary[]; closed: IpoSummary[] };
 
 import { ResponsiveAd } from '@/components/BannerAd';
 
-const IpoHub: React.FC = () => {
+const IpoHub: React.FC<{ initialData: IpoSummaryResponse }> = ({ initialData }) => {
     const [activeTab, setActiveTab] = useState<'all' | 'open' | 'upcoming' | 'closed'>('all');
     const [subTab, setSubTab] = useState<'all' | 'mainboard' | 'sme'>('all');
-    const [ipoData, setIpoData] = useState<IpoResponse | null>(null);
-    const [loading, setLoading] = useState(true);
+    const ipoData = initialData;
+    const loading = false;
 
-    useEffect(() => {
-        const loadData = async () => {
-            setLoading(true);
-            try {
-                const data = await fetchIpoData();
-                setIpoData(data);
-            } catch (error) {
-                console.error("Failed to fetch IPO data", error);
-            } finally {
-                setLoading(false);
-            }
-        };
-        loadData();
-    }, []);
-
-    const getActiveData = (): IpoDetails[] => {
-        if (!ipoData) return [];
-        let data: IpoDetails[];
+    const getActiveData = (): IpoSummary[] => {
+        let data: IpoSummary[];
         if (activeTab === 'all') {
             data = [...ipoData.open, ...ipoData.upcoming, ...ipoData.closed];
         } else {
@@ -163,15 +149,7 @@ const IpoHub: React.FC = () => {
                             <div className="w-12 h-12 border-4 border-slate-200 border-t-blue-600 rounded-full animate-spin"></div>
                         </div>
                     ) : (
-                        <AnimatePresence mode="wait">
-                            <motion.div
-                                key={activeTab}
-                                initial={{ opacity: 0, y: 10 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                exit={{ opacity: 0, y: -10 }}
-                                transition={{ duration: 0.2 }}
-                                className="space-y-6"
-                            >
+                            <div key={activeTab} className="mc-fade space-y-6">
                                 {getActiveData().length === 0 ? (
                                     <div className="text-center py-20 bg-white rounded-3xl border border-slate-200 shadow-sm">
                                         <Activity className="w-16 h-16 text-slate-300 mx-auto mb-4" />
@@ -265,8 +243,7 @@ const IpoHub: React.FC = () => {
                                 <div className="mt-10">
                                     <ResponsiveAd slot="ipo-hub-list-bottom" />
                                 </div>
-                            </motion.div>
-                        </AnimatePresence>
+                            </div>
                     )}
                 </div>
             </div>

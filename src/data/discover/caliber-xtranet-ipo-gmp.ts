@@ -3,7 +3,7 @@ import { DiscoverArticle } from './types';
 export const caliberXtranetIpoGmp: DiscoverArticle = {
     id: 'caliber-xtranet-ipo-gmp',
     slug: 'caliber-xtranet-ipo-gmp',
-    title: 'Got Caliber Mining or Xtranet IPO Allotment? This Shocking GMP Drop Changes Everything!',
+    title: 'Caliber Mining and Xtranet IPO: Allotment Status and What the GMP Drop Means',
     snippet: 'Investors of Caliber Mining and Xtranet Technologies are in for a wild ride. While allotment status is finally being finalized, the latest Grey Market Premium (GMP) signals a massive surprise for listing day. Read this before you plan your exit strategy.',
     coverImage: '/images/discover/ipo-caliber-xtranet-shock.png',
     author: 'MoneyCal Team',

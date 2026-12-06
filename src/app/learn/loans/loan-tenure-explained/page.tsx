@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './LoanTenureExplainedClient';
 
 export const metadata: Metadata = {
-  title: 'Loan Tenure Explained | MoneyCal India',
-  description: "Explore Loan Tenure Explained on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Understanding Loan Tenure",
+  description: "Loan tenure is the time period you have to repay your loan completely. It's one of the most important decisions - it affects your monthly EMI and total…",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/loan-tenure-explained'
+    canonical: 'https://moneycal.in/learn/loans/loan-tenure-explained/'
   }
 };
 

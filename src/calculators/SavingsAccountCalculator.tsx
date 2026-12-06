@@ -47,7 +47,7 @@ const injectSchema = () => {
         "name": "Is the maturity amount taxable?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, interest earned above ₹40,000 (₹50,000 for senior citizens) per annum is subject to TDS. Declare interest income in your ITR as per Indian tax rules."
+          "text": "Savings account interest is taxable at your slab rate, but banks do not deduct TDS on it. Under the old regime, Section 80TTA allows a deduction of up to ₹10,000 (Section 80TTB up to ₹50,000 for senior citizens, which also covers FD interest). Declare the interest in your ITR."
         }
       }
     ]
@@ -101,8 +101,10 @@ export const SavingsAccountCalculator: React.FC = () => {
     setFinalBalance(averageBalance + totalInt);
 
     // Taxability
-    setTaxable(totalInt > 40000);
-    setTds(totalInt > 40000 ? (totalInt - 40000) * 0.1 : 0);
+    // Banks do not deduct TDS on savings account interest. Old regime: Section 80TTA exempts up to ₹10,000 a year.
+    // `tds` holds the interest that stays taxable after 80TTA.
+    setTaxable(totalInt > 10000);
+    setTds(Math.max(0, totalInt - 10000));
   }, [averageBalance, interestRate, calculationPeriod, minimumBalance]);
 
   // Manual input handler for all fields
@@ -298,13 +300,13 @@ export const SavingsAccountCalculator: React.FC = () => {
                 <p className="text-xl font-bold text-neutral-900">{formatCurrency(finalBalance)}</p>
               </div>
               <div className="p-4 bg-white rounded-lg shadow-sm">
-                <p className="text-sm text-neutral-500 mb-1">Tax Deducted (TDS)</p>
+                <p className="text-sm text-neutral-500 mb-1">Taxable interest after 80TTA (old regime)</p>
                 <p className="text-xl font-bold text-[--error-600]">{taxable ? formatCurrency(tds) : "₹0"}</p>
               </div>
             </div>
             {taxable && (
               <div className="mt-2 text-xs text-[--error-700]">
-                Interest above ₹40,000 is taxable as per Indian Income Tax Act. TDS at 10% is deducted if PAN is submitted.
+                Interest above ₹10,000 a year is taxable at your slab rate under the old regime (Section 80TTA); under the new regime all of it is taxable. Banks do not deduct TDS on savings interest.
               </div>
             )}
           </div>
@@ -420,7 +422,7 @@ export const SavingsAccountCalculator: React.FC = () => {
                   Is savings account interest taxable in India?
                 </h3>
                 <p className="text-neutral-600">
-                  Yes, if total interest exceeds ₹40,000/year (₹50,000 for seniors), TDS applies. Claim exemption under Section 80TTA/80TTB if eligible.
+                  Yes, at your slab rate. Banks do not deduct TDS on savings account interest. Under the old regime, Section 80TTA exempts up to ₹10,000 a year (Section 80TTB up to ₹50,000 for senior citizens).
                 </p>
               </div>
               <div>

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './RamadanTimetableClient';
 
 export const metadata: Metadata = {
-  title: 'Ramadan Timetable | MoneyCal India',
-  description: "Explore Ramadan Timetable on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Ramadan 2026 Timetable",
+  description: "Accurate prayer times with multiple calculation methods. Download full month calendar, compare methods & plan your Ramadan worship.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/ramadan-timetable'
+    canonical: 'https://moneycal.in/festival/ramadan-timetable/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './HoliDateCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Holi Date Calculator | MoneyCal India',
-  description: "Explore Holi Date Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Holi 2026 Date Calculator",
+  description: "Find exact Holika Dahan time, Dhulandi date & Purnima timing for Delhi! Accurate astronomical calculations for perfect Holi celebration planning.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/holi-date-calculator'
+    canonical: 'https://moneycal.in/festival/holi-date-calculator/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './FestivalFinanceMoneyClient';
 
 export const metadata: Metadata = {
-  title: 'Festival Finance Money | MoneyCal India',
-  description: "Explore Festival Finance Money on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Festival Finance & Money Tools",
+  description: "Smart financial planning for festivals! Create festival saving plans, calculate Dhanteras gold investment ROI, plan EMI budgets, track cashback, and…",
   alternates: {
-    canonical: 'https://moneycal.in/festival-finance-money'
+    canonical: 'https://moneycal.in/festival-finance-money/'
   }
 };
 

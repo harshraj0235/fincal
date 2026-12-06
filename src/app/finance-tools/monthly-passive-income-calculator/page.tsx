@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MonthlyPassiveIncomeCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Monthly Passive Income Calculator | MoneyCal India',
+  title: 'Monthly Passive Income Calculator',
   description: "Explore Monthly Passive Income Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/monthly-passive-income-calculator'
+    canonical: 'https://moneycal.in/finance-tools/monthly-passive-income-calculator/'
   }
 };
 

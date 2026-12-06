@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './LoanEMICalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Loan EMICalculator | MoneyCal India',
-  description: "Explore Loan EMICalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Loan EMI Calculator",
+  description: "Calculate your loan EMI, total interest, and amortization schedule. Compare different scenarios and analyze prepayment benefits for better loan planning.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/loan-emicalculator'
+    canonical: 'https://moneycal.in/tools/loan-emicalculator/'
   }
 };
 

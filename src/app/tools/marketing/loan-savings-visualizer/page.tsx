@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './LoanSavingsVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'Loan Savings Visualizer | MoneyCal India',
-  description: "Explore Loan Savings Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Save Lakhs in Loan Interest",
+  description: "By simply adding ₹5,000 to your monthly EMI of a ₹50 Lakh loan at 8.5% for 20 years.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/marketing/loan-savings-visualizer'
+    canonical: 'https://moneycal.in/tools/marketing/loan-savings-visualizer/'
   }
 };
 

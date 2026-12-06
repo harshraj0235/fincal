@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './DesignCreatorToolsClient';
 
 export const metadata: Metadata = {
-  title: 'Design Creator Tools | MoneyCal India',
-  description: "Explore Design Creator Tools on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Festival Design & Creator Tools",
+  description: "Create stunning festival content! Design Diwali banners, Navratri invitations, greeting cards, social media posts, AI posters, rangoli patterns - all with…",
   alternates: {
-    canonical: 'https://moneycal.in/design-creator-tools'
+    canonical: 'https://moneycal.in/design-creator-tools/'
   }
 };
 

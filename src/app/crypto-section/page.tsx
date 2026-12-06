@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CryptoSectionClient';
 
 export const metadata: Metadata = {
-  title: 'Crypto Section | MoneyCal India',
-  description: "Explore Crypto Section on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Crypto in India",
+  description: "Latest news, guides, and tools for Indian crypto investors. Stay ahead in the world of digital assets!",
   alternates: {
-    canonical: 'https://moneycal.in/crypto-section'
+    canonical: 'https://moneycal.in/crypto-section/'
   }
 };
 

@@ -7,7 +7,7 @@ const BestBanks: React.FC = () => {
   const [loanAmount, setLoanAmount] = useState('medium');
 
   const lessonData = {
-    title: "Best Banks for Business Loans 2024 - Compare Interest Rates & Features | MoneyCal",
+    title: "Best Banks for Business Loans - Compare Interest Rates & Features | MoneyCal",
     category: "business-loans",
     currentLesson: "best-banks",
     breadcrumb: ['Learn', 'Business Loans', 'Best Banks']

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Learn Finance Free - Personal Finance Courses in Hindi & English | MoneyCal',
+  title: 'Learn Finance Free - Personal Finance Courses in Hindi & English',
   description: 'Free financial literacy courses - learn about loans, investing, taxation, credit score, insurance, mutual funds & more in Hindi & English.',
   keywords: 'learn finance free, financial literacy India, personal finance course Hindi, loan basics, investing course, tax guide India',
-  alternates: { canonical: 'https://moneycal.in/learn' }
+  alternates: { canonical: 'https://moneycal.in/learn/' }
 };
 
 const LEARN_CATEGORIES = [

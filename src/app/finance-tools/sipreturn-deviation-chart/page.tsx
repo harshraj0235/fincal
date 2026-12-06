@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './SIPReturnDeviationChartClient';
 
 export const metadata: Metadata = {
-  title: 'SIPReturn Deviation Chart | MoneyCal India',
-  description: "Explore SIPReturn Deviation Chart on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "SIP Return Deviation Chart",
+  description: "Analyze SIP performance variations and track return deviations over time. Visualize how market volatility affects your systematic investment plan returns.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/sipreturn-deviation-chart'
+    canonical: 'https://moneycal.in/finance-tools/sipreturn-deviation-chart/'
   }
 };
 

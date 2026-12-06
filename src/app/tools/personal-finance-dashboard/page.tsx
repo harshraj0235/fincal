@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './PersonalFinanceDashboardClient';
 
 export const metadata: Metadata = {
-  title: 'Personal Finance Dashboard | MoneyCal India',
-  description: "Explore Personal Finance Dashboard on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Personal Finance Dashboard",
+  description: "Comprehensive financial dashboard with Google Sheets integration. Track your income, expenses, investments, and net worth with real-time analytics.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/personal-finance-dashboard'
+    canonical: 'https://moneycal.in/tools/personal-finance-dashboard/'
   }
 };
 

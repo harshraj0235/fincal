@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MutualFundStarRatingsExplorerClient';
 
 export const metadata: Metadata = {
-  title: 'Mutual Fund Star Ratings Explorer | MoneyCal India',
-  description: "Explore Mutual Fund Star Ratings Explorer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Mutual Fund Star Ratings Explorer",
+  description: "Explore and compare mutual funds by star ratings, performance metrics, and risk levels. Find the best-rated funds for your investment portfolio with…",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/mutual-fund-star-ratings-explorer'
+    canonical: 'https://moneycal.in/finance-tools/mutual-fund-star-ratings-explorer/'
   }
 };
 

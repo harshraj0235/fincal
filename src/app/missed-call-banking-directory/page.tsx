@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import MissedCallBankingDirectory from './MissedCallBankingDirectoryClient';
 
 export const metadata: Metadata = {
-  title: 'MissedCallBankingDirectory | MoneyCal India',
+  title: 'MissedCallBankingDirectory',
   description: 'Free online MissedCallBankingDirectory tool by MoneyCal India.',
   alternates: {
-    canonical: 'https://moneycal.in/missed-call-banking-directory',
+    canonical: 'https://moneycal.in/missed-call-banking-directory/',
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './MutualFundTaxEfficiencyCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Mutual Fund Tax Efficiency Calculator | MoneyCal India',
-  description: "Explore Mutual Fund Tax Efficiency Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Mutual Fund Tax Efficiency Calculator",
+  description: "Calculate the tax efficiency of mutual funds and understand how taxes impact your investment returns.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/mutual-fund-tax-efficiency-calculator'
+    canonical: 'https://moneycal.in/finance-tools/mutual-fund-tax-efficiency-calculator/'
   }
 };
 

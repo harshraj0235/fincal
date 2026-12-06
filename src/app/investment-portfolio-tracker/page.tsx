@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './InvestmentPortfolioTrackerClient';
 
 export const metadata: Metadata = {
-  title: 'Investment Portfolio Tracker | MoneyCal India',
-  description: "Explore Investment Portfolio Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Investment Portfolio Tracker",
+  description: "Track your investment portfolio performance, calculate returns, and monitor your financial growth across stocks, mutual funds, ETFs, and more.",
   alternates: {
-    canonical: 'https://moneycal.in/investment-portfolio-tracker'
+    canonical: 'https://moneycal.in/investment-portfolio-tracker/'
   }
 };
 

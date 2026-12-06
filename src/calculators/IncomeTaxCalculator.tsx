@@ -34,7 +34,7 @@ const FAQ_DATA = [
 export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
   title, description, keywords, h1, subtitle, url, faqData, defaultSalary
 }) => {
-  const [selectedFY, setSelectedFY] = useState<'2024-25' | '2025-26' | '2026-27'>('2026-27');
+  const [selectedFY, setSelectedFY] = useState<'2025-26' | '2026-27'>('2026-27');
   const [annualIncome, setAnnualIncome] = useState<number>(defaultSalary || 1500000);
   const [age, setAge] = useState<'below60' | '60to80' | 'above80'>('below60');
   
@@ -120,7 +120,6 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
                       <select id="financialYear" value={selectedFY} onChange={(e) => setSelectedFY(e.target.value as any)} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500">
                         <option value="2026-27">FY 2026-27 (AY 2027-28)</option>
                         <option value="2025-26">FY 2025-26 (AY 2026-27)</option>
-                        <option value="2024-25">FY 2024-25 (AY 2025-26)</option>
                       </select>
                     </td>
                   </tr>

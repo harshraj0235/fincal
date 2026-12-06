@@ -1,6 +1,10 @@
 "use client";
 import React, { useState, useMemo } from 'react';
 import SEOHelmet from '@/components/SEOHelmet';
+import { DEFAULT_TAX_YEAR } from '@/lib/tax/incomeTax';
+import { computeCtc } from '@/lib/salary/ctc';
+import { CTC_LAKHS, ctcSlug } from '@/lib/salary/ctcScenarios';
+import Link from 'next/link';
 
 export const CtcCalculator: React.FC = () => {
   const [annualCtc, setAnnualCtc] = useState<number>(1000000);
@@ -9,70 +13,10 @@ export const CtcCalculator: React.FC = () => {
   const [includeEmployerPf, setIncludeEmployerPf] = useState<boolean>(true);
   const [includeGratuity, setIncludeGratuity] = useState<boolean>(true);
   const [professionalTax, setProfessionalTax] = useState<number>(200); // monthly
-  const [estimatedTds, setEstimatedTds] = useState<number>(0); // monthly
+  const [estimatedTds, setEstimatedTds] = useState<number>(0); // monthly, used only in manual mode
+  const [tdsMode, setTdsMode] = useState<'new' | 'old' | 'manual'>('new');
 
-  const calculations = useMemo(() => {
-    // Top-down calculation
-    const annualFixedCtc = annualCtc - variablePay;
-    
-    // Gratuity is approx 4.81% of Basic. Basic is a % of Fixed CTC minus PF/Gratuity.
-    // Simplified standard industry calculation:
-    // Basic = (Annual Fixed CTC) * Basic% 
-    // Employer PF = 12% of Basic
-    // Gratuity = 4.81% of Basic
-    
-    // We need to work backwards if Employer PF and Gratuity are part of Fixed CTC
-    // Fixed CTC = Gross Salary + Employer PF + Gratuity
-    // Gross Salary = Basic + HRA + Special Allowance
-    // Let's assume Basic is calculated as a % of Gross Salary for simplicity.
-    
-    // Approximating Gross Salary
-    let pfMultiplier = includeEmployerPf ? 0.12 : 0;
-    let gratuityMultiplier = includeGratuity ? 0.0481 : 0;
-    
-    // Fixed CTC = Gross + (Gross * Basic% * pfMultiplier) + (Gross * Basic% * gratuityMultiplier)
-    const basicRatio = basicPercent / 100;
-    const grossDivisor = 1 + (basicRatio * pfMultiplier) + (basicRatio * gratuityMultiplier);
-    
-    const annualGross = Math.round(annualFixedCtc / grossDivisor);
-    const annualBasic = Math.round(annualGross * basicRatio);
-    
-    const annualEmployerPf = Math.round(annualBasic * pfMultiplier);
-    const annualGratuity = Math.round(annualBasic * gratuityMultiplier);
-    
-    // Deductions from Gross to get In-hand
-    const annualEmployeePf = includeEmployerPf ? annualEmployerPf : 0; // Usually same as employer PF
-    const annualPt = professionalTax * 12;
-    const annualTds = estimatedTds * 12;
-    
-    const totalAnnualDeductions = annualEmployeePf + annualPt + annualTds;
-    const annualInHand = annualGross - totalAnnualDeductions;
-    
-    // Monthly breakdown
-    const monthlyGross = Math.round(annualGross / 12);
-    const monthlyBasic = Math.round(annualBasic / 12);
-    const monthlyEmployeePf = Math.round(annualEmployeePf / 12);
-    const monthlyInHand = Math.round(annualInHand / 12);
-
-    return {
-      annualFixedCtc,
-      annualGross,
-      annualBasic,
-      annualEmployerPf,
-      annualGratuity,
-      annualEmployeePf,
-      annualPt,
-      annualTds,
-      totalAnnualDeductions,
-      annualInHand,
-      monthlyGross,
-      monthlyBasic,
-      monthlyEmployeePf,
-      monthlyInHand,
-      monthlyPt: professionalTax,
-      monthlyTds: estimatedTds
-    };
-  }, [annualCtc, variablePay, basicPercent, includeEmployerPf, includeGratuity, professionalTax, estimatedTds]);
+  const calculations = useMemo(() => computeCtc({ annualCtc, variablePay, basicPercent, includeEmployerPf, includeGratuity, professionalTax, estimatedTds, tdsMode }), [annualCtc, variablePay, basicPercent, includeEmployerPf, includeGratuity, professionalTax, estimatedTds, tdsMode]);
 
   const formatCurrency = (amount: number) => {
     return new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(amount);
@@ -185,16 +129,34 @@ export const CtcCalculator: React.FC = () => {
                 </tr>
                 <tr>
                   <td className="py-3 pr-2 font-medium">
-                    <label htmlFor="estimatedTds">Est. Monthly TDS (Income Tax)</label>
+                    <label htmlFor="tdsMode">Income Tax (TDS)</label>
                   </td>
                   <td className="py-3">
-                    <input 
-                      id="estimatedTds"
-                      type="number" 
-                      value={estimatedTds} 
-                      onChange={(e) => setEstimatedTds(Number(e.target.value) || 0)}
+                    <select
+                      id="tdsMode"
+                      value={tdsMode}
+                      onChange={(e) => setTdsMode(e.target.value as 'new' | 'old' | 'manual')}
                       className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-[#3498db]"
-                    />
+                    >
+                      <option value="new">Auto: new regime ({DEFAULT_TAX_YEAR})</option>
+                      <option value="old">Auto: old regime ({DEFAULT_TAX_YEAR})</option>
+                      <option value="manual">Enter monthly TDS myself</option>
+                    </select>
+                    {tdsMode === 'manual' && (
+                      <input
+                        id="estimatedTds"
+                        type="number"
+                        aria-label="Monthly TDS"
+                        value={estimatedTds}
+                        onChange={(e) => setEstimatedTds(Number(e.target.value) || 0)}
+                        className="w-full mt-2 p-2 border border-gray-300 rounded focus:outline-none focus:border-[#3498db]"
+                      />
+                    )}
+                    {tdsMode !== 'manual' && (
+                      <p className="text-xs text-gray-500 mt-1">
+                        Annual tax on salary incl. variable pay, spread over 12 months. Old regime counts only employee PF (80C) and professional tax; add HRA, 80D or home-loan interest in the income tax calculator.
+                      </p>
+                    )}
                   </td>
                 </tr>
               </tbody>
@@ -338,6 +300,15 @@ export const CtcCalculator: React.FC = () => {
           <li><strong>Reduce Variable Component:</strong> Ask HR to increase the fixed portion and reduce the variable portion of your CTC.</li>
           <li><strong>Opt-out of PF (If eligible):</strong> If your basic salary is above ₹15,000, you can technically opt-out of EPF at the start of your career, though it's highly recommended to keep it for retirement savings and tax benefits under 80C.</li>
           <li><strong>Optimize Tax Regime:</strong> Use our Income Tax Calculator to check if the New Tax Regime or Old Tax Regime gives you lower TDS. Inform your employer at the start of the year.</li>
+        </ul>
+      </div>
+      <div className="mt-8">
+        <h2 className="text-xl font-semibold mb-2">In-hand salary for common CTCs</h2>
+        <p className="text-gray-600 mb-3">Worked monthly breakdowns under both tax regimes. <Link href="/salary/" className="text-blue-700 underline">See all</Link>.</p>
+        <ul className="flex flex-wrap gap-2">
+          {CTC_LAKHS.map((l) => (
+            <li key={l}><Link href={`/salary/${ctcSlug(l)}/`} className="block px-3 py-1 rounded-full border border-gray-300 text-sm hover:bg-gray-100">₹{l} lakh CTC</Link></li>
+          ))}
         </ul>
       </div>
     </div>

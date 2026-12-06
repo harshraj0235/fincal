@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './BudgetCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Budget Calculator | MoneyCal India',
-  description: "Explore Budget Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Budget Calculator",
+  description: "Create and manage your monthly budget with comprehensive tracking, analysis, and personalized recommendations for better financial health.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/budget-calculator'
+    canonical: 'https://moneycal.in/tools/budget-calculator/'
   }
 };
 

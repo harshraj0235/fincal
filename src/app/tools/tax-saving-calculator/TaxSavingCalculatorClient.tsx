@@ -1,6 +1,7 @@
 "use client";
 import React, { useCallback, useState } from 'react';
 
+import { taxOnTaxableIncome, STANDARD_DEDUCTION } from '@/lib/tax/incomeTax';
 import { Shield, IndianRupee, TrendingUp, Target, AlertCircle, PieChart } from 'lucide-react';
 
 const TaxSavingCalculator: React.FC = () => {
@@ -70,7 +71,8 @@ const TaxSavingCalculator: React.FC = () => {
       taxWithoutDeductions = calculateOldTax(annualIncome);
     } else {
       // New tax regime calculation
-      taxLiability = calculateNewTax(taxableIncome);
+      // Chapter VI-A deductions (80C, 80D, 24(b)…) are not allowed in the new regime.
+      taxLiability = calculateNewTax(annualIncome);
       taxWithoutDeductions = calculateNewTax(annualIncome);
     }
     
@@ -93,21 +95,15 @@ const TaxSavingCalculator: React.FC = () => {
     });
   }, [investments, userData]);
 
-  const calculateOldTax = (income: number) => {
-    if (income <= 250000) return 0;
-    if (income <= 500000) return (income - 250000) * 0.05;
-    if (income <= 1000000) return 12500 + (income - 500000) * 0.20;
-    return 112500 + (income - 1000000) * 0.30;
-  };
+  // Tax (after 87A rebate, surcharge and 4% cess) on gross salary, FY 2026-27 rules from the shared tax module.
+  // Old regime: ₹50,000 standard deduction plus the deductions passed in. New regime: ₹75,000 standard deduction only.
+  function calculateOldTax(incomeAfterDeductions: number) {
+    return taxOnTaxableIncome(Math.max(0, incomeAfterDeductions - STANDARD_DEDUCTION.old), 'old').totalTax;
+  }
 
-  const calculateNewTax = (income: number) => {
-    if (income <= 300000) return 0;
-    if (income <= 600000) return (income - 300000) * 0.05;
-    if (income <= 900000) return 15000 + (income - 600000) * 0.10;
-    if (income <= 1200000) return 45000 + (income - 900000) * 0.15;
-    if (income <= 1500000) return 90000 + (income - 1200000) * 0.20;
-    return 150000 + (income - 1500000) * 0.30;
-  };
+  function calculateNewTax(grossIncome: number) {
+    return taxOnTaxableIncome(Math.max(0, grossIncome - STANDARD_DEDUCTION.new), 'new').totalTax;
+  }
 
   React.useEffect(() => {
     calculateTaxSavings();

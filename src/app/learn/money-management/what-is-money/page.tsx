@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './WhatIsMoneyClient';
 
 export const metadata: Metadata = {
-  title: 'What Is Money | MoneyCal India',
+  title: 'What Is Money',
   description: "Explore What Is Money on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/money-management/what-is-money'
+    canonical: 'https://moneycal.in/learn/money-management/what-is-money/'
   }
 };
 

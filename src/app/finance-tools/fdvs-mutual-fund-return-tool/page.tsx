@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './FDVsMutualFundReturnToolClient';
 
 export const metadata: Metadata = {
-  title: 'FDVs Mutual Fund Return Tool | MoneyCal India',
-  description: "Explore FDVs Mutual Fund Return Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "FD vs Mutual Fund Return Tool",
+  description: "Compare FD vs Mutual Fund returns with tax implications. Understand which investment option works better for your financial goals.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/fdvs-mutual-fund-return-tool'
+    canonical: 'https://moneycal.in/finance-tools/fdvs-mutual-fund-return-tool/'
   }
 };
 

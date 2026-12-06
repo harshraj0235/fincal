@@ -4,10 +4,10 @@ import Link from 'next/link';
 import { BookOpen, ChevronRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Taxation - Learn Finance | MoneyCal India',
+  title: 'Taxation - Learn Finance',
   description: 'Learn everything about taxation with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/taxation'
+    canonical: 'https://moneycal.in/learn/taxation/'
   }
 };
 

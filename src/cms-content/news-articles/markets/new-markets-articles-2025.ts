@@ -734,8 +734,8 @@ export const fixedIncomeRisk2025: NewsGuideSection = {
     author: {
       name: "Saurabh Kumar",
       title: "Fixed Income & Asset Allocation Strategist, MoneyCal Team",
-      bio: "Specializing in debt markets, fixed income strategies, and optimal asset allocation. 13+ years experience managing debt portfolios. CFP (Certified Financial Planner), regular contributor to Outlook Money on retirement planning.",
-      credentials: ["CFP - Certified Financial Planner", "13+ Years Debt Markets", "Asset Allocation Expert", "Outlook Money Contributor"]
+      bio: "Specializing in debt markets, fixed income strategies, and optimal asset allocation. 13+ years experience managing debt portfolios. regular contributor to Outlook Money on retirement planning.",
+      credentials: ["13+ Years Debt Markets", "Asset Allocation Expert", "Outlook Money Contributor"]
     },
     sources: [
       { name: "RBI - Interest Rate Statistics", url: "https://www.rbi.org.in/Scripts/Statistics.aspx", credibility: "official" },

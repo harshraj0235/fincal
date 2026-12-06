@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import CustomInvoiceThemeCreator from './CustomInvoiceThemeCreator';
 
 export const metadata: Metadata = {
-  title: 'Custom Invoice Theme Creator | MoneyCal India',
+  title: 'Custom Invoice Theme Creator',
   description: 'Use our free Custom Invoice Theme Creator to calculate and plan your finances accurately.',
   alternates: {
-    canonical: 'https://moneycal.in/invoice-generator-business/custom-invoice-theme-creator'
+    canonical: 'https://moneycal.in/invoice-generator-business/custom-invoice-theme-creator/'
   }
 };
 

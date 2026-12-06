@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './RepaymentOptionsClient';
 
 export const metadata: Metadata = {
-  title: 'Repayment Options | MoneyCal India',
+  title: 'Repayment Options',
   description: "Explore Repayment Options on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/gold-loans/repayment-options'
+    canonical: 'https://moneycal.in/learn/gold-loans/repayment-options/'
   }
 };
 

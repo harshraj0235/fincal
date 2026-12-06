@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './NakshatraFestivalClient';
 
 export const metadata: Metadata = {
-  title: 'Nakshatra Festival | MoneyCal India',
-  description: "Explore Nakshatra Festival on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "⭐ Nakshatra Festival Calculator",
+  description: "Discover Your Birth Star (Nakshatra) for Any Festival Date | 27 Vedic Lunar Mansions",
   alternates: {
-    canonical: 'https://moneycal.in/festival/nakshatra-festival'
+    canonical: 'https://moneycal.in/festival/nakshatra-festival/'
   }
 };
 

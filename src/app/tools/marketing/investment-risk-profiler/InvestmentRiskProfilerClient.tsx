@@ -6,7 +6,6 @@ import {
     RefreshCcw, BrainCircuit
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import html2canvas from 'html2canvas';
 
 
 /* ─────────────────────────────────────────────────────────────────────────── */
@@ -120,7 +119,7 @@ export const InvestmentRiskProfiler: React.FC = () => {
         if (!resultRef.current) return;
         setIsExporting(true);
         try {
-            const canvas = await html2canvas(resultRef.current, { scale: 2, useCORS: true });
+            const canvas = await (await import('html2canvas')).default(resultRef.current, { scale: 2, useCORS: true });
             const link = document.createElement('a');
             link.download = `moneycal-risk-profile-${Date.now()}.png`;
             link.href = canvas.toDataURL('image/png');

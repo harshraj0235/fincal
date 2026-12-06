@@ -212,7 +212,7 @@ export const NscCalculator: React.FC = () => {
           <ul>
             <li><strong>Higher Rates:</strong> Historically, NSC offers 0.5% to 1.0% higher interest rates than top-tier PSU banks like SBI or PNB for the 5-year tenure.</li>
             <li><strong>Sovereign Guarantee:</strong> Bank FDs are only insured up to ₹5 Lakhs by DICGC. NSC is backed directly by the Government of India, making it 100% risk-free regardless of the invested amount.</li>
-            <li><strong>TDS:</strong> Banks deduct 10% TDS on FD interest if it exceeds ₹40,000. <strong>There is NO TDS deducted on NSC maturity</strong>. It is the investor's responsibility to declare the interest and pay tax.</li>
+            <li><strong>TDS:</strong> Banks deduct 10% TDS on FD interest if it exceeds ₹50,000 a year (₹1 lakh for senior citizens). <strong>There is NO TDS deducted on NSC maturity</strong>. It is the investor's responsibility to declare the interest and pay tax.</li>
           </ul>
 
           <div className="bg-gray-100 p-4 rounded-lg my-4 text-sm border-l-4 border-gray-400 not-prose">

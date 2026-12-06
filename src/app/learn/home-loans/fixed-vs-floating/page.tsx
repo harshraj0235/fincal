@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './FixedVsFloatingClient';
 
 export const metadata: Metadata = {
-  title: 'Fixed Vs Floating | MoneyCal India',
+  title: 'Fixed Vs Floating',
   description: "Explore Fixed Vs Floating on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/home-loans/fixed-vs-floating'
+    canonical: 'https://moneycal.in/learn/home-loans/fixed-vs-floating/'
   }
 };
 

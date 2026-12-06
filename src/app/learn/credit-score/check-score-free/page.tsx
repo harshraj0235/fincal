@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CheckScoreFreeClient';
 
 export const metadata: Metadata = {
-  title: 'Check Score Free | MoneyCal India',
+  title: 'Check Score Free',
   description: "Explore Check Score Free on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-score/check-score-free'
+    canonical: 'https://moneycal.in/learn/credit-score/check-score-free/'
   }
 };
 

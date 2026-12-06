@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './AMCFeeAnalyzerToolClient';
 
 export const metadata: Metadata = {
-  title: 'AMCFee Analyzer Tool | MoneyCal India',
+  title: 'AMCFee Analyzer Tool',
   description: "Explore AMCFee Analyzer Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/amcfee-analyzer-tool'
+    canonical: 'https://moneycal.in/finance-tools/amcfee-analyzer-tool/'
   }
 };
 

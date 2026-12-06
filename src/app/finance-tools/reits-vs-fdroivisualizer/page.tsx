@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './REITsVsFDROIVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'REITs Vs FDROIVisualizer | MoneyCal India',
+  title: 'REITs Vs FDROIVisualizer',
   description: "Explore REITs Vs FDROIVisualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/reits-vs-fdroivisualizer'
+    canonical: 'https://moneycal.in/finance-tools/reits-vs-fdroivisualizer/'
   }
 };
 

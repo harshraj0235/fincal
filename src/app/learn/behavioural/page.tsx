@@ -4,10 +4,10 @@ import Link from 'next/link';
 import { BookOpen, ChevronRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Behavioural Finance - Learn Finance | MoneyCal India',
+  title: 'Behavioural Finance - Learn Finance',
   description: 'Learn everything about behavioural finance with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
-    canonical: 'https://moneycal.in/learn/behavioural'
+    canonical: 'https://moneycal.in/learn/behavioural/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CertificateClient';
 
 export const metadata: Metadata = {
-  title: 'Certificate | MoneyCal India',
-  description: "Explore Certificate on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Credit Card Certificate: What It Really Is",
+  description: "Many users search for a “credit card certificate” expecting a formal certificate issued by a bank.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/credit-cards/certificate'
+    canonical: 'https://moneycal.in/learn/credit-cards/certificate/'
   }
 };
 

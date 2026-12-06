@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './AstroFinanceDailyHoroscopeClient';
 
 export const metadata: Metadata = {
-  title: 'Astro Finance Daily Horoscope | MoneyCal India',
-  description: "Explore Astro Finance Daily Horoscope on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Daily Financial Horoscope",
+  description: "Today is excellent for taking financial risks and starting new investments.",
   alternates: {
-    canonical: 'https://moneycal.in/astro-finance-daily-horoscope'
+    canonical: 'https://moneycal.in/astro-finance-daily-horoscope/'
   }
 };
 

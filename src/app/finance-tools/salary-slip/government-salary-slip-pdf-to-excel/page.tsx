@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GovernmentSalarySlipPdfToExcelClient';
 
 export const metadata: Metadata = {
-  title: 'Government Salary Slip Pdf To Excel | MoneyCal India',
-  description: "Explore Government Salary Slip Pdf To Excel on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Government Employee Salary Slip → Excel/CSV",
+  description: "Fast, private converter tailored for India government payslips. Detects Basic, DA, HRA, TA, NPS/GPF, deductions and exports clean spreadsheets.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/salary-slip/government-salary-slip-pdf-to-excel'
+    canonical: 'https://moneycal.in/finance-tools/salary-slip/government-salary-slip-pdf-to-excel/'
   }
 };
 

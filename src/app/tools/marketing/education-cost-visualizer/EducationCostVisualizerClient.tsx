@@ -5,7 +5,6 @@ import {
     RefreshCcw, School, Heart
 } from 'lucide-react';
 import { motion } from 'framer-motion';
-import html2canvas from 'html2canvas';
 
 
 /* ─────────────────────────────────────────────────────────────────────────── */
@@ -40,7 +39,7 @@ export const EducationCostVisualizer: React.FC = () => {
         if (!canvasRef.current) return;
         setIsExporting(true);
         try {
-            const canvas = await html2canvas(canvasRef.current, { scale: 2, useCORS: true });
+            const canvas = await (await import('html2canvas')).default(canvasRef.current, { scale: 2, useCORS: true });
             const link = document.createElement('a');
             link.download = `moneycal-education-cost-${Date.now()}.png`;
             link.href = canvas.toDataURL('image/png');

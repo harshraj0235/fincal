@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './BrowseAllClient';
 
 export const metadata: Metadata = {
-  title: 'Browse All | MoneyCal India',
-  description: "Explore Browse All on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Browse All Pages",
+  description: "This hub lists internal links across the site to reduce orphan pages and help discovery.",
   alternates: {
-    canonical: 'https://moneycal.in/browse-all'
+    canonical: 'https://moneycal.in/browse-all/'
   }
 };
 

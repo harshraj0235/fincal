@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CreditCardStatementPdfToExcelClient';
 
 export const metadata: Metadata = {
-  title: 'Credit Card Statement Pdf To Excel | MoneyCal India',
-  description: "Explore Credit Card Statement Pdf To Excel on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Credit Card Statement PDF → Excel (Expenses)",
+  description: "Turn your card statement into an expense spreadsheet with basic auto-categorization.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/bank-statement/credit-card-statement-pdf-to-excel'
+    canonical: 'https://moneycal.in/finance-tools/bank-statement/credit-card-statement-pdf-to-excel/'
   }
 };
 

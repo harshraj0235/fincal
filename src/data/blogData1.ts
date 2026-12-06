@@ -18674,7 +18674,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "quote",
         content: "Calculator results एक roadmap की तरह हैं - direction देते हैं, लेकिन actual journey में adjustments की जरूरत होती है।",
-        author: "Certified Financial Planner"
+        author: "MoneyCal Editorial Team"
       },
       {
         type: "subheading",
@@ -22744,7 +22744,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "quote",
         content: "Starting retirement planning at 25 instead of 35 can result in 50% more retirement corpus due to the power of compounding, even with the same monthly investment amount.",
-        author: "Certified Financial Planner"
+        author: "MoneyCal Editorial Team"
       },
       {
         type: "heading",
@@ -74622,7 +74622,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "quote",
         content: "The key to maximizing Section 80C benefits is starting early and maintaining consistency. A 25-year-old investing ₹1.5 lakh annually can build a corpus of ₹1.5-2 crore by retirement.",
-        author: "Certified Financial Planner"
+        author: "MoneyCal Editorial Team"
       },
       {
         type: "heading",

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './DividendTrackerClient';
 
 export const metadata: Metadata = {
-  title: 'Dividend Tracker | MoneyCal India',
-  description: "Explore Dividend Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Dividend Tracker",
+  description: "Track your dividend income and analyze dividend stock performance. Monitor dividend yields, income streams, and total returns.",
   alternates: {
-    canonical: 'https://moneycal.in/finance-tools/dividend-tracker'
+    canonical: 'https://moneycal.in/finance-tools/dividend-tracker/'
   }
 };
 

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './CheckLoanEligibilityClient';
 
 export const metadata: Metadata = {
-  title: 'Check Loan Eligibility | MoneyCal India',
-  description: "Explore Check Loan Eligibility on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "How to Check Your Loan Eligibility",
+  description: "Before applying for a loan, check your eligibility to avoid rejection (which damages credit score). Use this self-assessment tool to know your chances.",
   alternates: {
-    canonical: 'https://moneycal.in/learn/loans/check-loan-eligibility'
+    canonical: 'https://moneycal.in/learn/loans/check-loan-eligibility/'
   }
 };
 

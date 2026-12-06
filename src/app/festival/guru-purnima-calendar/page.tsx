@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GuruPurnimaCalendarClient';
 
 export const metadata: Metadata = {
-  title: 'Guru Purnima Calendar | MoneyCal India',
-  description: "Explore Guru Purnima Calendar on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Guru Purnima 2026 Calendar",
+  description: "Find exact Guru Purnima date & Purnima tithi timings for Delhi! Complete guide to honor your gurus with puja muhurat, fasting, and spiritual observances.",
   alternates: {
-    canonical: 'https://moneycal.in/festival/guru-purnima-calendar'
+    canonical: 'https://moneycal.in/festival/guru-purnima-calendar/'
   }
 };
 

@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "items": {
+    "da0be748ee423157": {
+      "id": "da0be748ee423157",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "Resolve 3653 previously-live URLs with no route (404 risk)",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "live-urls.json: 3653/6741 unmatched; top prefixes /hi=3039, /news=366, /learn=100, /tools=39"
+      ],
+      "gsc": null,
+      "risk": "high",
+      "approval": "redirects need owner approval",
+      "score": 76,
+      "score_parts": {
+        "user_need": 25,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 15,
+        "differentiation": 8,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.09,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "dec35d8f5a7c6775": {
+      "id": "dec35d8f5a7c6775",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "Fix 796 canonical URLs missing trailing slash in 794 files",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "next.config.ts trailingSlash: true; canonicals point to redirecting URLs"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "canonical changes need owner approval",
+      "score": 64,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 12,
+        "differentiation": 9,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.05,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "c80b7f9789f529ef": {
+      "id": "c80b7f9789f529ef",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "Sitemap URLs are emitted without a trailing slash while next.config sets trailingSlash: true, so every sitemap URL 308-redirects.",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "sitemap-no-trailing-slash"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "sitemap rule changes need owner approval",
+      "score": 66,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 14,
+        "differentiation": 9,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.05,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "32fa9966e5be45eb": {
+      "id": "32fa9966e5be45eb",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "lastModified is set to the build time for static/calculator URLs; Google ignores lastmod that is not consistently accurate.",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "sitemap-fake-lastmod"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "sitemap rule changes need owner approval",
+      "score": 59,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 8,
+        "differentiation": 8,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.08,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "40bccffdab2e4511": {
+      "id": "40bccffdab2e4511",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "No detail URLs for /blog/… are generated in the sitemap.",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "sitemap-missing-blog"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "sitemap rule changes need owner approval",
+      "score": 61,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 8,
+        "differentiation": 10,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "fda2cffd43204037": {
+      "id": "fda2cffd43204037",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "No detail URLs for /news/… are generated in the sitemap.",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "sitemap-missing-news"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "sitemap rule changes need owner approval",
+      "score": 59,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 8,
+        "differentiation": 8,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.08,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "548ae8477e731ea6": {
+      "id": "548ae8477e731ea6",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "No detail URLs for /government-schemes/… are generated in the sitemap.",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "sitemap-missing-government-schemes"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "sitemap rule changes need owner approval",
+      "score": 59,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 8,
+        "differentiation": 8,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.11,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "f7ac80c9a181e38b": {
+      "id": "f7ac80c9a181e38b",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "No detail URLs for /ipo/… are generated in the sitemap.",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "sitemap-missing-ipo"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "sitemap rule changes need owner approval",
+      "score": 59,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 8,
+        "differentiation": 8,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.1,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "1c8d4a23860a9d64": {
+      "id": "1c8d4a23860a9d64",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "technical",
+      "topic": "No detail URLs for /learn/… are generated in the sitemap.",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "sitemap-missing-learn"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "sitemap rule changes need owner approval",
+      "score": 61,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 8,
+        "differentiation": 10,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0,
+      "recommended_action": "propose-technical-fix",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "12b1f2c51f403f79": {
+      "id": "12b1f2c51f403f79",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "tool",
+      "topic": "Freshness review: 23 calculator/tax files reference tax years older than FY 2026-27",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "src/calculators/AssetAllocationPlanner.tsx: 2024",
+        "src/calculators/CapitalGainsTaxCalculator.tsx: 2024",
+        "src/calculators/CryptoTaxEstimator.tsx: 2022,2023,2024",
+        "src/calculators/EpfCalculator.tsx: 2021,2022,2023,2024",
+        "src/calculators/HSNSACFinder.tsx: 2024",
+        "src/calculators/IncomeTaxCalculator.tsx: 2024",
+        "src/calculators/IncomeTaxRegimeComparisonCalculator.tsx: 2023",
+        "src/calculators/Section80DCalculator.tsx: 2024"
+      ],
+      "gsc": null,
+      "risk": "high",
+      "approval": "formula/rate changes need owner approval",
+      "score": 74,
+      "score_parts": {
+        "user_need": 25,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 15,
+        "differentiation": 6,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.2,
+      "recommended_action": "propose-tool-review",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "f3ba86ddac44a560": {
+      "id": "f3ba86ddac44a560",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "content-quality",
+      "topic": "Review 91 off-topic Discover articles (entertainment/sports/astrology) for consolidate/noindex/remove",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "odyssey-movie-2026-hindi-dubbed-vegamovies",
+        "icc-cricket-world-cup-economic-impact",
+        "fifa-world-cup-2026-economic-impact",
+        "fifa-world-cup-2026-bracket",
+        "bukayo-saka-brand-endorsements",
+        "dhamaal-4-movie"
+      ],
+      "gsc": null,
+      "risk": "high",
+      "approval": "noindex/removal needs owner approval",
+      "score": 55,
+      "score_parts": {
+        "user_need": 10,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 8,
+        "differentiation": 9,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.06,
+      "recommended_action": "propose-content-review",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    },
+    "a8f3e6fd969b2a12": {
+      "id": "a8f3e6fd969b2a12",
+      "status": "new",
+      "first_seen": "2026-12-06T06:38:45.452Z",
+      "kind": "content-quality",
+      "topic": "Remove or substantiate unverified professional-credential claims in 1 files",
+      "link": null,
+      "source_name": null,
+      "published_at": null,
+      "target_url": null,
+      "evidence": [
+        "src/calculators/SipCalculator.tsx"
+      ],
+      "gsc": null,
+      "risk": "medium",
+      "approval": "editorial approval",
+      "score": 62,
+      "score_parts": {
+        "user_need": 15,
+        "source_quality": 18,
+        "gsc": 0,
+        "freshness": 10,
+        "differentiation": 9,
+        "product_fit": 10
+      },
+      "unknowns": [
+        "gsc"
+      ],
+      "confidence": "medium",
+      "overlap": 0.07,
+      "recommended_action": "propose-content-review",
+      "last_seen": "2026-12-06T06:38:45.452Z"
+    }
+  }
+}

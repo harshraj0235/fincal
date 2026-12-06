@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ExpenseTrackerClient';
 
 export const metadata: Metadata = {
-  title: 'Expense Tracker | MoneyCal India',
-  description: "Explore Expense Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Expense Tracker",
+  description: "Track your daily expenses and income with comprehensive analysis, spending insights, and financial health monitoring.",
   alternates: {
-    canonical: 'https://moneycal.in/tools/expense-tracker'
+    canonical: 'https://moneycal.in/tools/expense-tracker/'
   }
 };
 
