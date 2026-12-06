@@ -3,7 +3,7 @@ import { DiscoverArticle } from './types';
 export const ntpcGreenCubeHighways: DiscoverArticle = {
     id: 'ntpc-green-cube-highways',
     slug: 'ntpc-green-cube-highways',
-    title: 'NTPC Green vs Cube Highways: India's Infrastructure Investment Push Explained',
+    title: 'NTPC Green vs Cube Highways: India’s Infrastructure Investment Push Explained',
     snippet: 'Green energy and infrastructure assets are receiving massive institutional backing today. If you have been looking for stable, long-term wealth generation, these two trending assets offer completely different risk profiles. Here is where you should park your money.',
     coverImage: '/images/discover/top-business-trends-exploding.png',
     author: 'MoneyCal Team',

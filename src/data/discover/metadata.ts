@@ -21,7 +21,7 @@ export const discoverMetadata = [
     {
         "id": "ntpc-green-cube-highways",
         "slug": "ntpc-green-cube-highways",
-        "title": "NTPC Green vs Cube Highways: India's Infrastructure Investment Push Explained",
+        "title": "NTPC Green vs Cube Highways: India’s Infrastructure Investment Push Explained",
         "snippet": "Green energy and infrastructure assets are receiving massive institutional backing today. If you have been looking for stable, long-term wealth generation, these two trending assets offer completely different risk profiles. Here is where you should park your money.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",
@@ -3914,7 +3914,7 @@ export const discoverMetadata = [
     {
         "id": "rbi-nri-100-billion-scheme",
         "slug": "rbi-nri-100-billion-scheme",
-        "title": "RBI's New NRI Deposit Scheme: Could It Bring $100 Billion to India?",
+        "title": "RBI’s New NRI Deposit Scheme: Could It Bring $100 Billion to India?",
         "snippet": "The RBI has launched an aggressive new FCNR(B) deposit scheme offering up to 7% tax-free returns for NRIs. Experts believe this masterstroke could pump up to $100 billion into the Indian economy.",
         "coverImage": "/images/discover/top-business-trends-exploding.png",
         "author": "MoneyCal Team",

@@ -2,7 +2,7 @@ import { DiscoverArticle } from './types';
 
 export const rbiNri100BillionScheme: DiscoverArticle = {
   id: "rbi-nri-100-billion-scheme",
-  title: "RBI's New NRI Deposit Scheme: Could It Bring $100 Billion to India?",
+  title: "RBI’s New NRI Deposit Scheme: Could It Bring $100 Billion to India?",
   slug: "rbi-nri-100-billion-scheme",
   snippet: "The RBI has launched an aggressive new FCNR(B) deposit scheme offering up to 7% tax-free returns for NRIs. Experts believe this masterstroke could pump up to $100 billion into the Indian economy.",
   coverImage: '/images/discover/top-business-trends-exploding.png',
