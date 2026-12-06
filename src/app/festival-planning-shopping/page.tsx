@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './FestivalPlanningShoppingClient';
 
 export const metadata: Metadata = {
-  title: 'Festival Planning Shopping | MoneyCal India',
-  description: "Explore Festival Planning Shopping on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Festival Planning & Shopping Tools",
+  description: "Smart tools for festival shopping! Find Diwali gift ideas, Holi decoration planners, budget calculators, best deals, cashback offers, and save money on…",
   alternates: {
     canonical: 'https://moneycal.in/festival-planning-shopping/'
   }

@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './TaxBucketVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'Tax Bucket Visualizer | MoneyCal India',
+  title: 'Tax Bucket Visualizer',
   description: "Explore Tax Bucket Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/tools/marketing/tax-bucket-visualizer/'

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './CreditScoreCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Credit Score Calculator | MoneyCal India',
-  description: "Explore Credit Score Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Credit Score Calculator",
+  description: "Analyze your credit score and get personalized recommendations to improve it. Understand loan eligibility, interest rates, and credit improvement…",
   alternates: {
     canonical: 'https://moneycal.in/tools/credit-score-calculator/'
   }

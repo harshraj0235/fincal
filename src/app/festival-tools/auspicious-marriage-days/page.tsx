@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import AuspiciousMarriageDays from './AuspiciousMarriageDays';
 
 export const metadata: Metadata = {
-  title: 'Auspicious Marriage Days | MoneyCal India',
+  title: 'Auspicious Marriage Days',
   description: 'Use our free Auspicious Marriage Days to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/festival-tools/auspicious-marriage-days/'

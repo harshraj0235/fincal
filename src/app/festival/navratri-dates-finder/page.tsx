@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './NavratriDatesFinderClient';
 
 export const metadata: Metadata = {
-  title: 'Navratri Dates Finder | MoneyCal India',
-  description: "Explore Navratri Dates Finder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Navratri 2026 Dates & Color Calendar",
+  description: "Find exact start & end dates, 9-day color calendar, Ghatasthapana muhurat for both Chaitra & Sharad Navratri!",
   alternates: {
     canonical: 'https://moneycal.in/festival/navratri-dates-finder/'
   }

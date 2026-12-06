@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './IndianSeasonCalendarClient';
 
 export const metadata: Metadata = {
-  title: 'Indian Season Calendar | MoneyCal India',
-  description: "Explore Indian Season Calendar on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Ritu Chakra | ऋतु चक्र",
+  description: "The Ritu Chakra or Indian Season Calendar is the ancient Vedic system of dividing the year into 6 seasons (षड्ऋतु - Shad Ritu) instead of the conventional…",
   alternates: {
     canonical: 'https://moneycal.in/festival/indian-season-calendar/'
   }

@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './PosterMakerClient';
 
 export const metadata: Metadata = {
-  title: 'Poster Maker | MoneyCal India',
+  title: 'Poster Maker',
   description: "Explore Poster Maker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/tools/marketing/poster-maker/'

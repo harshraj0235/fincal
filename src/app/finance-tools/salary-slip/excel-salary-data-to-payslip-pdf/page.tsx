@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ExcelSalaryDataToPayslipPdfClient';
 
 export const metadata: Metadata = {
-  title: 'Excel Salary Data To Payslip Pdf | MoneyCal India',
-  description: "Explore Excel Salary Data To Payslip Pdf on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Excel Salary Data → PDF Payslip Generator",
+  description: "Each Excel row becomes a standardized payslip page with earnings and deductions.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/salary-slip/excel-salary-data-to-payslip-pdf/'
   }

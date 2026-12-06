@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import InvoiceToCashCycleTracker from './InvoiceToCashCycleTracker';
 
 export const metadata: Metadata = {
-  title: 'Invoice To Cash Cycle Tracker | MoneyCal India',
+  title: 'Invoice To Cash Cycle Tracker',
   description: 'Use our free Invoice To Cash Cycle Tracker to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/invoice-generator-business/invoice-to-cash-cycle-tracker/'

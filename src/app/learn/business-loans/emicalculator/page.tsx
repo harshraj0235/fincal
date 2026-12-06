@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './EMICalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'EMICalculator | MoneyCal India',
-  description: "Explore EMICalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Business Loan EMI Calculator | बिजनेस लोन EMI कैलकुलेटर",
+  description: "Calculate monthly EMI for your business loan | अपना बिजनेस EMI कैलकुलेट करें",
   alternates: {
     canonical: 'https://moneycal.in/learn/business-loans/emicalculator/'
   }

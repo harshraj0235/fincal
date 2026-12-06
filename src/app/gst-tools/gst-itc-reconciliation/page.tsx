@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GSTITCReconciliationClient';
 
 export const metadata: Metadata = {
-  title: 'GSTITCReconciliation | MoneyCal India',
-  description: "Explore GSTITCReconciliation on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GST ITC Reconciliation",
+  description: "Reconcile your purchase ITC with GSTR-2B data. Paste CSVs below with columns: invoiceNo, gstin, taxableValue, taxRate, taxAmount.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstitcreconciliation/'
+    canonical: 'https://moneycal.in/gst-tools/gst-itc-reconciliation/'
   }
 };
 

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './EquityVsDebtSplitRecommenderClient';
 
 export const metadata: Metadata = {
-  title: 'Equity Vs Debt Split Recommender | MoneyCal India',
-  description: "Explore Equity Vs Debt Split Recommender on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Equity vs Debt Split Recommender",
+  description: "Get personalized equity vs debt allocation recommendations based on your age, risk profile, and financial goals.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/equity-vs-debt-split-recommender/'
   }

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './PDFConvertersHubClient';
 
 export const metadata: Metadata = {
-  title: 'PDFConverters Hub | MoneyCal India',
-  description: "Explore PDFConverters Hub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Global Standard PDF Converters Built for Financial Security.",
+  description: "MoneyCal isn't just another PDF tool. We are the architects of \"Local-first\" financial processing.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/pdfconverters-hub/'
   }

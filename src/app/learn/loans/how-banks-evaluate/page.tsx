@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './HowBanksEvaluateClient';
 
 export const metadata: Metadata = {
-  title: 'How Banks Evaluate | MoneyCal India',
-  description: "Explore How Banks Evaluate on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "How Banks Evaluate Loan Applications",
+  description: "When you apply for a loan, banks assess your creditworthiness - your ability and willingness to repay.",
   alternates: {
     canonical: 'https://moneycal.in/learn/loans/how-banks-evaluate/'
   }

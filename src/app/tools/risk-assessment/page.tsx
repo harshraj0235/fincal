@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './RiskAssessmentClient';
 
 export const metadata: Metadata = {
-  title: 'Risk Assessment | MoneyCal India',
-  description: "Explore Risk Assessment on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Investment Risk Assessment",
+  description: "Discover your risk tolerance and get personalized investment recommendations based on your financial profile and goals.",
   alternates: {
     canonical: 'https://moneycal.in/tools/risk-assessment/'
   }

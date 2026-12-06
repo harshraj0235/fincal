@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './ClosureProcessClient';
 
 export const metadata: Metadata = {
-  title: 'Closure Process | MoneyCal India',
+  title: 'Closure Process',
   description: "Explore Closure Process on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/closure-process/'

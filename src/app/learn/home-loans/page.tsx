@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { BookOpen, ChevronRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Home Loans - Learn Finance | MoneyCal India',
+  title: 'Home Loans - Learn Finance',
   description: 'Learn everything about home loans with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/'

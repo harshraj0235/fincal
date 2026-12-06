@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './MutualFundPerformanceTrackerClient';
 
 export const metadata: Metadata = {
-  title: 'Mutual Fund Performance Tracker | MoneyCal India',
-  description: "Explore Mutual Fund Performance Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Mutual Fund Performance Tracker",
+  description: "Track and analyze your mutual fund performance over time with detailed insights and comparisons.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/mutual-fund-performance-tracker/'
   }

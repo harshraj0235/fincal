@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './StudyAbroadClient';
 
 export const metadata: Metadata = {
-  title: 'Study Abroad | MoneyCal India',
+  title: 'Study Abroad',
   description: "Explore Study Abroad on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/learn/education-loans/study-abroad/'

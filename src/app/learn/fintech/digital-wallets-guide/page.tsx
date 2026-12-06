@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './DigitalWalletsGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Digital Wallets Guide | MoneyCal India',
-  description: "Explore Digital Wallets Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Digital Wallets Guide",
+  description: "Wallet: Pre-loaded money in app (like cash in physical wallet). Must add money first, then spend. UPI: Direct bank account link, real-time debit.",
   alternates: {
     canonical: 'https://moneycal.in/learn/fintech/digital-wallets-guide/'
   }

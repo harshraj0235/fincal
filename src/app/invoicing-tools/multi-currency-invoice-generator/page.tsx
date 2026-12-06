@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import MultiCurrencyInvoiceGenerator from './MultiCurrencyInvoiceGeneratorClient';
 
 export const metadata: Metadata = {
-  title: 'MultiCurrencyInvoiceGenerator | MoneyCal India',
+  title: 'MultiCurrencyInvoiceGenerator',
   description: 'Free online MultiCurrencyInvoiceGenerator tool by MoneyCal India.',
   alternates: {
     canonical: 'https://moneycal.in/invoicing-tools/multi-currency-invoice-generator/',

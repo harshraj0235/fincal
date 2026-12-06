@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './BankingKnowledgeClient';
 
 export const metadata: Metadata = {
-  title: 'Banking Knowledge | MoneyCal India',
-  description: "Explore Banking Knowledge on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Banking Knowledge Center",
+  description: "Your comprehensive guide to understanding banking services, products, and practices in India",
   alternates: {
     canonical: 'https://moneycal.in/banking-knowledge/'
   }

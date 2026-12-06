@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './DhanterasDateFinderClient';
 
 export const metadata: Metadata = {
-  title: 'Dhanteras Date Finder | MoneyCal India',
-  description: "Explore Dhanteras Date Finder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Dhanteras 2026 Date Finder",
+  description: "Find exact Dhanteras date, best gold purchase muhurat & silver buying shubh timing for wealth & prosperity!",
   alternates: {
     canonical: 'https://moneycal.in/festival/dhanteras-date-finder/'
   }

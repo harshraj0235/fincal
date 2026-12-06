@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './MarketRatesHubClient';
 
 export const metadata: Metadata = {
-  title: 'Market Rates Hub | MoneyCal India',
+  title: 'Market Rates Hub',
   description: "Explore Market Rates Hub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/market/market-rates-hub/'

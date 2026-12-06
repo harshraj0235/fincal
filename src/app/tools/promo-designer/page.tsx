@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './PromoDesignerClient';
 
 export const metadata: Metadata = {
-  title: 'Promo Designer | MoneyCal India',
+  title: 'Promo Designer',
   description: "Explore Promo Designer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/tools/promo-designer/'

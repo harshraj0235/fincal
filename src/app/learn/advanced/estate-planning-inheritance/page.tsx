@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './EstatePlanningInheritanceClient';
 
 export const metadata: Metadata = {
-  title: 'Estate Planning Inheritance | MoneyCal India',
-  description: "Explore Estate Planning Inheritance on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Estate Planning & Inheritance",
+  description: "Estate planning = Wealth transfer strategy. For HNI: (1) Will (basic), (2) Trust (tax planning + control), (3) Family office (₹100Cr+ - manages entire…",
   alternates: {
     canonical: 'https://moneycal.in/learn/advanced/estate-planning-inheritance/'
   }

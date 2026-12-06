@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './CoApplicantBenefitsClient';
 
 export const metadata: Metadata = {
-  title: 'Co Applicant Benefits | MoneyCal India',
-  description: "Explore Co Applicant Benefits on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Co-Applicant in Loans: Benefits & Risks",
+  description: "A co-applicant (co-borrower) is someone who applies for the loan with you - usually spouse, parent, or sibling. Both are equally responsible for repayment.",
   alternates: {
     canonical: 'https://moneycal.in/learn/loans/co-applicant-benefits/'
   }

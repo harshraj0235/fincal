@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './DiscoverClient';
 
 export const metadata: Metadata = {
-  title: 'Discover | MoneyCal India',
-  description: "Explore Discover on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Discover Finance",
+  description: "Top trending stories, in-depth IPO reviews, and expert financial insights.",
   alternates: {
     canonical: 'https://moneycal.in/discover/'
   }

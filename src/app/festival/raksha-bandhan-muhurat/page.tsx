@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './RakshaBandhanMuhuratClient';
 
 export const metadata: Metadata = {
-  title: 'Raksha Bandhan Muhurat | MoneyCal India',
-  description: "Explore Raksha Bandhan Muhurat on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Raksha Bandhan 2026 Muhurat Finder",
+  description: "Find exact Shubh Muhurat for tying Rakhi in Delhi! Get Abhijit muhurat, avoid Bhadra & Rahu Kaal timings for perfect brother-sister celebration.",
   alternates: {
     canonical: 'https://moneycal.in/festival/raksha-bandhan-muhurat/'
   }

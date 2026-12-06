@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './AstroFinanceCrystalCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Astro Finance Crystal Calculator | MoneyCal India',
-  description: "Explore Astro Finance Crystal Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Crystal & Feng Shui Calculator",
+  description: "Discover the perfect crystals and feng shui arrangements for financial success based on your zodiac sign",
   alternates: {
     canonical: 'https://moneycal.in/astro-finance-crystal-calculator/'
   }

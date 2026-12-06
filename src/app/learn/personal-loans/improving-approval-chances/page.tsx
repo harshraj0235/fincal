@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ImprovingApprovalChancesClient';
 
 export const metadata: Metadata = {
-  title: 'Improving Approval Chances | MoneyCal India',
-  description: "Explore Improving Approval Chances on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Improving Personal Loan Approval Chances",
+  description: "Proven strategies to boost your loan approval chances and get better interest rates",
   alternates: {
     canonical: 'https://moneycal.in/learn/personal-loans/improving-approval-chances/'
   }

@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import PFWithdrawalTaxPreview from './PFWithdrawalTaxPreview';
 
 export const metadata: Metadata = {
-  title: 'P F Withdrawal Tax Preview | MoneyCal India',
+  title: 'P F Withdrawal Tax Preview',
   description: 'Use our free P F Withdrawal Tax Preview to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/p-f-withdrawal-tax-preview/'

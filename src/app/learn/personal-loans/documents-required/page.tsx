@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './DocumentsRequiredClient';
 
 export const metadata: Metadata = {
-  title: 'Documents Required | MoneyCal India',
+  title: 'Documents Required',
   description: "Explore Documents Required on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/learn/personal-loans/documents-required/'

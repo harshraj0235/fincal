@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ToolsHubClient from './ToolsHubClient';
 
 export const metadata: Metadata = {
-  title: '200+ Free Financial Tools & Calculators | MoneyCal',
+  title: '200+ Free Financial Tools & Calculators',
   description: 'Explore India\'s largest collection of free financial calculators. SIP, EMI, Income Tax, PPF, NPS, GST, and more.',
   alternates: {
     canonical: 'https://moneycal.in/tools/'

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './KarwaChouthMoonriseClient';
 
 export const metadata: Metadata = {
-  title: 'Karwa Chouth Moonrise | MoneyCal India',
-  description: "Explore Karwa Chouth Moonrise on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Karwa Chauth 2026 Moonrise Time",
+  description: "Find exact moonrise time for Karwa Chauth in Delhi! Accurate Chandra Darshan timing, puja muhurat & fasting guide for married women.",
   alternates: {
     canonical: 'https://moneycal.in/festival/karwa-chouth-moonrise/'
   }

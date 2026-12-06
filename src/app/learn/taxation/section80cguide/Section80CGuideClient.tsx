@@ -125,9 +125,9 @@ const Section80CGuide: React.FC = () => {
                     onChange={(e) => setTaxSlab(Number(e.target.value))}
                     className="w-full px-4 py-3 border-2 border-green-300 rounded-lg font-semibold"
                   >
-                    <option value={5}>5% (₹3-7 lakh income)</option>
-                    <option value={20}>20% (₹7-10 lakh income)</option>
-                    <option value={30}>30% (₹10L+ income)</option>
+                    <option value={5}>5% (₹2.5–5 lakh, old regime)</option>
+                    <option value={20}>20% (₹5–10 lakh, old regime)</option>
+                    <option value={30}>30% (above ₹10 lakh, old regime)</option>
                   </select>
                 </div>
               </div>

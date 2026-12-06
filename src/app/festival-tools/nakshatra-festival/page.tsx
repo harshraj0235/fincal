@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import NakshatraFestival from './NakshatraFestival';
 
 export const metadata: Metadata = {
-  title: 'Nakshatra Festival | MoneyCal India',
+  title: 'Nakshatra Festival',
   description: 'Use our free Nakshatra Festival to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/festival-tools/nakshatra-festival/'

@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './PPFGuideClient';
 
 export const metadata: Metadata = {
-  title: 'PPFGuide | MoneyCal India',
+  title: 'PPFGuide',
   description: "Explore PPFGuide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/learn/insurance/ppfguide/'

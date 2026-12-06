@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './LiquidFundCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Liquid Fund Calculator | MoneyCal India',
-  description: "Explore Liquid Fund Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Liquid Fund Calculator",
+  description: "Stop losing money to inflation in a savings account. Calculate your extra earnings by parking idle cash in a Liquid Mutual Fund.",
   alternates: {
     canonical: 'https://moneycal.in/tools/liquid-fund-calculator/'
   }

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './InvoicingReceivablesHubClient';
 
 export const metadata: Metadata = {
-  title: 'Invoicing Receivables Hub | MoneyCal India',
-  description: "Explore Invoicing Receivables Hub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Invoicing & Receivables Tools Hub",
+  description: "Professional invoicing and receivables management tools for businesses. Generate invoices, track payments, analyze cash flow, and optimize your…",
   alternates: {
     canonical: 'https://moneycal.in/invoicing-receivables-hub/'
   }

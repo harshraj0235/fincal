@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './RegionalLanguageToolsClient';
 
 export const metadata: Metadata = {
-  title: 'Regional Language Tools | MoneyCal India',
-  description: "Explore Regional Language Tools on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Regional & Language Festival Tools",
+  description: "Celebrate festivals in your language! Telugu festival dates, Tamil calendar, Marathi greetings, Onam wishes in Malayalam, and 60+ tools for authentic…",
   alternates: {
     canonical: 'https://moneycal.in/regional-language-tools/'
   }

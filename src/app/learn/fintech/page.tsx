@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { BookOpen, ChevronRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'FinTech & Digital Payments - Learn Finance | MoneyCal India',
+  title: 'FinTech & Digital Payments - Learn Finance',
   description: 'Learn everything about fintech & digital payments with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
     canonical: 'https://moneycal.in/learn/fintech/'

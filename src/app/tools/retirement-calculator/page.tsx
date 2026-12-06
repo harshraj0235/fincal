@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './RetirementCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Retirement Calculator | MoneyCal India',
-  description: "Explore Retirement Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Retirement Calculator",
+  description: "Plan your retirement corpus and secure your financial future. Calculate how much you need to save monthly to achieve your retirement goals with…",
   alternates: {
     canonical: 'https://moneycal.in/tools/retirement-calculator/'
   }

@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import InvoiceTermsExplainer from './InvoiceTermsExplainerClient';
 
 export const metadata: Metadata = {
-  title: 'InvoiceTermsExplainer | MoneyCal India',
+  title: 'InvoiceTermsExplainer',
   description: 'Free online InvoiceTermsExplainer tool by MoneyCal India.',
   alternates: {
     canonical: 'https://moneycal.in/invoicing-tools/invoice-terms-explainer/',

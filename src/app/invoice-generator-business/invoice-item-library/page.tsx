@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import InvoiceItemLibrary from './InvoiceItemLibrary';
 
 export const metadata: Metadata = {
-  title: 'Invoice Item Library | MoneyCal India',
+  title: 'Invoice Item Library',
   description: 'Use our free Invoice Item Library to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/invoice-generator-business/invoice-item-library/'

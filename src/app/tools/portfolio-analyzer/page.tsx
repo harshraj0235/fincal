@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './PortfolioAnalyzerClient';
 
 export const metadata: Metadata = {
-  title: 'Portfolio Analyzer | MoneyCal India',
-  description: "Explore Portfolio Analyzer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Portfolio Analyzer",
+  description: "Analyze your investment portfolio performance, assess risk levels, and get optimization recommendations for better returns.",
   alternates: {
     canonical: 'https://moneycal.in/tools/portfolio-analyzer/'
   }

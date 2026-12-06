@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './FestivalMonthlyListClient';
 
 export const metadata: Metadata = {
-  title: 'Festival Monthly List | MoneyCal India',
-  description: "Explore Festival Monthly List on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Festival Monthly List Generator",
+  description: "Complete Month-by-Month Indian Festival Calendar | Plan Your Year with 100+ Festivals",
   alternates: {
     canonical: 'https://moneycal.in/festival/festival-monthly-list/'
   }

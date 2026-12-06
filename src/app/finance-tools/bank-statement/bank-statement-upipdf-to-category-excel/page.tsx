@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './BankStatementUPIPdfToCategoryExcelClient';
 
 export const metadata: Metadata = {
-  title: 'Bank Statement UPIPdf To Category Excel | MoneyCal India',
-  description: "Explore Bank Statement UPIPdf To Category Excel on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "UPI / Statement PDF → Category-wise Excel",
+  description: "Auto-tag UPI and other modes into categories and export Excel with a CategorySummary sheet.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/bank-statement/bank-statement-upipdf-to-category-excel/'
   }

@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Section80CTallyAnalyzer from './Section80CTallyAnalyzer';
 
 export const metadata: Metadata = {
-  title: 'Section80 C Tally Analyzer | MoneyCal India',
+  title: 'Section80 C Tally Analyzer',
   description: 'Use our free Section80 C Tally Analyzer to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/section80-c-tally-analyzer/'

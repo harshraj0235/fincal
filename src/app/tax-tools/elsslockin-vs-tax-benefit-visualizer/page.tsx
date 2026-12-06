@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ELSSLockinVsTaxBenefitVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'ELSSLockin Vs Tax Benefit Visualizer | MoneyCal India',
-  description: "Explore ELSSLockin Vs Tax Benefit Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "ELSS Lock-in vs Tax Benefit Visualizer",
+  description: "Compare ELSS 3-year lock-in period with tax benefits to make informed investment decisions",
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/elsslockin-vs-tax-benefit-visualizer/'
   }

@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ITRFormTypeHelper from './ITRFormTypeHelper';
 
 export const metadata: Metadata = {
-  title: 'I T R Form Type Helper | MoneyCal India',
+  title: 'I T R Form Type Helper',
   description: 'Use our free I T R Form Type Helper to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/i-t-r-form-type-helper/'

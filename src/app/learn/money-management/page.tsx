@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { BookOpen, ChevronRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Money Management - Learn Finance | MoneyCal India',
+  title: 'Money Management - Learn Finance',
   description: 'Learn everything about money management with MoneyCal. Free comprehensive guides, calculators, and expert tips for Indian investors.',
   alternates: {
     canonical: 'https://moneycal.in/learn/money-management/'

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './OfferProposalTemplateBuilderClient';
 
 export const metadata: Metadata = {
-  title: 'Offer Proposal Template Builder | MoneyCal India',
-  description: "Explore Offer Proposal Template Builder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Offer/Proposal Template Builder",
+  description: "Create professional business proposals and offers with our comprehensive template builder. Generate detailed proposals for clients with proper structure…",
   alternates: {
     canonical: 'https://moneycal.in/tools/offer-proposal-template-builder/'
   }

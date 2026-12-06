@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './PrepaymentOptionsClient';
 
 export const metadata: Metadata = {
-  title: 'Prepayment Options | MoneyCal India',
-  description: "Explore Prepayment Options on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Personal Loan Prepayment Options",
+  description: "Master prepayment strategies to save thousands in interest and achieve debt freedom faster",
   alternates: {
     canonical: 'https://moneycal.in/learn/personal-loans/prepayment-options/'
   }

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './CommoditiesTradingClient';
 
 export const metadata: Metadata = {
-  title: 'Commodities Trading | MoneyCal India',
-  description: "Explore Commodities Trading on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Commodities Trading",
+  description: "Commodity trading = Buying/selling raw materials (gold, silver, oil, agricultural products) on exchanges.",
   alternates: {
     canonical: 'https://moneycal.in/learn/advanced/commodities-trading/'
   }

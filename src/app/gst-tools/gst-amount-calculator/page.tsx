@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GSTAmountCalculatorPageClient';
 
 export const metadata: Metadata = {
-  title: 'GSTAmount Calculator Page | MoneyCal India',
-  description: "Explore GSTAmount Calculator Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GST Amount Calculator India 2026 - Calculate GST, CGST, SGST, IGST with Discount Support",
+  description: "Calculate GST amount, CGST, SGST, and IGST with precision. Support for discounts, intra-state and inter-state transactions, and all GST slabs in India.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstamount-calculator-page/'
+    canonical: 'https://moneycal.in/gst-tools/gst-amount-calculator/'
   }
 };
 

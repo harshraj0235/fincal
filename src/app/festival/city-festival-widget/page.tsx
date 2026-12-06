@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './CityFestivalWidgetClient';
 
 export const metadata: Metadata = {
-  title: 'City Festival Widget | MoneyCal India',
-  description: "Explore City Festival Widget on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Festival Calendar Widget",
+  description: "A Festival Calendar Widget is an embeddable, interactive component that displays Indian festival dates and details on any website.",
   alternates: {
     canonical: 'https://moneycal.in/festival/city-festival-widget/'
   }

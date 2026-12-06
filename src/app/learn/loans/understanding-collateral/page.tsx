@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './UnderstandingCollateralClient';
 
 export const metadata: Metadata = {
-  title: 'Understanding Collateral | MoneyCal India',
-  description: "Explore Understanding Collateral on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Understanding Collateral in Loans",
+  description: "Collateral (जमानत/सुरक्षा) is an asset (property, vehicle, gold, etc.) that you pledge to the lender as security.",
   alternates: {
     canonical: 'https://moneycal.in/learn/loans/understanding-collateral/'
   }

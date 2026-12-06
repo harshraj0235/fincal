@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './HomeLoanCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Home Loan Calculator | MoneyCal India',
-  description: "Explore Home Loan Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Home Loan Calculator",
+  description: "Calculate your home loan EMI, total interest, and affordability. Compare different loan scenarios, analyze tax benefits, and get personalized…",
   alternates: {
     canonical: 'https://moneycal.in/tools/home-loan-calculator/'
   }

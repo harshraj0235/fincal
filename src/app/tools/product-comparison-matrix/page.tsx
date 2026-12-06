@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './ProductComparisonMatrixClient';
 
 export const metadata: Metadata = {
-  title: 'Product Comparison Matrix | MoneyCal India',
+  title: 'Product Comparison Matrix',
   description: "Explore Product Comparison Matrix on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/tools/product-comparison-matrix/'

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './LoanDefaultConsequencesClient';
 
 export const metadata: Metadata = {
-  title: 'Loan Default Consequences | MoneyCal India',
-  description: "Explore Loan Default Consequences on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "What Happens If You Default on a Loan?",
+  description: "Defaulting on a loan has severe, long-lasting consequences that affect your financial life for years.",
   alternates: {
     canonical: 'https://moneycal.in/learn/loans/loan-default-consequences/'
   }

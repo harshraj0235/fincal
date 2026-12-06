@@ -68,6 +68,11 @@ const nextConfig: NextConfig = {
       { source: "/ipo/ipo-hub", destination: "/ipo/", permanent: true },
       { source: "/ipo/ipo-detail", destination: "/ipo/", permanent: true },
       { source: "/ipo/ipo-target-page", destination: "/ipo/", permanent: true },
+      // Unindexed test pages that showed a calculator under a placeholder title ("Programmatic Emi Dispatcher").
+      { source: "/calculators/programmatic-emi-dispatcher", destination: "/calculators/emi-calculator/", permanent: true },
+      { source: "/calculators/programmatic-sip-dispatcher", destination: "/calculators/sip-calculator/", permanent: true },
+      { source: "/calculators/programmatic-income-tax-dispatcher", destination: "/tools/income-tax-calculator/", permanent: true },
+      { source: "/calculators/programmatic-master-dispatcher", destination: "/calculators/", permanent: true },
       // Fallbacks for legacy URLs not in live-urls.json.
       // Pattern rules; growth/redirects.mjs leaves out entries these already cover.
       { source: "/hi/news/:category/:slug", destination: "/news/:slug", permanent: true },

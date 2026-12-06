@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './StudyInIndiaClient';
 
 export const metadata: Metadata = {
-  title: 'Study In India | MoneyCal India',
-  description: "Explore Study In India on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Education Loan for Study in India | भारत में पढ़ाई के लिए लोन",
+  description: "IIT, NIT, AIIMS, IIM, Top Engineering & Medical colleges - Complete loan guide",
   alternates: {
     canonical: 'https://moneycal.in/learn/education-loans/study-in-india/'
   }

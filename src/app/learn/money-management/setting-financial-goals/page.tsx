@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './SettingFinancialGoalsClient';
 
 export const metadata: Metadata = {
-  title: 'Setting Financial Goals | MoneyCal India',
+  title: 'Setting Financial Goals',
   description: "Explore Setting Financial Goals on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/learn/money-management/setting-financial-goals/'

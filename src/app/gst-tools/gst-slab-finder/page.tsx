@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GSTSlabFinderClient';
 
 export const metadata: Metadata = {
-  title: 'GSTSlab Finder | MoneyCal India',
-  description: "Explore GSTSlab Finder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GST Slab Finder",
+  description: "Search for your product/service and get the indicative GST slab. You can override the rate if you already know it.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstslab-finder/'
+    canonical: 'https://moneycal.in/gst-tools/gst-slab-finder/'
   }
 };
 

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './MoneyToolClient';
 
 export const metadata: Metadata = {
-  title: 'Money Tool | MoneyCal India',
-  description: "Explore Money Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Financial Tools & Calculators",
+  description: "Free financial calculators and tools to help you make informed decisions. From EMI calculations to investment tracking, we've got you covered.",
   alternates: {
     canonical: 'https://moneycal.in/money-tool/'
   }

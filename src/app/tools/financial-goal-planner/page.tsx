@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './FinancialGoalPlannerClient';
 
 export const metadata: Metadata = {
-  title: 'Financial Goal Planner | MoneyCal India',
-  description: "Explore Financial Goal Planner on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Financial Goal Planner",
+  description: "Plan and track multiple financial goals with personalized timelines, priorities, and recommendations.",
   alternates: {
     canonical: 'https://moneycal.in/tools/financial-goal-planner/'
   }

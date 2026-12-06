@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './ScenarioAnalysisSimulatorClient';
 
 export const metadata: Metadata = {
-  title: 'Scenario Analysis Simulator | MoneyCal India',
+  title: 'Scenario Analysis Simulator',
   description: "Explore Scenario Analysis Simulator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/corporate/scenario-analysis-simulator/'

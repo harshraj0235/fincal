@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GSTCompositionEligibilityClient';
 
 export const metadata: Metadata = {
-  title: 'GSTComposition Eligibility | MoneyCal India',
-  description: "Explore GSTComposition Eligibility on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GST Composition Eligibility Checker",
+  description: "Instantly check if your business is eligible for the GST Composition Scheme based on turnover, business type, and supply conditions.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstcomposition-eligibility/'
+    canonical: 'https://moneycal.in/gst-tools/gst-composition-eligibility/'
   }
 };
 

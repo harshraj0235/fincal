@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './BillingCycleClient';
 
 export const metadata: Metadata = {
-  title: 'Billing Cycle | MoneyCal India',
+  title: 'Billing Cycle',
   description: "Explore Billing Cycle on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/billing-cycle/'

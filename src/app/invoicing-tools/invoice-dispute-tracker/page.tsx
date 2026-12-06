@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import InvoiceDisputeTracker from './InvoiceDisputeTrackerClient';
 
 export const metadata: Metadata = {
-  title: 'InvoiceDisputeTracker | MoneyCal India',
+  title: 'InvoiceDisputeTracker',
   description: 'Free online InvoiceDisputeTracker tool by MoneyCal India.',
   alternates: {
     canonical: 'https://moneycal.in/invoicing-tools/invoice-dispute-tracker/',

@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './CompoundRaceClient';
 
 export const metadata: Metadata = {
-  title: 'Compound Race | MoneyCal India',
+  title: 'Compound Race',
   description: "Explore Compound Race on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/games/compound-race/'

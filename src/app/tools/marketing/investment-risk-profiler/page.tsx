@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './InvestmentRiskProfilerClient';
 
 export const metadata: Metadata = {
-  title: 'Investment Risk Profiler | MoneyCal India',
+  title: 'Investment Risk Profiler',
   description: "Explore Investment Risk Profiler on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/tools/marketing/investment-risk-profiler/'

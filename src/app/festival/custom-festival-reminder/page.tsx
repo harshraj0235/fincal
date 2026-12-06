@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './CustomFestivalReminderClient';
 
 export const metadata: Metadata = {
-  title: 'Custom Festival Reminder | MoneyCal India',
-  description: "Explore Custom Festival Reminder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Custom Festival Reminder",
+  description: "Create Personalized Alerts for All Your Celebrations - Never Miss a Festival Again!",
   alternates: {
     canonical: 'https://moneycal.in/festival/custom-festival-reminder/'
   }

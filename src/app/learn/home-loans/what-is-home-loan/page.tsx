@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './WhatIsHomeLoanClient';
 
 export const metadata: Metadata = {
-  title: 'What Is Home Loan | MoneyCal India',
+  title: 'What Is Home Loan',
   description: "Explore What Is Home Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/what-is-home-loan/'

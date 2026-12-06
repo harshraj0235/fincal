@@ -37,7 +37,7 @@ const translations = {
     newRegimeBadge: 'The Default',
     newRegimePoints: [
       'Lower tax rates with NO deductions (except Std Deduction).',
-      'Income up to ₹7.75 Lakh is tax-free due to rebates!',
+      'Salary up to ₹12.75 lakh is tax-free in the new regime, through the ₹75,000 standard deduction and the Section 87A rebate.',
       'Simplest way: No investment proof required.'
     ],
     calcCta: 'Calculate which is better for you',
@@ -75,7 +75,7 @@ const translations = {
     newRegimeBadge: 'डिफ़ॉल्ट',
     newRegimePoints: [
       'बिना किसी कटौती के कम टैक्स दरें (मानक कटौती को छोड़कर)।',
-      'छूट (Rebate) के कारण ₹7.75 लाख तक की आय टैक्स-मुक्त है!',
+      'नई व्यवस्था में ₹75,000 की मानक कटौती और धारा 87A की छूट से ₹12.75 लाख तक के वेतन पर कोई टैक्स नहीं।',
       'सबसे सरल तरीका: किसी निवेश प्रमाण की आवश्यकता नहीं।'
     ],
     calcCta: 'गणना करें कि आपके लिए कौन सा बेहतर है',

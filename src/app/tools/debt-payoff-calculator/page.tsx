@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './DebtPayoffCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Debt Payoff Calculator | MoneyCal India',
-  description: "Explore Debt Payoff Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Debt Payoff Calculator",
+  description: "Compare debt payoff strategies using Snowball vs Avalanche methods. Find the best approach to eliminate your debt and save money on interest.",
   alternates: {
     canonical: 'https://moneycal.in/tools/debt-payoff-calculator/'
   }

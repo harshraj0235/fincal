@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './AstroFinanceNakshatraCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Astro Finance Nakshatra Calculator | MoneyCal India',
-  description: "Explore Astro Finance Nakshatra Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Nakshatra Financial Calculator",
+  description: "Discover your financial destiny based on your birth star (Nakshatra) in Vedic astrology",
   alternates: {
     canonical: 'https://moneycal.in/astro-finance-nakshatra-calculator/'
   }

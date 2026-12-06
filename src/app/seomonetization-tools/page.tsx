@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './SEOMonetizationToolsClient';
 
 export const metadata: Metadata = {
-  title: 'SEOMonetization Tools | MoneyCal India',
-  description: "Explore SEOMonetization Tools on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Festival SEO & Monetization Tools",
+  description: "Grow your festival website traffic and revenue! Find keywords, track trends, optimize content, analyze competition, and maximize earnings with 70+…",
   alternates: {
     canonical: 'https://moneycal.in/seomonetization-tools/'
   }

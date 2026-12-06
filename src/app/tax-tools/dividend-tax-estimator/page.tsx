@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import DividendTaxEstimator from './DividendTaxEstimator';
 
 export const metadata: Metadata = {
-  title: 'Dividend Tax Estimator | MoneyCal India',
+  title: 'Dividend Tax Estimator',
   description: 'Use our free Dividend Tax Estimator to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/dividend-tax-estimator/'

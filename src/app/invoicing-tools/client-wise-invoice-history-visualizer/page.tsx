@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientWiseInvoiceHistoryVisualizer from './ClientWiseInvoiceHistoryVisualizerClient';
 
 export const metadata: Metadata = {
-  title: 'ClientWiseInvoiceHistoryVisualizer | MoneyCal India',
+  title: 'ClientWiseInvoiceHistoryVisualizer',
   description: 'Free online ClientWiseInvoiceHistoryVisualizer tool by MoneyCal India.',
   alternates: {
     canonical: 'https://moneycal.in/invoicing-tools/client-wise-invoice-history-visualizer/',

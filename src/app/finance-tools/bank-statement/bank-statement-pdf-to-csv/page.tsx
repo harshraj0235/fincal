@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './BankStatementPdfToCSVClient';
 
 export const metadata: Metadata = {
-  title: 'Bank Statement Pdf To CSV | MoneyCal India',
-  description: "Explore Bank Statement Pdf To CSV on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Bank Statement PDF to CSV Converter (Free & Instant)",
+  description: "Convert PDF bank statements from any bank to CSV instantly. Free, no login required.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/bank-statement/bank-statement-pdf-to-csv/'
   }

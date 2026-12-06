@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './LumpsumCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Lumpsum Calculator | MoneyCal India',
-  description: "Explore Lumpsum Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Lumpsum Investment Calculator",
+  description: "Calculate the potential returns from your lumpsum investment with detailed analysis of maturity value, gains, and inflation-adjusted returns.",
   alternates: {
     canonical: 'https://moneycal.in/tools/lumpsum-calculator/'
   }

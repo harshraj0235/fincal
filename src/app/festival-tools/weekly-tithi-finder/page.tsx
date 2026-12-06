@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import WeeklyTithiFinder from './WeeklyTithiFinder';
 
 export const metadata: Metadata = {
-  title: 'Weekly Tithi Finder | MoneyCal India',
+  title: 'Weekly Tithi Finder',
   description: 'Use our free Weekly Tithi Finder to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/festival-tools/weekly-tithi-finder/'

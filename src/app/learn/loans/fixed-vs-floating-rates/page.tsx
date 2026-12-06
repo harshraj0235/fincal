@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './FixedVsFloatingRatesClient';
 
 export const metadata: Metadata = {
-  title: 'Fixed Vs Floating Rates | MoneyCal India',
-  description: "Explore Fixed Vs Floating Rates on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Fixed vs Floating Interest Rates",
+  description: "When taking a loan, you must choose between fixed and floating interest rates. This choice affects your EMI, total cost, and financial planning for…",
   alternates: {
     canonical: 'https://moneycal.in/learn/loans/fixed-vs-floating-rates/'
   }

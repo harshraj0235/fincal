@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './CryptoArticlePostClient';
 
 export const metadata: Metadata = {
-  title: 'Crypto Article Post | MoneyCal India',
+  title: 'Crypto Article Post',
   description: "Explore Crypto Article Post on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/crypto-article-post/'

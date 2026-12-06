@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import InvoiceAgeingReportVisualizer from './InvoiceAgeingReportVisualizer';
 
 export const metadata: Metadata = {
-  title: 'Invoice Ageing Report Visualizer | MoneyCal India',
+  title: 'Invoice Ageing Report Visualizer',
   description: 'Use our free Invoice Ageing Report Visualizer to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/invoice-generator-business/invoice-ageing-report-visualizer/'

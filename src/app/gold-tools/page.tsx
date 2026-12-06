@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './GoldToolsClient';
 
 export const metadata: Metadata = {
-  title: 'Gold & Silver Tools | MoneyCal',
+  title: 'Gold & Silver Tools',
   description: 'Track live gold rates, purity, and plan your precious metal investments.',
   alternates: {
     canonical: 'https://moneycal.in/gold-tools/'

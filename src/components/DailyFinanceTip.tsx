@@ -13,7 +13,7 @@ const tips = [
   { text: '💡 Did you know? Investing ₹5,000/month in SIP at 12% return can grow to ₹1.12 Crore in 25 years!', link: '/calculators/sip-calculator', cta: 'Try SIP Calculator', color: 'from-violet-600 to-indigo-600' },
   { text: '🏠 Home Loan Tip: Making just 1 extra EMI per year can reduce your 20-year loan by 3+ years.', link: '/calculators/home-loan-calculator', cta: 'Home Loan Calculator', color: 'from-blue-600 to-cyan-600' },
   { text: '📋 Tax Saving: Section 80C + 80D + NPS can save you up to ₹2.5 Lakh in taxes every year!', link: '/learn/taxation/ultimate-tax-guide', cta: 'Read Tax Guide', color: 'from-emerald-600 to-teal-600' },
-  { text: '⚡ New Regime Alert: Income up to ₹7.75 Lakh is completely TAX FREE under the New Tax Regime 2026!', link: '/calculators/income-tax-calculator', cta: 'Calculate Tax', color: 'from-amber-600 to-orange-600' },
+  { text: '⚡ New regime, FY 2026-27: salary up to ₹12.75 lakh pays no income tax (₹75,000 standard deduction + Section 87A rebate).', link: '/calculators/income-tax-calculator', cta: 'Calculate Tax', color: 'from-amber-600 to-orange-600' },
   { text: '🏦 FD vs SIP: A ₹10L FD at 7% gives ₹7L interest in 10 years. The same in SIP at 12% gives ₹13L+!', link: '/calculators/fd-calculator', cta: 'Compare Returns', color: 'from-rose-600 to-pink-600' },
   { text: '💳 Credit Score: A CIBIL score above 750 can save you 1-2% on loan interest — that\'s lakhs over time!', link: '/learn/credit-score', cta: 'Learn More', color: 'from-indigo-600 to-purple-600' },
   { text: '🛡️ Emergency Fund Rule: Keep 6 months of expenses liquid. Use FD or Liquid Funds for safety.', link: '/calculators/fd-calculator', cta: 'Plan Emergency Fund', color: 'from-teal-600 to-emerald-600' },

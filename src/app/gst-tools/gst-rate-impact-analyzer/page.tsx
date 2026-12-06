@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GSTRateImpactAnalyzerClient';
 
 export const metadata: Metadata = {
-  title: 'GSTRate Impact Analyzer | MoneyCal India',
-  description: "Explore GSTRate Impact Analyzer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GST Rate Impact Analyzer",
+  description: "This tool helps businesses simulate what happens when GST rate changes from one slab to another.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstrate-impact-analyzer/'
+    canonical: 'https://moneycal.in/gst-tools/gst-rate-impact-analyzer/'
   }
 };
 

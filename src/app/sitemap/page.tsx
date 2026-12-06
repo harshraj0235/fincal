@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './SitemapClient';
 
 export const metadata: Metadata = {
-  title: 'Sitemap | MoneyCal India',
+  title: 'Sitemap',
   description: "Explore Sitemap on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/sitemap/'

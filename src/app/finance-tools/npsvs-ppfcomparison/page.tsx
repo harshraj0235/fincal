@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './NPSVsPPFComparisonClient';
 
 export const metadata: Metadata = {
-  title: 'NPSVs PPFComparison | MoneyCal India',
+  title: 'NPSVs PPFComparison',
   description: "Explore NPSVs PPFComparison on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/npsvs-ppfcomparison/'

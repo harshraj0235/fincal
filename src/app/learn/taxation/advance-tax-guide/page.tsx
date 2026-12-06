@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './AdvanceTaxGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Advance Tax Guide | MoneyCal India',
-  description: "Explore Advance Tax Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Advance Tax Guide",
+  description: "Advance tax = Paying tax in installments during the year (not lump sum at year-end). Who: If tax liability after TDS exceeds ₹10,000.",
   alternates: {
     canonical: 'https://moneycal.in/learn/taxation/advance-tax-guide/'
   }

@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './GSTDueDateTrackerClient';
 
 export const metadata: Metadata = {
-  title: 'GSTDue Date Tracker | MoneyCal India',
-  description: "Explore GSTDue Date Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "GST Return Filing Due Date Tracker",
+  description: "Select filing type and turnover to see the next due date and schedule.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/gstdue-date-tracker/'
+    canonical: 'https://moneycal.in/gst-tools/gst-due-date-tracker/'
   }
 };
 

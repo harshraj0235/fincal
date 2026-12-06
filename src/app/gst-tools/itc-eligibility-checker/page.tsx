@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './ITCEligibilityCheckerPageClient';
 
 export const metadata: Metadata = {
-  title: 'ITCEligibility Checker Page | MoneyCal India',
-  description: "Explore ITCEligibility Checker Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "ITC Eligibility Checker",
+  description: "Check if you can claim Input Tax Credit (ITC) on your purchases. Comprehensive validation based on GST laws and regulations.",
   alternates: {
-    canonical: 'https://moneycal.in/gst/itceligibility-checker-page/'
+    canonical: 'https://moneycal.in/gst-tools/itc-eligibility-checker/'
   }
 };
 

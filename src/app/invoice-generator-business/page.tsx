@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import InvoiceGeneratorBusinessClient from './InvoiceGeneratorBusinessClient';
 
 export const metadata: Metadata = {
-  title: 'Invoice Generator Business | MoneyCal.in',
+  title: 'Invoice Generator Business',
   description: 'Create professional business invoices instantly.',
   alternates: {
     canonical: 'https://moneycal.in/invoice-generator-business/'

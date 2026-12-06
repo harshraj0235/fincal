@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ToolsHubNewClient';
 
 export const metadata: Metadata = {
-  title: 'Tools Hub New | MoneyCal India',
-  description: "Explore Tools Hub New on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Financial Tools Hub",
+  description: "Comprehensive suite of financial planning tools to help you make informed decisions and achieve your financial goals.",
   alternates: {
     canonical: 'https://moneycal.in/tools-hub-new/'
   }

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './RealVsNominalReturnCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Real Vs Nominal Return Calculator | MoneyCal India',
-  description: "Explore Real Vs Nominal Return Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Real vs Nominal Return Calculator",
+  description: "Calculate real vs nominal returns with inflation adjustment. Understand how inflation affects your investment purchasing power.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/real-vs-nominal-return-calculator/'
   }

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ULIPCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'ULIPCalculator | MoneyCal India',
-  description: "Explore ULIPCalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "ULIP Return Calculator",
+  description: "Estimate returns on Unit-Linked Insurance Plans based on investment amount, risk profile, and expected market performance.",
   alternates: {
     canonical: 'https://moneycal.in/insurance/ulipcalculator/'
   }

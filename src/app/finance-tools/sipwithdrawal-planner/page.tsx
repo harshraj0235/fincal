@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './SIPWithdrawalPlannerClient';
 
 export const metadata: Metadata = {
-  title: 'SIPWithdrawal Planner | MoneyCal India',
-  description: "Explore SIPWithdrawal Planner on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "SIP Withdrawal Planner",
+  description: "Plan systematic withdrawals from your SIP investments and ensure your corpus lasts throughout your retirement years.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/sipwithdrawal-planner/'
   }

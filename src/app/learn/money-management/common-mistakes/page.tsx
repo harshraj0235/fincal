@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './CommonMistakesClient';
 
 export const metadata: Metadata = {
-  title: 'Common Mistakes | MoneyCal India',
-  description: "Explore Common Mistakes on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Top 15 Financial Mistakes to Avoid",
+  description: "Learn from others' expensive mistakes. Each mistake has real cost (in ₹). Avoid them → save lakhs!",
   alternates: {
     canonical: 'https://moneycal.in/learn/money-management/common-mistakes/'
   }

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './StartupFundingGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Startup Funding Guide | MoneyCal India',
-  description: "Explore Startup Funding Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Startup Funding Guide",
+  description: "Bootstrapping = Self-funding using savings/revenue. No external investors. Pros: 100% ownership, full control, no investor pressure.",
   alternates: {
     canonical: 'https://moneycal.in/learn/business/startup-funding-guide/'
   }

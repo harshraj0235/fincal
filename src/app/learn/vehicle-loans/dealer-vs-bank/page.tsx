@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './DealerVsBankClient';
 
 export const metadata: Metadata = {
-  title: 'Dealer Vs Bank | MoneyCal India',
-  description: "Explore Dealer Vs Bank on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Dealer Finance vs Bank Loan | डीलर बनाम बैंक लोन",
+  description: "Choose Bank Loan for most cases. Even though dealer finance is faster, you will save ₹30,000-80,000 over 5 years with lower bank rates.",
   alternates: {
     canonical: 'https://moneycal.in/learn/vehicle-loans/dealer-vs-bank/'
   }

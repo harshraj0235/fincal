@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import HighDividendTaxImpactCalculator from './HighDividendTaxImpactCalculator';
 
 export const metadata: Metadata = {
-  title: 'High Dividend Tax Impact Calculator | MoneyCal India',
+  title: 'High Dividend Tax Impact Calculator',
   description: 'Use our free High Dividend Tax Impact Calculator to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/high-dividend-tax-impact-calculator/'

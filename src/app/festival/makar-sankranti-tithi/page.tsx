@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './MakarSankrantiTithiClient';
 
 export const metadata: Metadata = {
-  title: 'Makar Sankranti Tithi | MoneyCal India',
-  description: "Explore Makar Sankranti Tithi on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Makar Sankranti 2026",
+  description: "Get precise Makar Sankranti tithi time for Delhi when Sun enters Capricorn (270°). Find Punya Kaal, sunrise, sunset & regional celebration details.",
   alternates: {
     canonical: 'https://moneycal.in/festival/makar-sankranti-tithi/'
   }

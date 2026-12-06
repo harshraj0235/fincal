@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import OutstandingReceivableHeatmap from './OutstandingReceivableHeatmap';
 
 export const metadata: Metadata = {
-  title: 'Outstanding Receivable Heatmap | MoneyCal India',
+  title: 'Outstanding Receivable Heatmap',
   description: 'Use our free Outstanding Receivable Heatmap to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/invoice-generator-business/outstanding-receivable-heatmap/'

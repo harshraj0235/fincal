@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './MoneyBlogClient';
 
 export const metadata: Metadata = {
-  title: 'Money Blog | MoneyCal India',
+  title: 'Money Blog',
   description: "Explore Money Blog on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/money-blog/'

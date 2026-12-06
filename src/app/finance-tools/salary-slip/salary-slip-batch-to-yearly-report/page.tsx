@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './SalarySlipBatchToYearlyReportClient';
 
 export const metadata: Metadata = {
-  title: 'Salary Slip Batch To Yearly Report | MoneyCal India',
-  description: "Explore Salary Slip Batch To Yearly Report on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Salary Slip PDF Batch → Consolidated Yearly Report",
+  description: "Drag and drop monthly slips to generate a year’s Excel workbook with per-month sheets and a summary.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/salary-slip/salary-slip-batch-to-yearly-report/'
   }

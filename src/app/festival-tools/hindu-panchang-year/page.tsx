@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import HinduPanchangYear from './HinduPanchangYear';
 
 export const metadata: Metadata = {
-  title: 'Hindu Panchang Year | MoneyCal India',
+  title: 'Hindu Panchang Year',
   description: 'Use our free Hindu Panchang Year to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/festival-tools/hindu-panchang-year/'

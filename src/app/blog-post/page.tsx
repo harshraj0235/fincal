@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './BlogPostClient';
 
 export const metadata: Metadata = {
-  title: 'Blog Post | MoneyCal India',
-  description: "Explore Blog Post on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "404 - Blog Post Not Found",
+  description: "The blog post you're looking for doesn't exist or may have been moved.",
   alternates: {
     canonical: 'https://moneycal.in/blog-post/'
   }

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './AstroFinanceGemstoneCalculatorClient';
 
 export const metadata: Metadata = {
-  title: 'Astro Finance Gemstone Calculator | MoneyCal India',
-  description: "Explore Astro Finance Gemstone Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Gemstone Calculator for Financial Success",
+  description: "Discover the perfect gemstone to enhance your financial prosperity based on your zodiac sign",
   alternates: {
     canonical: 'https://moneycal.in/astro-finance-gemstone-calculator/'
   }

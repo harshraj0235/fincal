@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import TravelInsuranceSelector from './TravelInsuranceSelector';
 
 export const metadata: Metadata = {
-  title: 'Travel Insurance Selector | MoneyCal India',
+  title: 'Travel Insurance Selector',
   description: 'Use our free Travel Insurance Selector to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/insurance-tools/travel-insurance-selector/'

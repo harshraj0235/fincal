@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import LifeInsuranceCalculator from './LifeInsuranceCalculator';
 
 export const metadata: Metadata = {
-  title: 'Life Insurance Calculator | MoneyCal India',
+  title: 'Life Insurance Calculator',
   description: 'Use our free Life Insurance Calculator to calculate and plan your finances accurately.',
   alternates: {
     canonical: 'https://moneycal.in/insurance-tools/life-insurance-calculator/'

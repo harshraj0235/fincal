@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './GamesHubClient';
 
 export const metadata: Metadata = {
-  title: 'Games Hub | MoneyCal India',
-  description: "Explore Games Hub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Learn Money, Play Games",
+  description: "Master budgeting, investing, and financial literacy through interactive games. No real money needed — just your brain!",
   alternates: {
     canonical: 'https://moneycal.in/games/games-hub/'
   }

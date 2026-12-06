@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './CibilImpactClient';
 
 export const metadata: Metadata = {
-  title: 'Cibil Impact | MoneyCal India',
+  title: 'Cibil Impact',
   description: "Explore Cibil Impact on MoneyCal, India's most comprehensive financial tools and calculators platform.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/cibil-impact/'

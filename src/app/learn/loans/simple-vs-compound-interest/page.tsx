@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './SimpleVsCompoundInterestClient';
 
 export const metadata: Metadata = {
-  title: 'Simple Vs Compound Interest | MoneyCal India',
-  description: "Explore Simple Vs Compound Interest on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Simple Interest vs Compound Interest",
+  description: "Interest (ब्याज) is the cost of borrowing money or the reward for lending it. Understanding the difference between simple and compound interest can save…",
   alternates: {
     canonical: 'https://moneycal.in/learn/loans/simple-vs-compound-interest/'
   }

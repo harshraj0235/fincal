@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './JanmashtamiFastingClient';
 
 export const metadata: Metadata = {
-  title: 'Janmashtami Fasting | MoneyCal India',
-  description: "Explore Janmashtami Fasting on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Janmashtami 2026 Fasting Time",
+  description: "Find exact fasting times, midnight Krishna birth moment & Parana time for Mumbai! Complete Nishitha Kaal & Rohini Nakshatra guide.",
   alternates: {
     canonical: 'https://moneycal.in/festival/janmashtami-fasting/'
   }

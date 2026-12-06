@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './FestivalClashCheckerClient';
 
 export const metadata: Metadata = {
-  title: 'Festival Clash Checker | MoneyCal India',
-  description: "Explore Festival Clash Checker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: "Festival Clash Checker",
+  description: "Intelligent Multi-Festival Conflict Detector for Perfect Event Planning",
   alternates: {
     canonical: 'https://moneycal.in/festival/festival-clash-checker/'
   }
