@@ -56,3 +56,8 @@ Each item needs owner approval, a cited primary source, and test vectors before 
 ## FR-5 · Tools with stale years in names/copy
 
 - "Advanced Loan Calculator 2024" (`calculatorData.ts`). The full list of files is in `tool-inventory.csv` (`stale_tax_year_flag = review`) and `growth/data/audit-latest.json`.
+
+## FR-10 · CTC calculator: variable pay in monthly in-hand
+
+- `src/lib/salary/ctc.ts` (`computeCtc`, used by `/calculators/ctc-calculator/` and the `/salary/` pages). Tax is computed on gross plus variable pay, and all of it is deducted from monthly in-hand, but the variable pay itself is not added to in-hand. With a bonus, monthly in-hand is understated by the tax on the bonus. Options: show the bonus as a separate annual payout net of its tax, or spread it over 12 months. The `/salary/` pages assume no variable pay, so they are not affected.
+- Employee PF is 12% of full basic. Many employers cap it at 12% of the ₹15,000 wage ceiling. Consider an option for this; the `/salary/` pages state the assumption.

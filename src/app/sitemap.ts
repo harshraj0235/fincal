@@ -7,6 +7,7 @@ import { governmentSchemes } from '@/data/governmentSchemesData';
 import { allIpoData } from '@/services/ipoApi';
 import { loadAllBlogData } from '@/data/lazyBlogData';
 import { SCENARIO_LAKHS, scenarioSlug } from '@/lib/tax/salaryScenarios';
+import { CTC_LAKHS, ctcSlug } from '@/lib/salary/ctcScenarios';
 
 const BASE_URL = 'https://moneycal.in';
 
@@ -55,6 +56,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Income tax cluster: hub and computed salary scenarios
   add('/income-tax', SITE_REVIEWED, 'monthly', 0.9);
   SCENARIO_LAKHS.forEach((l) => add(`/income-tax/${scenarioSlug(l)}`, SITE_REVIEWED, 'monthly', 0.7));
+
+  add('/salary', SITE_REVIEWED, 'monthly', 0.9);
+  CTC_LAKHS.forEach((l) => add(`/salary/${ctcSlug(l)}`, SITE_REVIEWED, 'monthly', 0.7));
 
   // Editor-approved guides from the growth engine
   guides.forEach((g) => add(`/guides/${g.slug}`, toDate(g.updated_at), 'monthly', 0.8));

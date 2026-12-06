@@ -114,6 +114,10 @@ export default function Page() {
         ))}
       </ul>
 
+      <p className="mb-10">
+        Starting from a CTC offer? See <Link href="/salary/" className="text-blue-700 underline">in-hand salary by CTC</Link>.
+      </p>
+
       <h2 className="text-2xl font-semibold mb-3">Guides</h2>
       <ul className="list-disc pl-6 mb-10 space-y-1">
         {GUIDES.map((g) => <li key={g.href}><Link href={g.href} className="text-blue-700 hover:underline">{g.name}</Link></li>)}
