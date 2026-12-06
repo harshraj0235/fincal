@@ -1,0 +1,18 @@
+{
+  "name": "moneycal-growth-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MoneyCal autonomous growth engine: discovery, research briefs, gated drafts, approval-based publishing.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "cycle": "node cycle.mjs",
+    "audit": "node audit.mjs",
+    "publish": "node publish.mjs",
+    "gsc:check": "node gsc-check.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}

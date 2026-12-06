@@ -1,0 +1,69 @@
+name: MoneyCal publish approved guides
+
+# Publishes drafts that (1) pass the quality gate today, including a passing AI fact-check, and
+# (2) are approved by an editor listed in growth/config.json. Two ways to approve:
+#   A. In the growth review PR, edit content/drafts/<slug>.md front matter:
+#        "approval": { "approved": true, "approved_by": "<editor name>" }
+#      and merge. This workflow then publishes it automatically.
+#   B. Actions → "MoneyCal publish approved guides" → Run workflow with slug + your editor name.
+# Publishing commits src/data/guides/published.json to main; the existing Cloudflare deploy picks it up.
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/drafts/**"]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Draft slug (content/drafts/<slug>.md)"
+        required: true
+      approved_by:
+        description: "Your name exactly as listed in growth/config.json editors"
+        required: true
+
+concurrency:
+  group: moneycal-growth-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: growth/package-lock.json
+
+      - run: npm ci --prefix growth --no-audit --no-fund
+      - run: npm test --prefix growth
+
+      - name: Publish approved drafts
+        env:
+          SLUG: ${{ inputs.slug }}
+          APPROVED_BY: ${{ inputs.approved_by }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          if [ -n "$SLUG" ]; then
+            echo "Approval recorded by GitHub user $ACTOR for editor '$APPROVED_BY'"
+            node growth/publish.mjs --slug "$SLUG" --approved-by "$APPROVED_BY"
+          else
+            node growth/publish.mjs --approved
+          fi
+
+      - name: Commit to main
+        run: |
+          git config user.name "moneycal-growth-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/guides/published.json content/drafts growth/data reports
+          if git diff --cached --quiet; then echo "Nothing published."; exit 0; fi
+          git commit -m "publish: approved guides (${{ github.actor }})"
+          for i in 1 2 3 4; do git push origin HEAD && break; sleep $((i * 5)); git pull --rebase origin "${{ github.event.repository.default_branch }}"; done

@@ -1,0 +1,43 @@
+# Formula & financial-data review queue
+
+Nothing in this file has been applied to the site. Each item needs owner approval, a cited primary source, and test vectors before it ships (see `approval-matrix.md`).
+
+## FR-1 · Income Tax Calculator: new-regime slabs are FY 2024-25 (critical)
+
+- **File:** `src/app/tools/income-tax-calculator/IncomeTaxCalculatorClient.tsx` (lines 82-104; FAQ and copy at 342-364 also say "Budget 2024" and "2024-25")
+- **Current:** 0–3L 0% · 3–7L 5% · 7–10L 10% · 10–12L 15% · 12–15L 20% · >15L 30%; 87A rebate ≤ ₹7L; marginal relief to ₹7.28L.
+- **Finance Act 2025 (FY 2025-26):** 0–4L 0% · 4–8L 5% · 8–12L 10% · 12–16L 15% · 16–20L 20% · 20–24L 25% · >24L 30%; rebate up to ₹60,000 for total income ≤ ₹12L; marginal relief above ₹12L; standard deduction ₹75,000 (salaried); cess 4%.
+- **FY 2026-27:** confirm against the Finance Act 2026 and the Income-tax Act, 2025 (in force 1 April 2026) **before** shipping. Record the URLs in `source-registry.md`.
+- **Reference + golden tests:** `growth/reference/incomeTaxNewRegime.mjs`, `growth/test/reference-tax.test.mjs`
+
+| Gross salary | Site today | Reference (FY 2025-26) |
+|---|---|---|
+| ₹10,00,000 | ₹44,200 | ₹0 |
+| ₹12,75,000 | ₹83,200 | ₹0 |
+| ₹13,00,000 | (check) | ₹26,000 (marginal relief) |
+| ₹16,00,000 | ₹1,53,400 | ₹1,13,100 |
+| ₹25,00,000 | ₹4,34,200 | ₹3,19,800 |
+
+- **Also check:** the same stale slabs are probably used by `src/calculators/IncomeTaxCalculator.tsx`, `IncomeTaxRegimeComparisonCalculator.tsx`, `tax-tools/old-vs-new-tax-regime-helper`, `tax-year-comparison-slider-tool`, `tools/marketing/tax-bucket-visualizer` and `TaxSavingInvestmentCalculator.tsx`. The best fix is one shared, tested tax module that all of these import.
+- Surcharge (above ₹50L, capped at 25% in the new regime, with marginal relief) is not in the reference. Add it with vectors before covering high incomes.
+
+## FR-2 · Gratuity Calculator: content errors
+
+- **File:** `src/calculators/GratuityCalculator.tsx` (contentData, `lastUpdated: 2025-01-20`)
+- Government formula is stated as "salary × years × 1/4". Correct per CCS (Pension) rules: ¼ of emoluments for each completed six-monthly period, max 16.5× emoluments, subject to the ceiling.
+- The central-government ceiling was raised from ₹20L to ₹25L when DA reached 50% (2024). Verify with the DoP&PW OM.
+- "Employer cannot pay beyond ₹20L even voluntarily" is incorrect. The ₹20L figure is the statutory ceiling and the tax-exemption limit for non-government employees, not a ban on paying more.
+- The exemption for employees not covered by the Act is stated as ₹10L. It has been ₹20L since the 2019 notification.
+- Check the "Gratuity Calculator (New Labour Code 2025)" naming against the Code on Social Security commencement status.
+
+## FR-3 · EPF interest rate
+
+- `src/calculators/EpfCalculator.tsx`: `EPF_INTEREST_RATE = 8.25 // FY 2025-26`. Confirm that the EPFO / Ministry of Labour notification exists; if the FY 2025-26 rate is not yet notified, label it "FY 2024-25 rate (8.25%), assumed".
+
+## FR-4 · SIP return expectations
+
+- `src/calculators/SipCalculator.tsx`: category return tables ("Small-cap 14-18% CAGR") have no source or period. Either cite a source (for example AMFI category averages, with dates) as *historical*, or remove them. Also remove the "As a Certified Financial Planner" first-person claim unless a named, verifiable CFP reviewed the page.
+
+## FR-5 · Tools with stale years in names/copy
+
+- "Advanced Loan Calculator 2024" (`calculatorData.ts`). The full list of files is in `tool-inventory.csv` (`stale_tax_year_flag = review`) and `growth/data/audit-latest.json`.

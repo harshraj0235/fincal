@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { calculatorCategories } from '@/data/calculatorData';
 import { discoverMetadata } from '@/data/discover/metadata';
+import { guides } from '@/data/guides';
 
 const BASE_URL = 'https://moneycal.in';
 
@@ -50,5 +51,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...calculatorRoutes, ...discoverRoutes];
+  // Editor-approved guides from the growth engine (real modification dates, trailing slash to match next.config).
+  const guideRoutes = guides.map((g) => ({
+    url: `${BASE_URL}/guides/${g.slug}/`,
+    lastModified: new Date(g.updated_at),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...calculatorRoutes, ...discoverRoutes, ...guideRoutes];
 }

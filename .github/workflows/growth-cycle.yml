@@ -1,0 +1,107 @@
+name: MoneyCal growth cycle
+
+# Every 2 hours: discover ≤10 opportunities, research the best few, draft ≤2, fact-check and
+# quality-gate them, then commit the queue/drafts/reports to the `growth-engine/queue` branch and
+# keep one review PR open against main. This workflow never publishes and never touches main.
+#
+# Turn on:  Settings → Secrets and variables → Actions → Variables → MONEYCAL_AUTOMATION_ENABLED = true
+# Turn off: set it to anything else (kill switch). Scheduled runs only fire from the default branch.
+
+on:
+  schedule:
+    - cron: "17 */2 * * *" # UTC; GitHub may delay scheduled runs
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Discover, score and audit only (no Claude calls, no commits)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: moneycal-growth-cycle
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  cycle:
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.MONEYCAL_AUTOMATION_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      QUEUE_BRANCH: growth-engine/queue
+      BASE_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check out the queue branch with the latest main merged in
+        run: |
+          git config user.name "moneycal-growth-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$QUEUE_BRANCH" >/dev/null; then
+            git fetch origin "$QUEUE_BRANCH"
+            git checkout -B "$QUEUE_BRANCH" "origin/$QUEUE_BRANCH"
+            git merge --no-edit "origin/$BASE_BRANCH" || { echo "::error::Queue branch conflicts with $BASE_BRANCH; resolve manually."; exit 1; }
+          else
+            git checkout -B "$QUEUE_BRANCH"
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: growth/package-lock.json
+
+      - name: Install growth engine
+        run: npm ci --prefix growth --no-audit --no-fund
+
+      - name: Test growth engine
+        run: npm test --prefix growth
+
+      - name: Run growth cycle
+        env:
+          MONEYCAL_AUTOMATION_ENABLED: ${{ vars.MONEYCAL_AUTOMATION_ENABLED }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GSC_PROPERTY: ${{ vars.GSC_PROPERTY }}
+          GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
+          GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
+          GOOGLE_OAUTH_REFRESH_TOKEN: ${{ secrets.GOOGLE_OAUTH_REFRESH_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: node growth/cycle.mjs $DRY_RUN
+
+      - name: Keep private Search Console data as a short-lived artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: growth-private-${{ github.run_id }}
+          path: growth/data/private/
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Commit and push the queue
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git add growth/data docs/growth reports content/drafts
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          git commit -m "growth: cycle $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do git push origin "$QUEUE_BRANCH" && break; sleep $((i * 5)); done
+
+      - name: Keep one review PR open
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git ls-remote --exit-code --heads origin "$QUEUE_BRANCH" >/dev/null || exit 0
+          if [ "$(git rev-list --count "origin/$BASE_BRANCH..origin/$QUEUE_BRANCH" 2>/dev/null || git rev-list --count "origin/$BASE_BRANCH..HEAD")" = "0" ]; then exit 0; fi
+          open=$(gh api "repos/$REPO/pulls?head=${REPO%%/*}:$QUEUE_BRANCH&base=$BASE_BRANCH&state=open" --jq 'length')
+          if [ "$open" = "0" ]; then
+            gh api "repos/$REPO/pulls" -X POST \
+              -f title="Growth engine: research queue, drafts and reports" \
+              -f head="$QUEUE_BRANCH" -f base="$BASE_BRANCH" \
+              -f body="$(cat growth/PR_BODY.md)"
+          fi
