@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { MetadataRoute } from 'next';
 import { calculatorCategories } from '@/data/calculatorData';
 import { discoverMetadata } from '@/data/discover/metadata';

@@ -1,6 +1,106 @@
 [
  {
+  "source": "/blog/affiliate-marketing-programs-beginners-earn-money-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/blogging-business-earn-money-low-investment-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/car-bike-washing-service-business-neighborhood-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
   "source": "/blog/category/banking/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/cross-stitch-crochet-products-business-earn-money-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/dog-walking-pet-sitting-service-business-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/dropshipping-business-without-stock-investment-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/freelance-content-writer-zero-investment-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/handmade-jewelry-business-from-home-5000-rupees-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/handmade-rakhi-business-seasonal-earnings-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/home-beauty-hair-cutting-service-business-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/instagram-reels-business-monetization-earn-money-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/local-event-decoration-business-low-budget-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/online-business-under-10000-rupees-best-ideas-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/online-product-promotion-digital-marketing-strategy-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/online-tuition-teaching-earn-money-from-home-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/phone-photography-freelance-photographer-earn-money-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/recycled-home-decor-business-old-items-reuse-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/sell-old-clothes-online-reselling-business-earn-money-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/social-media-brand-identity-personal-branding-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/start-own-stationery-brand-low-investment-hindi-guide/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/stock-photos-videos-selling-passive-income-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/virtual-assistant-business-earn-money-online-zero-investment-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/whatsapp-business-app-earn-money-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/yoga-fitness-coaching-business-earn-money-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/blog/youtube-channel-complete-guide-monetization-earn-money-hindi/",
   "destination": "/blog/"
  },
  {
@@ -38,10 +138,6 @@
  {
   "source": "/calculators/personal-loan-emi-calculator/",
   "destination": "/calculators/personal-loan-calculator/"
- },
- {
-  "source": "/calculators/property-calculator/",
-  "destination": "/calculators/property-calculators/"
  },
  {
   "source": "/calculators/stock-screener/",
@@ -1000,10 +1096,6 @@
   "destination": "/discover/"
  },
  {
-  "source": "/excel-tools/personal-budget-template/",
-  "destination": "/blog/personal-budget-template/"
- },
- {
   "source": "/exceltool/ai-powered-excel-tools-data-analysis-guide/",
   "destination": "/blog/ai-powered-excel-tools-data-analysis-guide/"
  },
@@ -1080,6 +1172,158 @@
   "destination": "/blog/top-excel-addons-predictive-analytics-trend-forecasting/"
  },
  {
+  "source": "/finance-tools/fd-vs-mutual-fund-return-tool/",
+  "destination": "/finance-tools/fdvs-mutual-fund-return-tool/"
+ },
+ {
+  "source": "/finance-tools/lumpsum-vs-sip-analyzer/",
+  "destination": "/finance-tools/lumpsum-vs-sipanalyzer/"
+ },
+ {
+  "source": "/finance-tools/mutual-fund-sip-vs-lumpsum-analyzer/",
+  "destination": "/finance-tools/mutual-fund-sipvs-lumpsum-analyzer/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/bank-statement-pdf-to-csv/",
+  "destination": "/finance-tools/bank-statement/bank-statement-pdf-to-csv/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/bank-statement-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/bank-statement-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/bank-statement-pdf-to-monthly-summary-excel/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/bank-statement-upi-pdf-to-category-excel/",
+  "destination": "/finance-tools/bank-statement/bank-statement-upipdf-to-category-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/batch-salary-slips-to-yearly-report/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/bonus-salary-slip-breakdown/",
+  "destination": "/finance-tools/salary-slip/bonus-salary-slip-breakdown/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/credit-card-reward-points-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/credit-card-reward-points-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/credit-card-statement-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/credit-card-statement-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/excel-salary-data-to-payslip-pdf/",
+  "destination": "/finance-tools/salary-slip/excel-salary-data-to-payslip-pdf/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/form16-multiple-years-to-tax-history/",
+  "destination": "/finance-tools/form16/form16multiple-years-to-tax-history/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/form16-part-ab-pdf-to-excel/",
+  "destination": "/finance-tools/form16/form16part-abpdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/form16-pdf-to-itr-input-excel/",
+  "destination": "/finance-tools/form16/form16pdf-to-itrinput-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/form16-suite/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/government-salary-slip-pdf-to-excel/",
+  "destination": "/finance-tools/salary-slip/government-salary-slip-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/hdfc-sbi-axis-statement-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/hdfcsbiaxis-statement-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/icici-kotak-credit-card-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/icicikotak-credit-card-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/multiple-bank-statements-to-consolidated-excel/",
+  "destination": "/finance-tools/bank-statement/multiple-bank-statements-to-consolidated-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/multiple-salary-slips-to-yearly-excel/",
+  "destination": "/finance-tools/salary-slip/multiple-salary-slips-to-yearly-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/old-bank-passbook-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/old-bank-passbook-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/old-salary-slip-to-new-excel/",
+  "destination": "/finance-tools/salary-slip/old-salary-slip-to-new-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/private-company-salary-slip-pdf-to-excel/",
+  "destination": "/finance-tools/salary-slip/private-company-salary-slip-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/salary-slip-hra-to-exemption-excel/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/salary-slip-pdf-to-clean-pdf/",
+  "destination": "/finance-tools/salary-slip/salary-slip-pdf-to-clean-pdf/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/salary-slip-pdf-to-csv-transaction/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/salary-slip-pdf-to-excel/",
+  "destination": "/finance-tools/salary-slip/salary-slip-pdf-to-excel/"
+ },
+ {
+  "source": "/finance-tools/pdf-converters/salary-slip-plus-form16-to-excel/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/finance-tools/sip-delay-loss-calculator/",
+  "destination": "/finance-tools/sipdelay-loss-calculator/"
+ },
+ {
+  "source": "/finance-tools/sip-inflation-adjusted-calculator/",
+  "destination": "/finance-tools/sipinflation-adjusted-calculator/"
+ },
+ {
+  "source": "/finance-tools/sip-missed-payment-loss-estimator/",
+  "destination": "/finance-tools/sipmissed-payment-loss-estimator/"
+ },
+ {
+  "source": "/finance-tools/sip-step-up-planner/",
+  "destination": "/finance-tools/sipstep-up-planner/"
+ },
+ {
+  "source": "/finance-tools/sip-vs-swp-tool/",
+  "destination": "/finance-tools/sipvs-swptool/"
+ },
+ {
+  "source": "/finance-tools/sip-withdrawal-planner/",
+  "destination": "/finance-tools/sipwithdrawal-planner/"
+ },
+ {
+  "source": "/finance-tools/stock-cagr-calculator/",
+  "destination": "/finance-tools/stock-cagrcalculator/"
+ },
+ {
+  "source": "/finance-tools/xirr-calculator/",
+  "destination": "/finance-tools/xirrcalculator/"
+ },
+ {
   "source": "/gst-tools/composition-scheme-eligibility-checker/",
   "destination": "/gst-tools/"
  },
@@ -1100,7 +1344,107 @@
   "destination": "/gst-tools/"
  },
  {
+  "source": "/hi/blog/affiliate-marketing-programs-beginners-earn-money-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/blogging-business-earn-money-low-investment-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/car-bike-washing-service-business-neighborhood-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
   "source": "/hi/blog/category/banking/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/cross-stitch-crochet-products-business-earn-money-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/dog-walking-pet-sitting-service-business-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/dropshipping-business-without-stock-investment-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/freelance-content-writer-zero-investment-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/handmade-jewelry-business-from-home-5000-rupees-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/handmade-rakhi-business-seasonal-earnings-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/home-beauty-hair-cutting-service-business-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/instagram-reels-business-monetization-earn-money-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/local-event-decoration-business-low-budget-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/online-business-under-10000-rupees-best-ideas-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/online-product-promotion-digital-marketing-strategy-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/online-tuition-teaching-earn-money-from-home-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/phone-photography-freelance-photographer-earn-money-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/recycled-home-decor-business-old-items-reuse-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/sell-old-clothes-online-reselling-business-earn-money-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/social-media-brand-identity-personal-branding-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/start-own-stationery-brand-low-investment-hindi-guide/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/stock-photos-videos-selling-passive-income-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/virtual-assistant-business-earn-money-online-zero-investment-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/whatsapp-business-app-earn-money-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/yoga-fitness-coaching-business-earn-money-guide-hindi/",
+  "destination": "/blog/"
+ },
+ {
+  "source": "/hi/blog/youtube-channel-complete-guide-monetization-earn-money-hindi/",
   "destination": "/blog/"
  },
  {
@@ -1138,10 +1482,6 @@
  {
   "source": "/hi/calculators/personal-loan-emi-calculator/",
   "destination": "/calculators/personal-loan-calculator/"
- },
- {
-  "source": "/hi/calculators/property-calculator/",
-  "destination": "/calculators/property-calculators/"
  },
  {
   "source": "/hi/calculators/stock-screener/",
@@ -2080,10 +2420,6 @@
   "destination": "/discover/"
  },
  {
-  "source": "/hi/excel-tools/personal-budget-template/",
-  "destination": "/blog/personal-budget-template/"
- },
- {
   "source": "/hi/exceltool/ai-powered-excel-tools-data-analysis-guide/",
   "destination": "/blog/ai-powered-excel-tools-data-analysis-guide/"
  },
@@ -2160,6 +2496,158 @@
   "destination": "/blog/top-excel-addons-predictive-analytics-trend-forecasting/"
  },
  {
+  "source": "/hi/finance-tools/fd-vs-mutual-fund-return-tool/",
+  "destination": "/finance-tools/fdvs-mutual-fund-return-tool/"
+ },
+ {
+  "source": "/hi/finance-tools/lumpsum-vs-sip-analyzer/",
+  "destination": "/finance-tools/lumpsum-vs-sipanalyzer/"
+ },
+ {
+  "source": "/hi/finance-tools/mutual-fund-sip-vs-lumpsum-analyzer/",
+  "destination": "/finance-tools/mutual-fund-sipvs-lumpsum-analyzer/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/bank-statement-pdf-to-csv/",
+  "destination": "/finance-tools/bank-statement/bank-statement-pdf-to-csv/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/bank-statement-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/bank-statement-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/bank-statement-pdf-to-monthly-summary-excel/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/bank-statement-upi-pdf-to-category-excel/",
+  "destination": "/finance-tools/bank-statement/bank-statement-upipdf-to-category-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/batch-salary-slips-to-yearly-report/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/bonus-salary-slip-breakdown/",
+  "destination": "/finance-tools/salary-slip/bonus-salary-slip-breakdown/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/credit-card-reward-points-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/credit-card-reward-points-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/credit-card-statement-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/credit-card-statement-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/excel-salary-data-to-payslip-pdf/",
+  "destination": "/finance-tools/salary-slip/excel-salary-data-to-payslip-pdf/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/form16-multiple-years-to-tax-history/",
+  "destination": "/finance-tools/form16/form16multiple-years-to-tax-history/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/form16-part-ab-pdf-to-excel/",
+  "destination": "/finance-tools/form16/form16part-abpdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/form16-pdf-to-itr-input-excel/",
+  "destination": "/finance-tools/form16/form16pdf-to-itrinput-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/form16-suite/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/government-salary-slip-pdf-to-excel/",
+  "destination": "/finance-tools/salary-slip/government-salary-slip-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/hdfc-sbi-axis-statement-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/hdfcsbiaxis-statement-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/icici-kotak-credit-card-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/icicikotak-credit-card-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/multiple-bank-statements-to-consolidated-excel/",
+  "destination": "/finance-tools/bank-statement/multiple-bank-statements-to-consolidated-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/multiple-salary-slips-to-yearly-excel/",
+  "destination": "/finance-tools/salary-slip/multiple-salary-slips-to-yearly-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/old-bank-passbook-pdf-to-excel/",
+  "destination": "/finance-tools/bank-statement/old-bank-passbook-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/old-salary-slip-to-new-excel/",
+  "destination": "/finance-tools/salary-slip/old-salary-slip-to-new-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/private-company-salary-slip-pdf-to-excel/",
+  "destination": "/finance-tools/salary-slip/private-company-salary-slip-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/salary-slip-hra-to-exemption-excel/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/salary-slip-pdf-to-clean-pdf/",
+  "destination": "/finance-tools/salary-slip/salary-slip-pdf-to-clean-pdf/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/salary-slip-pdf-to-csv-transaction/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/salary-slip-pdf-to-excel/",
+  "destination": "/finance-tools/salary-slip/salary-slip-pdf-to-excel/"
+ },
+ {
+  "source": "/hi/finance-tools/pdf-converters/salary-slip-plus-form16-to-excel/",
+  "destination": "/finance-tools/"
+ },
+ {
+  "source": "/hi/finance-tools/sip-delay-loss-calculator/",
+  "destination": "/finance-tools/sipdelay-loss-calculator/"
+ },
+ {
+  "source": "/hi/finance-tools/sip-inflation-adjusted-calculator/",
+  "destination": "/finance-tools/sipinflation-adjusted-calculator/"
+ },
+ {
+  "source": "/hi/finance-tools/sip-missed-payment-loss-estimator/",
+  "destination": "/finance-tools/sipmissed-payment-loss-estimator/"
+ },
+ {
+  "source": "/hi/finance-tools/sip-step-up-planner/",
+  "destination": "/finance-tools/sipstep-up-planner/"
+ },
+ {
+  "source": "/hi/finance-tools/sip-vs-swp-tool/",
+  "destination": "/finance-tools/sipvs-swptool/"
+ },
+ {
+  "source": "/hi/finance-tools/sip-withdrawal-planner/",
+  "destination": "/finance-tools/sipwithdrawal-planner/"
+ },
+ {
+  "source": "/hi/finance-tools/stock-cagr-calculator/",
+  "destination": "/finance-tools/stock-cagrcalculator/"
+ },
+ {
+  "source": "/hi/finance-tools/xirr-calculator/",
+  "destination": "/finance-tools/xirrcalculator/"
+ },
+ {
   "source": "/hi/gst-tools/composition-scheme-eligibility-checker/",
   "destination": "/gst-tools/"
  },
@@ -2189,6 +2677,10 @@
  },
  {
   "source": "/hi/insurance-niche/gig-worker-health-insurance-swiggy-zomato-2026-eligibility/",
+  "destination": "/insurance-tools/"
+ },
+ {
+  "source": "/hi/insurance-tools/ulip-calculator/",
   "destination": "/insurance-tools/"
  },
  {
@@ -2604,6 +3096,14 @@
   "destination": "/learn/investing/"
  },
  {
+  "source": "/hi/loan-tools/emi-calculator/",
+  "destination": "/calculators/emi-calculator/"
+ },
+ {
+  "source": "/hi/loan-tools/loan-affordability/",
+  "destination": "/loan-tools/"
+ },
+ {
   "source": "/hi/macro-trends/bse-sensex-100000-prediction-2026-analysis/",
   "destination": "/news/"
  },
@@ -2712,6 +3212,10 @@
   "destination": "/news/"
  },
  {
+  "source": "/hi/religious-tools/",
+  "destination": "/festival-tools/"
+ },
+ {
   "source": "/hi/religious-tools/puja-vidhi-generator/",
   "destination": "/festival-tools/"
  },
@@ -2770,6 +3274,58 @@
  {
   "source": "/hi/stock-market/tools-practical-application/",
   "destination": "/tools-practical-application/"
+ },
+ {
+  "source": "/hi/tax-tools/80c-deduction-bucket-visualizer/",
+  "destination": "/tax-tools/80cdeduction-bucket-visualizer/"
+ },
+ {
+  "source": "/hi/tax-tools/csv-to-tax-summary-tool/",
+  "destination": "/tax-tools/csvto-tax-summary-tool/"
+ },
+ {
+  "source": "/hi/tax-tools/elss-lockin-vs-tax-benefit-visualizer/",
+  "destination": "/tax-tools/elsslockin-vs-tax-benefit-visualizer/"
+ },
+ {
+  "source": "/hi/tax-tools/hra-vs-lta-tax-comparison-tool/",
+  "destination": "/tax-tools/hravs-ltatax-comparison-tool/"
+ },
+ {
+  "source": "/hi/tax-tools/itr-form-type-helper/",
+  "destination": "/tax-tools/itrform-type-helper/"
+ },
+ {
+  "source": "/hi/tax-tools/nps-tax-benefit-vs-growth-estimator/",
+  "destination": "/tax-tools/npstax-benefit-vs-growth-estimator/"
+ },
+ {
+  "source": "/hi/tax-tools/offset-ltcg-with-annual-exemptions-tool/",
+  "destination": "/tax-tools/offset-ltcgwith-annual-exemptions-tool/"
+ },
+ {
+  "source": "/hi/tax-tools/pf-vs-nps-tax-growth-comparison/",
+  "destination": "/tax-tools/pfvs-npstax-growth-comparison/"
+ },
+ {
+  "source": "/hi/tax-tools/pf-withdrawal-tax-preview/",
+  "destination": "/tax-tools/pfwithdrawal-tax-preview/"
+ },
+ {
+  "source": "/hi/tax-tools/section-80c-tally-analyzer/",
+  "destination": "/tax-tools/section80ctally-analyzer/"
+ },
+ {
+  "source": "/hi/tax-tools/stcg-ltcg-classifier/",
+  "destination": "/tax-tools/stcgltcgclassifier/"
+ },
+ {
+  "source": "/hi/tax-tools/switch-mf-tax-calculator/",
+  "destination": "/tax-tools/switch-mftax-calculator/"
+ },
+ {
+  "source": "/hi/tax-tools/tds-impact-visualizer-on-gains/",
+  "destination": "/tax-tools/tdsimpact-visualizer-on-gains/"
  },
  {
   "source": "/hi/taxation-2026/crypto-tax-india-2026-tds-and-offset-rules/",
@@ -3037,6 +3593,10 @@
  },
  {
   "source": "/insurance-niche/gig-worker-health-insurance-swiggy-zomato-2026-eligibility/",
+  "destination": "/insurance-tools/"
+ },
+ {
+  "source": "/insurance-tools/ulip-calculator/",
   "destination": "/insurance-tools/"
  },
  {
@@ -3452,6 +4012,14 @@
   "destination": "/learn/investing/"
  },
  {
+  "source": "/loan-tools/emi-calculator/",
+  "destination": "/calculators/emi-calculator/"
+ },
+ {
+  "source": "/loan-tools/loan-affordability/",
+  "destination": "/loan-tools/"
+ },
+ {
   "source": "/macro-trends/bse-sensex-100000-prediction-2026-analysis/",
   "destination": "/news/"
  },
@@ -3560,6 +4128,10 @@
   "destination": "/news/"
  },
  {
+  "source": "/religious-tools/",
+  "destination": "/festival-tools/"
+ },
+ {
   "source": "/religious-tools/puja-vidhi-generator/",
   "destination": "/festival-tools/"
  },
@@ -3618,6 +4190,58 @@
  {
   "source": "/stock-market/tools-practical-application/",
   "destination": "/tools-practical-application/"
+ },
+ {
+  "source": "/tax-tools/80c-deduction-bucket-visualizer/",
+  "destination": "/tax-tools/80cdeduction-bucket-visualizer/"
+ },
+ {
+  "source": "/tax-tools/csv-to-tax-summary-tool/",
+  "destination": "/tax-tools/csvto-tax-summary-tool/"
+ },
+ {
+  "source": "/tax-tools/elss-lockin-vs-tax-benefit-visualizer/",
+  "destination": "/tax-tools/elsslockin-vs-tax-benefit-visualizer/"
+ },
+ {
+  "source": "/tax-tools/hra-vs-lta-tax-comparison-tool/",
+  "destination": "/tax-tools/hravs-ltatax-comparison-tool/"
+ },
+ {
+  "source": "/tax-tools/itr-form-type-helper/",
+  "destination": "/tax-tools/itrform-type-helper/"
+ },
+ {
+  "source": "/tax-tools/nps-tax-benefit-vs-growth-estimator/",
+  "destination": "/tax-tools/npstax-benefit-vs-growth-estimator/"
+ },
+ {
+  "source": "/tax-tools/offset-ltcg-with-annual-exemptions-tool/",
+  "destination": "/tax-tools/offset-ltcgwith-annual-exemptions-tool/"
+ },
+ {
+  "source": "/tax-tools/pf-vs-nps-tax-growth-comparison/",
+  "destination": "/tax-tools/pfvs-npstax-growth-comparison/"
+ },
+ {
+  "source": "/tax-tools/pf-withdrawal-tax-preview/",
+  "destination": "/tax-tools/pfwithdrawal-tax-preview/"
+ },
+ {
+  "source": "/tax-tools/section-80c-tally-analyzer/",
+  "destination": "/tax-tools/section80ctally-analyzer/"
+ },
+ {
+  "source": "/tax-tools/stcg-ltcg-classifier/",
+  "destination": "/tax-tools/stcgltcgclassifier/"
+ },
+ {
+  "source": "/tax-tools/switch-mf-tax-calculator/",
+  "destination": "/tax-tools/switch-mftax-calculator/"
+ },
+ {
+  "source": "/tax-tools/tds-impact-visualizer-on-gains/",
+  "destination": "/tax-tools/tdsimpact-visualizer-on-gains/"
  },
  {
   "source": "/taxation-2026/crypto-tax-india-2026-tds-and-offset-rules/",

@@ -44,3 +44,7 @@ next-env.d.ts
 /growth/node_modules
 /growth/data/.cycle.lock
 /growth/data/private/
+
+# OpenNext / wrangler build output
+.open-next/
+.wrangler/

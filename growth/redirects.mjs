@@ -72,9 +72,19 @@ export function buildRedirects({ raw = false } = {}) {
   };
   const dynamicOk = { '/news/': known.news, '/discover/': known.discover, '/blog/': known.blog };
 
+  // Pages the production build actually serves (growth/served-routes.mjs). When present it is the only source of
+  // truth: catch-all placeholder routes and dynamic routes without that slug are not served in a static export.
+  // Pages that the duplicate-tool rules redirect elsewhere are never a redirect target (no chains).
+  const dupSources = new Set((JSON.parse(read('src/data/redirects/duplicate-redirects.json') || '[]')).flatMap((r) => {
+    const m = r.source.match(/^(.*)\/:slug\(([^)]+)\)$/);
+    return m ? m[2].split('|').map((x) => `${m[1]}/${x}/`) : [r.source.endsWith('/') ? r.source : `${r.source}/`];
+  }));
+  const servedSnapshot = fs.existsSync(repoPath('growth/data/served-routes.json')) ? new Set(JSON.parse(read('growth/data/served-routes.json'))) : null;
+
   /** True when the path is served: a static route, or a dynamic route whose slug is known to exist. */
   const served = (p) => {
     const u = p.endsWith('/') ? p : `${p}/`;
+    if (servedSnapshot) return servedSnapshot.has(u);
     if (staticRoutes.includes(u)) return true;
     for (const [prefix, set] of Object.entries(dynamicOk)) {
       if (u.startsWith(prefix)) {
@@ -143,7 +153,24 @@ export function buildRedirects({ raw = false } = {}) {
     if (top === 'blog') return '/blog/';
     if (top === 'web-stories') return '/news/';
     if (top === 'discover') return '/discover/';
-    if (top === 'tools' || top === 'gst-tools' || top === 'calculators') {
+    if (/^(tools|gst-tools|calculators|loan-tools|finance-tools|bank-tools|insurance-tools|gold-tools|tax-tools|corporate-finance|festival-tools|invoice-generator-business)$/.test(top)) {
+      if (top !== 'tools' && top !== 'gst-tools' && top !== 'calculators') {
+        // Same slug anywhere under this hub (e.g. /finance-tools/pdf-converters/x -> /finance-tools/salary-slip/x/).
+        const slug = segs[segs.length - 1];
+        const under = servedSnapshot ? [...servedSnapshot].filter((u) => u.startsWith(`/${top}/`) && u.endsWith(`/${slug}/`)) : [];
+        if (under.length === 1) return under[0];
+        const anywhere = servedSnapshot ? [...servedSnapshot].filter((u) => u.endsWith(`/${slug}/`) && /-tools\/|^\/calculators\/|^\/tools\//.test(u)) : [];
+        if (anywhere.length === 1) return anywhere[0];
+        // Same slug with different hyphenation (80c-deduction-x vs 80cdeduction-x vs 80-c-deduction-x).
+        const flat = (x) => x.replace(/-/g, '');
+        const leaf = (u) => u.split('/').filter(Boolean).pop();
+        const fuzzy = servedSnapshot ? [...servedSnapshot].filter((u) => u.startsWith(`/${top}/`) && flat(leaf(u)) === flat(slug)) : [];
+        const singles = (u) => leaf(u).split('-').filter((t) => t.length === 1).length;
+        const kept = fuzzy.filter((u) => !dupSources.has(u)).sort((x, y) => singles(x) - singles(y) || x.length - y.length);
+        if (kept.length >= 1) return kept[0];
+        if (segs.length > 2 && served(`/${top}/${second}/`)) return `/${top}/${second}/`;
+        if (served(`/${top}/`)) return `/${top}/`;
+      }
       const slug = segs[segs.length - 1];
       // Same slug under another hub first (e.g. /tools/sip-calculator -> /calculators/sip-calculator/).
       const exact = toolUrls.find((u) => u.endsWith(`/${slug}/`));

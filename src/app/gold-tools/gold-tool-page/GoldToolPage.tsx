@@ -598,8 +598,10 @@ const LoanEMITool: React.FC = () => {
   );
 };
 
-const GoldToolPage: React.FC = () => {
-  const { toolSlug } = useParams();
+const GoldToolPage: React.FC<{ slug?: string }> = ({ slug }) => {
+  const params = useParams() as { toolSlug?: string; slug?: string | string[] } | null;
+  const fromCatchAll = Array.isArray(params?.slug) ? params?.slug[params.slug.length - 1] : params?.slug;
+  const toolSlug = slug ?? params?.toolSlug ?? fromCatchAll;
   const tool = toolSlug ? findGoldTool(toolSlug) : undefined;
   const resultsRef = useRef<HTMLDivElement>(null);
 
