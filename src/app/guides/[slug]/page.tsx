@@ -10,8 +10,11 @@ const BASE_URL = 'https://moneycal.in';
 // Only guides that passed the quality gate and editor approval exist; anything else is a 404.
 export const dynamicParams = false;
 
+// A static export needs at least one page per route. Until the first guide is approved, a placeholder slug is
+// exported; it renders the 404 page (getGuide returns nothing) and is not in the sitemap.
+const NO_GUIDES_SLUG = '_none';
 export async function generateStaticParams() {
-  return guides.map((g) => ({ slug: g.slug }));
+  return guides.length ? guides.map((g) => ({ slug: g.slug })) : [{ slug: NO_GUIDES_SLUG }];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
