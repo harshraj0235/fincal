@@ -83,7 +83,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </div>
 
       <h2 className="text-2xl font-semibold mb-3">By your age today (retiring at {REF.retirementAge})</h2>
-      <p className="mb-3">The later you start, the bigger the corpus in rupees (more years of inflation) and the less time it has to grow.</p>
+      <p className="mb-3">Starting later means a smaller corpus in rupees (fewer years of inflation before you retire), but far less time for it to grow, so the monthly SIP rises sharply.</p>
       <Table
         head={['Age now', 'Expense at retirement', 'Corpus needed', 'Monthly SIP']}
         rows={s.byAge.map((a) => [a.age, `${inr(a.futureMonthlyExpense)}/month`, big(a.requiredCorpus), inr(a.requiredSip)])}
