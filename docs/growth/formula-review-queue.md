@@ -16,6 +16,7 @@ Each item needs owner approval, a cited primary source, and test vectors before 
 | FR-8 second tax engine | **Applied.** `calculateIncomeTax` in `src/utils/calculatorUtils.ts` (used by `/calculators/income-tax-calculator/`, the programmatic income-tax pages and the embed) had its own slabs. It had no 87A marginal relief (₹12.8L salary showed ₹63,180 instead of ₹5,200), no surcharge marginal relief (₹51L: ₹12,44,100 instead of ₹11,49,200), and FY 2025-26 used pre-Budget-2025 slabs (₹10L: ₹50,700 instead of ₹0). It now calls the tested engine; deduction caps unchanged. 0 differences against the engine over 180 cases. FY 2024-25 option removed (outside the filing window). | `src/utils/calculatorUtils.ts`, `src/calculators/IncomeTaxCalculator.tsx` |
 | FR-9 stale tax copy | **Applied.** "₹7.75 lakh tax-free" claims (daily tip, ultimate tax guide EN/HI, taxation silo data) replaced with the FY 2026-27 figure of ₹12.75 lakh for salaried taxpayers; silo slab list corrected; 80C guide slab labels now show old-regime bands. | `DailyFinanceTip.tsx`, `UltimateTaxGuideClient.tsx`, `taxation2026Data.ts`, `Section80CGuideClient.tsx` |
 | FR-11 small savings rates | **Awaiting owner verification.** `/savings-schemes/` hub and 15 pages read every rate from `src/data/rates/smallSavings.ts`. Not merged to main until verified. | See FR-11 below. |
+| FR-12 retirement corpus conventions | Open (low). Formula kept as is; `/retirement/` pages use it unchanged. | See FR-12 below. |
 
 
 ## FR-1 · Income Tax Calculator: new-regime slabs are FY 2024-25 (critical)
@@ -71,3 +72,10 @@ Each item needs owner approval, a cited primary source, and test vectors before 
 - **Owner action:** compare the table with the DEA notification for Q3 FY 2026-27, then approve the merge. Mahila Samman Savings Certificate is left out: it closed to new deposits after 31 March 2025.
 - **Quarterly upkeep:** rates for January–March 2027 are announced around 31 December 2026. Update `QUARTER`, `VALID_TO` and every rate in the data file from the new notification; the pages rebuild from it.
 - **Not changed:** calculator defaults still hard-code their rates. Moving them onto the data file is a separate change.
+
+## FR-12 · Retirement corpus: timing conventions
+
+- `src/calculators/RetirementCalculator.tsx` (now `src/lib/finance/retirement.ts`, used unchanged by `/retirement/`):
+  - Corpus = first-year expense × annuity factor at the real return. That treats each year's spending as paid at the end of the year. Spending paid at the start of each year needs a corpus larger by one year of real return (about 1.9% at 8% return and 6% inflation).
+  - The required SIP assumes payments at the end of each month. The SIP calculator and `/mutual-funds/` use payments at the start of each month (annuity due), so the retirement SIP is about 1% higher than the SIP calculator would say for the same target.
+- Both understate slightly; neither is wrong as a stated convention. Options: switch both to start-of-period (more conservative) and update the pages' wording, or keep and state the convention on the calculator.
