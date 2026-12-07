@@ -15,6 +15,7 @@ Each item needs owner approval, a cited primary source, and test vectors before 
 | FR-7 author credentials | **Applied.** Unverifiable "Certified Financial Planner" author lines replaced with "MoneyCal Editorial Team"; CFP items removed from credential lists. Other unverified bio claims (e.g. "Former Labour Ministry Consultant", "Outlook Money contributor") were in the same lists; only add back credentials the person can evidence. | blog and news data files |
 | FR-8 second tax engine | **Applied.** `calculateIncomeTax` in `src/utils/calculatorUtils.ts` (used by `/calculators/income-tax-calculator/`, the programmatic income-tax pages and the embed) had its own slabs. It had no 87A marginal relief (₹12.8L salary showed ₹63,180 instead of ₹5,200), no surcharge marginal relief (₹51L: ₹12,44,100 instead of ₹11,49,200), and FY 2025-26 used pre-Budget-2025 slabs (₹10L: ₹50,700 instead of ₹0). It now calls the tested engine; deduction caps unchanged. 0 differences against the engine over 180 cases. FY 2024-25 option removed (outside the filing window). | `src/utils/calculatorUtils.ts`, `src/calculators/IncomeTaxCalculator.tsx` |
 | FR-9 stale tax copy | **Applied.** "₹7.75 lakh tax-free" claims (daily tip, ultimate tax guide EN/HI, taxation silo data) replaced with the FY 2026-27 figure of ₹12.75 lakh for salaried taxpayers; silo slab list corrected; 80C guide slab labels now show old-regime bands. | `DailyFinanceTip.tsx`, `UltimateTaxGuideClient.tsx`, `taxation2026Data.ts`, `Section80CGuideClient.tsx` |
+| FR-11 small savings rates | **Awaiting owner verification.** `/savings-schemes/` hub and 15 pages read every rate from `src/data/rates/smallSavings.ts`. Not merged to main until verified. | See FR-11 below. |
 
 
 ## FR-1 · Income Tax Calculator: new-regime slabs are FY 2024-25 (critical)
@@ -61,3 +62,12 @@ Each item needs owner approval, a cited primary source, and test vectors before 
 
 - `src/lib/salary/ctc.ts` (`computeCtc`, used by `/calculators/ctc-calculator/` and the `/salary/` pages). Tax is computed on gross plus variable pay, and all of it is deducted from monthly in-hand, but the variable pay itself is not added to in-hand. With a bonus, monthly in-hand is understated by the tax on the bonus. Options: show the bonus as a separate annual payout net of its tax, or spread it over 12 months. The `/salary/` pages assume no variable pay, so they are not affected.
 - Employee PF is 12% of full basic. Many employers cap it at 12% of the ₹15,000 wage ceiling. Consider an option for this; the `/salary/` pages state the assumption.
+
+
+## FR-11 · Small savings scheme rates (October–December 2026)
+
+- **What ships:** `/savings-schemes/` (rate table for 12 schemes) and 15 computed pages (PPF, SSY, SCSS, POMIS, NSC). Every rate comes from `src/data/rates/smallSavings.ts`; the maths is the calculators' own loops, moved unchanged into `src/lib/finance/savings.ts` (tests: `growth/test/savings.test.mjs`, including the official NSC table value ₹1,000 → ₹1,449.03 at 7.7%).
+- **Rates used:** savings account 4.0%; time deposit 1y 6.9%, 2y 7.0%, 3y 7.1%, 5y 7.5%; 5-year RD 6.7%; SCSS 8.2%; MIS 7.4%; NSC 7.7%; PPF 7.1%; KVP 7.5% (115 months); SSY 8.2%. These are the rates the calculators already use. News reports of the 30 September 2026 announcement say all rates were left unchanged for October–December 2026. The DEA notification and the NSI and India Post rate pages were not reachable from the build environment, so the figures are not yet checked against the primary source.
+- **Owner action:** compare the table with the DEA notification for Q3 FY 2026-27, then approve the merge. Mahila Samman Savings Certificate is left out: it closed to new deposits after 31 March 2025.
+- **Quarterly upkeep:** rates for January–March 2027 are announced around 31 December 2026. Update `QUARTER`, `VALID_TO` and every rate in the data file from the new notification; the pages rebuild from it.
+- **Not changed:** calculator defaults still hard-code their rates. Moving them onto the data file is a separate change.

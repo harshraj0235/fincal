@@ -28,6 +28,13 @@ const CLUSTER: Record<string, { href: string; label: string; loan?: LoanKind }> 
   'swp-calculator': { href: '/mutual-funds/', label: 'SIP and lump sum growth tables' },
   'inflation-adjusted-sip-calculator': { href: '/mutual-funds/', label: 'SIP growth tables with inflation-adjusted values' },
   'mutual-fund-returns-calculator': { href: '/mutual-funds/', label: 'SIP and lump sum growth tables' },
+  'ppf-calculator': { href: '/savings-schemes/', label: 'PPF maturity tables and current small savings rates' },
+  'sukanya-samriddhi-calculator': { href: '/savings-schemes/', label: 'Sukanya Samriddhi maturity tables and current rates' },
+  'scss-calculator': { href: '/savings-schemes/', label: 'SCSS quarterly interest by amount and current rates' },
+  'post-office-mis-calculator': { href: '/savings-schemes/', label: 'Post Office MIS monthly income and current rates' },
+  'nsc-calculator': { href: '/savings-schemes/', label: 'NSC maturity tables and current rates' },
+  'rd-calculator': { href: '/savings-schemes/', label: 'Current post office and small savings rates' },
+  'fd-calculator': { href: '/savings-schemes/', label: 'Post office time deposit and small savings rates' },
 };
 
 export async function generateStaticParams() {

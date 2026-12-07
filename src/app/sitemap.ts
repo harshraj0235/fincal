@@ -9,6 +9,7 @@ import { allIpoData } from '@/services/ipoApi';
 import { loadAllBlogData } from '@/data/lazyBlogData';
 import { SCENARIO_LAKHS, scenarioSlug } from '@/lib/tax/salaryScenarios';
 import { CTC_LAKHS, ctcSlug } from '@/lib/salary/ctcScenarios';
+import { allSavingsPages } from '@/lib/finance/savingsScenarios';
 import { allLoanPages } from '@/lib/finance/loanScenarios';
 import { allMfPages } from '@/lib/finance/mfScenarios';
 
@@ -68,6 +69,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   add('/mutual-funds', SITE_REVIEWED, 'monthly', 0.9);
   allMfPages().forEach((p) => add(`/mutual-funds/${p.slug}`, SITE_REVIEWED, 'monthly', 0.7));
+  add('/savings-schemes', SITE_REVIEWED, 'monthly', 0.9);
+  allSavingsPages().forEach((p) => add(`/savings-schemes/${p.slug}`, SITE_REVIEWED, 'monthly', 0.7));
 
   // Editor-approved guides from the growth engine
   guides.forEach((g) => add(`/guides/${g.slug}`, toDate(g.updated_at), 'monthly', 0.8));
