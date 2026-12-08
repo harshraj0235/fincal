@@ -4,7 +4,7 @@ import ClientComponent from './OffsetLTCGWithAnnualExemptionsToolClient';
 
 export const metadata: Metadata = {
   title: 'Offset LTCGWith Annual Exemptions Tool',
-  description: "Explore Offset LTCGWith Annual Exemptions Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Offset LTCGWith Annual Exemptions Tool on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/offset-ltcgwith-annual-exemptions-tool/'
   }

@@ -4,7 +4,7 @@ import ClientComponent from './StockSplitAdjustedROICalculatorClient';
 
 export const metadata: Metadata = {
   title: 'Stock Split Adjusted ROICalculator',
-  description: "Explore Stock Split Adjusted ROICalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Stock Split Adjusted ROICalculator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/stock-split-adjusted-roicalculator/'
   }

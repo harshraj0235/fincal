@@ -4,7 +4,7 @@ import ClientComponent from './TDSExplainedClient';
 
 export const metadata: Metadata = {
   title: 'TDSExplained',
-  description: "Explore TDSExplained on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore TDSExplained on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/taxation/tdsexplained/'
   }

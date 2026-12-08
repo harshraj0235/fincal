@@ -4,7 +4,7 @@ import ClientComponent from './DirectVsRegularClient';
 
 export const metadata: Metadata = {
   title: 'Direct Vs Regular',
-  description: "Explore Direct Vs Regular on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Direct Vs Regular on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/investing/direct-vs-regular/'
   }

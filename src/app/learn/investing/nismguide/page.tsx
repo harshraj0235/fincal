@@ -4,7 +4,7 @@ import ClientComponent from './NISMGuideClient';
 
 export const metadata: Metadata = {
   title: 'NISMGuide',
-  description: "Explore NISMGuide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore NISMGuide on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/investing/nismguide/'
   }

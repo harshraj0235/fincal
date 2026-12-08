@@ -4,7 +4,7 @@ import ClientComponent from './BihuDateCalendarClient';
 
 export const metadata: Metadata = {
   title: 'Bihu Date Calendar',
-  description: "Explore Bihu Date Calendar on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Bihu Date Calendar on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/festival/bihu-date-calendar/'
   }

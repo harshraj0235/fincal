@@ -4,7 +4,7 @@ import ClientComponent from './CSVToTaxSummaryToolClient';
 
 export const metadata: Metadata = {
   title: 'CSVTo Tax Summary Tool',
-  description: "Explore CSVTo Tax Summary Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore CSVTo Tax Summary Tool on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/csvto-tax-summary-tool/'
   }

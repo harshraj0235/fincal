@@ -4,7 +4,7 @@ import ClientComponent from './AdvancedTradingStrategiesClient';
 
 export const metadata: Metadata = {
   title: 'Advanced Trading Strategies',
-  description: "Explore Advanced Trading Strategies on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Advanced Trading Strategies on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/advanced-trading-strategies/'
   }

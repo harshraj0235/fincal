@@ -4,7 +4,7 @@ import ClientComponent from './AMCFeeAnalyzerToolClient';
 
 export const metadata: Metadata = {
   title: 'AMCFee Analyzer Tool',
-  description: "Explore AMCFee Analyzer Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore AMCFee Analyzer Tool on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/amcfee-analyzer-tool/'
   }

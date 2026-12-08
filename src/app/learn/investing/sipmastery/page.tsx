@@ -4,7 +4,7 @@ import ClientComponent from './SIPMasteryClient';
 
 export const metadata: Metadata = {
   title: 'SIPMastery',
-  description: "Explore SIPMastery on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore SIPMastery on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/investing/sipmastery/'
   }

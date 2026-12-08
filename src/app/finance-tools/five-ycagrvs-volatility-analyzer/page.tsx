@@ -4,7 +4,7 @@ import ClientComponent from './FiveYCAGRVsVolatilityAnalyzerClient';
 
 export const metadata: Metadata = {
   title: 'Five YCAGRVs Volatility Analyzer',
-  description: "Explore Five YCAGRVs Volatility Analyzer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Five YCAGRVs Volatility Analyzer on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/five-ycagrvs-volatility-analyzer/'
   }

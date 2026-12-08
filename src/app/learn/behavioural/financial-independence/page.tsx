@@ -4,7 +4,7 @@ import ClientComponent from './FinancialIndependenceClient';
 
 export const metadata: Metadata = {
   title: 'Financial Independence',
-  description: "Explore Financial Independence on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Financial Independence on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/behavioural/financial-independence/'
   }

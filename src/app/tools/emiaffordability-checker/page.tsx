@@ -4,7 +4,7 @@ import ClientComponent from './EMIAffordabilityCheckerClient';
 
 export const metadata: Metadata = {
   title: 'EMIAffordability Checker',
-  description: "Explore EMIAffordability Checker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore EMIAffordability Checker on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/emiaffordability-checker/'
   }

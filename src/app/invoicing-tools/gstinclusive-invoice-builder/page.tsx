@@ -4,7 +4,7 @@ import ClientComponent from './GSTInclusiveInvoiceBuilderClient';
 
 export const metadata: Metadata = {
   title: 'GSTInclusive Invoice Builder',
-  description: "Explore GSTInclusive Invoice Builder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore GSTInclusive Invoice Builder on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/invoicing-tools/gstinclusive-invoice-builder/'
   }

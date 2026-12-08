@@ -4,7 +4,7 @@ import ClientComponent from './AccountsReceivableTrackerClient';
 
 export const metadata: Metadata = {
   title: 'Accounts Receivable Tracker',
-  description: "Explore Accounts Receivable Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Accounts Receivable Tracker on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/accounts-receivable-tracker/'
   }

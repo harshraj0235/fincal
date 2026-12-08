@@ -4,7 +4,7 @@ import ClientComponent from './InfluencerProfileClient';
 
 export const metadata: Metadata = {
   title: 'Influencer Profile',
-  description: "Explore Influencer Profile on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Influencer Profile on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/influencer-profile/'
   }

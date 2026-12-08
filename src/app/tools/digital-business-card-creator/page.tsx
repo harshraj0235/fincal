@@ -4,7 +4,7 @@ import ClientComponent from './DigitalBusinessCardCreatorClient';
 
 export const metadata: Metadata = {
   title: 'Digital Business Card Creator',
-  description: "Explore Digital Business Card Creator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Digital Business Card Creator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/digital-business-card-creator/'
   }

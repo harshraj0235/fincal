@@ -4,7 +4,7 @@ import ClientComponent from './TwoWheelerTrackerClient';
 
 export const metadata: Metadata = {
   title: 'Two Wheeler Tracker',
-  description: "Explore Two Wheeler Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Two Wheeler Tracker on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/insurance/two-wheeler-tracker/'
   }

@@ -5,7 +5,7 @@ import { ipoHubData } from '../ipoSummaries';
 
 export const metadata: Metadata = {
   title: 'Ipo Hub',
-  description: "Explore Ipo Hub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Ipo Hub on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/ipo/ipo-hub/'
   }

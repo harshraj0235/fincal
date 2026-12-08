@@ -4,7 +4,7 @@ import ClientComponent from './LoanMythsDebunkedClient';
 
 export const metadata: Metadata = {
   title: 'Loan Myths Debunked',
-  description: "Explore Loan Myths Debunked on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Loan Myths Debunked on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/personal-loans/loan-myths-debunked/'
   }

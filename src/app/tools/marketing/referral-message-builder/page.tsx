@@ -4,7 +4,7 @@ import ClientComponent from './ReferralMessageBuilderClient';
 
 export const metadata: Metadata = {
   title: 'Referral Message Builder',
-  description: "Explore Referral Message Builder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Referral Message Builder on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/marketing/referral-message-builder/'
   }

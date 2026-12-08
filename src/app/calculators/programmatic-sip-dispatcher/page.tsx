@@ -4,7 +4,7 @@ import ClientComponent from './ProgrammaticSipDispatcherClient';
 
 export const metadata: Metadata = {
   title: 'Programmatic Sip Dispatcher',
-  description: "Explore Programmatic Sip Dispatcher on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Programmatic Sip Dispatcher on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/calculators/programmatic-sip-dispatcher/'
   }

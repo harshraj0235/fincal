@@ -4,7 +4,7 @@ import ClientComponent from './WealthBuildingStrategiesClient';
 
 export const metadata: Metadata = {
   title: 'Wealth Building Strategies',
-  description: "Explore Wealth Building Strategies on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Wealth Building Strategies on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/behavioural/wealth-building-strategies/'
   }

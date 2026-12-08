@@ -4,7 +4,7 @@ import ClientComponent from './LoanComparisonToolsClient';
 
 export const metadata: Metadata = {
   title: 'Loan Comparison Tools',
-  description: "Explore Loan Comparison Tools on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Loan Comparison Tools on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/personal-loans/loan-comparison-tools/'
   }

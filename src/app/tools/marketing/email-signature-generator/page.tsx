@@ -4,7 +4,7 @@ import ClientComponent from './EmailSignatureGeneratorClient';
 
 export const metadata: Metadata = {
   title: 'Email Signature Generator',
-  description: "Explore Email Signature Generator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Email Signature Generator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/marketing/email-signature-generator/'
   }

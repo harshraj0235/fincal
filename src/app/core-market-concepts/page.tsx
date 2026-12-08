@@ -4,7 +4,7 @@ import ClientComponent from './CoreMarketConceptsClient';
 
 export const metadata: Metadata = {
   title: 'Core Market Concepts',
-  description: "Explore Core Market Concepts on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Core Market Concepts on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/core-market-concepts/'
   }

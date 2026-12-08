@@ -4,7 +4,7 @@ import ClientComponent from './ValueVsGrowthClient';
 
 export const metadata: Metadata = {
   title: 'Value Vs Growth',
-  description: "Explore Value Vs Growth on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Value Vs Growth on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/investing/value-vs-growth/'
   }

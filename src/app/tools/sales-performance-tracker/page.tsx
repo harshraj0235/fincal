@@ -4,7 +4,7 @@ import ClientComponent from './SalesPerformanceTrackerClient';
 
 export const metadata: Metadata = {
   title: 'Sales Performance Tracker',
-  description: "Explore Sales Performance Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Sales Performance Tracker on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/sales-performance-tracker/'
   }

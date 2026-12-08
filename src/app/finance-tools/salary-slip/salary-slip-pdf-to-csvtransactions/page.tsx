@@ -4,7 +4,7 @@ import ClientComponent from './SalarySlipPdfToCSVTransactionsClient';
 
 export const metadata: Metadata = {
   title: 'Salary Slip Pdf To CSVTransactions',
-  description: "Explore Salary Slip Pdf To CSVTransactions on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Salary Slip Pdf To CSVTransactions on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/salary-slip/salary-slip-pdf-to-csvtransactions/'
   }

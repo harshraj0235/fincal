@@ -4,7 +4,7 @@ import ClientComponent from './GlobalInvestingClient';
 
 export const metadata: Metadata = {
   title: 'Global Investing',
-  description: "Explore Global Investing on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Global Investing on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/advanced/global-investing/'
   }

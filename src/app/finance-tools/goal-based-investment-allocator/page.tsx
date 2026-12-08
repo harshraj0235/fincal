@@ -4,7 +4,7 @@ import ClientComponent from './GoalBasedInvestmentAllocatorClient';
 
 export const metadata: Metadata = {
   title: 'Goal Based Investment Allocator',
-  description: "Explore Goal Based Investment Allocator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Goal Based Investment Allocator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/goal-based-investment-allocator/'
   }

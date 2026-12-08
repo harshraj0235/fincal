@@ -4,7 +4,7 @@ import ClientComponent from './DividendPolicyImpactToolClient';
 
 export const metadata: Metadata = {
   title: 'Dividend Policy Impact Tool',
-  description: "Explore Dividend Policy Impact Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Dividend Policy Impact Tool on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/corporate/dividend-policy-impact-tool/'
   }

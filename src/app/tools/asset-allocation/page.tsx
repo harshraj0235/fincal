@@ -4,7 +4,7 @@ import ClientComponent from './AssetAllocationClient';
 
 export const metadata: Metadata = {
   title: 'Asset Allocation',
-  description: "Explore Asset Allocation on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Asset Allocation on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/asset-allocation/'
   }

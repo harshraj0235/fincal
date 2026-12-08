@@ -4,7 +4,7 @@ import ClientComponent from './MillionaireQuizClient';
 
 export const metadata: Metadata = {
   title: 'Millionaire Quiz',
-  description: "Explore Millionaire Quiz on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Millionaire Quiz on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/games/millionaire-quiz/'
   }

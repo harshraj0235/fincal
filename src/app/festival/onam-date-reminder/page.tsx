@@ -4,7 +4,7 @@ import ClientComponent from './OnamDateReminderClient';
 
 export const metadata: Metadata = {
   title: 'Onam Date Reminder',
-  description: "Explore Onam Date Reminder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Onam Date Reminder on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/festival/onam-date-reminder/'
   }

@@ -4,7 +4,7 @@ import ClientComponent from './SchemesFinderClient';
 
 export const metadata: Metadata = {
   title: 'Schemes Finder',
-  description: "Explore Schemes Finder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Schemes Finder on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/schemes-finder/'
   }

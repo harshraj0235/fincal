@@ -4,7 +4,7 @@ import ClientComponent from './TravelInsuranceSelectorClient';
 
 export const metadata: Metadata = {
   title: 'Travel Insurance Selector',
-  description: "Explore Travel Insurance Selector on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Travel Insurance Selector on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/insurance/travel-insurance-selector/'
   }

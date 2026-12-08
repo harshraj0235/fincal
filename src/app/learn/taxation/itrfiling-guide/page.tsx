@@ -4,7 +4,7 @@ import ClientComponent from './ITRFilingGuideClient';
 
 export const metadata: Metadata = {
   title: 'ITRFiling Guide',
-  description: "Explore ITRFiling Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore ITRFiling Guide on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/taxation/itrfiling-guide/'
   }

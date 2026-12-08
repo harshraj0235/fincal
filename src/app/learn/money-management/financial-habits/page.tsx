@@ -4,7 +4,7 @@ import ClientComponent from './FinancialHabitsClient';
 
 export const metadata: Metadata = {
   title: 'Financial Habits',
-  description: "Explore Financial Habits on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Financial Habits on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/money-management/financial-habits/'
   }

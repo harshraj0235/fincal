@@ -4,7 +4,7 @@ import ClientComponent from './DebtPayoffCalculatorClient';
 
 export const metadata: Metadata = {
   title: 'Debt Payoff Calculator',
-  description: "Explore Debt Payoff Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Debt Payoff Calculator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/debt-payoff-calculator/'
   }

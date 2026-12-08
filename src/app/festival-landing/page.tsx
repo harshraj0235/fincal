@@ -3,8 +3,10 @@ import { Metadata } from 'next';
 import ClientComponent from './FestivalLandingClient';
 
 export const metadata: Metadata = {
+  // Internal template route (the real pages import its component); keep it out of the index.
+  robots: { index: false, follow: true },
   title: 'Festival Landing',
-  description: "Explore Festival Landing on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Festival Landing on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/festival-landing/'
   }

@@ -4,7 +4,7 @@ import ClientComponent from './EditorialPolicyClient';
 
 export const metadata: Metadata = {
   title: 'Editorial Policy',
-  description: "Explore Editorial Policy on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Editorial Policy on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/editorial-policy/'
   }

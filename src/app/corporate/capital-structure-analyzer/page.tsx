@@ -4,7 +4,7 @@ import ClientComponent from './CapitalStructureAnalyzerClient';
 
 export const metadata: Metadata = {
   title: 'Capital Structure Analyzer',
-  description: "Explore Capital Structure Analyzer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Capital Structure Analyzer on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/corporate/capital-structure-analyzer/'
   }

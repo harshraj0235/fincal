@@ -4,7 +4,7 @@ import ClientComponent from './BuildingEmergencyFundClient';
 
 export const metadata: Metadata = {
   title: 'Building Emergency Fund',
-  description: "Explore Building Emergency Fund on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Building Emergency Fund on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/money-management/building-emergency-fund/'
   }

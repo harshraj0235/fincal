@@ -4,7 +4,7 @@ import ClientComponent from './HomeInsuranceEstimatorClient';
 
 export const metadata: Metadata = {
   title: 'Home Insurance Estimator',
-  description: "Explore Home Insurance Estimator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Home Insurance Estimator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/insurance/home-insurance-estimator/'
   }

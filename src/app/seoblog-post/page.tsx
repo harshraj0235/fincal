@@ -4,7 +4,7 @@ import ClientComponent from './SEOBlogPostClient';
 
 export const metadata: Metadata = {
   title: 'SEOBlog Post',
-  description: "Explore SEOBlog Post on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore SEOBlog Post on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/seoblog-post/'
   }

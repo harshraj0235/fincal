@@ -4,7 +4,7 @@ import ClientComponent from './StrategicHub2026Client';
 
 export const metadata: Metadata = {
   title: 'Strategic Hub2026',
-  description: "Explore Strategic Hub2026 on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Strategic Hub2026 on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/strategic-hub2026/'
   }

@@ -4,7 +4,7 @@ import ClientComponent from './FinanceGPTClient';
 
 export const metadata: Metadata = {
   title: 'Finance GPT',
-  description: "Explore Finance GPT on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Finance GPT on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-gpt/'
   }

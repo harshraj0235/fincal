@@ -4,7 +4,7 @@ import ClientComponent from './ScalingBusinessStrategiesClient';
 
 export const metadata: Metadata = {
   title: 'Scaling Business Strategies',
-  description: "Explore Scaling Business Strategies on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Scaling Business Strategies on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/business/scaling-business-strategies/'
   }

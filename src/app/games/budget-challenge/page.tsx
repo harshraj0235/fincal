@@ -4,7 +4,7 @@ import ClientComponent from './BudgetChallengeClient';
 
 export const metadata: Metadata = {
   title: 'Budget Challenge',
-  description: "Explore Budget Challenge on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Budget Challenge on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/games/budget-challenge/'
   }

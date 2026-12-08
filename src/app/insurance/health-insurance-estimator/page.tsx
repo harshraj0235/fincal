@@ -4,7 +4,7 @@ import ClientComponent from './HealthInsuranceEstimatorClient';
 
 export const metadata: Metadata = {
   title: 'Health Insurance Estimator',
-  description: "Explore Health Insurance Estimator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Health Insurance Estimator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/insurance/health-insurance-estimator/'
   }

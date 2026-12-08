@@ -4,7 +4,7 @@ import ClientComponent from './MasterclassSeriesClient';
 
 export const metadata: Metadata = {
   title: 'Masterclass Series',
-  description: "Explore Masterclass Series on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Masterclass Series on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/masterclass-series/'
   }

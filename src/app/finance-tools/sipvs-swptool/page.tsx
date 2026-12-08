@@ -4,7 +4,7 @@ import ClientComponent from './SIPVsSWPToolClient';
 
 export const metadata: Metadata = {
   title: 'SIPVs SWPTool',
-  description: "Explore SIPVs SWPTool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore SIPVs SWPTool on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/sipvs-swptool/'
   }

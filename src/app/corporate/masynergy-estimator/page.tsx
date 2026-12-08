@@ -4,7 +4,7 @@ import ClientComponent from './MASynergyEstimatorClient';
 
 export const metadata: Metadata = {
   title: 'MASynergy Estimator',
-  description: "Explore MASynergy Estimator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore MASynergy Estimator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/corporate/masynergy-estimator/'
   }

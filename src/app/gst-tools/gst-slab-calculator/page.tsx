@@ -4,7 +4,7 @@ import ClientComponent from './GSTSlabCalculatorPageClient';
 
 export const metadata: Metadata = {
   title: 'GSTSlab Calculator Page',
-  description: "Explore GSTSlab Calculator Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore GSTSlab Calculator Page on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/gst-tools/gst-slab-calculator/'
   }

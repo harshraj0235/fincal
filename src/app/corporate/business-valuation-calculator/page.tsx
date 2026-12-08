@@ -4,7 +4,7 @@ import ClientComponent from './BusinessValuationCalculatorClient';
 
 export const metadata: Metadata = {
   title: 'Business Valuation Calculator',
-  description: "Explore Business Valuation Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Business Valuation Calculator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/corporate/business-valuation-calculator/'
   }

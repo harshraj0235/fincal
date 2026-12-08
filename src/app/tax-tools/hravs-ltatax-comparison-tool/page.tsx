@@ -4,7 +4,7 @@ import ClientComponent from './HRAvsLTATaxComparisonToolClient';
 
 export const metadata: Metadata = {
   title: 'HRAvs LTATax Comparison Tool',
-  description: "Explore HRAvs LTATax Comparison Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore HRAvs LTATax Comparison Tool on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/hravs-ltatax-comparison-tool/'
   }

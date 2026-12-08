@@ -4,7 +4,7 @@ import ClientComponent from './TaxBenefitsClient';
 
 export const metadata: Metadata = {
   title: 'Tax Benefits',
-  description: "Explore Tax Benefits on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Tax Benefits on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/education-loans/tax-benefits/'
   }

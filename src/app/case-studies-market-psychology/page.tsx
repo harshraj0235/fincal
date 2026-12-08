@@ -4,7 +4,7 @@ import ClientComponent from './CaseStudiesMarketPsychologyClient';
 
 export const metadata: Metadata = {
   title: 'Case Studies Market Psychology',
-  description: "Explore Case Studies Market Psychology on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Case Studies Market Psychology on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/case-studies-market-psychology/'
   }

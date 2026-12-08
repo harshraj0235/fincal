@@ -4,7 +4,7 @@ import ClientComponent from './BudgetingGuideClient';
 
 export const metadata: Metadata = {
   title: 'Budgeting Guide',
-  description: "Explore Budgeting Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Budgeting Guide on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/money-management/budgeting-guide/'
   }

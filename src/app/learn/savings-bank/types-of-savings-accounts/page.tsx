@@ -4,7 +4,7 @@ import ClientComponent from './TypesOfSavingsAccountsClient';
 
 export const metadata: Metadata = {
   title: 'Types Of Savings Accounts',
-  description: "Explore Types Of Savings Accounts on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Types Of Savings Accounts on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/savings-bank/types-of-savings-accounts/'
   }
