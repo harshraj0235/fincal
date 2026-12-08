@@ -35,3 +35,18 @@ The discover, news and blog rows were picked by a slug word filter, so they incl
 ## Not included
 
 Finance pages that are thin are a separate list: improve or merge them rather than delete.
+
+## Tools that show invented numbers (owner decision)
+
+Fixed in code (Dec 2026): invented gold/silver prices, fear-and-greed meter, tax sentiment meter, random fund holdings,
+random index moves in the watchlist, random returns in the equity/debt projection, random stock quantities.
+
+Still on the site, now labelled, but better removed or rebuilt with real data:
+
+| Page | Issue | Suggested action |
+|---|---|---|
+| /finance-tools/nifty-vs-sensex-performance-tracker/ | Random monthly index values and fixed return figures; now carries a "simulation" notice | Rebuild with real NSE/BSE history, or remove with a 301 to /mutual-funds/ |
+| /calculators/virtual-card-issuer/ | Generates random card numbers | Remove |
+| /festival-tools/auspicious-marriage-days/ | Random tithi values | Remove (off-topic list) |
+| /astro-finance-compatibility-calculator/ | Random score | Remove (off-topic list) |
+| Gold and silver rate pages | No price shown | Choose a licensed rate feed (e.g. IBJA data licence) |

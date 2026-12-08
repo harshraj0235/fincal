@@ -122,15 +122,8 @@ const MarketWatchlist: React.FC<MarketWatchlistProps> = ({ onClose }) => {
         watchlist.map(async (item) => {
           // Skip indices as they don't have real-time quotes
           if (item.symbol === 'NIFTY50' || item.symbol === 'SENSEX') {
-            // Simulate index updates
-            const randomChange = (Math.random() - 0.5) * 200;
-            const randomPercent = (Math.random() - 0.5) * 2;
-            return {
-              ...item,
-              price: item.price + randomChange,
-              change: randomChange,
-              changePercent: randomPercent
-            };
+            // No index feed: keep the last known values rather than inventing movement.
+            return item;
           }
 
           try {

@@ -89,31 +89,14 @@ export const MutualFundOverlapChecker: React.FC = () => {
     ]
   };
   
-  // Add some sample data for other funds
-  for (const fund of mutualFunds) {
-    if (!fundHoldings[fund]) {
-      // Generate random holdings for funds without specific data
-      const randomHoldings = [
-        {name: 'HDFC Bank', weight: Math.random() * 10},
-        {name: 'ICICI Bank', weight: Math.random() * 9},
-        {name: 'Reliance Industries', weight: Math.random() * 8},
-        {name: 'Infosys', weight: Math.random() * 7},
-        {name: 'TCS', weight: Math.random() * 6},
-        {name: 'Bharti Airtel', weight: Math.random() * 5},
-        {name: 'HUL', weight: Math.random() * 4},
-        {name: 'ITC', weight: Math.random() * 4},
-        {name: 'SBI', weight: Math.random() * 4},
-        {name: 'Axis Bank', weight: Math.random() * 3}
-      ];
-      
-      fundHoldings[fund] = randomHoldings.sort((a, b) => b.weight - a.weight);
-    }
-  }
+  // Only funds with sample holdings below can be compared; no holdings are invented for the rest.
+  const comparableFunds = mutualFunds.filter((f) => fundHoldings[f]);
+
   
   // Search functionality
   useEffect(() => {
     if (searchTerm1) {
-      const results = mutualFunds.filter(fund => 
+      const results = comparableFunds.filter(fund => 
         fund.toLowerCase().includes(searchTerm1.toLowerCase())
       );
       setSearchResults1(results);
@@ -124,7 +107,7 @@ export const MutualFundOverlapChecker: React.FC = () => {
   
   useEffect(() => {
     if (searchTerm2) {
-      const results = mutualFunds.filter(fund => 
+      const results = comparableFunds.filter(fund => 
         fund.toLowerCase().includes(searchTerm2.toLowerCase())
       );
       setSearchResults2(results);
@@ -185,6 +168,10 @@ export const MutualFundOverlapChecker: React.FC = () => {
         <h2 className="text-2xl font-bold text-neutral-900 mb-4">Mutual Fund Overlap Checker</h2>
         <p className="text-neutral-600">
           Compare two mutual funds to see how much their portfolios overlap. High overlap means you may be investing in the same stocks through different funds, reducing diversification.
+        </p>
+        <p className="mt-3 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+          The holdings used here are sample figures for illustration, not the funds&apos; current portfolios. Before deciding, compare the latest monthly
+          factsheets published by each fund house.
         </p>
       </div>
 

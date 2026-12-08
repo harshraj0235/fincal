@@ -1,19 +1,47 @@
 import React, { Suspense } from 'react';
 import { Metadata } from 'next';
+import Link from 'next/link';
 import ClientComponent from './GovernmentSchemesClient';
+import { governmentSchemes, schemeCategories } from '@/data/governmentSchemesData';
 
 export const metadata: Metadata = {
-  title: 'Government Schemes',
-  description: "Explore Government Schemes on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Government Schemes in India: Eligibility, Benefits and How to Apply',
+  description: 'Central and state government schemes in India by category, with eligibility, benefits, documents and application steps for each.',
   alternates: {
     canonical: 'https://moneycal.in/government-schemes/'
   }
 };
 
 export default function Page() {
+  // Schemes store the category name; match on name or id, and keep any others under "Other schemes".
+  const known = (s: any) => schemeCategories.find((c: any) => c.name === s.category || c.id === s.category);
+  const groups = [
+    ...schemeCategories.map((c: any) => ({ c, items: governmentSchemes.filter((s: any) => known(s) === c) })),
+    { c: { id: 'other', name: 'Other schemes' }, items: governmentSchemes.filter((s: any) => !known(s)) },
+  ].filter((g: any) => g.items.length > 0);
   return (
+    <>
+    <div className="max-w-6xl mx-auto px-4 pt-8">
+      <h1 className="text-3xl font-bold text-gray-900 mb-3">Government schemes in India: eligibility, benefits and how to apply</h1>
+      <p className="text-gray-600 mb-2">{governmentSchemes.length} central and state schemes, each with who can apply, the benefits, the documents and the application steps.</p>
+    </div>
     <Suspense fallback={<div className="min-h-screen flex items-center justify-center"><div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500"></div></div>}>
       <ClientComponent />
     </Suspense>
+    {/* Plain index so every scheme page is linked in the HTML. */}
+    <section className="max-w-6xl mx-auto px-4 pb-12">
+      <h2 className="text-2xl font-bold text-gray-900 mb-4">All schemes by category</h2>
+      {groups.map(({ c, items }: any) => (
+        <div key={c.id} className="mb-6">
+          <h3 className="text-lg font-semibold text-gray-900 mb-2">{c.name}</h3>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1 text-sm">
+            {items.map((s: any) => (
+              <li key={s.slug}><Link href={`/government-schemes/${s.slug}/`} className="text-blue-700 hover:underline">{s.title}</Link></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+    </>
   );
 }
