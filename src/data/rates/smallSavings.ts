@@ -1,8 +1,8 @@
 // Small savings scheme rates. One place for the /savings-schemes/ pages.
 // The Ministry of Finance (Department of Economic Affairs) notifies these every quarter, around the last day of the
 // previous quarter. Update QUARTER, NOTIFIED and every rate together, and only from the notification itself.
-// Status: PENDING OWNER VERIFICATION (docs/growth/formula-review-queue.md, FR-11). The figures match the rates the
-// calculators already use and news reports of the 30 Sep 2026 announcement (rates unchanged); the notification
+// Status: approved by the owner on 2026-12-08 (docs/growth/formula-review-queue.md, FR-11). The figures match the rates
+// the calculators already use and news reports of the 30 Sep 2026 announcement (rates unchanged); the notification
 // itself was not reachable from the build environment.
 
 export const QUARTER = 'October–December 2026 (Q3 FY 2026-27)';
