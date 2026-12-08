@@ -51,5 +51,8 @@ export default async function GovernmentSchemePostPage({ params }: { params: Pro
     notFound();
   }
 
-  return <GovernmentSchemePostClient />;
+  const related = governmentSchemes
+    .filter((s: any) => s.slug !== scheme.slug && s.category === scheme.category)
+    .slice(0, 3);
+  return <GovernmentSchemePostClient initialScheme={scheme} related={related} />;
 }

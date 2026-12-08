@@ -82,5 +82,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     notFound();
   }
 
-  return <BlogPostClient />;
+  // Render the article on the server so the HTML holds the text; only three related cards go with it.
+  const related = posts
+    .filter((p: any) => p && p.slug && p.slug !== post.slug && p.title)
+    .slice(0, 3)
+    .map((p: any) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt ?? '', coverImage: p.coverImage ?? '', date: p.date ?? '' }));
+  return <BlogPostClient initialPost={post} related={related} />;
 }

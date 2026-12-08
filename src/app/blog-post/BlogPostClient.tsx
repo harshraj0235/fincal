@@ -12,7 +12,6 @@ import { astroBlog5 } from '@/data/astroBlogs/astroBlog5';
 import { astroBlog6 } from '@/data/astroBlogs/astroBlog6';
 import { teamProfiles } from '@/data/teamProfiles';
 
-import { getFreshDateISO48h } from '@/utils/getFreshDate';
 import { sanitizeDeepContent, sanitizeTextContent } from '@/utils/contentSanitizer';
 import { BannerAd } from '@/components/BannerAd';
 import { useParams } from 'next/navigation';
@@ -26,17 +25,21 @@ const allAstroBlogs = [
   { ...astroBlog6, date: '2024-12-10', readingTime: 12, views: 1680, featured: true, authorTitle: 'Vedic Astrology Specialist' }
 ];
 
-export const BlogPost: React.FC = () => {
+type RelatedPost = { slug: string; title: string; excerpt?: string; coverImage?: string; date?: string };
+
+/** initialPost/related come from the server page so the article is in the HTML; without them the post loads in the browser. */
+export const BlogPost: React.FC<{ initialPost?: any; related?: RelatedPost[] }> = ({ initialPost, related }) => {
   const { slug } = (useParams<{ slug: string }>() || {});
   const navigate = useRouter();
   const location = (typeof window !== 'undefined' ? window.location.pathname : '');
   const isAstroBlog = location.includes('/astro-finance/blog/');
 
-  const [post, setPost] = useState<any>(null);
-  const [allPosts, setAllPosts] = useState<any[]>([]);
-  const [isLoading, setIsLoading] = useState(!isAstroBlog);
+  const [post, setPost] = useState<any>(initialPost ? sanitizeDeepContent(initialPost) : null);
+  const [allPosts, setAllPosts] = useState<any[]>(related ?? []);
+  const [isLoading, setIsLoading] = useState(!initialPost && !isAstroBlog);
 
   useEffect(() => {
+    if (initialPost) return;
     if (isAstroBlog) {
       const found = allAstroBlogs.find(blog => blog.slug === (slug || ''));
       setPost(found ? sanitizeDeepContent(found) : null);
@@ -55,7 +58,7 @@ export const BlogPost: React.FC = () => {
       .catch(err => { console.error('BlogPost load error:', err); if (active) setPost(null); })
       .finally(() => { if (active) setIsLoading(false); });
     return () => { active = false; };
-  }, [slug, isAstroBlog]);
+  }, [slug, isAstroBlog, initialPost]);
 
   if (isLoading) {
     return (
@@ -98,8 +101,8 @@ export const BlogPost: React.FC = () => {
   const baseUrl = 'https://moneycal.in';
   const authorName = post.author || 'MoneyCal Team';
   const postPath = isAstroBlog ? '/astro-finance/blog/' : '/blog/';
-  const canonicalUrl = `${baseUrl}${postPath}${post.slug}`;
-  const freshDateISO = getFreshDateISO48h();
+  const canonicalUrl = `${baseUrl}${postPath}${post.slug}/`;
+  const modifiedDate = post.updatedAt || post.lastUpdated || post.date;
   
   const relatedArticles = allPosts
     .filter(p => p.slug !== slug)
@@ -128,7 +131,7 @@ export const BlogPost: React.FC = () => {
         }
       },
       "datePublished": post.date,
-      "dateModified": freshDateISO,
+      "dateModified": modifiedDate,
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": canonicalUrl
@@ -205,7 +208,7 @@ export const BlogPost: React.FC = () => {
                 fetchPriority="high"
               />
               <div style={styles.articleContent}>
-                <h2 style={styles.h1}>{post.title}</h2>
+                <h1 style={styles.h1}>{post.title}</h1>
                 <div style={styles.meta}>
                   By <strong>{authorName}</strong> • {post.date && !isNaN(new Date(post.date).getTime()) 
                     ? new Date(post.date).toLocaleDateString('hi-IN', {
@@ -352,4 +355,4 @@ const styles: Record<string, React.CSSProperties> = {
   footerLink: { color: '#64748b', margin: '0 10px', textDecoration: 'none' }
 };
 
-export default BlogPost;
+export default BlogPost;

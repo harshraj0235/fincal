@@ -63,9 +63,9 @@ const IpoDetail: React.FC<{ ipo: IpoDetails | null; related: RelatedIpo[] }> = (
                             </span>
                         </div>
 
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 leading-tight mb-3" itemProp="headline">
+                        <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 leading-tight mb-3" itemProp="headline">
                             {ipo.name} IPO — GMP, Review, Allotment and Analysis in Hindi
-                        </h2>
+                        </h1>
                         <p className="text-lg text-slate-500 mb-8 leading-relaxed max-w-3xl" itemProp="description">
                             {ipo.name} IPO ({ipo.type}) की पूरी जानकारी हिंदी में — Live Grey Market Premium (GMP), Subscription Status, Price Band, Lot Size, Allotment Date, Financial Analysis और Expert Review सब एक जगह।
                         </p>

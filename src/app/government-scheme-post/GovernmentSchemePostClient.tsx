@@ -42,12 +42,13 @@ function getAuthorForSlug(slug: string) {
 
 const baseUrl = 'https://moneycal.in';
 
-const GovernmentSchemePost: React.FC = () => {
+/** initialScheme/related come from the server page so the scheme text is in the HTML. */
+const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> = ({ initialScheme, related }) => {
   const { slug } = (useParams<{ slug: string }>() || {});
   const navigate = useRouter();
-  const [scheme, setScheme] = useState<any>(null);
-  const [relatedSchemes, setRelatedSchemes] = useState<any[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [scheme, setScheme] = useState<any>(initialScheme ?? null);
+  const [relatedSchemes, setRelatedSchemes] = useState<any[]>(related ?? []);
+  const [loading, setLoading] = useState(!initialScheme);
 
   const author = useMemo(() => getAuthorForSlug(slug || ''), [slug]);
   const freshDateISO = getCurrentDateISO();
@@ -58,6 +59,7 @@ const GovernmentSchemePost: React.FC = () => {
   const [kishorRate, setKishorRate] = useState<number>((typeof window !== 'undefined' ? (window as any) : {}).__kishorRate ?? 10);
 
   useEffect(() => {
+    if (initialScheme) return;
     const fetchData = async () => {
       const { schemes } = await loadGovSchemesData();
       const currentScheme = schemes.find(s => s.slug === slug);
@@ -73,7 +75,7 @@ const GovernmentSchemePost: React.FC = () => {
       setLoading(false);
     };
     fetchData();
-  }, [slug]);
+  }, [slug, initialScheme]);
 
   // Table of Contents
   const toc = useMemo(() => {

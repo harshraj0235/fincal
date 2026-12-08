@@ -85,7 +85,7 @@ export default function Page() {
       </ul>
 
       <h2 className="text-2xl font-semibold mb-3">Tax by salary</h2>
-      <p className="mb-3">Resident under 60, salary only. Break-even is the total of old-regime deductions at which the old regime costs the same or less.</p>
+      <p className="mb-3">Resident under 60, salary only. Break-even is the total of old-regime deductions at which the old regime costs the same or less. The full table for every salary from ₹4 lakh to ₹50 lakh is on the <Link href="/income-tax/old-vs-new-regime/" className="text-blue-700 hover:underline">old vs new regime page</Link>.</p>
       <div className="overflow-x-auto mb-10">
         <table className="w-full text-sm border border-slate-200">
           <thead className="bg-slate-100">
