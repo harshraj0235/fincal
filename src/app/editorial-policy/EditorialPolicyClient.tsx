@@ -154,10 +154,11 @@ const EditorialPolicy: React.FC = () => {
               </div>
 
               <div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">4. Expert Validation (For Technical Content)</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">4. Validation (For Technical Content)</h3>
             <p className="text-gray-700 leading-relaxed">
-                  Calculators, tax guides, and complex financial analyses are validated by Chartered Accountants, 
-                  tax consultants, or certified financial advisors before publication.
+                  Calculators, tax guides, and complex financial analyses are checked against the official rules
+                  (Income Tax Act, RBI and scheme notifications) and worked examples before publication. Changes to
+                  financial formulas go through a separate review queue.
                 </p>
               </div>
             </div>

@@ -173,9 +173,9 @@ const NewsArticlePage: React.FC = () => {
   const currentDateISO = getCurrentDateISO();
 
   const authorName = author?.name || 'MoneyCal Team';
-  const authorTitle = author?.role || 'Financial Expert';
-  const authorBio = author?.bio || 'Financial expert providing in-depth news and analysis.';
-  const authorImage = "https://pbs.twimg.com/profile_images/1634415500418588677/uz8L8JKQ_400x400.png";
+  const authorTitle = author?.role || 'MoneyCal editorial team';
+  const authorBio = author?.bio || '';
+  const authorImage = undefined;
 
   const leftSidebar = (
     <div className="flex flex-col gap-8">

@@ -500,9 +500,9 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-xl p-6 my-8 not-prose">
-            <h3 className="text-xl font-bold text-blue-900 mt-0 mb-4">Expert Guide: How to Beat the EMI Trap in 2026</h3>
+            <h3 className="text-xl font-bold text-blue-900 mt-0 mb-4">How to Pay Less Interest on Your Loan</h3>
             <p className="text-blue-800 mb-4">
-              As a Chartered Accountant, I see hundreds of clients making the same mistakes with their EMIs. Here is my definitive advice for managing loans in 2026:
+              Common EMI mistakes and how to avoid them:
             </p>
             <ul className="text-blue-800 space-y-3 list-disc pl-5">
               <li><strong>The 5% Prepayment Rule:</strong> Try to prepay 5% of your outstanding principal every year. On a 20-year home loan, this single habit can reduce your total tenure by up to 6 years and save you lakhs in interest.</li>

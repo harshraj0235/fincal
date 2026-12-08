@@ -1142,12 +1142,10 @@ const IndianHolidayCalendarSync: React.FC = () => {
                   🏆 Why Trust MoneyCal.in for Your Festival Calendar?
                 </h3>
                 <div className="space-y-3 text-gray-700">
-                  <p><strong>✓ Expert Verified:</strong> All festival dates verified by Hindu panchang experts and official government sources</p>
-                  <p><strong>✓ Astronomical Accuracy:</strong> Muhurat timings calculated using precise astronomical algorithms and verified against traditional methods</p>
-                  <p><strong>✓ Comprehensive Coverage:</strong> 100+ festivals covering all major religions practiced in India</p>
+                  <p><strong>✓ Check locally:</strong> Festival dates can differ by a day between regions and panchangs; confirm muhurat timings with your local panchang or temple</p>
+                                    <p><strong>✓ Comprehensive Coverage:</strong> 100+ festivals covering all major religions practiced in India</p>
                   <p><strong>✓ Regular Updates:</strong> Calendar data updated annually with new information and user feedback</p>
                   <p><strong>✓ Privacy First:</strong> No registration required, no data collected, 100% client-side processing</p>
-                  <p><strong>✓ 1M+ Users:</strong> Trusted by over 1 million Indians worldwide for accurate festival information</p>
                 </div>
               </div>
 

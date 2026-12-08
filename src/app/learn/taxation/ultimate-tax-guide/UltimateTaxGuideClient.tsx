@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { BookOpen, Shield, Receipt, FileText, CheckCircle, IndianRupee, Landmark, TrendingDown, ArrowRight, Zap, Globe, Info, HelpCircle, ChevronRight, Calendar, Calculator, Sparkles, Languages } from "lucide-react";
 import { motion, AnimatePresence } from 'framer-motion';
 
-import { ArticleExpertReview } from '@/components/ArticleExpertReview';
 
 const publishedDate = '2026-05-09T00:00:00+05:30';
 
@@ -182,17 +181,6 @@ export const UltimateTaxGuide: React.FC = () => {
       </section>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="mb-12">
-          <ArticleExpertReview 
-            reviewer={{
-              name: 'Dr. Neha Sharma, CA',
-              role: 'Chartered Accountant & Tax Strategy Head',
-              bio: 'Dr. Sharma is a practicing CA with 15+ years of experience in individual and corporate taxation. She has reviewed this guide for accuracy against the latest 2026 Union Budget.',
-              image: 'https://i.pravatar.cc/150?img=47'
-            }}
-            reviewedDate="May 9, 2026"
-          />
-        </div>
         
         {/* Core Concepts */}
         <section className="mb-20">

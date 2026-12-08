@@ -208,16 +208,7 @@ export const CorporateMasterclass: React.FC = () => {
                     </div>
 
                     <div className="mt-10 pt-10 border-t border-slate-100 flex justify-between items-center">
-                      <div className="flex -space-x-2">
-                        {[1,2,3].map(i => (
-                          <div key={i} className="w-8 h-8 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden">
-                            <img src={`https://i.pravatar.cc/100?img=${i+10}`} alt="User" />
-                          </div>
-                        ))}
-                        <div className="px-3 h-8 rounded-full border-2 border-white bg-slate-100 flex items-center justify-center text-[8px] font-black text-slate-500">
-                          +12.4K OTHERS
-                        </div>
-                      </div>
+                      <span />
                       <Link href={`/series/corporate-wealth-masterclass/${getLessonsByModule(mod.id)[0]?.slug}`} className="flex items-center gap-2 text-indigo-600 font-black text-xs uppercase tracking-widest group/btn hover:text-indigo-800 transition-colors">
                         Start Module <ChevronRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                       </Link>
