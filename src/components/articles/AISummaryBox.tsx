@@ -23,7 +23,7 @@ const AISummaryBox: React.FC<AISummaryBoxProps> = ({ summary, points }) => {
         </div>
         <div>
           <h3 className="text-slate-900 font-black text-lg">Quick Summary</h3>
-          <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Fact-checked by MoneyCal 2026 AI</p>
+          <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Key points from this article</p>
         </div>
       </div>
 

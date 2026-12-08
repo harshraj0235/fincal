@@ -164,7 +164,7 @@ const InsuranceHub: React.FC = () => {
                 <HelpCircle className="w-10 h-10 text-blue-400 mb-6" />
                 <h3 className="text-xl font-bold mb-4">Confused about insurance?</h3>
                 <p className="text-indigo-200 text-sm mb-6 leading-relaxed">
-                  Join 10,000+ users who receive our weekly "Insurance Simplified" newsletter.
+                  Get our weekly "Insurance Simplified" newsletter.
                 </p>
                 <input 
                   type="email" 
