@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     return { title: 'Not Found' };
   }
 
-  const title = calculator.hinglishTitle || `${calculator.name} India - Free Online Calculator`;
+  const title = calculator.seoTitle || calculator.hinglishTitle || `${calculator.name} India - Free Online Calculator`;
   const description = calculator.description;
   const keywords = calculator.keywords?.join(', ');
 

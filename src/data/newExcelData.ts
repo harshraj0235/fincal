@@ -1,3 +1,4 @@
+import { excelEmiTitle, excelEmiExcerpt, excelEmiContent } from './blogs/excel-emi-pmt-content';
 // src/data/newExcelData.ts
 import { ExcelToolBlogPost } from './exceltooldata';
 
@@ -124,16 +125,17 @@ export const newExcelToolBlogPosts: ExcelToolBlogPost[] = [
   {
     id: '16',
     slug: 'how-to-calculate-home-loan-emi-in-excel',
-    title: 'How to Calculate Home Loan EMI in Excel (With Free Template)',
-    excerpt: 'A detailed guide on calculating your home loan EMI using Excel\'s financial formulas like PMT. Understand the components of your EMI and use our free template to plan your loan.',
+    title: excelEmiTitle,
+    excerpt: excelEmiExcerpt,
     coverImage: 'https://images.pexels.com/photos/380769/pexels-photo-380769.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
     date: '2024-07-25',
+    updatedAt: '2026-12-08',
     author: 'Ravi Kumar',
     categories: ['Loans & EMI Calculators', 'Excel Templates'],
     keywords: ['home loan emi', 'excel emi calculator', 'pmt formula', 'loan calculator'],
     downloadLink: '/excel-templates/home-loan-emi-calculator.xlsx',
     readingTime: 14,
-    content: []
+    content: excelEmiContent as any
   },
   {
     id: '17',

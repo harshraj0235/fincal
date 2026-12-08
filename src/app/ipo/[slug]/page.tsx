@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return { title: 'IPO Not Found | MoneyCal' };
   }
 
-  const title = `${ipo.name} IPO Details | MoneyCal`;
+  const title = `${ipo.name} IPO: Dates, Price Band, Lot Size & Subscription`;
   const description = ipo.aboutCompany?.[0]?.substring(0, 160) || `Read details about the ${ipo.name} IPO.`;
   const url = `https://moneycal.in/ipo/${ipo.slug}/`;
   const imageUrl = ipo.featuredImage || 'https://moneycal.in/images/og-default.jpg';

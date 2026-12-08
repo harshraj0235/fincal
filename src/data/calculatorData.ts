@@ -63,6 +63,8 @@ export interface Calculator {
   // --- New SEO Checklist Fields ---
   primaryKeyword?: string;
   hinglishTitle?: string;
+  /** Search-result title when it should differ from the on-page name. */
+  seoTitle?: string;
   searchIntent?: 'informational' | 'transactional' | 'tool';
   introduction?: string;
   howToSteps?: { step: string; description: string }[];
@@ -87,11 +89,11 @@ export const calculatorCategories: CalculatorCategory[] = [
     name: 'Loan Calculators',
     description: 'Calculate EMIs, compare loans, and plan your borrowing with our comprehensive loan calculators',
     calculators: [
-      { id: 'loan-calculator', name: 'Advanced Loan Calculator', description: 'Loan calculator with EMI calculation, prepayment planning, loan comparison & AI insights. Export to PDF/Excel', keywords: ['loan Calculator india', 'emi calculator', 'loan prepayment calculator', 'loan comparison tool', 'loan emi Calculator with prepayment', 'amortization schedule', 'home loan calculator', 'personal loan calculator'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'home-loan-calculator', 'personal-loan-calculator', 'loan-prepayment-calculator'] },
+      { id: 'loan-calculator', name: 'Loan Calculator', seoTitle: 'Loan Calculator India: EMI, Interest & Repayment Schedule', description: 'Free loan calculator: enter the amount, interest rate and tenure to see your monthly EMI, total interest and a month-by-month repayment schedule. No sign-up.', keywords: ['loan Calculator india', 'emi calculator', 'loan prepayment calculator', 'loan comparison tool', 'loan emi Calculator with prepayment', 'amortization schedule', 'home loan calculator', 'personal loan calculator'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'home-loan-calculator', 'personal-loan-calculator', 'loan-prepayment-calculator'] },
       {
         id: 'emi-calculator',
         name: 'EMI Calculator',
-        description: 'Calculate your loan EMI, total interest, and payment schedule',
+        description: 'Calculate your loan EMI, total interest and month-by-month payment schedule for home, car or personal loans, with the EMI formula and a worked example.',
         keywords: ['emi calculator india', 'loan emi calculator', 'emi per lakh', 'amortization schedule', 'monthly installment', 'loan interest calculator', 'emi calculation formula'],
         category: 'Loan Calculators',
         relatedCalculators: ['loan-calculator', 'loan-comparison-calculator', 'home-loan-calculator', 'personal-loan-calculator'],
@@ -129,6 +131,7 @@ export const calculatorCategories: CalculatorCategory[] = [
         id: 'home-loan-calculator',
         url: '/tools/home-loan-calculator',
         name: 'Home Loan Calculator',
+        seoTitle: 'Home Loan EMI Calculator India: EMI, Interest & Schedule',
         description: 'Free home loan EMI calculator for India. Calculate monthly EMI for ₹10L to ₹2Cr. Principal, interest, total payable. Amortization schedule. HDFC, SBI, ICICI rates.',
         keywords: ['home loan emi calculator', 'home loan calculator india', 'housing loan calculator', 'home loan interest calculator', 'emi per lakh home loan', 'amortization schedule home loan', 'hdfc home loan calculator', 'sbi home loan calculator', 'icici home loan calculator', 'mortgage calculator india'],
         category: 'Loan Calculators',
@@ -167,7 +170,7 @@ export const calculatorCategories: CalculatorCategory[] = [
           'For salaried borrowers, align EMI dates with salary credits. For self-employed borrowers, keep a higher liquidity buffer to avoid missed payments. Recalculate whenever you plan a top-up, balance transfer, or refinancing.'
         ]
       },
-      { id: 'car-loan-calculator', name: 'Car Loan Calculator', description: 'Calculate EMI and total payments for auto loans', keywords: ['car loan', 'auto loan', 'vehicle financing'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'loan-comparison-calculator'] },
+      { id: 'car-loan-calculator', name: 'Car Loan Calculator', seoTitle: 'Car Loan EMI Calculator India: Down Payment, EMI & Interest', description: 'Work out your car loan EMI from the on-road price, down payment, interest rate and tenure, and see the total interest you pay over the loan.', keywords: ['car loan', 'auto loan', 'vehicle financing'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'loan-comparison-calculator'] },
       { id: 'business-loan-calculator', name: 'Business Loan Calculator', description: 'Calculate EMI and total payments for business loans', keywords: ['business loan', 'commercial loan', 'enterprise financing'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'loan-comparison-calculator'] },
       { id: 'loan-comparison-calculator', name: 'Loan Comparison Calculator', description: 'Loan comparison calculator India to compare EMI, interest, processing fee, and total repayment cost across bank and NBFC offers before finalizing a loan.', keywords: ['loan comparison calculator india 2026', 'compare loan offers with processing fee', 'best home loan comparison calculator india', 'emi and total payment comparison tool', 'bank loan rate comparison calculator'], category: 'Loan Calculators', relatedCalculators: ['emi-calculator', 'home-loan-calculator', 'personal-loan-calculator', 'loan-prepayment-calculator', 'interest-rate-converter'] },
       {
@@ -428,6 +431,7 @@ export const calculatorCategories: CalculatorCategory[] = [
       {
         id: 'ppf-calculator',
         name: 'PPF Calculator',
+        seoTitle: 'PPF Calculator India: Maturity Value & Interest, Year by Year',
         description: 'Free PPF calculator for India. Calculate PPF maturity, interest earned. ₹500-₹1.5L yearly. 15-50 years. 7.1% rate. EEE tax benefits. SBI, Post Office, banks.',
         keywords: ['ppf calculator', 'ppf calculator india', 'public provident fund calculator', 'ppf maturity calculator', 'ppf interest calculator 2025', 'ppf calculator online free', 'ppf calculator sbi', 'ppf 1.5 lakh return calculator', 'ppf tax benefit calculator', 'section 80c ppf calculator', 'ppf extension calculator', 'ppf withdrawal rules'],
         category: 'Investment Calculators',

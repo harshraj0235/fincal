@@ -85,7 +85,7 @@ const GoldLoanEmiCalculator: React.FC = () => {
 
         <header className="glc-hero text-white py-12 px-4 rounded-b-[40px] mb-10" style={{ marginTop: '-1px' }}><div className="max-w-6xl mx-auto text-center">
           <div className="glc-badge bg-white/10 text-white/90 mb-4 mx-auto w-fit">✨ Updated March 2025 — Latest Gold Loan Rates</div>
-          <h1 className="text-3xl md:text-5xl font-black mb-4">Gold Loan EMI Calculator India 2025</h1>
+          <h1 className="text-3xl md:text-5xl font-black mb-4">Gold Loan EMI Calculator India</h1>
           <p className="text-lg md:text-xl text-yellow-200 max-w-3xl mx-auto leading-relaxed font-medium">Calculate gold loan EMI with gold weight, LTV ratio. SBI, Muthoot, Manappuram, IIFL latest rates.</p>
           <div className="flex flex-wrap justify-center gap-3 mt-6"><span className="glc-badge bg-emerald-500/20 text-emerald-200">✓ Gold Weight → Loan</span><span className="glc-badge bg-blue-500/20 text-blue-200">✓ LTV 75%</span><span className="glc-badge bg-purple-500/20 text-purple-200">✓ Same Day</span></div>
         </div></header>

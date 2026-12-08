@@ -50,3 +50,26 @@ Still on the site, now labelled, but better removed or rebuilt with real data:
 | /festival-tools/auspicious-marriage-days/ | Random tithi values | Remove (off-topic list) |
 | /astro-finance-compatibility-calculator/ | Random score | Remove (off-topic list) |
 | Gold and silver rate pages | No price shown | Choose a licensed rate feed (e.g. IBJA data licence) |
+
+## Empty articles (title only, no body) — owner decision
+
+These sitemap URLs render a title and nothing else, so Google is likely to treat them as soft 404s.
+Either write a real body (as done on 8 Dec for `/blog/how-to-calculate-home-loan-emi-in-excel/`) or
+noindex/redirect them after review. Several promise a downloadable Excel template that does not exist
+in `public/`.
+
+| URL | Note |
+|---|---|
+| /blog/difference-between-reducing-and-flat-rate-emi-calculators/ | promises an Excel sheet |
+| /blog/how-to-compare-personal-loan-offers-using-excel/ | promises an Excel sheet |
+| /blog/how-to-track-your-daily-expenses-using-excel/ | promises an Excel sheet |
+| /blog/simple-ways-to-automate-your-savings-with-excel/ | promises an Excel sheet |
+| /blog/step-by-step-guide-prepaying-your-home-loan-with-excel-analysis/ | promises an Excel sheet |
+| /blog/best-practices-for-managing-multiple-loans-in-one-excel-sheet/ | promises an Excel sheet |
+| /blog/top-10-budgeting-mistakes-indians-make-and-how-to-fix-them/ | empty |
+| /blog/kundli-me-dhan-yog-kaise-pahchane/ | astrology, off-topic |
+| /blog/rashifal-se-jane-apna-vittiya-bhavishya/ | astrology, off-topic |
+| /blog/share-bazar-me-nivesh-ke-liye-shubh-muhurt/ | astrology, off-topic |
+| /blog/rashike-anusar-dhan-kamane-ke-tariqe/ | astrology, off-topic |
+| /blog/jyotish-me-grahon-ka-vittiya-jeevan-par-prabhav/ | astrology, off-topic |
+| /blog/rashike-anusar-dhan-kamane-ke-tariqe-jyotishiy-margdarshan/ | astrology, off-topic |

@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return { title: 'Post Not Found | MoneyCal Blog' };
   }
 
-  const title = `${post.title || 'Finance Blog'} | MoneyCal`;
+  const title = String(post.title || 'Finance Blog').replace(/\s*\|\s*MoneyCal(\.in)?\s*$/i, '');
   const description = post.excerpt || post.title || 'Read the latest finance blogs on MoneyCal.';
   const url = `https://moneycal.in/blog/${resolvedParams.slug}/`;
   const imageUrl = post.coverImage || post.featuredImage || 'https://moneycal.in/images/og-default.jpg';

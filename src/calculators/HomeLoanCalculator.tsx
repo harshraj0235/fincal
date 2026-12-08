@@ -165,7 +165,7 @@ export const HomeLoanCalculator: React.FC = () => {
         </nav>
 
         <div className="mb-6">
-          <h1 className="text-3xl font-bold text-gray-900 mb-2">Home Loan EMI Calculator India 2025</h1>
+          <h1 className="text-3xl font-bold text-gray-900 mb-2">Home Loan EMI Calculator India</h1>
           <p className="text-gray-600">Calculate your exact housing loan EMI, check LTV (Loan to Value) ratio, plan your down payment, and see how much you can save on income tax under Section 24(b) and 80C.</p>
         </div>
 
