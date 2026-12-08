@@ -1,4 +1,10 @@
 [
+  { "source": "/exceltool/how-to-calculate-home-loan-emi-in-excel/", "destination": "/blog/how-to-calculate-home-loan-emi-in-excel/", "why": "Old Excel-tool URL shown in Search Console returns 404; the same article lives under /blog/." },
+  { "source": "/exceltool/best-excel-templates-for-family-budgeting-in-india/", "destination": "/blog/best-excel-templates-for-family-budgeting-in-india/", "why": "Old Excel-tool URL shown in Search Console returns 404; the same article lives under /blog/." },
+  { "source": "/festival-tools/dussehra-dates/", "destination": "/festival/dussehra-dates/", "why": "Search Console URL returns 404; the same page lives under /festival/." },
+  { "source": "/festival-tools/ganesh-chaturthi-countdown/", "destination": "/festival/ganesh-chaturthi-countdown/", "why": "Search Console URL returns 404; the same page lives under /festival/." },
+  { "source": "/festival-tools/ramadan-timetable/", "destination": "/festival/ramadan-timetable/", "why": "Search Console URL returns 404; the same page lives under /festival/." },
+  { "source": "/tools/gst-einvoice-qr-validator/", "destination": "/gst-tools/gst-e-invoice-qrvalidator/", "why": "Search Console URL returns 404; the same validator lives under /gst-tools/." },
   { "source": "/calculators/take-home-salary-calculator/", "destination": "/calculators/ctc-calculator/", "why": "The take-home salary page had no calculator; the CTC calculator computes TDS itself." },
   { "source": "/ipo/ipo-hub/", "destination": "/ipo/", "why": "Component folder exposed as a page; the IPO dashboard is the real page." },
   { "source": "/ipo/ipo-detail/", "destination": "/ipo/", "why": "Component folder exposed as a page." },
