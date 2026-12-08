@@ -13,6 +13,7 @@ const RepaymentOptions: React.FC = () => {
         category="gold-loans"
         currentLesson="repayment-options"
         breadcrumb={['Learn', 'Gold Loans', 'Repayment Options']}
+        pageTitle="Gold Loans: Repayment Options"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-yellow-50 to-orange-50 border-l-4 border-yellow-500 p-6 rounded-r-lg mb-8">

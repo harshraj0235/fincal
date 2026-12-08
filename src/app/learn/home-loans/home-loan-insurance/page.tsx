@@ -4,7 +4,7 @@ import ClientComponent from './HomeLoanInsuranceClient';
 
 export const metadata: Metadata = {
   title: 'Home Loan Insurance',
-  description: "Explore Home Loan Insurance on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Home Loan Insurance — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/home-loan-insurance/'
   }

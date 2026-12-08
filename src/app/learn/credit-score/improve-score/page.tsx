@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ImproveScoreClient';
 
 export const metadata: Metadata = {
-  title: 'Improve Score',
-  description: "Explore Improve Score on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Score: Improve Score in 6 Months',
+  description: "Credit Score: Improve Score in 6 Months — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-score/improve-score/'
   }

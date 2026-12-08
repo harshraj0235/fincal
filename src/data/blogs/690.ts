@@ -8,7 +8,7 @@ const getCurrentDate = () => {
 
 export const handmadeRakhiBusiness: BlogPost = {
   id: 690,
-  title: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide',
+  title: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide',
   slug: 'handmade-rakhi-business-seasonal-earnings-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
@@ -16,7 +16,7 @@ export const handmadeRakhiBusiness: BlogPost = {
   authorImage: 'https://images.pexels.com/photos/3756678/pexels-photo-3756678.jpeg?auto=compress&cs=tinysrgb&w=150',
   authorBio: '9+ years in seasonal products. Raksha Bandhan business specialization. Trained 800+ sellers.',
   coverImage: 'https://images.pexels.com/photos/6224373/pexels-photo-6224373.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Raksha Bandhan in 1.5-2 months - Earn ?50,000-1,00,000! Handmade rakhi business complete guide with designs, materials, bulk orders strategy, and smart planning. Limited period, unlimited earnings!',
+  excerpt: 'Raksha Bandhan in 1.5-2 months - Earn ₹50,000-1,00,000! Handmade rakhi business complete guide with designs, materials, bulk orders strategy, and smart planning. Limited period, unlimited earnings!',
   categories: ['Seasonal Business', 'Festival Business', 'DIY', 'Quick Money'],
   content: [
     {
@@ -32,7 +32,7 @@ export const handmadeRakhiBusiness: BlogPost = {
       items: [
         'High Demand:       brothers  , rakhi  ',
         'Premium Pricing: Festival season     premium pay    ',
-        'Low Investment: ?5000-10000    ',
+        'Low Investment: ₹5000-10000    ',
         'High Margin: 200-400% profit',
         'Bulk Orders: Offices, schools, societies',
         'Online + Offline:   markets   sell    ',
@@ -41,31 +41,31 @@ export const handmadeRakhiBusiness: BlogPost = {
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ?50,000+ Earnings - ?5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Rakhi Business - Raksha Bandhan ₹50,000+ Earnings - ₹5000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, handmade rakhi business - raksha bandhan ?50,000+ earnings - ?5000 investment guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, handmade rakhi business - raksha bandhan ₹50,000+ earnings - ₹5000 investment guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'heading',
       content: '    Type   Rakhi   (Trending 2025)'
@@ -77,11 +77,11 @@ export const handmadeRakhiBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        'Mauli/Kalava Rakhi: Simple, cost ?2-3, sell ?20-30',
-        'Zari/Gota Rakhi: Traditional, cost ?5-8, sell ?50-80',
-        'Lumba (Bhabhi ke liye): Trending, cost ?10-15, sell ?80-120',
-        'Pearl Rakhi: Premium, cost ?15-20, sell ?120-180',
-        'Silver/Gold Plated: High-end, cost ?50-80, sell ?300-500'
+        'Mauli/Kalava Rakhi: Simple, cost ₹2-3, sell ₹20-30',
+        'Zari/Gota Rakhi: Traditional, cost ₹5-8, sell ₹50-80',
+        'Lumba (Bhabhi ke liye): Trending, cost ₹10-15, sell ₹80-120',
+        'Pearl Rakhi: Premium, cost ₹15-20, sell ₹120-180',
+        'Silver/Gold Plated: High-end, cost ₹50-80, sell ₹300-500'
       ]
     },
     {
@@ -106,7 +106,7 @@ export const handmadeRakhiBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        'Kundan Work: Cost ?50-100, Sell ?400-700',
+        'Kundan Work: Cost ₹50-100, Sell ₹400-700',
         'Designer Sets: Rakhi + sweets + dry fruits combo',
         'Customized: Photo, name engraving',
         'International Shipping: NRI market (USD pricing)',
@@ -115,7 +115,7 @@ export const handmadeRakhiBusiness: BlogPost = {
     },
     {
       type: 'heading',
-      content: '  ?5000 Budget Breakdown'
+      content: '  ₹5000 Budget Breakdown'
     },
     {
       type: 'subheading',
@@ -124,24 +124,24 @@ export const handmadeRakhiBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        'Basic Supplies (?2500):',
-        '? Threads (mauli, silk, cotton) - ?600',
-        '? Decorative items (beads, stones, lace) - ?800',
-        '? Base materials (cardboard, plastic discs) - ?400',
-        '? Glue, tape - ?200',
-        '? Zari, gota, ribbons - ?500',
+        'Basic Supplies (₹2500):',
+        '• Threads (mauli, silk, cotton) - ₹600',
+        '• Decorative items (beads, stones, lace) - ₹800',
+        '• Base materials (cardboard, plastic discs) - ₹400',
+        '• Glue, tape - ₹200',
+        '• Zari, gota, ribbons - ₹500',
         '',
-        'Packaging (?1500):',
-        '? Transparent pouches - ?600',
-        '? Gift boxes - ?400',
-        '? Decorative cards - ?300',
-        '? Stickers, tags - ?200',
+        'Packaging (₹1500):',
+        '• Transparent pouches - ₹600',
+        '• Gift boxes - ₹400',
+        '• Decorative cards - ₹300',
+        '• Stickers, tags - ₹200',
         '',
-        'Marketing (?1000):',
-        '? Samples - ?400',
-        '? Photography setup - ?300',
-        '? Business cards - ?150',
-        '? WhatsApp catalog - ?150'
+        'Marketing (₹1000):',
+        '• Samples - ₹400',
+        '• Photography setup - ₹300',
+        '• Business cards - ₹150',
+        '• WhatsApp catalog - ₹150'
       ]
     },
     {
@@ -150,7 +150,7 @@ export const handmadeRakhiBusiness: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'With ?5000 investment: 200-250 rakhis       (mix of simple and premium)'
+      content: 'With ₹5000 investment: 200-250 rakhis       (mix of simple and premium)'
     },
     {
       type: 'heading',
@@ -235,7 +235,7 @@ export const handmadeRakhiBusiness: BlogPost = {
         'Gift Shops: 30% commission, bulk orders',
         'Stationery Shops: Display counter',
         'Supermarkets: Seasonal section',
-        'Exhibition Stalls: Mall, market fairs (?500-1000/day rent)',
+        'Exhibition Stalls: Mall, market fairs (₹500-1000/day rent)',
         'School Tie-ups: Bulk orders (100-500 rakhis)'
       ]
     },
@@ -265,10 +265,10 @@ export const handmadeRakhiBusiness: BlogPost = {
       type: 'list',
       items: [
         'Production: 500 rakhis',
-        'Average Price: ?50/rakhi',
-        'Revenue: ?25,000',
-        'Investment: ?5,000',
-        'Profit: ?20,000 (400% ROI)',
+        'Average Price: ₹50/rakhi',
+        'Revenue: ₹25,000',
+        'Investment: ₹5,000',
+        'Profit: ₹20,000 (400% ROI)',
         'Time: 1.5-2 months'
       ]
     },
@@ -280,9 +280,9 @@ export const handmadeRakhiBusiness: BlogPost = {
       type: 'list',
       items: [
         'Production: 1500-2000 rakhis',
-        'Revenue: ?80,000-1,00,000',
-        'Expenses: ?15,000 (material) + ?10,000 (labor)',
-        'Profit: ?55,000-75,000'
+        'Revenue: ₹80,000-1,00,000',
+        'Expenses: ₹15,000 (material) + ₹10,000 (labor)',
+        'Profit: ₹55,000-75,000'
       ]
     },
     {
@@ -292,10 +292,10 @@ export const handmadeRakhiBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        'Retail: 1000 rakhis ? ?60 = ?60,000',
-        'Bulk Orders: 2000 rakhis ? ?30 = ?60,000',
-        'Total Revenue: ?1,20,000',
-        'Profit: ?80,000-1,00,000'
+        'Retail: 1000 rakhis × ₹60 = ₹60,000',
+        'Bulk Orders: 2000 rakhis × ₹30 = ₹60,000',
+        'Total Revenue: ₹1,20,000',
+        'Profit: ₹80,000-1,00,000'
       ]
     },
     {
@@ -304,7 +304,7 @@ export const handmadeRakhiBusiness: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Delhi   2020       rakhi business     - ?6000 investment? 400 rakhis  , Instagram   local shops     ?32,000 profit   2    ! 2021   experience  , 1500 rakhis  , 1 helper   Profit ?68,000   2024   (last year) 3 helpers  , 5000 rakhis  , corporate orders     Total profit ?1,45,000!       yearly fixed income source       May-June   planning      , August   execute     Best part -       months     business      !',
+      content: '     , Delhi   2020       rakhi business     - ₹6000 investment? 400 rakhis  , Instagram   local shops     ₹32,000 profit   2    ! 2021   experience  , 1500 rakhis  , 1 helper   Profit ₹68,000   2024   (last year) 3 helpers  , 5000 rakhis  , corporate orders     Total profit ₹1,45,000!       yearly fixed income source       May-June   planning      , August   execute     Best part -       months     business      !',
       author: '   , Delhi'
     },
     {
@@ -315,9 +315,9 @@ export const handmadeRakhiBusiness: BlogPost = {
       type: 'list',
       items: [
         'Early Bird Offers: June   20% off (early production planning)',
-        'Combo Packs: Rakhi + sweets + card (?50 extra)',
-        'Free Shipping: Orders > ?500',
-        'Referral Discount: Refer     ?50 off',
+        'Combo Packs: Rakhi + sweets + card (₹50 extra)',
+        'Free Shipping: Orders > ₹500',
+        'Referral Discount: Refer     ₹50 off',
         'Instagram Contest: Free rakhi giveaway (reach  )',
         'Influencer Collaboration: Mommy bloggers   free samples',
         'WhatsApp Groups: Join  , share   (not spam)',
@@ -352,12 +352,12 @@ export const handmadeRakhiBusiness: BlogPost = {
       items: [
         'Wholesale Material: Bulk     (40-50%  )',
         'Pre-Orders: May-June     (cash flow management)',
-        'Price Range: ?20-500 -   budgets cover  ',
-        'Customization: Extra ?50-100 charge  ',
+        'Price Range: ₹20-500 -   budgets cover  ',
+        'Customization: Extra ₹50-100 charge  ',
         'Customer Database: Numbers save   next year    ',
         'Seasonal Expansion: Diwali diyas        ',
         'Photography: Good photos = higher perceived value',
-        'Packaging Quality: ?5 extra packaging    ',
+        'Packaging Quality: ₹5 extra packaging    ',
         'Delivery Promise: On-time delivery guarantee',
         'Post-Festival: 50% off clearance sale'
       ]
@@ -403,7 +403,7 @@ export const handmadeRakhiBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        '[PM Mudra Loan](/government-schemes): ?50,000-10  ',
+        '[PM Mudra Loan](/government-schemes): ₹50,000-10  ',
         'Handicraft Board: Exhibition support',
         'MSME Registration: Seasonal business benefits',
         'Skill India: Handicraft training'
@@ -463,7 +463,7 @@ export const handmadeRakhiBusiness: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'Success Formula:\n? Early Planning (June se)\n? Variety of Designs (15-20)\n? Quality Materials\n? Good Photography\n? Online + Offline Mix\n? Bulk Orders Focus\n= ?50K-1L in 2 Months!'
+      content: 'Success Formula:\n• Early Planning (June se)\n• Variety of Designs (15-20)\n• Quality Materials\n• Good Photography\n• Online + Offline Mix\n• Bulk Orders Focus\n= ₹50K-1L in 2 Months!'
     },
     {
       type: 'paragraph',

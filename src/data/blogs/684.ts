@@ -8,7 +8,7 @@ const getCurrentDate = () => {
 
 export const candlesSoapsBusiness: BlogPost = {
   id: 684,
-  title: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income',
+  title: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income',
   slug: 'handmade-candles-soaps-selling-business-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
@@ -16,7 +16,7 @@ export const candlesSoapsBusiness: BlogPost = {
   authorImage: 'https://images.pexels.com/photos/3756678/pexels-photo-3756678.jpeg?auto=compress&cs=tinysrgb&w=150',
   authorBio: '6+ years in organic candles and soaps manufacturing. Helped 500+ home businesses setup.',
   coverImage: 'https://images.pexels.com/photos/4202325/pexels-photo-4202325.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Start candles and soaps business from home. Earn ?30,000-50,000 monthly! Complete guide with recipes, material list, legal requirements, branding tips, and selling strategies. Eco-friendly business complete guide!',
+  excerpt: 'Start candles and soaps business from home. Earn ₹30,000-50,000 monthly! Complete guide with recipes, material list, legal requirements, branding tips, and selling strategies. Eco-friendly business complete guide!',
   categories: ['Small Business', 'DIY', 'Manufacturing', 'Organic Products'],
   content: [
     {
@@ -29,45 +29,45 @@ export const candlesSoapsBusiness: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Material Required (?3000):'
+      content: 'Material Required (₹3000):'
     },
     {
       type: 'list',
       items: [
-        'Wax: ?1200 - Paraffin (?200/kg)   Soy wax (?400/kg)',
-        'Fragrance Oils: ?600 - Lavender, Rose, Sandalwood, Vanilla',
-        'Wicks: ?250 - Cotton wicks (different sizes)',
-        'Containers: ?700 - Glass jars, tin containers',
-        'Colors: ?150 - Candle dyes',
-        'Thermometer: ?100'
+        'Wax: ₹1200 - Paraffin (₹200/kg)   Soy wax (₹400/kg)',
+        'Fragrance Oils: ₹600 - Lavender, Rose, Sandalwood, Vanilla',
+        'Wicks: ₹250 - Cotton wicks (different sizes)',
+        'Containers: ₹700 - Glass jars, tin containers',
+        'Colors: ₹150 - Candle dyes',
+        'Thermometer: ₹100'
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ?5000 Investment, ?40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Handmade Candles & Soaps Business - ₹5000 Investment, ₹40,000/month Income requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, handmade candles & soaps business - ?5000 investment, ?40,000/month income becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, handmade candles & soaps business - ₹5000 investment, ₹40,000/month income becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'subheading',
       content: 'Types of Candles (       ):'
@@ -75,12 +75,12 @@ export const candlesSoapsBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        'Container Candles: Glass jars   -   popular (?200-400)',
-        'Pillar Candles: Stand-alone, decorative (?150-300)',
-        'Tealight Candles: Small, bulk       (?10-20/piece)',
-        'Floating Candles: Decorative, weddings   demand (?30-60)',
-        'Scented Wax Melts: Trendinginstead (?100-200)',
-        'Shaped Candles: Flowers, hearts, ?c. (?200-500)'
+        'Container Candles: Glass jars   -   popular (₹200-400)',
+        'Pillar Candles: Stand-alone, decorative (₹150-300)',
+        'Tealight Candles: Small, bulk       (₹10-20/piece)',
+        'Floating Candles: Decorative, weddings   demand (₹30-60)',
+        'Scented Wax Melts: Trendinginstead (₹100-200)',
+        'Shaped Candles: Flowers, hearts, तc. (₹200-500)'
       ]
     },
     {
@@ -107,14 +107,14 @@ export const candlesSoapsBusiness: BlogPost = {
       type: 'list',
       items: [
         '200g Container Candle:',
-        '? Material Cost: ?70-80',
-        '? Selling Price: ?300-400',
-        '? Profit: ?220-320 (280% margin)',
+        '• Material Cost: ₹70-80',
+        '• Selling Price: ₹300-400',
+        '• Profit: ₹220-320 (280% margin)',
         '',
         'Tealights (Set of 10):',
-        '? Cost: ?25',
-        '? Sell: ?100-150',
-        '? Profit: ?75-125'
+        '• Cost: ₹25',
+        '• Sell: ₹100-150',
+        '• Profit: ₹75-125'
       ]
     },
     {
@@ -123,17 +123,17 @@ export const candlesSoapsBusiness: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Material Required (?3500):'
+      content: 'Material Required (₹3500):'
     },
     {
       type: 'list',
       items: [
-        'Soap Base: ?1500 - Glycerin base (5 kg)',
-        'Essential Oils: ?700 - Tea tree, lavender, peppermint',
-        'Natural Additives: ?500 - Oats, honey, charcoal, rose petals',
-        'Colors: ?200 - Natural/food-grade colors',
-        'Molds: ?400 - Silicone molds (different shapes)',
-        'Mixing Tools: ?200'
+        'Soap Base: ₹1500 - Glycerin base (5 kg)',
+        'Essential Oils: ₹700 - Tea tree, lavender, peppermint',
+        'Natural Additives: ₹500 - Oats, honey, charcoal, rose petals',
+        'Colors: ₹200 - Natural/food-grade colors',
+        'Molds: ₹400 - Silicone molds (different shapes)',
+        'Mixing Tools: ₹200'
       ]
     },
     {
@@ -143,14 +143,14 @@ export const candlesSoapsBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        'Charcoal Soap: Acne-prone skin (?200-300/100g)',
-        'Oatmeal & Honey: Dry skin (?150-250)',
-        'Neem & Tulsi: Anti-bacterial (?120-200)',
-        'Rose Petal: Brightening (?180-280)',
-        'Coffee Scrub Soap: Exfoliating (?200-350)',
-        'Goat Milk Soap: Premium, sensitive skin (?250-400)',
-        'Lavender: Relaxation (?150-250)',
-        'Tea Tree: Acne treatment (?180-280)'
+        'Charcoal Soap: Acne-prone skin (₹200-300/100g)',
+        'Oatmeal & Honey: Dry skin (₹150-250)',
+        'Neem & Tulsi: Anti-bacterial (₹120-200)',
+        'Rose Petal: Brightening (₹180-280)',
+        'Coffee Scrub Soap: Exfoliating (₹200-350)',
+        'Goat Milk Soap: Premium, sensitive skin (₹250-400)',
+        'Lavender: Relaxation (₹150-250)',
+        'Tea Tree: Acne treatment (₹180-280)'
       ]
     },
     {
@@ -178,14 +178,14 @@ export const candlesSoapsBusiness: BlogPost = {
       type: 'list',
       items: [
         '100g Handmade Soap:',
-        '? Material Cost: ?35-50',
-        '? Selling Price: ?150-300',
-        '? Profit: ?100-250 (300% margin)',
+        '• Material Cost: ₹35-50',
+        '• Selling Price: ₹150-300',
+        '• Profit: ₹100-250 (300% margin)',
         '',
         'Soap Set (3 bars):',
-        '? Cost: ?120',
-        '? Sell: ?500-700',
-        '? Profit: ?380-580'
+        '• Cost: ₹120',
+        '• Sell: ₹500-700',
+        '• Profit: ₹380-580'
       ]
     },
     {
@@ -201,7 +201,7 @@ export const candlesSoapsBusiness: BlogPost = {
         'Packaging Ideas:',
         '? Candles: Kraft boxes, transparent boxes, gift bags',
         '? Soaps: Butter paper wrapping, boxes, pouches',
-        'Cost: ?10-30 per unit packaging',
+        'Cost: ₹10-30 per unit packaging',
         'Eco-Friendly: Recycled paper use   (premium image)'
       ]
     },
@@ -227,7 +227,7 @@ export const candlesSoapsBusiness: BlogPost = {
         '? Amazon Handmade (premium customers)',
         '? Etsy India (international reach)',
         '? Meesho (zero commission)',
-        '? Your own website (Shopify/Instamojo - ?500/month)'
+        '• Your own website (Shopify/Instamojo - ₹500/month)'
       ]
     },
     {
@@ -277,11 +277,11 @@ export const candlesSoapsBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        'Candle Making: ?3,000',
-        'Soap Making: ?3,500',
-        'Packaging & Branding: ?1,500',
-        'Marketing: ?1,000',
-        'Total: ?9,000-10,000'
+        'Candle Making: ₹3,000',
+        'Soap Making: ₹3,500',
+        'Packaging & Branding: ₹1,500',
+        'Marketing: ₹1,000',
+        'Total: ₹9,000-10,000'
       ]
     },
     {
@@ -292,17 +292,17 @@ export const candlesSoapsBusiness: BlogPost = {
       type: 'list',
       items: [
         'Part-Time (100 units/month):',
-        '? 50 candles   ?250 profit = ?12,500',
-        '? 50 soaps   ?150 profit = ?7,500',
-        '? Total: ?20,000/month',
+        '? 50 candles   ₹250 profit = ₹12,500',
+        '? 50 soaps   ₹150 profit = ₹7,500',
+        '• Total: ₹20,000/month',
         '',
         'Full-Time (250 units/month):',
-        '? 150 candles   ?250 = ?37,500',
-        '? 100 soaps   ?150 = ?15,000',
-        '? Total: ?52,500/month',
+        '? 150 candles   ₹250 = ₹37,500',
+        '? 100 soaps   ₹150 = ₹15,000',
+        '• Total: ₹52,500/month',
         '',
         'Peak Season (Diwali/Christmas):',
-        '? Monthly sales ?1,00,000-1,50,000 possible!'
+        '• Monthly sales ₹1,00,000-1,50,000 possible!'
       ]
     },
     {
@@ -313,7 +313,7 @@ export const candlesSoapsBusiness: BlogPost = {
       type: 'list',
       items: [
         'FSSAI License: Soaps     (if claiming edible ingredients)',
-        'GST Registration: Turnover > ?20L (?40L for some states)',
+        'GST Registration: Turnover > ₹20L (₹40L for some states)',
         'Udyam Registration: MSME benefits (free online)',
         'Product Liability Insurance: Recommended',
         'Label Requirements:',
@@ -324,7 +324,7 @@ export const candlesSoapsBusiness: BlogPost = {
         '? Best before date',
         '? Manufacturer details',
         '? Batch number',
-        'Trademark (Optional): ?5000-10000 for brand protection'
+        'Trademark (Optional): ₹5000-10000 for brand protection'
       ]
     },
     {
@@ -333,7 +333,7 @@ export const candlesSoapsBusiness: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Jaipur   2022   lockdown   candle making hobby                   20 candles  , friends   gift     Instagram   post  , orders    !  -  soaps           "GlowNature" brand  , 2000+ Instagram followers   Monthly ?45,000-55,000       Best part -   natural   eco-friendly business  , satisfaction    !',
+      content: '     , Jaipur   2022   lockdown   candle making hobby                   20 candles  , friends   gift     Instagram   post  , orders    !  -  soaps           "GlowNature" brand  , 2000+ Instagram followers   Monthly ₹45,000-55,000       Best part -   natural   eco-friendly business  , satisfaction    !',
       author: '   , Jaipur'
     },
     {
@@ -430,7 +430,7 @@ export const candlesSoapsBusiness: BlogPost = {
         '? The Sage',
         '',
         'Online Courses:',
-        '? Udemy: Soap making basics (?500-1000)',
+        '• Udemy: Soap making basics (₹500-1000)',
         '? Skillshare: Candle business',
         '',
         'Books:',
@@ -459,7 +459,7 @@ export const candlesSoapsBusiness: BlogPost = {
     {
       type: 'list',
       items: [
-        '[PM Mudra Loan](/government-schemes): ?50,000-10   (no collateral)',
+        '[PM Mudra Loan](/government-schemes): ₹50,000-10   (no collateral)',
         'Stand-Up India: Women entrepreneurs    ',
         'MSME Subsidies: Manufacturing unit setup',
         'Skill India: Free training programs',
@@ -544,7 +544,7 @@ export const candlesSoapsBusiness: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'Answer: Soaps     generally   (unless edible ingredients claim  )? Candles           GST (>?20L)    '
+      content: 'Answer: Soaps     generally   (unless edible ingredients claim  )? Candles           GST (>₹20L)    '
     },
     {
       type: 'subheading',

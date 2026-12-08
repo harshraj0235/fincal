@@ -13,6 +13,7 @@ const InterestRatesExplained: React.FC = () => {
         category="personal-loans"
         currentLesson="interest-rates-explained"
         breadcrumb={['Learn', 'Personal Loans', 'Interest Rates Explained']}
+        pageTitle="Personal Loans: Interest Rates Explained"
       >
         {/* Introduction */}
         <section className="mb-12">

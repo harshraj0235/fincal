@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './LoanToValueRatioClient';
 
 export const metadata: Metadata = {
-  title: 'Loan To Value Ratio',
-  description: "Explore Loan To Value Ratio on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Home Loans: LTV Ratio',
+  description: "Home Loans: LTV Ratio — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/loan-to-value-ratio/'
   }

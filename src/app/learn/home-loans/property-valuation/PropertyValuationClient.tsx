@@ -13,6 +13,7 @@ const PropertyValuation: React.FC = () => {
         category="home-loans"
         currentLesson="property-valuation"
         breadcrumb={['Learn', 'Home Loans', 'Property Valuation']}
+        pageTitle="Home Loans: Property Valuation"
       >
         {/* What is Valuation */}
         <section className="mb-12">

@@ -13,6 +13,7 @@ const StatementGuide: React.FC = () => {
         category="credit-cards"
         currentLesson="statement-guide"
         breadcrumb={['Learn', 'Credit Cards', 'Statement Reading Guide']}
+        pageTitle="Credit Cards: Statement Reading Guide"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-green-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const StatementGuide: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Decode Your Statement - Spot Errors & Save Money!</h3>
           <p className="text-gray-700">
                 Credit card statements contain critical information that can save you thousands! Learn to read every section, 
-                spot unauthorized charges, understand fees, and avoid costly mistakes. ????
+                spot unauthorized charges, understand fees, and avoid costly mistakes. 📊💰
               </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const StatementGuide: React.FC = () => {
         {/* Statement Sections Overview */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Credit Card Statement Anatomy (????????? ?? ???)
+            Credit Card Statement Anatomy (स्टेटमेंट के भाग)
           </h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-400 rounded-xl p-6">
@@ -39,35 +40,35 @@ const StatementGuide: React.FC = () => {
 
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-white p-4 rounded-lg border-2 border-blue-300">
-                <p className="font-bold text-blue-900 mb-2">1?? Account Summary</p>
+                <p className="font-bold text-blue-900 mb-2">1️⃣ Account Summary</p>
                 <p className="text-sm text-gray-600">Overview of your account</p>
               </div>
               <div className="bg-white p-4 rounded-lg border-2 border-green-300">
-                <p className="font-bold text-green-900 mb-2">2?? Payment Information</p>
+                <p className="font-bold text-green-900 mb-2">2️⃣ Payment Information</p>
                 <p className="text-sm text-gray-600">Due date & amounts</p>
               </div>
               <div className="bg-white p-4 rounded-lg border-2 border-purple-300">
-                <p className="font-bold text-purple-900 mb-2">3?? Transaction Details</p>
+                <p className="font-bold text-purple-900 mb-2">3️⃣ Transaction Details</p>
                 <p className="text-sm text-gray-600">All purchases & payments</p>
               </div>
               <div className="bg-white p-4 rounded-lg border-2 border-orange-300">
-                <p className="font-bold text-orange-900 mb-2">4?? Fees & Charges</p>
+                <p className="font-bold text-orange-900 mb-2">4️⃣ Fees & Charges</p>
                 <p className="text-sm text-gray-600">Interest, late fees, annual fee</p>
               </div>
               <div className="bg-white p-4 rounded-lg border-2 border-red-300">
-                <p className="font-bold text-red-900 mb-2">5?? Credit Limit</p>
+                <p className="font-bold text-red-900 mb-2">5️⃣ Credit Limit</p>
                 <p className="text-sm text-gray-600">Total & available limit</p>
               </div>
               <div className="bg-white p-4 rounded-lg border-2 border-yellow-300">
-                <p className="font-bold text-yellow-900 mb-2">6?? Reward Points</p>
+                <p className="font-bold text-yellow-900 mb-2">6️⃣ Reward Points</p>
                 <p className="text-sm text-gray-600">Points earned & balance</p>
               </div>
               <div className="bg-white p-4 rounded-lg border-2 border-indigo-300">
-                <p className="font-bold text-indigo-900 mb-2">7?? Important Dates</p>
+                <p className="font-bold text-indigo-900 mb-2">7️⃣ Important Dates</p>
                 <p className="text-sm text-gray-600">Statement, due, billing dates</p>
               </div>
               <div className="bg-white p-4 rounded-lg border-2 border-pink-300">
-                <p className="font-bold text-pink-900 mb-2">8?? Contact Information</p>
+                <p className="font-bold text-pink-900 mb-2">8️⃣ Contact Information</p>
                 <p className="text-sm text-gray-600">Customer care, disputes</p>
               </div>
             </div>
@@ -77,7 +78,7 @@ const StatementGuide: React.FC = () => {
         {/* Section 1: Account Summary */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Section 1: Account Summary (???? ??????)
+            Section 1: Account Summary (खाता सारांश)
           </h2>
 
           <div className="bg-white border-2 border-blue-400 rounded-xl p-6">
@@ -88,7 +89,7 @@ const StatementGuide: React.FC = () => {
                 <div className="bg-white p-3 rounded border-2 border-blue-300">
                   <div className="flex justify-between items-center">
                     <span className="text-gray-700 font-semibold">Previous Balance</span>
-                    <span className="font-bold text-gray-900">?25,430</span>
+                    <span className="font-bold text-gray-900">₹25,430</span>
                   </div>
                   <p className="text-xs text-gray-600 mt-1">Outstanding from last month</p>
                 </div>
@@ -96,7 +97,7 @@ const StatementGuide: React.FC = () => {
                 <div className="bg-white p-3 rounded border-2 border-green-300">
                   <div className="flex justify-between items-center">
                     <span className="text-gray-700 font-semibold">Payments Received</span>
-                    <span className="font-bold text-green-700">- ?25,430</span>
+                    <span className="font-bold text-green-700">- ₹25,430</span>
                   </div>
                   <p className="text-xs text-gray-600 mt-1">Amount you paid last month</p>
                 </div>
@@ -104,7 +105,7 @@ const StatementGuide: React.FC = () => {
                 <div className="bg-white p-3 rounded border-2 border-purple-300">
                   <div className="flex justify-between items-center">
                     <span className="text-gray-700 font-semibold">New Purchases</span>
-                    <span className="font-bold text-purple-700">+ ?34,560</span>
+                    <span className="font-bold text-purple-700">+ ₹34,560</span>
                   </div>
                   <p className="text-xs text-gray-600 mt-1">Total spending this month</p>
                 </div>
@@ -112,7 +113,7 @@ const StatementGuide: React.FC = () => {
                 <div className="bg-white p-3 rounded border-2 border-red-300">
                   <div className="flex justify-between items-center">
                     <span className="text-gray-700 font-semibold">Fees & Charges</span>
-                    <span className="font-bold text-red-700">+ ?590</span>
+                    <span className="font-bold text-red-700">+ ₹590</span>
                   </div>
                   <p className="text-xs text-gray-600 mt-1">Annual fee, late fee, GST, etc.</p>
                 </div>
@@ -120,7 +121,7 @@ const StatementGuide: React.FC = () => {
                 <div className="bg-white p-3 rounded border-2 border-orange-300">
                   <div className="flex justify-between items-center">
                     <span className="text-gray-700 font-semibold">Interest Charged</span>
-                    <span className="font-bold text-orange-700">+ ?0</span>
+                    <span className="font-bold text-orange-700">+ ₹0</span>
                   </div>
                   <p className="text-xs text-gray-600 mt-1">0 if paid in full last month</p>
                 </div>
@@ -128,7 +129,7 @@ const StatementGuide: React.FC = () => {
                 <div className="bg-gradient-to-r from-blue-200 to-cyan-200 p-4 rounded border-2 border-blue-500">
                   <div className="flex justify-between items-center">
                     <span className="text-gray-900 font-bold text-lg">TOTAL AMOUNT DUE</span>
-                    <span className="font-bold text-blue-900 text-xl">?35,150</span>
+                    <span className="font-bold text-blue-900 text-xl">₹35,150</span>
                   </div>
                   <p className="text-xs text-gray-600 mt-1">Pay this to avoid interest!</p>
                 </div>
@@ -136,7 +137,7 @@ const StatementGuide: React.FC = () => {
             </div>
 
             <div className="bg-yellow-100 p-3 rounded border border-yellow-400">
-              <p className="font-bold text-gray-900 mb-1">?? Key Insight:</p>
+              <p className="font-bold text-gray-900 mb-1">💡 Key Insight:</p>
               <p className="text-sm text-gray-700">
                 Always check "Previous Balance" vs "Payments Received". They should match if you paid full last month!
               </p>
@@ -147,7 +148,7 @@ const StatementGuide: React.FC = () => {
         {/* Section 2: Payment Information */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Section 2: Payment Information (?????? ???????)
+            Section 2: Payment Information (भुगतान जानकारी)
           </h2>
 
           <div className="bg-white border-2 border-green-400 rounded-xl p-6">
@@ -165,7 +166,7 @@ const StatementGuide: React.FC = () => {
                     You MUST pay at least minimum due by this date to avoid late fee + interest
                   </p>
                   <div className="bg-red-50 p-2 rounded text-xs">
-                    <p className="text-red-700 font-bold">?? Pay BEFORE this date, not ON! Give 1-2 days buffer for processing.</p>
+                    <p className="text-red-700 font-bold">⚠️ Pay BEFORE this date, not ON! Give 1-2 days buffer for processing.</p>
                   </div>
                 </div>
               </div>
@@ -174,7 +175,7 @@ const StatementGuide: React.FC = () => {
                 <div className="bg-green-50 p-4 rounded-lg border-2 border-green-400">
                   <p className="font-bold text-green-900 text-lg mb-2">? Total Amount Due</p>
                   <div className="bg-white p-3 rounded mb-2">
-                    <p className="text-2xl font-bold text-green-700 text-center">?35,150</p>
+                    <p className="text-2xl font-bold text-green-700 text-center">₹35,150</p>
                   </div>
                   <p className="text-sm text-gray-700 mb-2">
                     <strong>Pay this amount</strong> to avoid ALL interest charges (42% p.a.)
@@ -187,19 +188,19 @@ const StatementGuide: React.FC = () => {
                 <div className="bg-red-50 p-4 rounded-lg border-2 border-red-400">
                   <p className="font-bold text-red-900 text-lg mb-2">? Minimum Amount Due</p>
                   <div className="bg-white p-3 rounded mb-2">
-                    <p className="text-2xl font-bold text-red-700 text-center">?1,758</p>
+                    <p className="text-2xl font-bold text-red-700 text-center">₹1,758</p>
                   </div>
                   <p className="text-sm text-gray-700 mb-2">
                     <strong>DON'T pay just this!</strong> Remaining balance attracts 42% interest
                   </p>
                   <div className="bg-red-100 p-2 rounded text-xs text-red-800">
-                    ?? Trap: ?33,392 @ 42% = ?1,168/month interest!
+                    ⚠️ Trap: ₹33,392 @ 42% = ₹1,168/month interest!
                   </div>
                 </div>
               </div>
 
               <div className="bg-yellow-50 p-4 rounded-lg border-2 border-yellow-400">
-                <p className="font-bold text-gray-900 mb-3">?? Key Dates to Remember:</p>
+                <p className="font-bold text-gray-900 mb-3">📅 Key Dates to Remember:</p>
                 <div className="space-y-2 text-sm">
                   <div className="bg-white p-2 rounded flex justify-between">
                     <span className="text-gray-700">Statement Generation Date:</span>
@@ -222,7 +223,7 @@ const StatementGuide: React.FC = () => {
         {/* Section 3: Transaction Details */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Section 3: Transaction Details (?????? ?????)
+            Section 3: Transaction Details (लेनदेन विवरण)
           </h2>
 
           <div className="bg-white border-2 border-purple-400 rounded-xl p-6">
@@ -241,41 +242,41 @@ const StatementGuide: React.FC = () => {
                   <tr className="border-b">
                     <td className="p-2">05 Dec</td>
                     <td className="p-2">AMAZON.IN</td>
-                    <td className="p-2 text-right font-bold">?3,499</td>
+                    <td className="p-2 text-right font-bold">₹3,499</td>
                   </tr>
                   <tr className="border-b">
                     <td className="p-2">08 Dec</td>
                     <td className="p-2">SWIGGY*</td>
-                    <td className="p-2 text-right font-bold">?825</td>
+                    <td className="p-2 text-right font-bold">₹825</td>
                   </tr>
                   <tr className="border-b">
                     <td className="p-2">12 Dec</td>
                     <td className="p-2">RELIANCE DIGITAL</td>
-                    <td className="p-2 text-right font-bold">?15,999</td>
+                    <td className="p-2 text-right font-bold">₹15,999</td>
                   </tr>
                   <tr className="border-b">
                     <td className="p-2">15 Dec</td>
                     <td className="p-2">INDIAN OIL - PETROL</td>
-                    <td className="p-2 text-right font-bold">?2,500</td>
+                    <td className="p-2 text-right font-bold">₹2,500</td>
                   </tr>
                   <tr className="border-b">
                     <td className="p-2">20 Dec</td>
                     <td className="p-2">PAYMENT RECEIVED - NEFT</td>
-                    <td className="p-2 text-right font-bold text-green-700">- ?10,000 CR</td>
+                    <td className="p-2 text-right font-bold text-green-700">- ₹10,000 CR</td>
                   </tr>
                   <tr className="border-b">
                     <td className="p-2">25 Dec</td>
                     <td className="p-2">FLIPKART</td>
-                    <td className="p-2 text-right font-bold">?4,250</td>
+                    <td className="p-2 text-right font-bold">₹4,250</td>
                   </tr>
                   <tr className="border-b bg-red-50">
                     <td className="p-2">31 Dec</td>
                     <td className="p-2 font-bold">ANNUAL FEE + GST</td>
-                    <td className="p-2 text-right font-bold text-red-700">?1,180</td>
+                    <td className="p-2 text-right font-bold text-red-700">₹1,180</td>
                   </tr>
                   <tr className="bg-blue-100">
                     <td className="p-2 font-bold" colSpan={2}>TOTAL NEW CHARGES</td>
-                    <td className="p-2 text-right font-bold text-blue-900">?18,253</td>
+                    <td className="p-2 text-right font-bold text-blue-900">₹18,253</td>
                   </tr>
                 </tbody>
               </table>
@@ -285,22 +286,22 @@ const StatementGuide: React.FC = () => {
               <div className="bg-blue-50 p-3 rounded">
                 <p className="font-bold text-gray-900 mb-2">? What to Check:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� Verify every transaction - do you recognize all merchants?</li>
-                  <li>� Check dates - do they match when you made purchases?</li>
-                  <li>� Confirm amounts - are they correct?</li>
-                  <li>� Look for unauthorized transactions</li>
-                  <li>� Check for duplicate charges</li>
+                  <li>• Verify every transaction - do you recognize all merchants?</li>
+                  <li>• Check dates - do they match when you made purchases?</li>
+                  <li>• Confirm amounts - are they correct?</li>
+                  <li>• Look for unauthorized transactions</li>
+                  <li>• Check for duplicate charges</li>
                 </ul>
               </div>
 
               <div className="bg-red-50 p-3 rounded border border-red-400">
-                <p className="font-bold text-red-900 mb-2">?? Red Flags - Report Immediately:</p>
+                <p className="font-bold text-red-900 mb-2">🚨 Red Flags - Report Immediately:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� Unknown merchant names</li>
-                  <li>� Transactions you didn't make</li>
-                  <li>� Duplicate charges for same purchase</li>
-                  <li>� Wrong amounts (higher than actual)</li>
-                  <li>� International transactions (if you didn't travel)</li>
+                  <li>• Unknown merchant names</li>
+                  <li>• Transactions you didn't make</li>
+                  <li>• Duplicate charges for same purchase</li>
+                  <li>• Wrong amounts (higher than actual)</li>
+                  <li>• International transactions (if you didn't travel)</li>
                 </ul>
               </div>
             </div>
@@ -310,7 +311,7 @@ const StatementGuide: React.FC = () => {
         {/* Section 4: Fees & Charges */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Section 4: Fees & Charges Breakdown (????? ?????)
+            Section 4: Fees & Charges Breakdown (शुल्क विवरण)
           </h2>
 
           <div className="bg-gradient-to-br from-orange-50 to-yellow-100 border-2 border-orange-400 rounded-xl p-6">
@@ -327,12 +328,12 @@ const StatementGuide: React.FC = () => {
                   </div>
                   <div className="bg-red-50 p-3 rounded">
                     <p className="font-semibold text-gray-900 mb-1">Interest This Month</p>
-                    <p className="text-gray-700">Amount: <strong>?0</strong></p>
+                    <p className="text-gray-700">Amount: <strong>₹0</strong></p>
                     <p className="text-xs text-green-600">(Paid full last month ?)</p>
                   </div>
                 </div>
                 <div className="bg-yellow-100 p-2 rounded mt-2 text-xs text-gray-800">
-                  ?? Interest charged ONLY if you didn't pay full amount last month
+                  ⚠️ Interest charged ONLY if you didn't pay full amount last month
                 </div>
               </div>
 
@@ -341,23 +342,23 @@ const StatementGuide: React.FC = () => {
                 <div className="space-y-2 text-sm">
                   <div className="bg-orange-50 p-2 rounded flex justify-between">
                     <span className="text-gray-700">Annual Fee</span>
-                    <span className="font-bold text-gray-900">?1,000</span>
+                    <span className="font-bold text-gray-900">₹1,000</span>
                   </div>
                   <div className="bg-orange-50 p-2 rounded flex justify-between">
                     <span className="text-gray-700">GST on Fee (18%)</span>
-                    <span className="font-bold text-gray-900">?180</span>
+                    <span className="font-bold text-gray-900">₹180</span>
                   </div>
                   <div className="bg-orange-50 p-2 rounded flex justify-between">
                     <span className="text-gray-700">Late Payment Fee</span>
-                    <span className="font-bold text-gray-900">?0</span>
+                    <span className="font-bold text-gray-900">₹0</span>
                   </div>
                   <div className="bg-orange-50 p-2 rounded flex justify-between">
                     <span className="text-gray-700">Over-Limit Fee</span>
-                    <span className="font-bold text-gray-900">?0</span>
+                    <span className="font-bold text-gray-900">₹0</span>
                   </div>
                   <div className="bg-orange-50 p-2 rounded flex justify-between">
                     <span className="text-gray-700">Cash Advance Fee</span>
-                    <span className="font-bold text-gray-900">?0</span>
+                    <span className="font-bold text-gray-900">₹0</span>
                   </div>
                 </div>
               </div>
@@ -365,10 +366,10 @@ const StatementGuide: React.FC = () => {
               <div className="bg-green-100 p-3 rounded border border-green-400">
                 <p className="font-bold text-gray-900 mb-1">? How to Minimize Fees:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� Pay full amount to avoid interest (saves 42%!)</li>
-                  <li>� Meet annual spend target to waive annual fee</li>
-                  <li>� Never withdraw cash (2.5% fee + 42% interest)</li>
-                  <li>� Stay within limit to avoid over-limit fee</li>
+                  <li>• Pay full amount to avoid interest (saves 42%!)</li>
+                  <li>• Meet annual spend target to waive annual fee</li>
+                  <li>• Never withdraw cash (2.5% fee + 42% interest)</li>
+                  <li>• Stay within limit to avoid over-limit fee</li>
                 </ul>
               </div>
             </div>
@@ -406,22 +407,22 @@ const StatementGuide: React.FC = () => {
               </div>
 
               <div className="bg-blue-50 p-4 rounded">
-                <p className="font-bold text-gray-900 mb-2">?? Reward Value:</p>
+                <p className="font-bold text-gray-900 mb-2">💰 Reward Value:</p>
                 <p className="text-sm text-gray-700">
-                  Typical value: 1 point = ?0.25-1.00 depending on redemption
+                  Typical value: 1 point = ₹0.25-1.00 depending on redemption
                 </p>
                 <p className="text-sm text-gray-700">
-                  Your 5,586 points = ?1,396-5,586 value
+                  Your 5,586 points = ₹1,396-5,586 value
           </p>
         </div>
 
               <div className="bg-green-100 p-3 rounded border border-green-400">
                 <p className="font-bold text-gray-900 mb-1">? Redemption Options:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� Cash credit to statement</li>
-                  <li>� Shopping vouchers (Amazon, Flipkart)</li>
-                  <li>� Air miles/travel bookings</li>
-                  <li>� Product catalog redemptions</li>
+                  <li>• Cash credit to statement</li>
+                  <li>• Shopping vouchers (Amazon, Flipkart)</li>
+                  <li>• Air miles/travel bookings</li>
+                  <li>• Product catalog redemptions</li>
                 </ul>
                 <p className="text-xs text-blue-600 mt-2">
                   Learn more: <a href="/learn/credit-cards/rewards-cashback" className="hover:underline">Rewards & Cashback Guide</a>
@@ -508,7 +509,7 @@ const StatementGuide: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/billing-cycle" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-blue-200">
                 <p className="font-semibold text-blue-600 mb-1">Billing Cycle Guide</p>
@@ -532,7 +533,7 @@ const StatementGuide: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -563,7 +564,7 @@ const StatementGuide: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Understand Your Statement Fully! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Understand Your Statement Fully! 📊</h2>
           <p className="text-blue-100 mb-6">
             Next, learn about billing cycles to understand when transactions appear on your statement!
           </p>

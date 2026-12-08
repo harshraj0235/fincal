@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './PrepaymentForeclosureClient';
 
 export const metadata: Metadata = {
-  title: 'Prepayment Foreclosure',
-  description: "Explore Prepayment Foreclosure on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Home Loans: Prepayment & Foreclosure',
+  description: "Home Loans: Prepayment & Foreclosure — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/prepayment-foreclosure/'
   }

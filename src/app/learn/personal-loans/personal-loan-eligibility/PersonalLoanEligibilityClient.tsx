@@ -74,6 +74,7 @@ const PersonalLoanEligibility: React.FC = () => {
         category="personal-loans"
         currentLesson="personal-loan-eligibility"
         breadcrumb={['Learn', 'Personal Loans', 'Personal Loan Eligibility']}
+        pageTitle="Personal Loan Eligibility"
       >
         {/* Calculator Section */}
         <section className="mb-12">

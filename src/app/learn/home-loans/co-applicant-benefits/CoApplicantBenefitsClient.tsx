@@ -13,6 +13,7 @@ const CoApplicantBenefits: React.FC = () => {
         category="home-loans"
         currentLesson="co-applicant-benefits"
         breadcrumb={['Learn', 'Home Loans', 'Co-Applicant Benefits']}
+        pageTitle="Home Loans: Co-Applicant Benefits"
       >
         {/* Main Benefits */}
         <section className="mb-12">

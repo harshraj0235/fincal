@@ -8,7 +8,7 @@ const getCurrentDate = () => {
 
 export const pickleBusinessBlog: BlogPost = {
   id: 686,
-  title: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025',
+  title: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025',
   slug: 'pickle-papad-business-low-investment-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
@@ -16,12 +16,12 @@ export const pickleBusinessBlog: BlogPost = {
   authorImage: 'https://images.pexels.com/photos/3756678/pexels-photo-3756678.jpeg?auto=compress&cs=tinysrgb&w=150',
   authorBio: '10+ years in traditional food products manufacturing. Helped 400+ women setup food business.',
   coverImage: 'https://images.pexels.com/photos/4518843/pexels-photo-4518843.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Start pickle papad business from home. Earn ?30,000-50,000 monthly! Complete guide with recipes, FSSAI license, packaging tips, selling strategies, and hygiene standards. Traditional business with modern approach!',
+  excerpt: 'Start pickle papad business from home. Earn ₹30,000-50,000 monthly! Complete guide with recipes, FSSAI license, packaging tips, selling strategies, and hygiene standards. Traditional business with modern approach!',
   categories: ['Small Business', 'Food Business', 'Home Business', 'Traditional Business'],
   content: [
     {
       type: 'paragraph',
-      content: '        business                   profitable           demand           -   investment             profit margin         article       step-by-step         ?5000     business        '
+      content: '        business                   profitable           demand           -   investment             profit margin         article       step-by-step         ₹5000     business        '
     },
     {
       type: 'heading',
@@ -44,44 +44,44 @@ export const pickleBusinessBlog: BlogPost = {
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Pickle Papad Business from Home - ?5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Pickle Papad Business from Home - ₹5000 Investment Guide 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, pickle papad business from home - ?5000 investment guide 2025 becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, pickle papad business from home - ₹5000 investment guide 2025 becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'subheading',
-      content: 'Material Required (?3000):'
+      content: 'Material Required (₹3000):'
     },
     {
       type: 'list',
       items: [
-        'Raw Vegetables: ?1200 (       )',
-        'Spices: ?600 (mustard, fenugreek, turmeric, red chilli)',
-        'Oil: ?500 (mustard oil preferred)',
-        'Salt: ?100',
-        'Glass Jars: ?400 (20-25 jars)',
-        'Labels: ?200'
+        'Raw Vegetables: ₹1200 (       )',
+        'Spices: ₹600 (mustard, fenugreek, turmeric, red chilli)',
+        'Oil: ₹500 (mustard oil preferred)',
+        'Salt: ₹100',
+        'Glass Jars: ₹400 (20-25 jars)',
+        'Labels: ₹200'
       ]
     },
     {
@@ -109,16 +109,16 @@ export const pickleBusinessBlog: BlogPost = {
       type: 'list',
       items: [
         '500g Mango Pickle:',
-        '? Material Cost: ?80-100',
-        '? Packaging: ?20',
-        '? Total Cost: ?100-120',
-        '? Selling Price: ?250-350',
-        '? Profit: ?130-230 (120% margin)',
+        '• Material Cost: ₹80-100',
+        '• Packaging: ₹20',
+        '• Total Cost: ₹100-120',
+        '• Selling Price: ₹250-350',
+        '• Profit: ₹130-230 (120% margin)',
         '',
         'Bulk Orders (1 kg):',
-        '? Cost: ?200',
-        '? Sell: ?450-550',
-        '? Profit: ?250-350'
+        '• Cost: ₹200',
+        '• Sell: ₹450-550',
+        '• Profit: ₹250-350'
       ]
     },
     {
@@ -142,17 +142,17 @@ export const pickleBusinessBlog: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Material Required (?2000):'
+      content: 'Material Required (₹2000):'
     },
     {
       type: 'list',
       items: [
-        'Dal/Flour: ?800 (10 kg)',
-        'Spices: ?300',
-        'Salt & Papad Khar: ?150',
-        'Plastic Sheets: ?300 (drying    )',
-        'Packaging: ?400 (plastic pouches)',
-        'Labels: ?50'
+        'Dal/Flour: ₹800 (10 kg)',
+        'Spices: ₹300',
+        'Salt & Papad Khar: ₹150',
+        'Plastic Sheets: ₹300 (drying    )',
+        'Packaging: ₹400 (plastic pouches)',
+        'Labels: ₹50'
       ]
     },
     {
@@ -179,16 +179,16 @@ export const pickleBusinessBlog: BlogPost = {
       type: 'list',
       items: [
         '100 pieces Pack (Standard size):',
-        '? Material Cost: ?40-50',
-        '? Labor (if self): ?30',
-        '? Packaging: ?10',
-        '? Total Cost: ?80-90',
-        '? Selling Price: ?180-250',
-        '? Profit: ?90-160 (100-180% margin)',
+        '• Material Cost: ₹40-50',
+        '• Labor (if self): ₹30',
+        '• Packaging: ₹10',
+        '• Total Cost: ₹80-90',
+        '• Selling Price: ₹180-250',
+        '• Profit: ₹90-160 (100-180% margin)',
         '',
         'Premium Garlic Papad:',
-        '? Cost: ?120',
-        '? Sell: ?300-350',
+        '• Cost: ₹120',
+        '• Sell: ₹300-350',
         '? Higher margin (premium product)'
       ]
     },
@@ -203,8 +203,8 @@ export const pickleBusinessBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Type: Basic Registration (turnover < ?12 lakhs)',
-        'Cost: ?100',
+        'Type: Basic Registration (turnover < ₹12 lakhs)',
+        'Cost: ₹100',
         'Time: 7-10 days',
         'Required Documents:',
         '? Aadhaar Card',
@@ -214,7 +214,7 @@ export const pickleBusinessBlog: BlogPost = {
         '? Bank Account Details',
         '',
         'Online Apply: [FSSAI Portal](https://foodlicensing.fssai.gov.in/)',
-        'Without FSSAI: ?20,000     fine!'
+        'Without FSSAI: ₹20,000     fine!'
       ]
     },
     {
@@ -224,7 +224,7 @@ export const pickleBusinessBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'GST Registration: Turnover > ?20 lakhs',
+        'GST Registration: Turnover > ₹20 lakhs',
         'Udyam Registration: MSME benefits (free)',
         'Trade License: Local municipal corporation  ',
         'Shop Act License:   physical shop  '
@@ -292,7 +292,7 @@ export const pickleBusinessBlog: BlogPost = {
         'Facebook: Local food groups',
         'Amazon Pantry: Premium customers',
         'Big Basket/Grofers: Bulk orders',
-        'Your Own Website: Shopify/Instamojo (?500/month)',
+        'Your Own Website: Shopify/Instamojo (₹500/month)',
         'Zomato/Swiggy: Some cities   grocery delivery'
       ]
     },
@@ -321,11 +321,11 @@ export const pickleBusinessBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Pickle Setup: ?3,000',
-        'Papad Setup: ?2,000',
-        'FSSAI License: ?100',
-        'Miscellaneous: ?500',
-        'Total: ?5,600'
+        'Pickle Setup: ₹3,000',
+        'Papad Setup: ₹2,000',
+        'FSSAI License: ₹100',
+        'Miscellaneous: ₹500',
+        'Total: ₹5,600'
       ]
     },
     {
@@ -336,20 +336,20 @@ export const pickleBusinessBlog: BlogPost = {
       type: 'list',
       items: [
         'Month 1 (Part-Time):',
-        '? 30 jars pickle (?150 profit each) = ?4,500',
-        '? 50 papad packs (?100 profit each) = ?5,000',
-        '? Total: ?9,500',
+        '• 30 jars pickle (₹150 profit each) = ₹4,500',
+        '• 50 papad packs (₹100 profit each) = ₹5,000',
+        '• Total: ₹9,500',
         '',
         'Month 3 (Established):',
-        '? 80 jars pickle = ?12,000',
-        '? 120 papad packs = ?12,000',
-        '? Total: ?24,000',
+        '• 80 jars pickle = ₹12,000',
+        '• 120 papad packs = ₹12,000',
+        '• Total: ₹24,000',
         '',
         'Month 6 (Full-Time):',
-        '? 150 jars pickle = ?22,500',
-        '? 200 papad packs = ?20,000',
-        '? Bulk orders = ?10,000',
-        '? Total: ?52,500'
+        '• 150 jars pickle = ₹22,500',
+        '• 200 papad packs = ₹20,000',
+        '• Bulk orders = ₹10,000',
+        '• Total: ₹52,500'
       ]
     },
     {
@@ -386,7 +386,7 @@ export const pickleBusinessBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '       , Rajkot     widow  , 3     2021   ?4000    -    business           15 jars  , neighbors     Taste       word spread   6     20 shops   products     FSSAI license     (?100 only)?   monthly ?35,000-45,000         education             feel -          ,     depend      !',
+      content: '       , Rajkot     widow  , 3     2021   ₹4000    -    business           15 jars  , neighbors     Taste       word spread   6     20 shops   products     FSSAI license     (₹100 only)?   monthly ₹35,000-45,000         education             feel -          ,     depend      !',
       author: '   , Rajkot'
     },
     {
@@ -400,11 +400,11 @@ export const pickleBusinessBlog: BlogPost = {
         'Packaging: Attractive labels, traditional look with modern touch',
         'Free Samples:     customer   small sample  ',
         'Festive Offers: Diwali, Holi special combo packs',
-        'Combo Packs: 3 varieties together (?50-100 discount)',
+        'Combo Packs: 3 varieties together (₹50-100 discount)',
         'WhatsApp Marketing: Status   daily posts',
         'Customer Testimonials: Happy customers   reviews share  ',
         'Recipe Cards:   use   - instructions  ',
-        'Referral Discount: Refer     ?50 discount',
+        'Referral Discount: Refer     ₹50 discount',
         'Seasonal Specials: Mango season   focus  '
       ]
     },
@@ -465,7 +465,7 @@ export const pickleBusinessBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        '[PM Mudra Loan](/government-schemes): ?50,000-10   (no collateral)',
+        '[PM Mudra Loan](/government-schemes): ₹50,000-10   (no collateral)',
         'Stand-Up India: Women entrepreneurs    ',
         'PMFME Scheme: Food processing     subsidy',
         'Skill India: Free food processing training',
@@ -482,7 +482,7 @@ export const pickleBusinessBlog: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'Answer: Online apply   [foodlicensing.fssai.gov.in](https://foodlicensing.fssai.gov.in/)   Basic registration ?100 only, 7-10 days         Documents: Aadhaar, PAN, photo, address proof?'
+      content: 'Answer: Online apply   [foodlicensing.fssai.gov.in](https://foodlicensing.fssai.gov.in/)   Basic registration ₹100 only, 7-10 days         Documents: Aadhaar, PAN, photo, address proof?'
     },
     {
       type: 'subheading',

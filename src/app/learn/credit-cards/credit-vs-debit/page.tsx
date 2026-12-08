@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './CreditVsDebitClient';
 
 export const metadata: Metadata = {
-  title: 'Credit Vs Debit',
-  description: "Explore Credit Vs Debit on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Cards: Credit vs Debit',
+  description: "Credit Cards: Credit vs Debit — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/credit-vs-debit/'
   }

@@ -13,6 +13,7 @@ const PreApproval: React.FC = () => {
         category="home-loans"
         currentLesson="pre-approval"
         breadcrumb={['Learn', 'Home Loans', 'Pre-Approval']}
+        pageTitle="Home Loans: Pre-Approval"
       >
         {/* What is Pre-Approval */}
         <section className="mb-12">

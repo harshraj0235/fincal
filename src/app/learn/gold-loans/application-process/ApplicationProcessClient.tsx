@@ -13,6 +13,7 @@ const ApplicationProcess: React.FC = () => {
         category="gold-loans"
         currentLesson="application-process"
         breadcrumb={['Learn', 'Gold Loans', 'Application Process']}
+        pageTitle="Gold Loans: Application Process"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-yellow-50 to-orange-50 border-l-4 border-yellow-500 p-6 rounded-r-lg mb-8">

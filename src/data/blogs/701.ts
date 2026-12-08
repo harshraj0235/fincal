@@ -8,15 +8,15 @@ const getCurrentDate = () => {
 
 export const dropshippingBlog: BlogPost = {
   id: 701,
-  title: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide',
+  title: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide',
   slug: 'dropshipping-business-without-stock-investment-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
   authorTitle: 'E-commerce & Dropshipping Expert',
   authorImage: 'https://images.pexels.com/photos/3760069/pexels-photo-3760069.jpeg?auto=compress&cs=tinysrgb&w=150',
-  authorBio: '6+ years in dropshipping. Generated ?50L+ revenue. Trained 200+ sellers.',
+  authorBio: '6+ years in dropshipping. Generated ₹50L+ revenue. Trained 200+ sellers.',
   coverImage: 'https://images.pexels.com/photos/5632402/pexels-photo-5632402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Sell online products without stock. Earn ?40,000-80,000/month! Dropshipping complete A-Z guide. Suppliers finding, website setup, marketing, and profit optimization - all detailed.',
+  excerpt: 'Sell online products without stock. Earn ₹40,000-80,000/month! Dropshipping complete A-Z guide. Suppliers finding, website setup, marketing, and profit optimization - all detailed.',
   categories: ['Online Business', 'E-commerce', 'Dropshipping', 'Digital Business'],
   content: [
     {
@@ -43,41 +43,41 @@ export const dropshippingBlog: BlogPost = {
       type: 'list',
       items: [
         'Product: Wireless Earbuds',
-        'Supplier Price: ?500',
-        'Your Selling Price: ?999',
-        'Shipping: ?50',
-        'Your Profit: ?449 per order',
-        'Customer Pays: ?999 + shipping',
+        'Supplier Price: ₹500',
+        'Your Selling Price: ₹999',
+        'Shipping: ₹50',
+        'Your Profit: ₹449 per order',
+        'Customer Pays: ₹999 + shipping',
         'Supplier Ships: Directly to customer',
         'You Handle: Marketing, customer service'
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ?5000 Investment ?80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dropshipping Business Without Stock - ₹5000 Investment ₹80,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, dropshipping business without stock - ?5000 investment ?80,000/month complete guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, dropshipping business without stock - ₹5000 investment ₹80,000/month complete guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'heading',
       content: '? Dropshipping   Advantages'
@@ -85,7 +85,7 @@ export const dropshippingBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Low Investment:   ?5000-10,000 (website + marketing)',
+        'Low Investment:   ₹5000-10,000 (website + marketing)',
         'No Inventory: Stock     tension  ',
         'Location Independent:       operate  ',
         'Unlimited Products:   products sell      ',
@@ -175,18 +175,18 @@ export const dropshippingBlog: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Step 3: Website/Store Setup (?3000-5000)'
+      content: 'Step 3: Website/Store Setup (₹3000-5000)'
     },
     {
       type: 'list',
       items: [
         'Option 1: Shopify (Best for Beginners):',
-        '? Cost: $14/month (?1200) + domain ?800/year',
+        '• Cost: $14/month (₹1200) + domain ₹800/year',
         '? Features: Ready templates, payment gateway',
         '? Apps: Oberlo (dropshipping automation)',
         '',
         'Option 2: WooCommerce (WordPress):',
-        '? Cost: Hosting ?200/month + domain',
+        '• Cost: Hosting ₹200/month + domain',
         '? Free: WordPress, WooCommerce plugin',
         '? Dropshipping Plugins: AliDropship',
         '',
@@ -241,21 +241,21 @@ export const dropshippingBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Website Setup (?3000):',
-        '? Domain: ?800/year',
-        '? Hosting: ?200/month   Shopify ?1200/month',
-        '? Theme/Design: Free   ?500-2000',
+        'Website Setup (₹3000):',
+        '• Domain: ₹800/year',
+        '? Hosting: ₹200/month   Shopify ₹1200/month',
+        '? Theme/Design: Free   ₹500-2000',
         '',
-        'Marketing (?2000-3000):',
-        '? Facebook Ads: ?1500',
-        '? Google Ads: ?1000',
-        '? Instagram promotion: ?500',
+        'Marketing (₹2000-3000):',
+        '• Facebook Ads: ₹1500',
+        '• Google Ads: ₹1000',
+        '• Instagram promotion: ₹500',
         '',
-        'Miscellaneous (?1000):',
+        'Miscellaneous (₹1000):',
         '? Business registration',
         '? Tools, software',
         '',
-        'Total: ?6,000-8,000 initially'
+        'Total: ₹6,000-8,000 initially'
       ]
     },
     {
@@ -270,10 +270,10 @@ export const dropshippingBlog: BlogPost = {
       type: 'list',
       items: [
         'Orders: 10-20',
-        'Average Order Value: ?800',
-        'Revenue: ?8,000-16,000',
+        'Average Order Value: ₹800',
+        'Revenue: ₹8,000-16,000',
         'Profit Margin: 40%',
-        'Net Profit: ?3,200-6,400',
+        'Net Profit: ₹3,200-6,400',
         'Status: Learning, testing products'
       ]
     },
@@ -285,11 +285,11 @@ export const dropshippingBlog: BlogPost = {
       type: 'list',
       items: [
         'Orders: 50-80/month',
-        'AOV: ?1000',
-        'Revenue: ?50,000-80,000',
-        'Profit: ?20,000-32,000',
-        'Marketing Spend: ?8,000-12,000',
-        'Net Profit: ?12,000-20,000'
+        'AOV: ₹1000',
+        'Revenue: ₹50,000-80,000',
+        'Profit: ₹20,000-32,000',
+        'Marketing Spend: ₹8,000-12,000',
+        'Net Profit: ₹12,000-20,000'
       ]
     },
     {
@@ -300,10 +300,10 @@ export const dropshippingBlog: BlogPost = {
       type: 'list',
       items: [
         'Orders: 150-200',
-        'Revenue: ?1,50,000-2,00,000',
-        'Gross Profit: ?60,000-80,000',
-        'Expenses: ?20,000-30,000',
-        'Net Profit: ?40,000-50,000'
+        'Revenue: ₹1,50,000-2,00,000',
+        'Gross Profit: ₹60,000-80,000',
+        'Expenses: ₹20,000-30,000',
+        'Net Profit: ₹40,000-50,000'
       ]
     },
     {
@@ -314,8 +314,8 @@ export const dropshippingBlog: BlogPost = {
       type: 'list',
       items: [
         'Orders: 500-1000/month',
-        'Revenue: ?5,00,000-?10,00,000',
-        'Net Profit: ?1,00,000-?2,50,000',
+        'Revenue: ₹5,00,000-₹10,00,000',
+        'Net Profit: ₹1,00,000-₹2,50,000',
         'Team: 2-3 people (customer service, marketing)',
         'Status: Established online business'
       ]
@@ -331,11 +331,11 @@ export const dropshippingBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Budget: ?50-100/day initially',
+        'Budget: ₹50-100/day initially',
         'Target: Interest-based, lookalike audiences',
         'Creative: Video ads perform better',
         'Testing: Different products, audiences test  ',
-        'ROAS Target: Minimum 2.5-3x (?100 spend = ?250-300 sales)',
+        'ROAS Target: Minimum 2.5-3x (₹100 spend = ₹250-300 sales)',
         'Scaling:           spend  '
       ]
     },
@@ -363,7 +363,7 @@ export const dropshippingBlog: BlogPost = {
         'Micro-Influencers (5K-50K): Free products  ',
         'Commission: 10-15% per sale',
         'Affiliate Links: Track sales',
-        'Budget: ?2000-10,000 per collaboration'
+        'Budget: ₹2000-10,000 per collaboration'
       ]
     },
     {
@@ -372,7 +372,7 @@ export const dropshippingBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Ahmedabad   2021   job       (COVID)? Savings         YouTube   dropshipping         ?8000 invest   Shopify store   - phone accessories niche? First month   5 orders (?2500 profit)? Frustrated     continue   Facebook ads  , testing   4th month   ?18,000 profit   8th month   ?45,000!   2.5       Monthly 200-250 orders, average ?65,000-85,000 profit? 2 VAs   customer service     Best decision -      !',
+      content: '     , Ahmedabad   2021   job       (COVID)? Savings         YouTube   dropshipping         ₹8000 invest   Shopify store   - phone accessories niche? First month   5 orders (₹2500 profit)? Frustrated     continue   Facebook ads  , testing   4th month   ₹18,000 profit   8th month   ₹45,000!   2.5       Monthly 200-250 orders, average ₹65,000-85,000 profit? 2 VAs   customer service     Best decision -      !',
       author: '   , Ahmedabad'
     },
     {
@@ -439,7 +439,7 @@ export const dropshippingBlog: BlogPost = {
         '? LLP/Private Limited: Scale    ',
         '',
         'GST Registration:',
-        '? Mandatory: ?20  + turnover',
+        '? Mandatory: ₹20  + turnover',
         '? Recommended: Supplier   GST invoice    ',
         '',
         'Bank Account:',

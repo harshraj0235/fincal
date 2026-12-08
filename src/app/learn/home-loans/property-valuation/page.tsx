@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './PropertyValuationClient';
 
 export const metadata: Metadata = {
-  title: 'Property Valuation',
-  description: "Explore Property Valuation on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Home Loans: Property Valuation',
+  description: "Home Loans: Property Valuation — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/property-valuation/'
   }

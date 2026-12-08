@@ -1,14 +1,13 @@
 import React from 'react';
 import { Metadata } from 'next';
-import ClientComponent from '../market/market-rates-hub/MarketRatesHubClient';
+import MetalRateGuide from '@/components/market/MetalRateGuide';
 
 export const metadata: Metadata = {
-  title: 'Silver Rate Today India - Silver Price Per Gram & KG',
-  description: 'Check today\'s silver rate in India. Silver price per gram, per kg in all Indian cities. Historical silver price chart, analysis & investment guide.',
-  keywords: 'silver rate today, silver price India, silver rate per gram, silver rate per kg, silver price today, silver investment',
+  title: 'Silver Rate Today in India: How It Is Set and Your Final Bill',
+  description: "How India's daily silver rate is set, where to check the official benchmark, and a calculator for the final bill with making charges and 3% GST.",
   alternates: { canonical: 'https://moneycal.in/silver-rate/' }
 };
 
 export default function Page() {
-  return <ClientComponent />;
+  return <MetalRateGuide metal="silver" />;
 }

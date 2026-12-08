@@ -13,6 +13,7 @@ const PrepaymentForeclosure: React.FC = () => {
         category="home-loans"
         currentLesson="prepayment-foreclosure"
         breadcrumb={['Learn', 'Home Loans', 'Prepayment & Foreclosure']}
+        pageTitle="Home Loans: Prepayment & Foreclosure"
       >
         {/* What is Prepayment */}
         <section className="mb-12">

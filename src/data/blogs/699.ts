@@ -8,7 +8,7 @@ const getCurrentDate = () => {
 
 export const phonePhotographyBlog: BlogPost = {
   id: 699,
-  title: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025',
+  title: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025',
   slug: 'phone-photography-freelance-photographer-earn-money-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
@@ -16,7 +16,7 @@ export const phonePhotographyBlog: BlogPost = {
   authorImage: 'https://images.pexels.com/photos/3760069/pexels-photo-3760069.jpeg?auto=compress&cs=tinysrgb&w=150',
   authorBio: 'Award-winning mobile photographer. 1000+ clients served. Instagram: 50K+ followers.',
   coverImage: 'https://images.pexels.com/photos/1275393/pexels-photo-1275393.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Smartphone to professional photography. Earn ?30,000-50,000/month! Zero investment (phone already have), unlimited opportunities. Complete guide with techniques, client finding, pricing, portfolio building.',
+  excerpt: 'Smartphone to professional photography. Earn ₹30,000-50,000/month! Zero investment (phone already have), unlimited opportunities. Complete guide with techniques, client finding, pricing, portfolio building.',
   categories: ['Creative Business', 'Photography', 'Freelancing', 'Zero Investment'],
   content: [
     {
@@ -41,31 +41,31 @@ export const phonePhotographyBlog: BlogPost = {
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Phone Photography - Freelance Photographer Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, phone photography - freelance photographer earn ?50,000/month 2025 becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, phone photography - freelance photographer earn ₹50,000/month 2025 becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'heading',
       content: '    Type   Photography  '
@@ -77,11 +77,11 @@ export const phonePhotographyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'LinkedIn Headshots: ?500-1500 per person',
-        'Instagram Content: Influencers, creators (?1000-3000/session)',
-        'Dating App Photos: ?800-2000',
-        'Portfolio Shoots: Models, actors (?2000-5000)',
-        'Family Portraits: ?2000-6000/session',
+        'LinkedIn Headshots: ₹500-1500 per person',
+        'Instagram Content: Influencers, creators (₹1000-3000/session)',
+        'Dating App Photos: ₹800-2000',
+        'Portfolio Shoots: Models, actors (₹2000-5000)',
+        'Family Portraits: ₹2000-6000/session',
         'Demand:     (everyone needs good photos)'
       ]
     },
@@ -92,12 +92,12 @@ export const phonePhotographyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Small Items: ?50-150 per product',
-        'Jewelry: ?100-300 per piece',
-        'Clothing: ?200-500 per outfit',
-        'Food Products: ?500-1500 per batch',
+        'Small Items: ₹50-150 per product',
+        'Jewelry: ₹100-300 per piece',
+        'Clothing: ₹200-500 per outfit',
+        'Food Products: ₹500-1500 per batch',
         'Bulk Orders: 50+ products (discount)',
-        'Monthly Retainer: E-commerce sellers (?8,000-20,000)',
+        'Monthly Retainer: E-commerce sellers (₹8,000-20,000)',
         'High Demand:   online seller   professional photos  '
       ]
     },
@@ -108,11 +108,11 @@ export const phonePhotographyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Restaurants: Menu photography (?3000-10,000)',
-        'Cloud Kitchens: Food delivery apps (?2000-6000)',
-        'Food Bloggers: ?500-2000 per dish',
-        'Instagram Content: Cafes, restaurants (?5000-15,000/month retainer)',
-        'Recipe Books: ?10,000-30,000 per project'
+        'Restaurants: Menu photography (₹3000-10,000)',
+        'Cloud Kitchens: Food delivery apps (₹2000-6000)',
+        'Food Bloggers: ₹500-2000 per dish',
+        'Instagram Content: Cafes, restaurants (₹5000-15,000/month retainer)',
+        'Recipe Books: ₹10,000-30,000 per project'
       ]
     },
     {
@@ -122,11 +122,11 @@ export const phonePhotographyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Birthday Parties: ?2000-6000',
-        'Engagement: ?5000-12,000',
-        'Pre-wedding: ?8,000-25,000',
-        'Small Weddings: ?15,000-40,000 (with videography)',
-        'Corporate Events: ?10,000-35,000',
+        'Birthday Parties: ₹2000-6000',
+        'Engagement: ₹5000-12,000',
+        'Pre-wedding: ₹8,000-25,000',
+        'Small Weddings: ₹15,000-40,000 (with videography)',
+        'Corporate Events: ₹10,000-35,000',
         'Candid Photography: Premium rates'
       ]
     },
@@ -137,9 +137,9 @@ export const phonePhotographyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Property Listings: ?1000-3000 per property',
-        'Interior Design: ?3000-8000',
-        'Architecture: ?5000-15,000',
+        'Property Listings: ₹1000-3000 per property',
+        'Interior Design: ₹3000-8000',
+        'Architecture: ₹5000-15,000',
         'Demand:   property listing   photos  '
       ]
     },
@@ -151,8 +151,8 @@ export const phonePhotographyBlog: BlogPost = {
       type: 'list',
       items: [
         'Platforms: Shutterstock, Adobe Stock, Getty Images',
-        'Earning: ?10-100 per download',
-        'Monthly: ?3000-15,000 passive (  500+ photos upload)',
+        'Earning: ₹10-100 per download',
+        'Monthly: ₹3000-15,000 passive (  500+ photos upload)',
         'One-time Effort: Upload  , lifetime earning'
       ]
     },
@@ -163,22 +163,22 @@ export const phonePhotographyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Budget (?15,000-25,000):',
+        'Budget (₹15,000-25,000):',
         '? Redmi Note 13 Pro',
         '? Realme 11 Pro',
         '? Samsung M34',
         '',
-        'Mid-Range (?30,000-50,000):',
+        'Mid-Range (₹30,000-50,000):',
         '? OnePlus Nord 3',
         '? Samsung A54',
         '? Vivo V29',
         '',
-        'Premium (?60,000+):',
+        'Premium (₹60,000+):',
         '? iPhone 14/15 (  best)',
         '? Samsung S23',
         '? Google Pixel 8',
         '',
-        'Reality:   already decent phone   (?15K+)          !'
+        'Reality:   already decent phone   (₹15K+)          !'
       ]
     },
     {
@@ -284,7 +284,7 @@ export const phonePhotographyBlog: BlogPost = {
       items: [
         'Projects: 5-8 small gigs',
         'Type: Product shoots, portraits',
-        'Earnings: ?8,000-15,000',
+        'Earnings: ₹8,000-15,000',
         'Focus: Portfolio building, reviews'
       ]
     },
@@ -297,8 +297,8 @@ export const phonePhotographyBlog: BlogPost = {
       items: [
         'Projects: 12-15',
         'Mix: Products, events, portraits',
-        'Retainer: 1-2 clients (?8000-12000/month)',
-        'Earnings: ?25,000-40,000'
+        'Retainer: 1-2 clients (₹8000-12000/month)',
+        'Earnings: ₹25,000-40,000'
       ]
     },
     {
@@ -308,10 +308,10 @@ export const phonePhotographyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Events: 2-3 per month (?15,000-25,000)',
-        'Retainer Clients: 3-4 (?25,000-35,000)',
-        'Stock Photos: ?5,000-10,000 passive',
-        'Total: ?45,000-70,000/month'
+        'Events: 2-3 per month (₹15,000-25,000)',
+        'Retainer Clients: 3-4 (₹25,000-35,000)',
+        'Stock Photos: ₹5,000-10,000 passive',
+        'Total: ₹45,000-70,000/month'
       ]
     },
     {
@@ -320,7 +320,7 @@ export const phonePhotographyBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Jaipur   College    , DSLR afford         iPhone 11   (?45,000)? YouTube   photography   Instagram   photos post       3 months   2000 followers? First paid gig - friend   birthday (?1500)? Photos    , 5   bookings   Gradually pricing     2       Monthly 15-20 shoots     - weddings, pre-weddings, products? Average ?55,000-70,000/month? iPhone 14 Pro Max upgrade   (?1.3L)? Best part - college    -    income? Graduation     full-time photographer  !',
+      content: '     , Jaipur   College    , DSLR afford         iPhone 11   (₹45,000)? YouTube   photography   Instagram   photos post       3 months   2000 followers? First paid gig - friend   birthday (₹1500)? Photos    , 5   bookings   Gradually pricing     2       Monthly 15-20 shoots     - weddings, pre-weddings, products? Average ₹55,000-70,000/month? iPhone 14 Pro Max upgrade   (₹1.3L)? Best part - college    -    income? Graduation     full-time photographer  !',
       author: '   , Jaipur'
     },
     {
@@ -393,7 +393,7 @@ export const phonePhotographyBlog: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'Answer: iPhone 13/14/15   best? Android   - Samsung S23, Pixel 8, Vivo X90?   ?15,000+       decent phone          !'
+      content: 'Answer: iPhone 13/14/15   best? Android   - Samsung S23, Pixel 8, Vivo X90?   ₹15,000+       decent phone          !'
     },
     {
       type: 'subheading',

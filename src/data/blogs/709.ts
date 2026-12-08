@@ -135,7 +135,7 @@ export const productPromotionBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Budget: ?50-500/day',
+        'Budget: ₹50-500/day',
         'Targeting: Demographics, interests, behaviors',
         'Ad Types: Image, video, carousel',
         'Objective: Traffic, conversions, engagement',
@@ -153,8 +153,8 @@ export const productPromotionBlog: BlogPost = {
         'Search Ads: Keywords   ads',
         'Display Ads: Websites   banners',
         'Shopping Ads: E-commerce products',
-        'Budget: ?100-1000/day',
-        'CPC: ?5-50 per click',
+        'Budget: ₹100-1000/day',
+        'CPC: ₹5-50 per click',
         'Best for: High intent buyers'
       ]
     },
@@ -165,9 +165,9 @@ export const productPromotionBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Micro-Influencers (5K-50K): ?2,000-15,000',
-        'Mid-tier (50K-500K): ?20,000-?1,00,000',
-        'Macro (500K+): ?1,50,000-?10,00,000',
+        'Micro-Influencers (5K-50K): ₹2,000-15,000',
+        'Mid-tier (50K-500K): ₹20,000-₹1,00,000',
+        'Macro (500K+): ₹1,50,000-₹10,00,000',
         'Strategy: Multiple micro > 1 macro',
         'ROI: Track       promo codes  '
       ]
@@ -178,7 +178,7 @@ export const productPromotionBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '      Handmade jewelry business   Products       sales   ?3000 Facebook ads     25 orders   (?18,000 revenue)? Realized - marketing works! Consistently ads chalate   Influencers   free products   Instagram organic build   8 months   monthly 200+ orders     ?1.5L revenue, ?60K profit? Marketing   business  !',
+      content: '      Handmade jewelry business   Products       sales   ₹3000 Facebook ads     25 orders   (₹18,000 revenue)? Realized - marketing works! Consistently ads chalate   Influencers   free products   Instagram organic build   8 months   monthly 200+ orders     ₹1.5L revenue, ₹60K profit? Marketing   business  !',
       author: '   , Jaipur'
     },
     {
@@ -247,7 +247,7 @@ export const productPromotionBlog: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'Answer: Revenue   10-20%?     ?100-200/day? Scale     if ROI positive?'
+      content: 'Answer: Revenue   10-20%?     ₹100-200/day? Scale     if ROI positive?'
     },
     {
       type: 'heading',

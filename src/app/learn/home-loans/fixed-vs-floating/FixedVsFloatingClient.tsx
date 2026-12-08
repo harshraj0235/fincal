@@ -33,6 +33,7 @@ const FixedVsFloating: React.FC = () => {
         category="home-loans"
         currentLesson="fixed-vs-floating"
         breadcrumb={['Learn', 'Home Loans', 'Fixed vs Floating']}
+        pageTitle="Home Loans: Fixed vs Floating"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-pink-50 to-rose-50 border-l-4 border-pink-500 p-6 rounded-r-lg mb-8">

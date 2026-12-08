@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './TypesOfCreditCardsClient';
 
 export const metadata: Metadata = {
-  title: 'Types Of Credit Cards',
-  description: "Explore Types Of Credit Cards on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Types of Credit Cards',
+  description: "Types of Credit Cards — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/types-of-credit-cards/'
   }

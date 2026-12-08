@@ -35,6 +35,7 @@ const LoanToValueRatio: React.FC = () => {
         category="home-loans"
         currentLesson="loan-to-value-ratio"
         breadcrumb={['Learn', 'Home Loans', 'LTV Ratio']}
+        pageTitle="Home Loans: LTV Ratio"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-orange-50 to-red-50 border-l-4 border-orange-500 p-6 rounded-r-lg mb-8">

@@ -4,7 +4,7 @@ import ClientComponent from './HomeLoanEligibilityClient';
 
 export const metadata: Metadata = {
   title: 'Home Loan Eligibility',
-  description: "Explore Home Loan Eligibility on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Home Loan Eligibility — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/home-loan-eligibility/'
   }

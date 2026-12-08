@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './BalanceTransferClient';
 
 export const metadata: Metadata = {
-  title: 'Balance Transfer',
-  description: "Explore Balance Transfer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Cards: Balance Transfer',
+  description: "Credit Cards: Balance Transfer — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/balance-transfer/'
   }

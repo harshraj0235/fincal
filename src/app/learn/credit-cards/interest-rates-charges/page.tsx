@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './InterestRatesChargesClient';
 
 export const metadata: Metadata = {
-  title: 'Interest Rates Charges',
-  description: "Explore Interest Rates Charges on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Cards: Interest Rates & Charges',
+  description: "Credit Cards: Interest Rates & Charges — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/interest-rates-charges/'
   }

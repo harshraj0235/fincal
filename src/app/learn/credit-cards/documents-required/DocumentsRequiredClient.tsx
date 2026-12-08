@@ -13,6 +13,7 @@ const DocumentsRequired: React.FC = () => {
         category="credit-cards"
         currentLesson="documents-required"
         breadcrumb={['Learn', 'Credit Cards', 'Documents Required']}
+        pageTitle="Credit Cards: Documents Required"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-green-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const DocumentsRequired: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Get Your Documents Ready - Approval in 24 Hours!</h3>
           <p className="text-gray-700">
                 Having the right documents ready speeds up approval from 7-15 days to just 24-48 hours! 
-                This complete checklist ensures you have everything needed. ???
+                This complete checklist ensures you have everything needed. 📄✨
           </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const DocumentsRequired: React.FC = () => {
         {/* Essential Documents Overview */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Essential Documents Overview (?????? ????????)
+            Essential Documents Overview (आवश्यक दस्तावेज)
           </h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-400 rounded-xl p-6">
@@ -43,11 +44,11 @@ const DocumentsRequired: React.FC = () => {
                 <h4 className="font-bold text-lg text-gray-900 mb-2">1. Identity Proof</h4>
                 <p className="text-sm text-gray-700 mb-3">Who you are (KYC)</p>
                 <ul className="text-xs text-gray-600 space-y-1">
-                  <li>� PAN Card (Mandatory)</li>
-                  <li>� Aadhaar Card</li>
-                  <li>� Passport</li>
-                  <li>� Voter ID</li>
-                  <li>� Driving License</li>
+                  <li>• PAN Card (Mandatory)</li>
+                  <li>• Aadhaar Card</li>
+                  <li>• Passport</li>
+                  <li>• Voter ID</li>
+                  <li>• Driving License</li>
                 </ul>
               </div>
 
@@ -56,11 +57,11 @@ const DocumentsRequired: React.FC = () => {
                 <h4 className="font-bold text-lg text-gray-900 mb-2">2. Income Proof</h4>
                 <p className="text-sm text-gray-700 mb-3">Can you repay?</p>
                 <ul className="text-xs text-gray-600 space-y-1">
-                  <li>� Salary Slips (3 months)</li>
-                  <li>� Bank Statements (6 months)</li>
-                  <li>� ITR (2-3 years)</li>
-                  <li>� Form 16</li>
-                  <li>� Employment Letter</li>
+                  <li>• Salary Slips (3 months)</li>
+                  <li>• Bank Statements (6 months)</li>
+                  <li>• ITR (2-3 years)</li>
+                  <li>• Form 16</li>
+                  <li>• Employment Letter</li>
                 </ul>
               </div>
 
@@ -69,11 +70,11 @@ const DocumentsRequired: React.FC = () => {
                 <h4 className="font-bold text-lg text-gray-900 mb-2">3. Address Proof</h4>
                 <p className="text-sm text-gray-700 mb-3">Where you live</p>
                 <ul className="text-xs text-gray-600 space-y-1">
-                  <li>� Aadhaar Card</li>
-                  <li>� Utility Bills</li>
-                  <li>� Rental Agreement</li>
-                  <li>� Bank Statement</li>
-                  <li>� Passport</li>
+                  <li>• Aadhaar Card</li>
+                  <li>• Utility Bills</li>
+                  <li>• Rental Agreement</li>
+                  <li>• Bank Statement</li>
+                  <li>• Passport</li>
                 </ul>
               </div>
             </div>
@@ -90,7 +91,7 @@ const DocumentsRequired: React.FC = () => {
         {/* Detailed Document List */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Complete Document Checklist (????? ????)
+            Complete Document Checklist (पूर्ण सूची)
           </h2>
 
           <div className="space-y-6">
@@ -98,7 +99,7 @@ const DocumentsRequired: React.FC = () => {
             <div className="bg-white border-2 border-blue-400 rounded-xl p-6">
               <div className="flex items-center mb-4">
                 <User className="h-7 w-7 text-blue-600 mr-3" />
-                <h3 className="text-xl font-bold text-gray-900">Identity Documents (????? ????)</h3>
+                <h3 className="text-xl font-bold text-gray-900">Identity Documents (पहचान पत्र)</h3>
               </div>
 
               <div className="space-y-4">
@@ -160,7 +161,7 @@ const DocumentsRequired: React.FC = () => {
             <div className="bg-white border-2 border-green-400 rounded-xl p-6">
               <div className="flex items-center mb-4">
                 <Briefcase className="h-7 w-7 text-green-600 mr-3" />
-                <h3 className="text-xl font-bold text-gray-900">Income Proof Documents (?? ??????)</h3>
+                <h3 className="text-xl font-bold text-gray-900">Income Proof Documents (आय प्रमाण)</h3>
               </div>
 
               <div className="space-y-4">
@@ -174,10 +175,10 @@ const DocumentsRequired: React.FC = () => {
                         <span className="bg-green-600 text-white px-2 py-1 rounded text-xs">PRIMARY</span>
                       </div>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� <strong>Duration:</strong> Latest 3 months</li>
-                        <li>� <strong>Format:</strong> Original or company-sealed copies</li>
-                        <li>� <strong>Details needed:</strong> CTC, in-hand salary, deductions</li>
-                        <li>� <strong>Tip:</strong> Ensure salary credited to bank matches slip amount</li>
+                        <li>• <strong>Duration:</strong> Latest 3 months</li>
+                        <li>• <strong>Format:</strong> Original or company-sealed copies</li>
+                        <li>• <strong>Details needed:</strong> CTC, in-hand salary, deductions</li>
+                        <li>• <strong>Tip:</strong> Ensure salary credited to bank matches slip amount</li>
                       </ul>
                     </div>
 
@@ -187,10 +188,10 @@ const DocumentsRequired: React.FC = () => {
                         <span className="bg-green-600 text-white px-2 py-1 rounded text-xs">PRIMARY</span>
                       </div>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� <strong>Duration:</strong> Latest 6 months</li>
-                        <li>� <strong>Type:</strong> Salary account preferred</li>
-                        <li>� <strong>Format:</strong> Bank-stamped or PDF from net banking</li>
-                        <li>� <strong>Shows:</strong> Regular salary credits, spending pattern</li>
+                        <li>• <strong>Duration:</strong> Latest 6 months</li>
+                        <li>• <strong>Type:</strong> Salary account preferred</li>
+                        <li>• <strong>Format:</strong> Bank-stamped or PDF from net banking</li>
+                        <li>• <strong>Shows:</strong> Regular salary credits, spending pattern</li>
                       </ul>
                     </div>
 
@@ -200,9 +201,9 @@ const DocumentsRequired: React.FC = () => {
                         <span className="bg-blue-600 text-white px-2 py-1 rounded text-xs">SUPPORTING</span>
                       </div>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� <strong>Duration:</strong> Latest financial year</li>
-                        <li>� <strong>Purpose:</strong> TDS certificate from employer</li>
-                        <li>� <strong>Shows:</strong> Annual income, tax deductions</li>
+                        <li>• <strong>Duration:</strong> Latest financial year</li>
+                        <li>• <strong>Purpose:</strong> TDS certificate from employer</li>
+                        <li>• <strong>Shows:</strong> Annual income, tax deductions</li>
                       </ul>
                     </div>
 
@@ -212,9 +213,9 @@ const DocumentsRequired: React.FC = () => {
                         <span className="bg-blue-600 text-white px-2 py-1 rounded text-xs">OPTIONAL</span>
                       </div>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� <strong>Format:</strong> On company letterhead</li>
-                        <li>� <strong>Contents:</strong> Designation, salary, joining date</li>
-                        <li>� <strong>Helps:</strong> Verify employment stability</li>
+                        <li>• <strong>Format:</strong> On company letterhead</li>
+                        <li>• <strong>Contents:</strong> Designation, salary, joining date</li>
+                        <li>• <strong>Helps:</strong> Verify employment stability</li>
                       </ul>
                     </div>
                   </div>
@@ -230,10 +231,10 @@ const DocumentsRequired: React.FC = () => {
                         <span className="bg-green-600 text-white px-2 py-1 rounded text-xs">MANDATORY</span>
                       </div>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� <strong>Duration:</strong> Latest 2-3 years</li>
-                        <li>� <strong>Type:</strong> ITR-3 or ITR-4 for business</li>
-                        <li>� <strong>Format:</strong> Acknowledged copy with computation</li>
-                        <li>� <strong>Minimum:</strong> ?3-6 lakhs annual income shown</li>
+                        <li>• <strong>Duration:</strong> Latest 2-3 years</li>
+                        <li>• <strong>Type:</strong> ITR-3 or ITR-4 for business</li>
+                        <li>• <strong>Format:</strong> Acknowledged copy with computation</li>
+                        <li>• <strong>Minimum:</strong> ₹3-6 lakhs annual income shown</li>
                       </ul>
                     </div>
 
@@ -243,10 +244,10 @@ const DocumentsRequired: React.FC = () => {
                         <span className="bg-green-600 text-white px-2 py-1 rounded text-xs">MANDATORY</span>
                       </div>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� <strong>Duration:</strong> Latest 6-12 months</li>
-                        <li>� <strong>Type:</strong> Business current account + personal</li>
-                        <li>� <strong>Shows:</strong> Regular business transactions</li>
-                        <li>� <strong>Tip:</strong> Higher turnover = better approval</li>
+                        <li>• <strong>Duration:</strong> Latest 6-12 months</li>
+                        <li>• <strong>Type:</strong> Business current account + personal</li>
+                        <li>• <strong>Shows:</strong> Regular business transactions</li>
+                        <li>• <strong>Tip:</strong> Higher turnover = better approval</li>
                       </ul>
                     </div>
 
@@ -256,10 +257,10 @@ const DocumentsRequired: React.FC = () => {
                         <span className="bg-blue-600 text-white px-2 py-1 rounded text-xs">REQUIRED</span>
                       </div>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� Business registration certificate</li>
-                        <li>� GST registration (if applicable)</li>
-                        <li>� Shop & Establishment license</li>
-                        <li>� Partnership deed/MOA-AOA</li>
+                        <li>• Business registration certificate</li>
+                        <li>• GST registration (if applicable)</li>
+                        <li>• Shop & Establishment license</li>
+                        <li>• Partnership deed/MOA-AOA</li>
                       </ul>
                     </div>
 
@@ -269,9 +270,9 @@ const DocumentsRequired: React.FC = () => {
                         <span className="bg-blue-600 text-white px-2 py-1 rounded text-xs">OPTIONAL</span>
                       </div>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� Audited balance sheet</li>
-                        <li>� Profit & Loss statement</li>
-                        <li>� CA certified documents</li>
+                        <li>• Audited balance sheet</li>
+                        <li>• Profit & Loss statement</li>
+                        <li>• CA certified documents</li>
                       </ul>
                     </div>
                   </div>
@@ -283,7 +284,7 @@ const DocumentsRequired: React.FC = () => {
             <div className="bg-white border-2 border-orange-400 rounded-xl p-6">
               <div className="flex items-center mb-4">
                 <FileText className="h-7 w-7 text-orange-600 mr-3" />
-                <h3 className="text-xl font-bold text-gray-900">Address Proof Documents (??? ??????)</h3>
+                <h3 className="text-xl font-bold text-gray-900">Address Proof Documents (पता प्रमाण)</h3>
               </div>
 
               <div className="space-y-4">
@@ -321,10 +322,10 @@ const DocumentsRequired: React.FC = () => {
                 <div className="bg-yellow-100 p-3 rounded border border-yellow-400">
                   <p className="font-bold text-gray-900 mb-2">?? Important Notes:</p>
                   <ul className="text-sm text-gray-700 space-y-1">
-                    <li>� Document should show your <strong>current</strong> address</li>
-                    <li>� Utility bills should not be older than <strong>3 months</strong></li>
-                    <li>� If address differs from Aadhaar, provide additional proof</li>
-                    <li>� For rented accommodation, rental agreement mandatory</li>
+                    <li>• Document should show your <strong>current</strong> address</li>
+                    <li>• Utility bills should not be older than <strong>3 months</strong></li>
+                    <li>• If address differs from Aadhaar, provide additional proof</li>
+                    <li>• For rented accommodation, rental agreement mandatory</li>
                   </ul>
                 </div>
               </div>
@@ -335,7 +336,7 @@ const DocumentsRequired: React.FC = () => {
         {/* Additional Documents */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Additional Documents (???????? ????????)
+            Additional Documents (अतिरिक्त दस्तावेज)
           </h2>
 
           <div className="bg-white border-2 border-purple-400 rounded-xl p-6">
@@ -344,19 +345,19 @@ const DocumentsRequired: React.FC = () => {
                 <p className="font-bold text-purple-900 mb-3">May Be Required in Some Cases:</p>
                 <div className="grid md:grid-cols-2 gap-3">
                   <div className="bg-white p-3 rounded">
-                    <p className="font-semibold text-gray-900 mb-1">?? Photographs</p>
+                    <p className="font-semibold text-gray-900 mb-1">📸 Photographs</p>
                     <p className="text-sm text-gray-600">Passport size (2-4 copies)</p>
                   </div>
                   <div className="bg-white p-3 rounded">
-                    <p className="font-semibold text-gray-900 mb-1">?? Signature</p>
+                    <p className="font-semibold text-gray-900 mb-1">✍️ Signature</p>
                     <p className="text-sm text-gray-600">On blank paper for verification</p>
                   </div>
                   <div className="bg-white p-3 rounded">
-                    <p className="font-semibold text-gray-900 mb-1">?? Office Address</p>
+                    <p className="font-semibold text-gray-900 mb-1">🏢 Office Address</p>
                     <p className="text-sm text-gray-600">Proof of office address</p>
                   </div>
                   <div className="bg-white p-3 rounded">
-                    <p className="font-semibold text-gray-900 mb-1">?? Office Landline</p>
+                    <p className="font-semibold text-gray-900 mb-1">📞 Office Landline</p>
                     <p className="text-sm text-gray-600">For verification calls</p>
                   </div>
                 </div>
@@ -379,7 +380,7 @@ const DocumentsRequired: React.FC = () => {
                   </li>
                   <li className="flex items-start">
                     <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-                    <span>Higher income proof (?10L+ annual)</span>
+                    <span>Higher income proof (₹10L+ annual)</span>
                   </li>
                 </ul>
               </div>
@@ -504,7 +505,7 @@ const DocumentsRequired: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/eligibility-criteria" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-green-200">
                 <p className="font-semibold text-green-600 mb-1">Eligibility Criteria</p>
@@ -528,7 +529,7 @@ const DocumentsRequired: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />

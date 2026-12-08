@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ValuationProcessClient';
 
 export const metadata: Metadata = {
-  title: 'Valuation Process',
-  description: "Explore Valuation Process on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Gold Loans: Valuation Process',
+  description: "Gold Loans: Valuation Process — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/gold-loans/valuation-process/'
   }

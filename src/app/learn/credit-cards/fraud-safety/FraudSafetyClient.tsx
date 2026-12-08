@@ -13,6 +13,7 @@ const FraudSafety: React.FC = () => {
         category="credit-cards"
         currentLesson="fraud-safety"
         breadcrumb={['Learn', 'Credit Cards', 'Fraud & Safety']}
+        pageTitle="Credit Cards: Fraud & Safety"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const FraudSafety: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Protect Yourself from ? Lakhs in Losses!</h3>
           <p className="text-gray-700">
                 Credit card fraud is rising in India! But with the right knowledge, you can protect yourself 100%. 
-                This guide covers all scams and safety measures. ????
+                This guide covers all scams and safety measures. 🔒⚠️
               </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const FraudSafety: React.FC = () => {
         {/* Common Fraud Types */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            10 Common Credit Card Frauds in India (???????? ?? ??????)
+            10 Common Credit Card Frauds in India (धोखाधड़ी के प्रकार)
           </h2>
 
           <div className="space-y-4">
@@ -41,7 +42,7 @@ const FraudSafety: React.FC = () => {
                 <div className="bg-red-100 p-3 rounded-xl mr-3">
                   <span className="font-bold text-red-700 text-xl">1</span>
                 </div>
-                <h3 className="text-xl font-bold text-red-900">Phishing (???????) - #1 Most Common</h3>
+                <h3 className="text-xl font-bold text-red-900">Phishing (फ़िशिंग) - #1 Most Common</h3>
               </div>
 
               <p className="text-gray-700 mb-4">
@@ -49,7 +50,7 @@ const FraudSafety: React.FC = () => {
               </p>
 
               <div className="bg-red-50 p-4 rounded-lg border-2 border-red-300 mb-4">
-                <p className="font-bold text-red-900 mb-3">?? Common Phishing Examples:</p>
+                <p className="font-bold text-red-900 mb-3">🚨 Common Phishing Examples:</p>
                 <div className="space-y-3 text-sm">
                   <div className="bg-white p-3 rounded">
                     <p className="font-bold text-gray-900 mb-1">Fake SMS:</p>
@@ -73,7 +74,7 @@ const FraudSafety: React.FC = () => {
               </div>
 
               <div className="bg-green-100 p-4 rounded-lg border-2 border-green-400">
-                <p className="font-bold text-green-900 mb-2">??? How to Protect:</p>
+                <p className="font-bold text-green-900 mb-2">🛡️ How to Protect:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
                   <li>? NEVER share CVV, OTP, PIN with anyone (including "bank staff")</li>
                   <li>? Banks NEVER ask for these details via call/SMS/email</li>
@@ -100,15 +101,15 @@ const FraudSafety: React.FC = () => {
               <div className="bg-orange-50 p-4 rounded-lg mb-4">
                 <p className="font-bold text-gray-900 mb-3">How It Happens:</p>
                 <div className="space-y-2 text-sm text-gray-700">
-                  <p>� Skimming device attached to ATM card slot</p>
-                  <p>� Hidden camera records PIN entry</p>
-                  <p>� Fraudster creates duplicate card</p>
-                  <p>� Makes unauthorized purchases/withdrawals</p>
+                  <p>• Skimming device attached to ATM card slot</p>
+                  <p>• Hidden camera records PIN entry</p>
+                  <p>• Fraudster creates duplicate card</p>
+                  <p>• Makes unauthorized purchases/withdrawals</p>
                 </div>
               </div>
 
               <div className="bg-green-100 p-4 rounded-lg border-2 border-green-400">
-                <p className="font-bold text-green-900 mb-2">??? How to Protect:</p>
+                <p className="font-bold text-green-900 mb-2">🛡️ How to Protect:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
                   <li>? Check ATM for loose/suspicious attachments before inserting card</li>
                   <li>? Cover keypad while entering PIN (hide from cameras)</li>
@@ -134,12 +135,12 @@ const FraudSafety: React.FC = () => {
               </p>
 
               <div className="bg-red-50 p-4 rounded-lg border-2 border-red-300 mb-4">
-                <p className="font-bold text-red-900 mb-3">?? Common OTP Scam Scripts:</p>
+                <p className="font-bold text-red-900 mb-3">🚨 Common OTP Scam Scripts:</p>
                 <div className="space-y-3 text-sm">
                   <div className="bg-white p-3 rounded">
                     <p className="font-bold text-gray-900 mb-1">Scam 1: "Reverse Transaction"</p>
                     <p className="text-gray-700 italic">
-                      "Sir, ?25,000 has been debited by mistake. To reverse it, share the OTP we're sending now."
+                      "Sir, ₹25,000 has been debited by mistake. To reverse it, share the OTP we're sending now."
                     </p>
                     <p className="text-xs text-red-600 mt-2">
                       Reality: OTP authorizes PAYMENT, not reversal!
@@ -157,7 +158,7 @@ const FraudSafety: React.FC = () => {
                   <div className="bg-white p-3 rounded">
                     <p className="font-bold text-gray-900 mb-1">Scam 3: "Prize Winner"</p>
                     <p className="text-gray-700 italic">
-                      "Congratulations! You won ?50,000. Share OTP to claim prize."
+                      "Congratulations! You won ₹50,000. Share OTP to claim prize."
                     </p>
                     <p className="text-xs text-red-600 mt-2">
                       Reality: OTP authorizes payment FROM your account, not TO!
@@ -167,7 +168,7 @@ const FraudSafety: React.FC = () => {
               </div>
 
               <div className="bg-green-100 p-4 rounded-lg border-2 border-green-400">
-                <p className="font-bold text-green-900 mb-2 text-lg">??? GOLDEN RULE:</p>
+                <p className="font-bold text-green-900 mb-2 text-lg">🛡️ GOLDEN RULE:</p>
                 <p className="text-gray-800 font-semibold">
                   NEVER share OTP with ANYONE - Not bank staff, not family, not friends! 
                   OTP is ONLY for YOU to authorize YOUR transactions!
@@ -193,7 +194,7 @@ const FraudSafety: React.FC = () => {
                 <ul className="text-sm text-gray-700 space-y-2">
                   <li className="flex items-start">
                     <AlertTriangle className="h-4 w-4 text-red-600 mr-2 flex-shrink-0 mt-0.5" />
-                    <span>Unbelievable discounts (iPhone for ?10,000)</span>
+                    <span>Unbelievable discounts (iPhone for ₹10,000)</span>
                   </li>
                   <li className="flex items-start">
                     <AlertTriangle className="h-4 w-4 text-red-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -215,7 +216,7 @@ const FraudSafety: React.FC = () => {
               </div>
 
               <div className="bg-green-100 p-4 rounded-lg border-2 border-green-400">
-                <p className="font-bold text-green-900 mb-2">??? Safe Shopping Practices:</p>
+                <p className="font-bold text-green-900 mb-2">🛡️ Safe Shopping Practices:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
                   <li>? Shop only on trusted sites (Amazon, Flipkart, brand websites)</li>
                   <li>? Verify HTTPS and padlock icon in browser</li>
@@ -262,14 +263,14 @@ const FraudSafety: React.FC = () => {
                       <AlertTriangle className="h-5 w-5 text-red-600 mr-2 flex-shrink-0 mt-0.5" />
                       <div>
                         <p className="font-bold text-gray-900">Reward/Prize Bait:</p>
-                        <p className="text-gray-700">"You've won lottery! Pay ?5,000 processing fee to claim ?10 lakhs."</p>
+                        <p className="text-gray-700">"You've won lottery! Pay ₹5,000 processing fee to claim ₹10 lakhs."</p>
                       </div>
                     </div>
                   </div>
                 </div>
 
                 <div className="bg-green-100 p-4 rounded-lg border-2 border-green-400">
-                  <p className="font-bold text-green-900 mb-2">??? Protection Strategy:</p>
+                  <p className="font-bold text-green-900 mb-2">🛡️ Protection Strategy:</p>
                   <ul className="text-sm text-gray-700 space-y-1">
                     <li>? Stay calm - urgency is a red flag</li>
                     <li>? Verify caller identity - call bank's official number yourself</li>
@@ -294,7 +295,7 @@ const FraudSafety: React.FC = () => {
               </p>
 
               <div className="bg-red-100 p-4 rounded-lg border-2 border-red-400 mb-4">
-                <p className="font-bold text-red-900 mb-2">?? Act IMMEDIATELY (Within Minutes!):</p>
+                <p className="font-bold text-red-900 mb-2">⚠️ Act IMMEDIATELY (Within Minutes!):</p>
                 <div className="space-y-2 text-sm">
                   <div className="bg-white p-3 rounded flex items-start">
                     <span className="font-bold text-red-700 mr-2">1.</span>
@@ -366,7 +367,7 @@ const FraudSafety: React.FC = () => {
         {/* Safety Best Practices */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            20 Credit Card Safety Rules (??????? ????)
+            20 Credit Card Safety Rules (सुरक्षा नियम)
           </h2>
 
           <div className="grid md:grid-cols-2 gap-4">
@@ -421,7 +422,7 @@ const FraudSafety: React.FC = () => {
         {/* What to Do If Fraud Happens */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            What to Do If You're a Fraud Victim (???? ?????)
+            What to Do If You're a Fraud Victim (क्या करें?)
           </h2>
 
           <div className="bg-gradient-to-br from-red-50 to-orange-50 border-2 border-red-400 rounded-xl p-6">
@@ -438,11 +439,11 @@ const FraudSafety: React.FC = () => {
                     <div className="bg-red-50 p-3 rounded">
                       <p className="text-sm font-semibold text-gray-900 mb-2">Call These Numbers:</p>
                       <div className="space-y-1 text-xs text-gray-700">
-                        <p>� HDFC: 1800-266-4332</p>
-                        <p>� ICICI: 1860-120-7777</p>
-                        <p>� SBI: 1800-180-1290</p>
-                        <p>� Axis: 1860-419-5555</p>
-                        <p>� Or use mobile banking app to block</p>
+                        <p>• HDFC: 1800-266-4332</p>
+                        <p>• ICICI: 1860-120-7777</p>
+                        <p>• SBI: 1800-180-1290</p>
+                        <p>• Axis: 1860-419-5555</p>
+                        <p>• Or use mobile banking app to block</p>
                       </div>
                     </div>
                   </div>
@@ -579,7 +580,7 @@ const FraudSafety: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/what-is-credit-card" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-blue-200">
                 <p className="font-semibold text-blue-600 mb-1">Credit Card Basics</p>
@@ -603,7 +604,7 @@ const FraudSafety: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -634,7 +635,7 @@ const FraudSafety: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Stay Safe, Stay Smart! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Stay Safe, Stay Smart! 🔒</h2>
           <p className="text-blue-100 mb-6">
             Learn more about credit card management and build your financial knowledge!
           </p>

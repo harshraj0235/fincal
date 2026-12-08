@@ -13,6 +13,7 @@ const CreditVsDebit: React.FC = () => {
         category="credit-cards"
         currentLesson="credit-vs-debit"
         breadcrumb={['Learn', 'Credit Cards', 'Credit vs Debit']}
+        pageTitle="Credit Cards: Credit vs Debit"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-green-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const CreditVsDebit: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Credit vs Debit - Know the Difference!</h3>
           <p className="text-gray-700">
                 Both look similar but work VERY differently! Understanding when to use which can save you money, 
-                protect from fraud, and help build credit. Complete comparison guide! ????
+                protect from fraud, and help build credit. Complete comparison guide! 💳📊
               </p>
             </div>
           </div>
@@ -39,8 +40,8 @@ const CreditVsDebit: React.FC = () => {
               <thead className="bg-gradient-to-r from-blue-600 to-purple-600 text-white">
                 <tr>
                   <th className="border border-gray-300 p-3 text-left">Feature</th>
-                  <th className="border border-gray-300 p-3">Credit Card ??</th>
-                  <th className="border border-gray-300 p-3">Debit Card ??</th>
+                  <th className="border border-gray-300 p-3">Credit Card 💳</th>
+                  <th className="border border-gray-300 p-3">Debit Card 🏦</th>
                 </tr>
               </thead>
               <tbody>
@@ -51,7 +52,7 @@ const CreditVsDebit: React.FC = () => {
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-3 font-semibold">Limit</td>
-                  <td className="border border-gray-300 p-3 text-center">Credit limit (?25K-?10L+)</td>
+                  <td className="border border-gray-300 p-3 text-center">Credit limit (₹25K-₹10L+)</td>
                   <td className="border border-gray-300 p-3 text-center">Account balance</td>
                 </tr>
                 <tr className="bg-white">
@@ -71,8 +72,8 @@ const CreditVsDebit: React.FC = () => {
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-3 font-semibold">Annual Fee</td>
-                  <td className="border border-gray-300 p-3 text-center">?0-?50,000</td>
-                  <td className="border border-gray-300 p-3 text-center text-green-700">Usually ?0-500</td>
+                  <td className="border border-gray-300 p-3 text-center">₹0-₹50,000</td>
+                  <td className="border border-gray-300 p-3 text-center text-green-700">Usually ₹0-500</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="border border-gray-300 p-3 font-semibold">Fraud Protection</td>
@@ -91,7 +92,7 @@ const CreditVsDebit: React.FC = () => {
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-3 font-semibold">Over-spending Risk</td>
-                  <td className="border border-gray-300 p-3 text-center text-red-700">High ??</td>
+                  <td className="border border-gray-300 p-3 text-center text-red-700">High ⚠️</td>
                   <td className="border border-gray-300 p-3 text-center text-green-700">Low ?</td>
                 </tr>
               </tbody>
@@ -102,7 +103,7 @@ const CreditVsDebit: React.FC = () => {
         {/* Detailed Comparison */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Detailed Feature Comparison (??????? ?????)
+            Detailed Feature Comparison (विस्तृत तुलना)
           </h2>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -119,7 +120,7 @@ const CreditVsDebit: React.FC = () => {
                 </div>
 
                 <div className="bg-white p-4 rounded">
-                  <p className="font-bold text-gray-900 mb-2">2. Rewards & Cashback (?20-50K/year)</p>
+                  <p className="font-bold text-gray-900 mb-2">2. Rewards & Cashback (₹20-50K/year)</p>
                   <p className="text-sm text-gray-600">
                     Earn 1-10% back on purchases. Debit cards offer minimal/no rewards.
                   </p>
@@ -223,7 +224,7 @@ const CreditVsDebit: React.FC = () => {
         {/* When to Use Which */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            When to Use Credit vs Debit (?? ???? ????? ????)
+            When to Use Credit vs Debit (कब क्या उपयोग करें)
           </h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-400 rounded-xl p-6">
@@ -360,40 +361,40 @@ const CreditVsDebit: React.FC = () => {
           </h2>
 
           <div className="bg-white border-2 border-orange-400 rounded-xl p-6">
-            <h3 className="text-xl font-bold text-gray-900 mb-4">?50,000 Laptop Purchase Comparison:</h3>
+            <h3 className="text-xl font-bold text-gray-900 mb-4">₹50,000 Laptop Purchase Comparison:</h3>
 
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-green-50 p-5 rounded-lg border-2 border-green-400">
-                <p className="font-bold text-green-900 text-lg mb-3">?? With Credit Card:</p>
+                <p className="font-bold text-green-900 text-lg mb-3">💳 With Credit Card:</p>
                 <div className="space-y-2 text-sm">
                   <div className="bg-white p-3 rounded">
-                    <p className="text-gray-700">Purchase: <strong>?50,000</strong></p>
-                    <p className="text-gray-700">Cashback (5%): <strong className="text-green-700">- ?2,500</strong></p>
+                    <p className="text-gray-700">Purchase: <strong>₹50,000</strong></p>
+                    <p className="text-gray-700">Cashback (5%): <strong className="text-green-700">- ₹2,500</strong></p>
                     <p className="text-gray-700">Interest-free: <strong>45 days</strong></p>
                     <p className="text-gray-700">EMI option: <strong>Yes (no cost)</strong></p>
                     <p className="text-gray-700">Purchase insurance: <strong>90 days</strong></p>
                   </div>
                   <div className="bg-green-100 p-3 rounded border-2 border-green-500">
                     <p className="font-bold text-green-900">Effective Cost:</p>
-                    <p className="text-2xl font-bold text-green-700">?47,500</p>
-                    <p className="text-xs text-gray-600">(?50K - ?2,500 cashback)</p>
+                    <p className="text-2xl font-bold text-green-700">₹47,500</p>
+                    <p className="text-xs text-gray-600">(₹50K - ₹2,500 cashback)</p>
                   </div>
                 </div>
               </div>
 
               <div className="bg-blue-50 p-5 rounded-lg border-2 border-blue-400">
-                <p className="font-bold text-blue-900 text-lg mb-3">?? With Debit Card:</p>
+                <p className="font-bold text-blue-900 text-lg mb-3">🏦 With Debit Card:</p>
                 <div className="space-y-2 text-sm">
                   <div className="bg-white p-3 rounded">
-                    <p className="text-gray-700">Purchase: <strong>?50,000</strong></p>
-                    <p className="text-gray-700">Cashback: <strong className="text-gray-500">?0 (none)</strong></p>
+                    <p className="text-gray-700">Purchase: <strong>₹50,000</strong></p>
+                    <p className="text-gray-700">Cashback: <strong className="text-gray-500">₹0 (none)</strong></p>
                     <p className="text-gray-700">Payment: <strong>Immediate</strong></p>
                     <p className="text-gray-700">EMI option: <strong>No</strong></p>
                     <p className="text-gray-700">Protection: <strong>Limited</strong></p>
                   </div>
                   <div className="bg-blue-100 p-3 rounded border-2 border-blue-500">
                     <p className="font-bold text-blue-900">Effective Cost:</p>
-                    <p className="text-2xl font-bold text-blue-700">?50,000</p>
+                    <p className="text-2xl font-bold text-blue-700">₹50,000</p>
                     <p className="text-xs text-gray-600">(No benefits)</p>
                   </div>
                 </div>
@@ -401,8 +402,8 @@ const CreditVsDebit: React.FC = () => {
             </div>
 
             <div className="mt-4 p-4 bg-gradient-to-r from-green-200 to-emerald-200 rounded-lg border-2 border-green-500">
-              <p className="font-bold text-gray-900 text-center mb-2">?? Savings with Credit Card:</p>
-              <p className="text-center text-2xl font-bold text-green-700">?2,500</p>
+              <p className="font-bold text-gray-900 text-center mb-2">💰 Savings with Credit Card:</p>
+              <p className="text-center text-2xl font-bold text-green-700">₹2,500</p>
               <p className="text-center text-sm text-gray-700">Plus 45 days free credit + EMI option + insurance!</p>
             </div>
           </div>
@@ -411,7 +412,7 @@ const CreditVsDebit: React.FC = () => {
         {/* Which Should You Choose */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Which Should You Choose? (??? ?? ??????)
+            Which Should You Choose? (कौन सा चुनें?)
           </h2>
 
           <div className="space-y-4">
@@ -428,7 +429,7 @@ const CreditVsDebit: React.FC = () => {
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-                  <span>You want to maximize rewards (?20-50K/year)</span>
+                  <span>You want to maximize rewards (₹20-50K/year)</span>
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -476,7 +477,7 @@ const CreditVsDebit: React.FC = () => {
             </div>
 
             <div className="bg-gradient-to-r from-yellow-100 to-orange-100 border-2 border-yellow-400 rounded-xl p-6">
-              <h3 className="font-bold text-lg text-gray-900 mb-3">?? Best Strategy: Use BOTH!</h3>
+              <h3 className="font-bold text-lg text-gray-900 mb-3">🎯 Best Strategy: Use BOTH!</h3>
               <div className="space-y-2 text-sm text-gray-700">
                 <div className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -500,7 +501,7 @@ const CreditVsDebit: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/what-is-credit-card" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-blue-200">
                 <p className="font-semibold text-blue-600 mb-1">Credit Card Basics</p>
@@ -524,7 +525,7 @@ const CreditVsDebit: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -532,7 +533,7 @@ const CreditVsDebit: React.FC = () => {
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Credit card benefits: Rewards (?20-50K/year), credit history, fraud protection, EMI, insurance</span>
+              <span className="text-gray-800">Credit card benefits: Rewards (₹20-50K/year), credit history, fraud protection, EMI, insurance</span>
             </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -555,7 +556,7 @@ const CreditVsDebit: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Make Smart Choices! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Make Smart Choices! 💡</h2>
           <p className="text-blue-100 mb-6">
             Use the right card at the right time to maximize benefits and minimize costs!
           </p>

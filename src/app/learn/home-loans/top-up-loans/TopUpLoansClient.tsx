@@ -13,6 +13,7 @@ const TopUpLoans: React.FC = () => {
         category="home-loans"
         currentLesson="top-up-loans"
         breadcrumb={['Learn', 'Home Loans', 'Top-Up Loans']}
+        pageTitle="Home Loans: Top-Up Loans"
       >
         {/* What is Top-Up */}
         <section className="mb-12">

@@ -13,6 +13,7 @@ const WhatIsCreditCard: React.FC = () => {
         category="credit-cards"
         currentLesson="what-is-credit-card"
         breadcrumb={['Learn', 'Credit Cards', 'What is Credit Card?']}
+        pageTitle="What is Credit Card?"
       >
         <div className="bg-gradient-to-r from-purple-50 to-blue-50 border-l-4 border-purple-500 p-6 rounded-r-lg mb-8">
           <div className="flex items-start">

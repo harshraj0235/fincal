@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './PreApprovalClient';
 
 export const metadata: Metadata = {
-  title: 'Pre Approval',
-  description: "Explore Pre Approval on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Home Loans: Pre-Approval',
+  description: "Home Loans: Pre-Approval — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/pre-approval/'
   }

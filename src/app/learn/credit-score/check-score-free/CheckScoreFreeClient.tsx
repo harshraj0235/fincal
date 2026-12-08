@@ -13,6 +13,7 @@ const CheckScoreFree: React.FC = () => {
         category="credit-score"
         currentLesson="check-score-free"
         breadcrumb={['Learn', 'Credit Score', 'Check Score Free']}
+        pageTitle="Credit Score: Check Score Free"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-green-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const CheckScoreFree: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Know Your Score in 5 Minutes - Completely FREE!</h3>
           <p className="text-gray-700">
                 You're entitled to 1 free credit report per year from each bureau! Plus multiple platforms offer free monthly checks. 
-                This guide shows all legitimate ways to check your score without paying a rupee! ???
+                This guide shows all legitimate ways to check your score without paying a rupee! 📊✨
           </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const CheckScoreFree: React.FC = () => {
         {/* Why Check Credit Score */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Why Check Your Credit Score? (????? ???????)
+            Why Check Your Credit Score? (क्यों जांचें?)
           </h2>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -39,25 +40,25 @@ const CheckScoreFree: React.FC = () => {
               <CheckCircle className="h-8 w-8 text-green-600 mb-3" />
               <h3 className="font-bold text-lg text-gray-900 mb-3">? Benefits of Regular Checking:</h3>
               <ul className="space-y-2 text-sm text-gray-700">
-                <li>� Know your financial standing</li>
-                <li>� Spot errors and dispute them</li>
-                <li>� Detect fraud/identity theft early</li>
-                <li>� Track improvement progress</li>
-                <li>� Prepare for loan applications</li>
-                <li>� Negotiate better loan rates</li>
+                <li>• Know your financial standing</li>
+                <li>• Spot errors and dispute them</li>
+                <li>• Detect fraud/identity theft early</li>
+                <li>• Track improvement progress</li>
+                <li>• Prepare for loan applications</li>
+                <li>• Negotiate better loan rates</li>
               </ul>
             </div>
 
             <div className="bg-blue-50 border-2 border-blue-400 rounded-xl p-6">
               <Shield className="h-8 w-8 text-blue-600 mb-3" />
-              <h3 className="font-bold text-lg text-gray-900 mb-3">?? When to Check:</h3>
+              <h3 className="font-bold text-lg text-gray-900 mb-3">📊 When to Check:</h3>
               <ul className="space-y-2 text-sm text-gray-700">
-                <li>� <strong>Monthly:</strong> If actively improving score</li>
-                <li>� <strong>Quarterly:</strong> For regular monitoring</li>
-                <li>� <strong>Before loan application:</strong> 30 days prior</li>
-                <li>� <strong>After major credit events:</strong> Loan closure, new card</li>
-                <li>� <strong>If denied credit:</strong> Find out why</li>
-                <li>� <strong>Annually:</strong> Minimum requirement</li>
+                <li>• <strong>Monthly:</strong> If actively improving score</li>
+                <li>• <strong>Quarterly:</strong> For regular monitoring</li>
+                <li>• <strong>Before loan application:</strong> 30 days prior</li>
+                <li>• <strong>After major credit events:</strong> Loan closure, new card</li>
+                <li>• <strong>If denied credit:</strong> Find out why</li>
+                <li>• <strong>Annually:</strong> Minimum requirement</li>
               </ul>
             </div>
           </div>
@@ -66,7 +67,7 @@ const CheckScoreFree: React.FC = () => {
         {/* Free Ways to Check */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            7 Ways to Check Credit Score FREE (????????)
+            7 Ways to Check Credit Score FREE (निःशुल्क)
           </h2>
 
           <div className="space-y-6">
@@ -90,7 +91,7 @@ const CheckScoreFree: React.FC = () => {
                       <p className="text-sm text-gray-700 mb-1">
                         Go to <a href="https://www.cibil.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-semibold">www.cibil.com</a>
                       </p>
-                      <p className="text-xs text-gray-600">?? Make sure it's .com not .in (avoid fake sites!)</p>
+                      <p className="text-xs text-gray-600">⚠️ Make sure it's .com not .in (avoid fake sites!)</p>
                     </div>
                   </div>
 
@@ -140,17 +141,17 @@ const CheckScoreFree: React.FC = () => {
                 <div className="bg-green-100 p-3 rounded">
                   <p className="font-bold text-green-900 text-sm mb-1">? Pros:</p>
                   <ul className="text-xs text-gray-700 space-y-1">
-                    <li>� Official source (100% accurate)</li>
-                    <li>� Detailed credit report</li>
-                    <li>� No hidden charges</li>
+                    <li>• Official source (100% accurate)</li>
+                    <li>• Detailed credit report</li>
+                    <li>• No hidden charges</li>
                   </ul>
                 </div>
                 <div className="bg-red-100 p-3 rounded">
                   <p className="font-bold text-red-900 text-sm mb-1">? Cons:</p>
                   <ul className="text-xs text-gray-700 space-y-1">
-                    <li>� Only 1 free report per year</li>
-                    <li>� Takes 10-15 minutes</li>
-                    <li>� Registration required</li>
+                    <li>• Only 1 free report per year</li>
+                    <li>• Takes 10-15 minutes</li>
+                    <li>• Registration required</li>
                   </ul>
                 </div>
               </div>
@@ -181,17 +182,17 @@ const CheckScoreFree: React.FC = () => {
                 <div className="bg-green-100 p-3 rounded">
                   <p className="font-bold text-green-900 text-sm mb-1">? Pros:</p>
                   <ul className="text-xs text-gray-700 space-y-1">
-                    <li>� Unlimited free checks</li>
-                    <li>� Monthly email updates</li>
-                    <li>� Mobile app available</li>
-                    <li>� Shows factors affecting score</li>
+                    <li>• Unlimited free checks</li>
+                    <li>• Monthly email updates</li>
+                    <li>• Mobile app available</li>
+                    <li>• Shows factors affecting score</li>
                   </ul>
                 </div>
                 <div className="bg-yellow-100 p-3 rounded">
-                  <p className="font-bold text-yellow-900 text-sm mb-1">?? Note:</p>
+                  <p className="font-bold text-yellow-900 text-sm mb-1">⚠️ Note:</p>
                   <ul className="text-xs text-gray-700 space-y-1">
-                    <li>� May show loan offers (ignore if not interested)</li>
-                    <li>� Score updates monthly, not daily</li>
+                    <li>• May show loan offers (ignore if not interested)</li>
+                    <li>• Score updates monthly, not daily</li>
                   </ul>
                 </div>
               </div>
@@ -313,7 +314,7 @@ const CheckScoreFree: React.FC = () => {
           </div>
 
           <div className="mt-4 p-4 bg-blue-50 border-2 border-blue-300 rounded-lg">
-            <p className="font-bold text-gray-900 mb-2">?? Recommended Strategy:</p>
+            <p className="font-bold text-gray-900 mb-2">🎯 Recommended Strategy:</p>
             <p className="text-sm text-gray-700">
               <strong>Use Paisabazaar or BankBazaar for monthly monitoring</strong> (unlimited free checks) + 
               <strong> Get official CIBIL report once a year</strong> for detailed analysis before major loan applications.
@@ -324,7 +325,7 @@ const CheckScoreFree: React.FC = () => {
         {/* What's in Credit Report */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            What's in Your Credit Report? (??????? ??? ???? ???)
+            What's in Your Credit Report? (रिपोर्ट में क्या है?)
           </h2>
 
           <div className="bg-white border-2 border-purple-400 rounded-xl p-6">
@@ -373,7 +374,7 @@ const CheckScoreFree: React.FC = () => {
 
               <div className="bg-yellow-100 p-3 rounded border border-yellow-400">
                 <p className="text-sm text-gray-800">
-                  <strong>?? Important:</strong> Check every section carefully! Errors in personal info, wrong loan entries, or incorrect payment status can hurt your score.
+                  <strong>💡 Important:</strong> Check every section carefully! Errors in personal info, wrong loan entries, or incorrect payment status can hurt your score.
           </p>
         </div>
             </div>
@@ -400,11 +401,11 @@ const CheckScoreFree: React.FC = () => {
                     </div>
                     <div className="bg-yellow-100 p-2 rounded flex justify-between">
                       <span className="font-bold text-gray-900">SMA (Special Mention)</span>
-                      <span className="text-yellow-700">?? Warning</span>
+                      <span className="text-yellow-700">⚠️ Warning</span>
                     </div>
                     <div className="bg-orange-100 p-2 rounded flex justify-between">
                       <span className="font-bold text-gray-900">SUB (Sub-standard)</span>
-                      <span className="text-orange-700">?? 90+ days due</span>
+                      <span className="text-orange-700">⚠️ 90+ days due</span>
                     </div>
                   </div>
                   <div className="space-y-2 text-sm">
@@ -433,11 +434,11 @@ const CheckScoreFree: React.FC = () => {
                   </div>
                   <div className="flex justify-between bg-yellow-100 p-2 rounded">
                     <span>030</span>
-                    <span className="font-bold text-yellow-700">30 days late ??</span>
+                    <span className="font-bold text-yellow-700">30 days late ⚠️</span>
                   </div>
                   <div className="flex justify-between bg-orange-100 p-2 rounded">
                     <span>060</span>
-                    <span className="font-bold text-orange-700">60 days late ??</span>
+                    <span className="font-bold text-orange-700">60 days late ⚠️</span>
                   </div>
                   <div className="flex justify-between bg-red-100 p-2 rounded">
                     <span>090+</span>
@@ -481,7 +482,7 @@ const CheckScoreFree: React.FC = () => {
               <div>
                 <p className="font-bold text-gray-900 mb-1">Paying for Score Check</p>
                 <p className="text-sm text-gray-700">
-                  With so many free options, there's NO need to pay ?500-1,000 for score check!
+                  With so many free options, there's NO need to pay ₹500-1,000 for score check!
                 </p>
               </div>
             </div>
@@ -501,7 +502,7 @@ const CheckScoreFree: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-score/what-is-credit-score" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-blue-200">
                 <p className="font-semibold text-blue-600 mb-1">What is Credit Score?</p>
@@ -525,7 +526,7 @@ const CheckScoreFree: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -552,7 +553,7 @@ const CheckScoreFree: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-blue-500 to-green-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Check Your Score NOW! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Check Your Score NOW! 📊</h2>
           <p className="text-blue-100 mb-6">
             Once you know your score, learn how to improve it with our proven 6-month plan!
           </p>

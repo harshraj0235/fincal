@@ -13,6 +13,7 @@ const BestCreditCards: React.FC = () => {
         category="credit-cards"
         currentLesson="best-credit-cards"
         breadcrumb={['Learn', 'Credit Cards', 'Best Credit Cards']}
+        pageTitle="Best Credit Cards"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-yellow-50 to-orange-50 border-l-4 border-yellow-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const BestCreditCards: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Find Your Perfect Credit Card Match!</h3>
           <p className="text-gray-700">
                 With 500+ cards available, we've shortlisted the BEST in each category. 
-                Whether you want cashback, travel rewards, or lifetime free - we've got you covered! ????
+                Whether you want cashback, travel rewards, or lifetime free - we've got you covered! 🏆💳
           </p>
         </div>
           </div>
@@ -31,7 +32,7 @@ const BestCreditCards: React.FC = () => {
         {/* Best Lifetime Free Cards */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            ?? Best Lifetime Free Credit Cards (Zero Annual Fee)
+            🥇 Best Lifetime Free Credit Cards (Zero Annual Fee)
           </h2>
 
           <div className="space-y-4">
@@ -48,24 +49,24 @@ const BestCreditCards: React.FC = () => {
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Benefits:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� 5% cashback on Flipkart, Myntra</li>
-                      <li>� 4% on preferred partners</li>
-                      <li>� 1% on all other spends</li>
-                      <li>� Lifetime free (?0 fee forever!)</li>
+                      <li>• 5% cashback on Flipkart, Myntra</li>
+                      <li>• 4% on preferred partners</li>
+                      <li>• 1% on all other spends</li>
+                      <li>• Lifetime free (₹0 fee forever!)</li>
                     </ul>
                   </div>
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Eligibility:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� Income: ?18,000/month</li>
-                      <li>� Credit Score: 650+</li>
-                      <li>� Age: 21-65 years</li>
-                      <li>� Easy approval!</li>
+                      <li>• Income: ₹18,000/month</li>
+                      <li>• Credit Score: 650+</li>
+                      <li>• Age: 21-65 years</li>
+                      <li>• Easy approval!</li>
                     </ul>
                   </div>
                 </div>
                 <div className="bg-green-100 p-2 rounded mt-2 text-xs text-center">
-                  <p className="font-bold text-green-800">Annual Savings: ?10,000-20,000 on ?2L online shopping!</p>
+                  <p className="font-bold text-green-800">Annual Savings: ₹10,000-20,000 on ₹2L online shopping!</p>
                 </div>
               </div>
             </div>
@@ -83,18 +84,18 @@ const BestCreditCards: React.FC = () => {
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Benefits:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� 5% cashback on Amazon (Prime)</li>
-                      <li>� 2% on Amazon (Non-Prime)</li>
-                      <li>� 1% on other spends</li>
-                      <li>� Lifetime free (?0 fee)</li>
+                      <li>• 5% cashback on Amazon (Prime)</li>
+                      <li>• 2% on Amazon (Non-Prime)</li>
+                      <li>• 1% on other spends</li>
+                      <li>• Lifetime free (₹0 fee)</li>
                     </ul>
                   </div>
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Eligibility:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� Income: ?20,000/month</li>
-                      <li>� Credit Score: 650+</li>
-                      <li>� Instant approval for ICICI customers</li>
+                      <li>• Income: ₹20,000/month</li>
+                      <li>• Credit Score: 650+</li>
+                      <li>• Instant approval for ICICI customers</li>
                     </ul>
                   </div>
                 </div>
@@ -114,18 +115,18 @@ const BestCreditCards: React.FC = () => {
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Benefits:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� 10% off on dining, movies</li>
-                      <li>� 5% cashback on groceries, utilities</li>
-                      <li>� 1% on all other spends</li>
-                      <li>� Fuel surcharge waiver</li>
+                      <li>• 10% off on dining, movies</li>
+                      <li>• 5% cashback on groceries, utilities</li>
+                      <li>• 1% on all other spends</li>
+                      <li>• Fuel surcharge waiver</li>
                     </ul>
                   </div>
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Eligibility:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� Income: ?25,000/month</li>
-                      <li>� Fee: Waived on ?1L spend</li>
-                      <li>� Credit Score: 700+</li>
+                      <li>• Income: ₹25,000/month</li>
+                      <li>• Fee: Waived on ₹1L spend</li>
+                      <li>• Credit Score: 700+</li>
                     </ul>
                   </div>
                 </div>
@@ -137,7 +138,7 @@ const BestCreditCards: React.FC = () => {
         {/* Best Cashback Cards */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            ?? Best Cashback Credit Cards
+            💰 Best Cashback Credit Cards
           </h2>
 
           <div className="space-y-4">
@@ -154,23 +155,23 @@ const BestCreditCards: React.FC = () => {
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Benefits:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� <strong>5% cashback</strong> on online (Amazon, Flipkart, etc.)</li>
-                      <li>� 1% on offline & wallet recharges</li>
-                      <li>� Annual fee: ?999 (?4,999 value!)</li>
-                      <li>� Waived on ?2L annual spend</li>
+                      <li>• <strong>5% cashback</strong> on online (Amazon, Flipkart, etc.)</li>
+                      <li>• 1% on offline & wallet recharges</li>
+                      <li>• Annual fee: ₹999 (₹4,999 value!)</li>
+                      <li>• Waived on ₹2L annual spend</li>
                     </ul>
                   </div>
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Annual Earnings:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� ?2L online spend = ?10,000 cashback</li>
-                      <li>� ?1L offline = ?1,000 cashback</li>
-                      <li className="font-bold text-green-700">Total: ?11,000/year!</li>
+                      <li>• ₹2L online spend = ₹10,000 cashback</li>
+                      <li>• ₹1L offline = ₹1,000 cashback</li>
+                      <li className="font-bold text-green-700">Total: ₹11,000/year!</li>
                     </ul>
                   </div>
                 </div>
                 <div className="bg-green-100 p-2 rounded mt-2 text-xs text-center">
-                  <p className="font-bold text-green-800">?999 fee ? ?11,000 cashback = ?10,000 net profit!</p>
+                  <p className="font-bold text-green-800">₹999 fee → ₹11,000 cashback = ₹10,000 net profit!</p>
                 </div>
               </div>
             </div>
@@ -186,11 +187,11 @@ const BestCreditCards: React.FC = () => {
               <div className="bg-white p-4 rounded text-gray-700 text-sm">
                 <p className="font-bold text-gray-900 mb-2">Benefits:</p>
                 <ul className="space-y-1 text-xs">
-                  <li>� 5% cashback on Smartbuy (Amazon, Flipkart vouchers)</li>
-                  <li>� 2.5% cashback on PayZapp, SmartBuy utilities</li>
-                  <li>� 1% on all other spends</li>
-                  <li>� ?1,000 Amazon voucher on ?1L spend in first 90 days</li>
-                  <li>� Annual fee: ?1,000 (waived on ?1L spend)</li>
+                  <li>• 5% cashback on Smartbuy (Amazon, Flipkart vouchers)</li>
+                  <li>• 2.5% cashback on PayZapp, SmartBuy utilities</li>
+                  <li>• 1% on all other spends</li>
+                  <li>• ₹1,000 Amazon voucher on ₹1L spend in first 90 days</li>
+                  <li>• Annual fee: ₹1,000 (waived on ₹1L spend)</li>
                 </ul>
               </div>
             </div>
@@ -200,7 +201,7 @@ const BestCreditCards: React.FC = () => {
         {/* Best Travel Cards */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            ?? Best Travel Credit Cards
+            ✈️ Best Travel Credit Cards
           </h2>
 
           <div className="space-y-4">
@@ -217,23 +218,23 @@ const BestCreditCards: React.FC = () => {
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Benefits:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� 12 Edge Rewards points per ?200</li>
-                      <li>� 25,000 points on ?1L spend (every month!)</li>
-                      <li>� Unlimited airport lounge access</li>
-                      <li>� Annual fee: ?10,000 (worth it for high spenders)</li>
+                      <li>• 12 Edge Rewards points per ₹200</li>
+                      <li>• 25,000 points on ₹1L spend (every month!)</li>
+                      <li>• Unlimited airport lounge access</li>
+                      <li>• Annual fee: ₹10,000 (worth it for high spenders)</li>
                     </ul>
                   </div>
                   <div>
                     <p className="font-bold text-gray-900 mb-2">Eligibility:</p>
                     <ul className="space-y-1 text-xs">
-                      <li>� Income: ?1.5L/month</li>
-                      <li>� Credit Score: 800+</li>
-                      <li>� Annual spend: ?10L+ needed</li>
+                      <li>• Income: ₹1.5L/month</li>
+                      <li>• Credit Score: 800+</li>
+                      <li>• Annual spend: ₹10L+ needed</li>
                     </ul>
                   </div>
                 </div>
                 <div className="bg-purple-100 p-2 rounded mt-2 text-xs text-center">
-                  <p className="font-bold text-purple-800">Value: 20-25% return on ?10L+ annual spend!</p>
+                  <p className="font-bold text-purple-800">Value: 20-25% return on ₹10L+ annual spend!</p>
                 </div>
               </div>
             </div>
@@ -249,12 +250,12 @@ const BestCreditCards: React.FC = () => {
               <div className="bg-white p-4 rounded text-gray-700 text-sm">
                 <p className="font-bold text-gray-900 mb-2">Benefits:</p>
                 <ul className="space-y-1 text-xs">
-                  <li>� 10 Reward Points per ?150</li>
-                  <li>� 2 free domestic lounge visits/quarter</li>
-                  <li>� Unlimited international lounge access</li>
-                  <li>� Golf privileges, Priority Pass</li>
-                  <li>� Annual fee: ?10,000</li>
-                  <li>� Income: ?2L/month</li>
+                  <li>• 10 Reward Points per ₹150</li>
+                  <li>• 2 free domestic lounge visits/quarter</li>
+                  <li>• Unlimited international lounge access</li>
+                  <li>• Golf privileges, Priority Pass</li>
+                  <li>• Annual fee: ₹10,000</li>
+                  <li>• Income: ₹2L/month</li>
                 </ul>
               </div>
             </div>
@@ -283,71 +284,71 @@ const BestCreditCards: React.FC = () => {
                   <td className="border border-gray-300 p-2 font-semibold">Flipkart Axis</td>
                   <td className="border border-gray-300 p-2">Online shopping</td>
                   <td className="border border-gray-300 p-2">5% Flipkart</td>
-                  <td className="border border-gray-300 p-2 text-center text-green-700">?0</td>
-                  <td className="border border-gray-300 p-2 text-center">?18K</td>
+                  <td className="border border-gray-300 p-2 text-center text-green-700">₹0</td>
+                  <td className="border border-gray-300 p-2 text-center">₹18K</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="border border-gray-300 p-2 font-semibold">Amazon Pay ICICI</td>
                   <td className="border border-gray-300 p-2">Amazon shopping</td>
                   <td className="border border-gray-300 p-2">5% Amazon</td>
-                  <td className="border border-gray-300 p-2 text-center text-green-700">?0</td>
-                  <td className="border border-gray-300 p-2 text-center">?20K</td>
+                  <td className="border border-gray-300 p-2 text-center text-green-700">₹0</td>
+                  <td className="border border-gray-300 p-2 text-center">₹20K</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-2 font-semibold">SBI Cashback</td>
                   <td className="border border-gray-300 p-2">All online</td>
                   <td className="border border-gray-300 p-2">5% cashback</td>
-                  <td className="border border-gray-300 p-2 text-center">?999</td>
-                  <td className="border border-gray-300 p-2 text-center">?20K</td>
+                  <td className="border border-gray-300 p-2 text-center">₹999</td>
+                  <td className="border border-gray-300 p-2 text-center">₹20K</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="border border-gray-300 p-2 font-semibold">HDFC Millennia</td>
                   <td className="border border-gray-300 p-2">All-rounder</td>
                   <td className="border border-gray-300 p-2">5% on Smartbuy</td>
-                  <td className="border border-gray-300 p-2 text-center">?1,000*</td>
-                  <td className="border border-gray-300 p-2 text-center">?35K</td>
+                  <td className="border border-gray-300 p-2 text-center">₹1,000*</td>
+                  <td className="border border-gray-300 p-2 text-center">₹35K</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-2 font-semibold">Axis Magnus</td>
                   <td className="border border-gray-300 p-2">Travel</td>
-                  <td className="border border-gray-300 p-2">12 pts/?200</td>
-                  <td className="border border-gray-300 p-2 text-center">?10,000</td>
-                  <td className="border border-gray-300 p-2 text-center">?1.5L</td>
+                  <td className="border border-gray-300 p-2">12 pts/₹200</td>
+                  <td className="border border-gray-300 p-2 text-center">₹10,000</td>
+                  <td className="border border-gray-300 p-2 text-center">₹1.5L</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="border border-gray-300 p-2 font-semibold">HDFC Regalia</td>
                   <td className="border border-gray-300 p-2">Lifestyle</td>
-                  <td className="border border-gray-300 p-2">4 pts/?150</td>
-                  <td className="border border-gray-300 p-2 text-center">?2,500*</td>
-                  <td className="border border-gray-300 p-2 text-center">?1L</td>
+                  <td className="border border-gray-300 p-2">4 pts/₹150</td>
+                  <td className="border border-gray-300 p-2 text-center">₹2,500*</td>
+                  <td className="border border-gray-300 p-2 text-center">₹1L</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-2 font-semibold">ICICI Coral</td>
                   <td className="border border-gray-300 p-2">Mid-range</td>
-                  <td className="border border-gray-300 p-2">2 pts/?100</td>
-                  <td className="border border-gray-300 p-2 text-center">?500*</td>
-                  <td className="border border-gray-300 p-2 text-center">?35K</td>
+                  <td className="border border-gray-300 p-2">2 pts/₹100</td>
+                  <td className="border border-gray-300 p-2 text-center">₹500*</td>
+                  <td className="border border-gray-300 p-2 text-center">₹35K</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="border border-gray-300 p-2 font-semibold">Axis Vistara</td>
                   <td className="border border-gray-300 p-2">Frequent flyers</td>
                   <td className="border border-gray-300 p-2">Air miles</td>
-                  <td className="border border-gray-300 p-2 text-center">?3,000</td>
-                  <td className="border border-gray-300 p-2 text-center">?50K</td>
+                  <td className="border border-gray-300 p-2 text-center">₹3,000</td>
+                  <td className="border border-gray-300 p-2 text-center">₹50K</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 p-2 font-semibold">IndianOil ICICI</td>
                   <td className="border border-gray-300 p-2">Fuel</td>
                   <td className="border border-gray-300 p-2">Fuel waiver</td>
-                  <td className="border border-gray-300 p-2 text-center text-green-700">?0</td>
-                  <td className="border border-gray-300 p-2 text-center">?20K</td>
+                  <td className="border border-gray-300 p-2 text-center text-green-700">₹0</td>
+                  <td className="border border-gray-300 p-2 text-center">₹20K</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="border border-gray-300 p-2 font-semibold">HDFC Infinia</td>
                   <td className="border border-gray-300 p-2">Ultra premium</td>
-                  <td className="border border-gray-300 p-2">16 pts/?150</td>
-                  <td className="border border-gray-300 p-2 text-center">?10,000</td>
-                  <td className="border border-gray-300 p-2 text-center">?3L</td>
+                  <td className="border border-gray-300 p-2">16 pts/₹150</td>
+                  <td className="border border-gray-300 p-2 text-center">₹10,000</td>
+                  <td className="border border-gray-300 p-2 text-center">₹3L</td>
                 </tr>
               </tbody>
             </table>
@@ -359,7 +360,7 @@ const BestCreditCards: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/types-of-credit-cards" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-blue-200">
                 <p className="font-semibold text-blue-600 mb-1">Types of Credit Cards</p>
@@ -371,7 +372,7 @@ const BestCreditCards: React.FC = () => {
               </a>
               <a href="/learn/credit-cards/rewards-cashback" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-purple-200">
                 <p className="font-semibold text-purple-600 mb-1">Maximize Rewards</p>
-                <p className="text-sm text-gray-600">Earn ?50K/year</p>
+                <p className="text-sm text-gray-600">Earn ₹50K/year</p>
               </a>
               <a href="/learn/credit-cards/application-process" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-orange-200">
                 <p className="font-semibold text-orange-600 mb-1">Apply Now</p>
@@ -383,7 +384,7 @@ const BestCreditCards: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -391,7 +392,7 @@ const BestCreditCards: React.FC = () => {
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Best cashback: SBI Cashback (5% online = ?10K/year on ?2L spend)</span>
+              <span className="text-gray-800">Best cashback: SBI Cashback (5% online = ₹10K/year on ₹2L spend)</span>
             </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -403,7 +404,7 @@ const BestCreditCards: React.FC = () => {
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Premium cards worth it only if annual spend &gt; ?5-10 lakhs (else stick to free cards)</span>
+              <span className="text-gray-800">Premium cards worth it only if annual spend &gt; ₹5-10 lakhs (else stick to free cards)</span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -414,7 +415,7 @@ const BestCreditCards: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-yellow-500 to-orange-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Ready to Apply? ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Ready to Apply? 🎯</h2>
           <p className="text-yellow-100 mb-6">
             Choose your perfect card and start earning rewards today!
           </p>

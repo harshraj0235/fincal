@@ -8,20 +8,20 @@ const getCurrentDate = () => {
 
 export const bloggingMoneyBlog: BlogPost = {
   id: 702,
-  title: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide',
+  title: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide',
   slug: 'blogging-business-earn-money-low-investment-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
   authorTitle: 'Professional Blogger & Digital Marketing Expert',
   authorImage: 'https://images.pexels.com/photos/3760069/pexels-photo-3760069.jpeg?auto=compress&cs=tinysrgb&w=150',
-  authorBio: 'Full-time blogger. Monthly ?2L+ income. Trained 500+ aspiring bloggers.',
+  authorBio: 'Full-time blogger. Monthly ₹2L+ income. Trained 500+ aspiring bloggers.',
   coverImage: 'https://images.pexels.com/photos/34600/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Blogging - Earn ?50,000-?1,00,000/month passive income! Niche selection, content strategy, SEO, monetization - complete roadmap. AdSense, affiliate, sponsorships - all income sources detailed guide.',
+  excerpt: 'Blogging - Earn ₹50,000-₹1,00,000/month passive income! Niche selection, content strategy, SEO, monetization - complete roadmap. AdSense, affiliate, sponsorships - all income sources detailed guide.',
   categories: ['Online Business', 'Blogging', 'Content Creation', 'Passive Income'],
   content: [
     {
       type: 'paragraph',
-      content: 'Blogging       powerful passive income sources        !   successful blog                     success     right strategy, consistency,   patience     ultimate guide             ?2000   investment   profitable blog    '
+      content: 'Blogging       powerful passive income sources        !   successful blog                     success     right strategy, consistency,   patience     ultimate guide             ₹2000   investment   profitable blog    '
     },
     {
       type: 'heading',
@@ -31,7 +31,7 @@ export const bloggingMoneyBlog: BlogPost = {
       type: 'list',
       items: [
         'Passive Income: Content      , years    ',
-        'Low Investment: ?2000-3000   setup',
+        'Low Investment: ₹2000-3000   setup',
         'Work from Anywhere: Laptop   internet enough',
         'Flexible Schedule:   time      ',
         'Multiple Income Sources: AdSense, affiliate, sponsorships',
@@ -41,31 +41,31 @@ export const bloggingMoneyBlog: BlogPost = {
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Blogging Business - ?2000 Investment Earn ?1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Blogging Business - ₹2000 Investment Earn ₹1,00,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, blogging business - ?2000 investment earn ?1,00,000/month complete guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, blogging business - ₹2000 investment earn ₹1,00,000/month complete guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'heading',
       content: '  Blog   Topic       (Niche Selection)'
@@ -77,13 +77,13 @@ export const bloggingMoneyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Finance & Investment: ?20-80 per click',
-        'Insurance: ?30-100 per click',
-        'Health & Fitness: ?10-40 per click',
-        'Technology & Gadgets: ?15-50 per click',
-        'Education & Courses: ?10-35 per click',
-        'Travel: ?5-25 per click',
-        'Food & Recipes: ?3-15 per click'
+        'Finance & Investment: ₹20-80 per click',
+        'Insurance: ₹30-100 per click',
+        'Health & Fitness: ₹10-40 per click',
+        'Technology & Gadgets: ₹15-50 per click',
+        'Education & Courses: ₹10-35 per click',
+        'Travel: ₹5-25 per click',
+        'Food & Recipes: ₹3-15 per click'
       ]
     },
     {
@@ -107,7 +107,7 @@ export const bloggingMoneyBlog: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Step 1: Domain & Hosting (?2000-3000/year)'
+      content: 'Step 1: Domain & Hosting (₹2000-3000/year)'
     },
     {
       type: 'list',
@@ -115,14 +115,14 @@ export const bloggingMoneyBlog: BlogPost = {
         'Domain Name:',
         '? Short, memorable, .com   .in',
         '? Keywords include   (SEO    )',
-        '? Cost: ?800-1500/year',
+        '• Cost: ₹800-1500/year',
         '? Providers: GoDaddy, Namecheap, BigRock',
         '',
         'Hosting:',
-        '? Shared Hosting: ?100-200/month (beginners    )',
+        '? Shared Hosting: ₹100-200/month (beginners    )',
         '? Providers: Hostinger, Bluehost, SiteGround',
         '? Features: WordPress pre-installed, SSL free',
-        '? Cost: ?1200-2400/year',
+        '• Cost: ₹1200-2400/year',
         '',
         'Free Option (Initially):',
         '? Blogger.com (Google   free platform)',
@@ -202,9 +202,9 @@ export const bloggingMoneyBlog: BlogPost = {
       items: [
         'Eligibility: 6 months old blog, 20-30 quality articles',
         'Approval: Google review     (2-4 weeks)',
-        'Earning: ?5-50 per click (niche dependent)',
-        'Traffic Required: 10,000 visitors/month = ?5,000-15,000',
-        '50,000 visitors/month = ?25,000-60,000',
+        'Earning: ₹5-50 per click (niche dependent)',
+        'Traffic Required: 10,000 visitors/month = ₹5,000-15,000',
+        '50,000 visitors/month = ₹25,000-60,000',
         'Strategy: High CPC keywords target  '
       ]
     },
@@ -217,8 +217,8 @@ export const bloggingMoneyBlog: BlogPost = {
       items: [
         'Amazon Associates: Products recommend, commission  ',
         'Commission: 2-10% per sale',
-        'Example: 100 clicks ? 5% conversion ? ?2000 average ? 5% = ?500',
-        'Scale: 1000 clicks/day = ?5,000-10,000/day',
+        'Example: 100 clicks × 5% conversion × ₹2000 average × 5% = ₹500',
+        'Scale: 1000 clicks/day = ₹5,000-10,000/day',
         'Best for: Product review blogs'
       ]
     },
@@ -230,7 +230,7 @@ export const bloggingMoneyBlog: BlogPost = {
       type: 'list',
       items: [
         'Brands pay     article      ',
-        'Rate: ?2,000-20,000 per post (traffic   his   )',
+        'Rate: ₹2,000-20,000 per post (traffic   his   )',
         'Requirement: Decent traffic (5000+ monthly)',
         'Platforms: BlogMint, Indiblogger'
       ]
@@ -242,11 +242,11 @@ export const bloggingMoneyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'E-books: ?299-999',
-        'Online Courses: ?999-9999',
-        'Templates: ?99-499',
-        'Membership: ?500-2000/month',
-        'Monthly Potential: ?10,000-50,000'
+        'E-books: ₹299-999',
+        'Online Courses: ₹999-9999',
+        'Templates: ₹99-499',
+        'Membership: ₹500-2000/month',
+        'Monthly Potential: ₹10,000-50,000'
       ]
     },
     {
@@ -256,10 +256,10 @@ export const bloggingMoneyBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'SEO Consulting: ?5,000-25,000 per client',
-        'Content Writing: ?1-3 per word',
-        'Blog Setup Service: ?10,000-30,000',
-        'Coaching: ?2000-10,000 per session'
+        'SEO Consulting: ₹5,000-25,000 per client',
+        'Content Writing: ₹1-3 per word',
+        'Blog Setup Service: ₹10,000-30,000',
+        'Coaching: ₹2000-10,000 per session'
       ]
     },
     {
@@ -268,7 +268,7 @@ export const bloggingMoneyBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Indore   2020   lockdown   blogging     - personal finance niche? ?2500 invest   (domain + hosting)?   6 months   40 articles   Traffic       (100-200/day)? 8th month   AdSense approved       ?850   Slowly traffic     18 months   1000-1500 visitors/day     AdSense ?15,000-20,000, Affiliate ?8,000-12,000?   3       Daily 5000-7000 visitors? Monthly income: AdSense ?55,000-70,000, Affiliate ?25,000-35,000, Sponsored posts ?15,000-20,000? Total ?95,000-?1,25,000? Best part -     passive       10-15 hours      ,   automated! Blogging changed my life!',
+      content: '     , Indore   2020   lockdown   blogging     - personal finance niche? ₹2500 invest   (domain + hosting)?   6 months   40 articles   Traffic       (100-200/day)? 8th month   AdSense approved       ₹850   Slowly traffic     18 months   1000-1500 visitors/day     AdSense ₹15,000-20,000, Affiliate ₹8,000-12,000?   3       Daily 5000-7000 visitors? Monthly income: AdSense ₹55,000-70,000, Affiliate ₹25,000-35,000, Sponsored posts ₹15,000-20,000? Total ₹95,000-₹1,25,000? Best part -     passive       10-15 hours      ,   automated! Blogging changed my life!',
       author: '   , Indore'
     },
     {

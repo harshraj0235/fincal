@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './DisputeErrorsClient';
 
 export const metadata: Metadata = {
-  title: 'Dispute Errors',
-  description: "Explore Dispute Errors on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Score: Dispute Errors',
+  description: "Credit Score: Dispute Errors — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-score/dispute-errors/'
   }

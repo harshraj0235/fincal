@@ -13,6 +13,7 @@ const ScoreVsReport: React.FC = () => {
         category="credit-score"
         currentLesson="score-vs-report"
         breadcrumb={['Learn', 'Credit Score', 'Score vs Report']}
+        pageTitle="Credit Score: Score vs Report"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">

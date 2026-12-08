@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './MinimumVsFullPaymentClient';
 
 export const metadata: Metadata = {
-  title: 'Minimum Vs Full Payment',
-  description: "Explore Minimum Vs Full Payment on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Cards: Minimum vs Full Payment',
+  description: "Credit Cards: Minimum vs Full Payment — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/minimum-vs-full-payment/'
   }

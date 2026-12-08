@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './EmiOnCreditCardClient';
 
 export const metadata: Metadata = {
-  title: 'Emi On Credit Card',
-  description: "Explore Emi On Credit Card on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'EMI on Credit Card',
+  description: "EMI on Credit Card — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/emi-on-credit-card/'
   }

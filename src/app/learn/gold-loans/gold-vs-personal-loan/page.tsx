@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './GoldVsPersonalLoanClient';
 
 export const metadata: Metadata = {
-  title: 'Gold Vs Personal Loan',
-  description: "Explore Gold Vs Personal Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Gold Loans: Gold vs Personal Loan',
+  description: "Gold Loans: Gold vs Personal Loan — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/gold-loans/gold-vs-personal-loan/'
   }

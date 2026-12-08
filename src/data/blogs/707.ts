@@ -132,7 +132,7 @@ export const socialMediaBrandingBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '      Digital marketing     LinkedIn   consistently posting     - marketing tips? 6 months   15K followers? Companies approach     Freelance consulting     Monthly ?80K-?1.2L       Personal brand   career transform  !',
+      content: '      Digital marketing     LinkedIn   consistently posting     - marketing tips? 6 months   15K followers? Companies approach     Freelance consulting     Monthly ₹80K-₹1.2L       Personal brand   career transform  !',
       author: '   , Gurgaon'
     },
     {

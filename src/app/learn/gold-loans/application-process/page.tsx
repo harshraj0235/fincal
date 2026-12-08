@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ApplicationProcessClient';
 
 export const metadata: Metadata = {
-  title: 'Application Process',
-  description: "Explore Application Process on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Gold Loans: Application Process',
+  description: "Gold Loans: Application Process — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/gold-loans/application-process/'
   }

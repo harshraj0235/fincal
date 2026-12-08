@@ -13,6 +13,7 @@ const BuildFromScratch: React.FC = () => {
         category="credit-score"
         currentLesson="build-from-scratch"
         breadcrumb={['Learn', 'Credit Score', 'Build From Scratch']}
+        pageTitle="Credit Score: Build From Scratch"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-green-50 to-blue-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const BuildFromScratch: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Start from Zero - Reach 750+ in 12-18 Months!</h3>
           <p className="text-gray-700">
                 No credit history? No problem! Follow this proven step-by-step plan to build excellent credit score from scratch. 
-                College students, first-time borrowers - this is your complete roadmap! ????
+                College students, first-time borrowers - this is your complete roadmap! 🚀📈
           </p>
         </div>
           </div>
@@ -31,7 +32,7 @@ const BuildFromScratch: React.FC = () => {
         {/* 12-Month Action Plan */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            12-Month Credit Building Plan (12 ????? ?? ?????)
+            12-Month Credit Building Plan (12 महीने की योजना)
           </h2>
 
           <div className="bg-white border-2 border-purple-400 rounded-xl p-6">
@@ -49,28 +50,28 @@ const BuildFromScratch: React.FC = () => {
                     <div className="bg-green-50 p-3 rounded">
                       <p className="font-bold text-green-900 mb-1">Option 1: Secured Card</p>
                       <ul className="text-xs text-gray-700 space-y-1">
-                        <li>� Get FD of ?10-25K</li>
-                        <li>� Apply for secured card</li>
-                        <li>� Limit = 80-90% of FD</li>
-                        <li>� 100% approval!</li>
+                        <li>• Get FD of ₹10-25K</li>
+                        <li>• Apply for secured card</li>
+                        <li>• Limit = 80-90% of FD</li>
+                        <li>• 100% approval!</li>
                       </ul>
                     </div>
                     <div className="bg-blue-50 p-3 rounded">
                       <p className="font-bold text-blue-900 mb-1">Option 2: Add-On Card</p>
                       <ul className="text-xs text-gray-700 space-y-1">
-                        <li>� Ask parents/spouse</li>
-                        <li>� Get add-on card</li>
-                        <li>� Builds your history</li>
-                        <li>� Easy & free!</li>
+                        <li>• Ask parents/spouse</li>
+                        <li>• Get add-on card</li>
+                        <li>• Builds your history</li>
+                        <li>• Easy & free!</li>
                       </ul>
                     </div>
                     <div className="bg-purple-50 p-3 rounded">
                       <p className="font-bold text-purple-900 mb-1">Option 3: Student Card</p>
                       <ul className="text-xs text-gray-700 space-y-1">
-                        <li>� If in college/grad school</li>
-                        <li>� Lower requirements</li>
-                        <li>� ?5-10K limits</li>
-                        <li>� Good starting point</li>
+                        <li>• If in college/grad school</li>
+                        <li>• Lower requirements</li>
+                        <li>• ₹5-10K limits</li>
+                        <li>• Good starting point</li>
                       </ul>
                     </div>
                   </div>
@@ -126,7 +127,7 @@ const BuildFromScratch: React.FC = () => {
                     </li>
                     <li className="flex items-start">
                       <CheckCircle className="h-4 w-4 text-purple-600 mr-2 flex-shrink-0 mt-0.5" />
-                      <span>Consider small personal loan (?50K) if needed</span>
+                      <span>Consider small personal loan (₹50K) if needed</span>
                     </li>
                     <li className="flex items-start">
                       <CheckCircle className="h-4 w-4 text-purple-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -134,7 +135,7 @@ const BuildFromScratch: React.FC = () => {
                     </li>
                   </ul>
                   <div className="bg-purple-100 p-2 rounded mt-3 text-xs text-center">
-                    <p className="text-purple-800 font-bold">Expected Score after 12 months: 720-760 ??</p>
+                    <p className="text-purple-800 font-bold">Expected Score after 12 months: 720-760 🎉</p>
                   </div>
                 </div>
               </div>
@@ -165,7 +166,7 @@ const BuildFromScratch: React.FC = () => {
                     </li>
                   </ul>
                   <div className="bg-gradient-to-r from-green-200 to-emerald-200 p-2 rounded mt-3 text-xs text-center border-2 border-green-500">
-                    <p className="text-green-900 font-bold text-lg">Target Score: 750-800+ ??</p>
+                    <p className="text-green-900 font-bold text-lg">Target Score: 750-800+ 🏆</p>
                     <p className="text-gray-700">Best loan rates, premium cards, instant approvals!</p>
                   </div>
                 </div>
@@ -177,7 +178,7 @@ const BuildFromScratch: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-score/what-is-credit-score" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-blue-200">
                 <p className="font-semibold text-blue-600 mb-1">Credit Score Basics</p>
@@ -201,7 +202,7 @@ const BuildFromScratch: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -232,7 +233,7 @@ const BuildFromScratch: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-green-500 to-blue-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Start Your Credit Journey Today! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Start Your Credit Journey Today! 🚀</h2>
           <p className="text-green-100 mb-6">
             Get your first credit card and start building excellent credit history!
           </p>

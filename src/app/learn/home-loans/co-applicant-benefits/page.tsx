@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './CoApplicantBenefitsClient';
 
 export const metadata: Metadata = {
-  title: 'Co Applicant Benefits',
-  description: "Explore Co Applicant Benefits on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Home Loans: Co-Applicant Benefits',
+  description: "Home Loans: Co-Applicant Benefits — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/co-applicant-benefits/'
   }

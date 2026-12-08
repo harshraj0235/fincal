@@ -13,6 +13,7 @@ const CIBILScoreImpact: React.FC = () => {
         category="home-loans"
         currentLesson="cibil-score-impact"
         breadcrumb={['Learn', 'Home Loans', 'CIBIL Score']}
+        pageTitle="Home Loans: CIBIL Score"
       >
         {/* Score Impact Table */}
         <section className="mb-12">
