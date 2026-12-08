@@ -51,8 +51,27 @@ interface Article {
 
 const NewsArticlePage: React.FC = () => {
   const { categorySlug, category: topCategory, slug } = (useParams() || {});
-  const [article, setArticle] = useState<Article | null>(null);
-  const [loading, setLoading] = useState(true);
+  // Built synchronously from the bundled registry so the article is in the server-rendered HTML.
+  const article: Article | null = React.useMemo(() => {
+    const articleMeta = contentRegistry.find(a => a.slug === slug);
+    if (!articleMeta) return null;
+    return {
+      id: articleMeta.id,
+      slug: articleMeta.slug,
+      title: sanitizeTextContent(articleMeta.title),
+      content: '',
+      category: sanitizeTextContent(articleMeta.category),
+      authorId: articleMeta.authorId,
+      datePublished: articleMeta.datePublished,
+      image: articleMeta.image,
+      imageAlt: articleMeta.imageAlt,
+      excerpt: articleMeta.excerpt,
+      tags: [],
+      readTime: 8,
+      views: 0,
+    };
+  }, [slug]);
+  const loading = false;
 
   useEffect(() => {
     const isBlockedClientLikely = () => {
@@ -102,44 +121,6 @@ const NewsArticlePage: React.FC = () => {
     };
   }, []); // Run once on mount
 
-  useEffect(() => {
-    const loadArticle = async () => {
-      try {
-        // Find article metadata in registry
-        const articleMeta = contentRegistry.find(a => a.slug === slug);
-
-        if (!articleMeta) {
-          setLoading(false);
-          return;
-        }
-
-        // Create article object from metadata
-        const articleData: Article = {
-          id: articleMeta.id,
-          slug: articleMeta.slug,
-          title: sanitizeTextContent(articleMeta.title),
-          content: '',
-          category: sanitizeTextContent(articleMeta.category),
-          authorId: articleMeta.authorId,
-          datePublished: articleMeta.datePublished,
-          image: articleMeta.image,
-          imageAlt: articleMeta.imageAlt,
-          excerpt: articleMeta.excerpt,
-          tags: [],
-          readTime: 8,
-          views: Math.floor(Math.random() * 5000) + 1000,
-        };
-
-        setArticle(articleData);
-        setLoading(false);
-      } catch (error) {
-        console.error('Error loading article:', error);
-        setLoading(false);
-      }
-    };
-
-    loadArticle();
-  }, [slug]);
 
   // Google News / Discover: news_keywords meta
   useEffect(() => {
@@ -389,4 +370,4 @@ const NewsArticlePage: React.FC = () => {
 };
 
 export default NewsArticlePage;
-
+

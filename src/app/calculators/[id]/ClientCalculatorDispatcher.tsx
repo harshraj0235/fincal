@@ -298,15 +298,14 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
-      {!ownH1 && (calculator.hinglishTitle || calculator.introduction) && (
+      {!ownH1 && (
         <div className="mb-8 text-center max-w-4xl mx-auto">
-          {calculator.hinglishTitle && (
-            <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-700 to-teal-600">
-                {calculator.hinglishTitle}
-              </span>
-            </h1>
-          )}
+          {/* Every calculator page needs one H1: the Hinglish title if set, else the calculator's name. */}
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-700 to-teal-600">
+              {calculator.hinglishTitle || normalizedName}
+            </span>
+          </h1>
           {calculator.introduction && (
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed font-medium">
               {calculator.introduction}
