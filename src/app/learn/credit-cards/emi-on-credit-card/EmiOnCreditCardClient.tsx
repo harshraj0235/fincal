@@ -4,6 +4,29 @@ import { IndianRupee, CheckCircle, AlertCircle, TrendingDown, DollarSign, Credit
 import LearnLayout from '@/components/learn/LearnLayout';
 
 
+const EMI_FAQS = [
+  {
+    q: 'Can I pay my loan EMI with a credit card?',
+    a: 'Usually not directly. Banks and NBFCs collect loan EMIs by auto-debit (NACH/ECS) from a savings account, and most do not accept a credit card for the instalment. Some payment apps let you pay a loan repayment with a card, but they normally add a convenience fee, and the amount then sits on your card. If you cannot clear the card bill in full by its due date, you end up paying card interest, which is far higher than the loan rate.',
+  },
+  {
+    q: 'How do I pay a credit card EMI?',
+    a: 'You do not pay it separately. Each month the EMI instalment (principal + interest, plus GST on the interest) is added to your card statement. Paying the statement\'s total amount due by the due date pays the EMI. Paying only the minimum amount due leaves the rest of the bill on revolving interest.',
+  },
+  {
+    q: 'Can I pay a credit card EMI in advance or close it early?',
+    a: 'Most issuers let you foreclose an EMI plan through the app, net banking or customer care. The remaining principal is then billed in full, usually with a foreclosure charge and GST on it. Simply paying more than your bill does not close the EMI plan; the extra amount stays on the card as a credit balance, so ask for foreclosure explicitly.',
+  },
+  {
+    q: 'Can I have two EMIs on the same credit card?',
+    a: 'Yes. You can usually run several EMI plans on one card at the same time. Each plan blocks part of your credit limit equal to its outstanding principal, so the more plans you have, the less limit is left for everyday spending.',
+  },
+  {
+    q: 'Does converting to EMI affect my CIBIL score?',
+    a: 'Converting a purchase to EMI is not a negative mark by itself. What matters is paying every statement on time and how much of your limit you use: EMI plans keep part of the limit blocked, which raises your credit utilisation until they are repaid. A missed or late payment hurts the score.',
+  },
+];
+
 const EmiOnCreditCard: React.FC = () => {
   return (
     <>
@@ -338,7 +361,7 @@ const EmiOnCreditCard: React.FC = () => {
 
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-green-50 border-2 border-green-400 rounded-xl p-6">
-              <h3 className="font-bold text-lg text-green-900 mb-4">? Use EMI When:</h3>
+              <h3 className="font-bold text-lg text-green-900 mb-4">✅ Use EMI When:</h3>
               <div className="space-y-2 text-sm text-gray-700">
                 <div className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -368,7 +391,7 @@ const EmiOnCreditCard: React.FC = () => {
             </div>
 
             <div className="bg-red-50 border-2 border-red-400 rounded-xl p-6">
-              <h3 className="font-bold text-lg text-red-900 mb-4">? Don't Use EMI When:</h3>
+              <h3 className="font-bold text-lg text-red-900 mb-4">❌ Don't Use EMI When:</h3>
               <div className="space-y-2 text-sm text-gray-700">
                 <div className="flex items-start">
                   <AlertCircle className="h-4 w-4 text-red-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -422,6 +445,31 @@ const EmiOnCreditCard: React.FC = () => {
               </a>
             </div>
           </div>
+        </section>
+
+        {/* Common questions */}
+        <section className="mb-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Common questions about credit card EMIs</h2>
+          {EMI_FAQS.map((f) => (
+            <div key={f.q} className="border-b border-gray-200 py-4">
+              <h3 className="font-semibold text-lg text-gray-900 mb-2">{f.q}</h3>
+              <p className="text-gray-700">{f.a}</p>
+            </div>
+          ))}
+          <p className="text-sm text-gray-500 mt-4">
+            Fees, foreclosure rules and eligible payments differ between card issuers. Check your card&apos;s terms or the
+            bank&apos;s app before you rely on any of the above.
+          </p>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                '@context': 'https://schema.org',
+                '@type': 'FAQPage',
+                mainEntity: EMI_FAQS.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+              }),
+            }}
+          />
         </section>
 
         {/* Key Takeaways */}

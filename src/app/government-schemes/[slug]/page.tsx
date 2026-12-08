@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return { title: 'Scheme Not Found | MoneyCal' };
   }
 
-  const title = `${scheme.title} | Government Schemes | MoneyCal`;
+  const title = `${scheme.title} | Government Schemes`;
   const description = (scheme.excerpt || scheme.title || '').substring(0, 160);
   const url = `https://moneycal.in/government-schemes/${scheme.slug}/`;
 

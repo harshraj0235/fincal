@@ -160,7 +160,7 @@ export const CarLoanCalculator: React.FC = () => {
         <header className="clc-hero text-white py-12 px-4 rounded-b-[40px] mb-10" style={{ marginTop: '-1px' }}>
           <div className="max-w-6xl mx-auto text-center">
             <div className="clc-badge bg-white/10 text-white/90 mb-4 mx-auto w-fit">🚗 Updated March 2025 — Latest Car Loan Rates</div>
-            <h1 className="text-3xl md:text-5xl font-black mb-4">Car Loan EMI Calculator India 2025</h1>
+            <h1 className="text-3xl md:text-5xl font-black mb-4">Car Loan EMI Calculator India</h1>
             <p className="text-lg md:text-xl text-blue-200 max-w-3xl mx-auto leading-relaxed font-medium">
               Calculate car loan EMI for new, used, electric & luxury vehicles. On-road price to EMI with down payment planning.
             </p>
