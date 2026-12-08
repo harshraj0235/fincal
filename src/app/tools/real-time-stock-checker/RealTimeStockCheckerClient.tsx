@@ -15,7 +15,7 @@ const RealTimeStockChecker: React.FC = () => {
 
   const checkStock = () => {
     const found = mockStock.find(p => p.name.toLowerCase() === query.toLowerCase());
-    setResult(found || { name: query, quantity: Math.floor(Math.random() * 20) });
+    setResult(found || { name: query, quantity: 0 });
   };
 
   return (

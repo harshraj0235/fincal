@@ -10,8 +10,6 @@ import PMEGPMarginMoneyCalculator from '@/components/calculators/PMEGPMarginMone
 import SGBLTCGCalculator from '@/components/calculators/SGBLTCGCalculator';
 import ScamDiagnosticTool from '@/components/calculators/ScamDiagnosticTool';
 import YouthCreditSimulator from '@/components/calculators/YouthCreditSimulator';
-import MarketSentimentDashboard from '@/components/silos/MarketSentimentDashboard';
-import TaxSentimentTracker from '@/components/silos/TaxSentimentTracker';
 import DigitalProvenance from '@/components/silos/DigitalProvenance';
 import { getCurrentDateISO, formatLatestUpdate } from '@/utils/randomCalculators';
 import MasterArticleLayout from '@/components/articles/MasterArticleLayout';
@@ -136,8 +134,6 @@ const SiloPost: React.FC = () => {
               {data.id === 'sgb-taxation-2026' && <SGBLTCGCalculator />}
               {data.id === 'digital-arrest-scam-2026' && <ScamDiagnosticTool />}
               {data.id === 'sbi-student-credit-2026' && <YouthCreditSimulator />}
-              {data.id === 'india-macro-outlook-2026' && <MarketSentimentDashboard />}
-              {data.id === 'new-tax-regime-2026' && <TaxSentimentTracker />}
             </div>
 
             <DigitalProvenance 

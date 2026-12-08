@@ -120,10 +120,10 @@ const EquityVsDebtSplitRecommender: React.FC = () => {
     let currentOthers = others;
     
     for (let year = 1; year <= Math.min(horizon, 20); year++) {
-      // Simulate returns
-      const equityReturn = 12 + (Math.random() - 0.5) * 10; // 7-17% range
-      const debtReturn = 7 + (Math.random() - 0.5) * 4; // 5-9% range
-      const othersReturn = 8 + (Math.random() - 0.5) * 6; // 5-11% range
+      // Assumed average returns (the same figures used for expectedReturn above), not forecasts
+      const equityReturn = 12;
+      const debtReturn = 7;
+      const othersReturn = 8;
       
       currentEquity *= (1 + equityReturn / 100);
       currentDebt *= (1 + debtReturn / 100);
@@ -523,7 +523,8 @@ const EquityVsDebtSplitRecommender: React.FC = () => {
 
                 {/* Year-by-Year Projection */}
                 <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-4">Portfolio Projection</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">Portfolio Projection</h3>
+                  <p className="text-sm text-gray-600 mb-4">Assumes steady yearly returns of 12% on equity, 7% on debt and 8% on other assets. Real returns vary from year to year and are not guaranteed.</p>
                   <div className="overflow-x-auto">
                     <table className="w-full text-sm">
                       <thead>

@@ -301,6 +301,7 @@ const SIPReturnDeviationChart: React.FC = () => {
                   <BarChart3 className="h-6 w-6 mr-3 text-blue-600" />
                   Analysis Results
                 </h2>
+                <p className="mb-4 text-sm text-gray-600">These results come from a random simulation of NAV swings around your expected return and volatility. Each run differs; they illustrate risk and are not a forecast.</p>
 
                 {analysis ? (
                   <div className="space-y-6">

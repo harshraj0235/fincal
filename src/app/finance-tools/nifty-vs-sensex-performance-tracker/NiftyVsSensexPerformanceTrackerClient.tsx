@@ -233,6 +233,10 @@ const NiftyVsSensexPerformanceTracker: React.FC = () => {
                   Analysis Parameters
                 </h2>
                   </div>
+              <p className="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+                This tool shows a random simulation, not real Nifty 50 or Sensex data. The return and risk figures are fixed illustrations. For actual index
+                history, see the NSE and BSE websites.
+              </p>
                   
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div>
