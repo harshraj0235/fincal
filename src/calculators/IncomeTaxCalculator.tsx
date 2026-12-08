@@ -407,9 +407,9 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
           </ul>
 
           <div className="bg-purple-50 border border-purple-200 rounded-xl p-6 my-8 not-prose">
-            <h3 className="text-xl font-bold text-purple-900 mt-0 mb-4">Expert Guide: Old vs New Tax Regime in 2026</h3>
+            <h3 className="text-xl font-bold text-purple-900 mt-0 mb-4">Old vs New Tax Regime: How to Choose</h3>
             <p className="text-purple-800 mb-4">
-              As a practicing Chartered Accountant, the #1 question I get is "Which regime should I choose?". Here is my practical advice for FY 2026-27:
+              The most common question is "Which regime should I choose?". Here is how to decide for FY 2026-27:
             </p>
             <ul className="text-purple-800 space-y-3 list-disc pl-5">
               <li><strong>The ₹12.75 Lakh Rule:</strong> If your gross salary is ₹12.75 Lakhs or less, do not even think about the Old Regime. Simply choose the New Regime. The ₹75k standard deduction brings your taxable income to ₹12 Lakhs, and the Section 87A rebate makes your final tax exactly zero. No need to invest in 80C or ELSS just to save tax.</li>

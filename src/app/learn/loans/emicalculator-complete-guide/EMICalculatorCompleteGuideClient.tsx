@@ -2,7 +2,6 @@
 import React from 'react';
 import LearnLayout from '@/components/learn/LearnLayout';
 
-import { ArticleExpertReview } from '@/components/ArticleExpertReview';
 
 const EMICalculatorCompleteGuide: React.FC = () => {
   const title = 'EMI Calculator India: Complete Guide (Formula, Examples, Tips)';
@@ -84,17 +83,6 @@ const EMICalculatorCompleteGuide: React.FC = () => {
       
 
       <LearnLayout category="loans" currentLesson="emi-calculator-complete-guide-india" breadcrumb={['Learn', 'Loans & Credit', 'EMI Calculator Guide']}>
-        <div className="mb-10">
-          <ArticleExpertReview 
-            reviewer={{
-              name: 'Rahul Verma',
-              role: 'Former Retail Banking Head & Credit Analyst',
-              bio: 'Rahul spent 12 years analyzing retail credit portfolios at top Indian banks. He has verified all formulas and lending guidelines in this article against the latest RBI directives.',
-              image: 'https://i.pravatar.cc/150?img=68'
-            }}
-            reviewedDate="May 5, 2026"
-          />
-        </div>
         
         <div className="prose max-w-none">
           <h1>EMI Calculator India: Complete Guide</h1>

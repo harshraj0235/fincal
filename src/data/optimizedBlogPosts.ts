@@ -77,10 +77,9 @@ export const optimizedBlogPosts: EnhancedBlogPost[] = [
     id: "pm-kisan-yojana-2025-complete-guide",
     slug: "pm-kisan-yojana-2025-eligibility-benefits-status-check",
     title: "PM Kisan Yojana 2025: Complete Guide to ₹6000 Annual Benefit, Eligibility & Status Check",
-    author: "Dr. Rajesh Kumar",
-    authorTitle: "Government Schemes Expert & Agricultural Finance Advisor",
-    authorImage: "/authors/dr-rajesh-kumar.jpg",
-    authorBio: "Dr. Rajesh Kumar is a certified agricultural finance advisor with 15+ years of experience in government schemes. He has helped over 50,000 farmers access financial benefits.",
+    author: "MoneyCal Editorial Team",
+    authorTitle: "MoneyCal Editorial Team",
+    authorBio: "Written by the MoneyCal editorial team. Figures come from official sources linked in the article; check them before you act.",
     
     // Enhanced meta description with focus keyword
     metaDescription: "PM Kisan Yojana 2025 complete guide: Check eligibility criteria, ₹6000 annual benefits, online status check, and application process. Get expert insights on documentation and approval timeline.",
@@ -187,10 +186,9 @@ export const optimizedBlogPosts: EnhancedBlogPost[] = [
     id: "sip-calculator-mutual-fund-investment-2025",
     slug: "sip-calculator-mutual-fund-investment-planning-2025",
     title: "SIP Calculator 2025: Plan Your Mutual Fund Investment for Maximum Returns | Step-by-Step Guide",
-    author: "Priya Sharma",
-    authorTitle: "Personal Finance Writer",
-    authorImage: "/authors/priya-sharma.jpg",
-    authorBio: "Priya Sharma is a SEBI-registered investment advisor with 12+ years of experience in mutual fund planning. She has helped 10,000+ investors achieve their financial goals through systematic investing.",
+    author: "MoneyCal Editorial Team",
+    authorTitle: "MoneyCal Editorial Team",
+    authorBio: "Written by the MoneyCal editorial team. Figures come from official sources linked in the article; check them before you act.",
     
     metaDescription: "SIP Calculator 2025: Calculate your mutual fund SIP returns, plan monthly investments, and maximize wealth creation. Use our advanced SIP Calculator with inflation adjustment and goal-based planning.",
     
@@ -291,10 +289,9 @@ export const optimizedBlogPosts: EnhancedBlogPost[] = [
     id: "home-loan-emi-calculator-2025",
     slug: "home-loan-emi-calculator-interest-rates-2025",
     title: "Home Loan EMI Calculator 2025: Compare Interest Rates, Calculate EMI & Save ₹5 Lakhs | Complete Guide",
-    author: "Amit Verma",
-    authorTitle: "Home Loan Specialist & Real Estate Finance Expert",
-    authorImage: "/authors/amit-verma.jpg",
-    authorBio: "Amit Verma is a certified home loan specialist with 18+ years of experience in real estate finance. He has helped 25,000+ families secure affordable home loans and save crores in interest.",
+    author: "MoneyCal Editorial Team",
+    authorTitle: "MoneyCal Editorial Team",
+    authorBio: "Written by the MoneyCal editorial team. Figures come from official sources linked in the article; check them before you act.",
     
     metaDescription: "Home Loan EMI Calculator 2025: Calculate accurate EMI, compare interest rates across 50+ banks, and learn prepayment strategies to save ₹5+ lakhs. Get expert guidance on home loan planning.",
     

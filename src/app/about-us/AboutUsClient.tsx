@@ -250,13 +250,11 @@ const AboutUs: React.FC = () => {
             <h2 className="text-4xl font-bold text-gray-900 mb-8">Why Trust MoneyCal?</h2>
             <div className="space-y-4">
               {[
-                'All calculators verified by Chartered Accountants and financial experts',
-                'Updated within 24 hours of any tax rate or GST slab changes',
-                'Over 1 million satisfied users across India',
-                'Zero data collection - no personal information stored',
+                'Formulas follow the published rules (Income Tax Act, RBI, scheme notifications) and the core ones are covered by automated tests',
+                'Rates and slabs are updated after official announcements',
+                'No sign-up needed - calculator inputs stay in your browser',
                 'Open-source calculation logic - complete transparency',
-                'Regular security audits and updates',
-                'Compliance with all Indian financial regulations',
+                'Educational tools, not investment advice - we point you to official sources',
                 'Free forever - no premium tiers or hidden costs'
               ].map((point, index) => (
                 <motion.div
@@ -290,7 +288,7 @@ const AboutUs: React.FC = () => {
               {[
                 {
                   role: 'Financial Experts',
-                  description: 'Chartered Accountants, tax consultants, and investment advisors ensuring accuracy',
+                  description: 'Writers and developers who check formulas against official rules and worked examples',
                   icon: Award,
                   color: 'from-blue-500 to-indigo-600'
                 },

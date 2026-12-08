@@ -59,10 +59,9 @@ const HelpCenter: React.FC = () => {
       • Interest rates: PPF, NPS, FD rates updated quarterly<br/>
       • Market data: Real-time or daily updates (where applicable)<br/><br/>
       <strong>Verification Process:</strong><br/>
-      • All formulas reviewed by Chartered Accountants<br/>
       • Cross-verified with official government sources<br/>
       • User feedback incorporated for improvements<br/>
-      • Regular audits every quarter<br/><br/>
+<br/>
       <strong>Sources We Use:</strong><br/>
       • Income Tax Department (incometax.gov.in)<br/>
       • GST Portal (gst.gov.in)<br/>
@@ -152,7 +151,6 @@ const HelpCenter: React.FC = () => {
       question: 'Can I trust the calculations? Are there any errors?',
       answer: `<strong>Quality Assurance:</strong><br/><br/>
       <strong>Our Verification Process:</strong><br/>
-      • All formulas verified by Chartered Accountants<br/>
       • Tested against official government calculators<br/>
       • Cross-checked with banking calculators<br/>
       • User feedback incorporated continuously<br/>
