@@ -13,6 +13,7 @@ const CreditLimit: React.FC = () => {
         category="credit-cards"
         currentLesson="credit-limit"
         breadcrumb={['Learn', 'Credit Cards', 'Credit Limit']}
+        pageTitle="Credit Cards: Credit Limit"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const CreditLimit: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Your Credit Limit = Your Financial Power!</h3>
           <p className="text-gray-700">
                 Understanding credit limits helps you manage finances better and improve credit score. Learn how limits are set, 
-                how to increase them, and optimal utilization strategies! ????
+                how to increase them, and optimal utilization strategies! 💳📈
               </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const CreditLimit: React.FC = () => {
         {/* What is Credit Limit */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            What is Credit Limit? (??????? ????? ???? ???)
+            What is Credit Limit? (क्रेडिट लिमिट क्या है?)
           </h2>
 
           <div className="bg-gradient-to-br from-green-50 to-emerald-100 border-2 border-green-400 rounded-xl p-6">
@@ -45,7 +46,7 @@ const CreditLimit: React.FC = () => {
               <div className="bg-green-50 p-4 rounded">
                 <p className="font-bold text-gray-900 mb-2">Real Example:</p>
                 <p className="text-sm text-gray-700">
-                  If your credit limit is <strong>?1,00,000</strong>, you can spend up to ?1 lakh on the card. 
+                  If your credit limit is <strong>₹1,00,000</strong>, you can spend up to ₹1 lakh on the card.
                   Once you reach this limit, card will be declined unless you make a payment.
                 </p>
               </div>
@@ -55,19 +56,19 @@ const CreditLimit: React.FC = () => {
               <div className="bg-blue-50 p-4 rounded-lg">
                 <p className="font-bold text-blue-900 mb-2">? What You Can Do:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� Spend up to the limit amount</li>
-                  <li>� Pay back and spend again (revolving credit)</li>
-                  <li>� Build credit history with responsible use</li>
-                  <li>� Request limit increase after 6 months</li>
+                  <li>• Spend up to the limit amount</li>
+                  <li>• Pay back and spend again (revolving credit)</li>
+                  <li>• Build credit history with responsible use</li>
+                  <li>• Request limit increase after 6 months</li>
                 </ul>
               </div>
               <div className="bg-orange-50 p-4 rounded-lg">
-                <p className="font-bold text-orange-900 mb-2">?? What You Cannot Do:</p>
+                <p className="font-bold text-orange-900 mb-2">⚠️ What You Cannot Do:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� Spend beyond the limit (card declined)</li>
-                  <li>� Guaranteed limit increase (bank decides)</li>
-                  <li>� Transfer limit between cards</li>
-                  <li>� Withdraw full limit as cash (different limit)</li>
+                  <li>• Spend beyond the limit (card declined)</li>
+                  <li>• Guaranteed limit increase (bank decides)</li>
+                  <li>• Transfer limit between cards</li>
+                  <li>• Withdraw full limit as cash (different limit)</li>
                 </ul>
               </div>
             </div>
@@ -77,7 +78,7 @@ const CreditLimit: React.FC = () => {
         {/* How Credit Limits are Decided */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            How Banks Decide Your Credit Limit (????? ???? ?? ???? ??)
+            How Banks Decide Your Credit Limit (लिमिट कैसे तय होती है)
           </h2>
 
           <div className="bg-white border-2 border-purple-400 rounded-xl p-6">
@@ -94,10 +95,10 @@ const CreditLimit: React.FC = () => {
                 </div>
                 <div className="bg-white p-3 rounded text-gray-700 text-sm">
                   <p className="mb-2"><strong>Typical Formula:</strong></p>
-                  <p className="font-mono bg-blue-50 p-2 rounded">Credit Limit = 2-5� Monthly Income (Salaried)</p>
+                  <p className="font-mono bg-blue-50 p-2 rounded">Credit Limit = 2-5× Monthly Income (Salaried)</p>
                   <p className="font-mono bg-blue-50 p-2 rounded mt-1">Credit Limit = 10-15% of Annual Income (Self-employed)</p>
                   <p className="mt-2 text-xs text-gray-600">
-                    Example: ?50,000/month salary ? ?1-2.5 lakh limit typically
+                    Example: ₹50,000/month salary → ₹1-2.5 lakh limit typically
                   </p>
                 </div>
               </div>
@@ -110,15 +111,15 @@ const CreditLimit: React.FC = () => {
                 <div className="grid md:grid-cols-3 gap-2 text-sm">
                   <div className="bg-white p-2 rounded text-center">
                     <p className="font-bold text-green-700">750-900</p>
-                    <p className="text-xs text-gray-600">5-10� income</p>
+                    <p className="text-xs text-gray-600">5-10× income</p>
                   </div>
                   <div className="bg-white p-2 rounded text-center">
                     <p className="font-bold text-blue-700">700-749</p>
-                    <p className="text-xs text-gray-600">3-5� income</p>
+                    <p className="text-xs text-gray-600">3-5× income</p>
                   </div>
                   <div className="bg-white p-2 rounded text-center">
                     <p className="font-bold text-yellow-700">650-699</p>
-                    <p className="text-xs text-gray-600">2-3� income</p>
+                    <p className="text-xs text-gray-600">2-3× income</p>
                   </div>
                 </div>
               </div>
@@ -129,10 +130,10 @@ const CreditLimit: React.FC = () => {
                   <p className="font-bold text-lg text-gray-900">3. Employment Stability</p>
                 </div>
                 <div className="text-sm text-gray-700">
-                  <p>� Working 2+ years ? Higher limit</p>
-                  <p>� Frequent job changes ? Lower limit</p>
-                  <p>� Permanent job ? Better than contract</p>
-                  <p>� Reputed company ? Additional benefit</p>
+                  <p>• Working 2+ years → Higher limit</p>
+                  <p>• Frequent job changes → Lower limit</p>
+                  <p>• Permanent job → Better than contract</p>
+                  <p>• Reputed company → Additional benefit</p>
                 </div>
               </div>
 
@@ -142,11 +143,11 @@ const CreditLimit: React.FC = () => {
                   <p className="font-bold text-lg text-gray-900">4. Existing Debt (Debt-to-Income Ratio)</p>
                 </div>
                 <div className="bg-white p-3 rounded text-sm">
-                  <p className="text-gray-700 mb-2"><strong>Formula:</strong> Total Monthly Debt � Monthly Income</p>
+                  <p className="text-gray-700 mb-2"><strong>Formula:</strong> Total Monthly Debt ÷ Monthly Income</p>
                   <div className="space-y-1">
-                    <p className="text-green-700">� Below 30% ? High limit possible</p>
-                    <p className="text-yellow-700">� 30-40% ? Moderate limit</p>
-                    <p className="text-red-700">� Above 40% ? Low limit or rejection</p>
+                    <p className="text-green-700">• Below 30% → High limit possible</p>
+                    <p className="text-yellow-700">• 30-40% → Moderate limit</p>
+                    <p className="text-red-700">• Above 40% → Low limit or rejection</p>
                   </div>
                 </div>
               </div>
@@ -157,10 +158,10 @@ const CreditLimit: React.FC = () => {
                   <p className="font-bold text-lg text-gray-900">5. Relationship with Bank</p>
                 </div>
                 <div className="text-sm text-gray-700">
-                  <p>� Existing customer (savings/FD) ? +20-30% limit</p>
-                  <p>� Salary account holder ? Better limits</p>
-                  <p>� High account balance ? Preferential treatment</p>
-                  <p>� New customer ? Lower initial limit</p>
+                  <p>• Existing customer (savings/FD) → +20-30% limit</p>
+                  <p>• Salary account holder → Better limits</p>
+                  <p>• High account balance → Preferential treatment</p>
+                  <p>• New customer → Lower initial limit</p>
                 </div>
               </div>
 
@@ -170,10 +171,10 @@ const CreditLimit: React.FC = () => {
                   <p className="font-bold text-lg text-gray-900">6. Credit History Length</p>
                 </div>
                 <div className="text-sm text-gray-700">
-                  <p>� No credit history ? Lower limit (?25-50K)</p>
-                  <p>� 1-2 years history ? Moderate (?50K-1L)</p>
-                  <p>� 3-5 years history ? Good (?1-3L)</p>
-                  <p>� 5+ years history ? Excellent (?3L+)</p>
+                  <p>• No credit history → Lower limit (₹25-50K)</p>
+                  <p>• 1-2 years history → Moderate (₹50K-1L)</p>
+                  <p>• 3-5 years history → Good (₹1-3L)</p>
+                  <p>• 5+ years history → Excellent (₹3L+)</p>
                 </div>
               </div>
 
@@ -183,10 +184,10 @@ const CreditLimit: React.FC = () => {
                   <p className="font-bold text-lg text-gray-900">7. Payment History</p>
                 </div>
                 <div className="text-sm text-gray-700">
-                  <p>� Always paid on time ? Maximum limit</p>
-                  <p>� Occasional late payments ? Reduced limit</p>
-                  <p>� Defaults/Settlements ? Minimal limit</p>
-                  <p>� Full payment history ? Better than minimum</p>
+                  <p>• Always paid on time → Maximum limit</p>
+                  <p>• Occasional late payments → Reduced limit</p>
+                  <p>• Defaults/Settlements → Minimal limit</p>
+                  <p>• Full payment history → Better than minimum</p>
                 </div>
               </div>
 
@@ -196,10 +197,10 @@ const CreditLimit: React.FC = () => {
                   <p className="font-bold text-lg text-gray-900">8. Assets Owned</p>
                 </div>
                 <div className="text-sm text-gray-700">
-                  <p>� Property ownership ? Higher confidence</p>
-                  <p>� Investments (FDs, MFs, stocks) ? Better limit</p>
-                  <p>� Vehicle ownership ? Positive factor</p>
-                  <p>� No assets ? Lower initial limit</p>
+                  <p>• Property ownership → Higher confidence</p>
+                  <p>• Investments (FDs, MFs, stocks) → Better limit</p>
+                  <p>• Vehicle ownership → Positive factor</p>
+                  <p>• No assets → Lower initial limit</p>
                 </div>
               </div>
             </div>
@@ -215,19 +216,19 @@ const CreditLimit: React.FC = () => {
           <div className="bg-gradient-to-br from-blue-50 to-cyan-100 border-2 border-blue-400 rounded-xl p-6">
             <div className="space-y-4">
               <div className="bg-white p-5 rounded-lg border-2 border-blue-300">
-                <h4 className="font-bold text-lg text-gray-900 mb-3">1. Purchase Limit (??????? ?????)</h4>
+                <h4 className="font-bold text-lg text-gray-900 mb-3">1. Purchase Limit (खरीदारी लिमिट)</h4>
                 <p className="text-sm text-gray-700 mb-2">
                   Maximum amount you can spend on purchases (shopping, dining, bills, etc.)
                 </p>
                 <div className="bg-blue-50 p-3 rounded">
                   <p className="text-sm text-gray-800">
-                    <strong>Example:</strong> If total limit is ?1 lakh, you can spend up to ?1 lakh on purchases.
+                    <strong>Example:</strong> If total limit is ₹1 lakh, you can spend up to ₹1 lakh on purchases.
                   </p>
                 </div>
               </div>
 
               <div className="bg-white p-5 rounded-lg border-2 border-orange-300">
-                <h4 className="font-bold text-lg text-gray-900 mb-3">2. Cash Advance Limit (??? ?????? ?????)</h4>
+                <h4 className="font-bold text-lg text-gray-900 mb-3">2. Cash Advance Limit (नकद निकासी लिमिट)</h4>
                 <p className="text-sm text-gray-700 mb-2">
                   Maximum cash you can withdraw from ATM using credit card
                 </p>
@@ -236,10 +237,10 @@ const CreditLimit: React.FC = () => {
                     <strong>Typically:</strong> 20-40% of total limit
                   </p>
                   <p className="text-sm text-gray-800">
-                    <strong>Example:</strong> ?1 lakh total limit ? ?20-40K cash withdrawal limit
+                    <strong>Example:</strong> ₹1 lakh total limit → ₹20-40K cash withdrawal limit
                   </p>
                   <p className="text-xs text-red-600 mt-2">
-                    ?? Avoid cash withdrawal - 2.5% fee + 42% interest from day 1!
+                    ⚠️ Avoid cash withdrawal - 2.5% fee + 42% interest from day 1!
                   </p>
                 </div>
               </div>
@@ -254,10 +255,10 @@ const CreditLimit: React.FC = () => {
                     <strong>Typically:</strong> 5-10% over limit allowed
                   </p>
                   <p className="text-sm text-gray-800">
-                    <strong>Fee:</strong> ?500-600 over-limit charge
+                    <strong>Fee:</strong> ₹500-600 over-limit charge
                   </p>
                   <p className="text-xs text-yellow-600 mt-2">
-                    ?? Better to avoid - pay dues and then spend
+                    ⚠️ Better to avoid - pay dues and then spend
                   </p>
                 </div>
               </div>
@@ -268,7 +269,7 @@ const CreditLimit: React.FC = () => {
         {/* Credit Utilization Ratio */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Credit Utilization Ratio - Most Important! (????? ??????)
+            Credit Utilization Ratio - Most Important! (उपयोग अनुपात)
           </h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-400 rounded-xl p-6">
@@ -278,7 +279,7 @@ const CreditLimit: React.FC = () => {
               <p className="font-bold text-gray-900 mb-3 text-lg">Formula:</p>
               <div className="bg-purple-50 p-4 rounded border-2 border-purple-400">
                 <p className="text-center text-lg font-mono text-gray-900 mb-2">
-                  Credit Utilization = (Outstanding Balance � Credit Limit) � 100
+                  Credit Utilization = (Outstanding Balance ÷ Credit Limit) × 100
                 </p>
                 <p className="text-center text-sm text-gray-600">
                   Keep this below 30% for best credit score!
@@ -296,7 +297,7 @@ const CreditLimit: React.FC = () => {
                   <div className="text-3xl">??</div>
                 </div>
                 <div className="bg-white p-3 rounded text-gray-700 text-sm mt-2">
-                  <p><strong>Example:</strong> ?30,000 used of ?1,00,000 limit = 30% utilization</p>
+                  <p><strong>Example:</strong> ₹30,000 used of ₹1,00,000 limit = 30% utilization</p>
                   <p className="text-green-700 font-bold">Impact: Boosts credit score by 50-100 points!</p>
                 </div>
               </div>
@@ -304,13 +305,13 @@ const CreditLimit: React.FC = () => {
               <div className="bg-gradient-to-r from-yellow-400 to-orange-500 p-4 rounded-lg text-white">
                 <div className="flex justify-between items-center">
                   <div>
-                    <p className="font-bold text-lg">30-50% Utilization ??</p>
+                    <p className="font-bold text-lg">30-50% Utilization ⚠️</p>
                     <p className="text-sm text-yellow-100">Fair - Try to reduce</p>
                   </div>
                   <div className="text-3xl">??</div>
                 </div>
                 <div className="bg-white p-3 rounded text-gray-700 text-sm mt-2">
-                  <p><strong>Example:</strong> ?40,000 used of ?1,00,000 limit = 40% utilization</p>
+                  <p><strong>Example:</strong> ₹40,000 used of ₹1,00,000 limit = 40% utilization</p>
                   <p className="text-orange-700 font-bold">Impact: Neutral to slightly negative on score</p>
                 </div>
               </div>
@@ -324,19 +325,19 @@ const CreditLimit: React.FC = () => {
                   <div className="text-3xl">??</div>
                 </div>
                 <div className="bg-white p-3 rounded text-gray-700 text-sm mt-2">
-                  <p><strong>Example:</strong> ?80,000 used of ?1,00,000 limit = 80% utilization</p>
+                  <p><strong>Example:</strong> ₹80,000 used of ₹1,00,000 limit = 80% utilization</p>
                   <p className="text-red-700 font-bold">Impact: Drops score by 50-100 points!</p>
                 </div>
               </div>
             </div>
 
             <div className="mt-4 p-4 bg-blue-100 rounded-lg border-2 border-blue-400">
-              <p className="font-bold text-gray-900 mb-2">?? Pro Tips to Maintain Low Utilization:</p>
+              <p className="font-bold text-gray-900 mb-2">💡 Pro Tips to Maintain Low Utilization:</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>� Pay before statement generation date (not just due date)</li>
-                <li>� Request credit limit increase (lowers utilization automatically)</li>
-                <li>� Use multiple cards to spread spending</li>
-                <li>� Pay mid-month + end of month to keep balance low</li>
+                <li>• Pay before statement generation date (not just due date)</li>
+                <li>• Request credit limit increase (lowers utilization automatically)</li>
+                <li>• Use multiple cards to spread spending</li>
+                <li>• Pay mid-month + end of month to keep balance low</li>
               </ul>
             </div>
           </div>
@@ -345,7 +346,7 @@ const CreditLimit: React.FC = () => {
         {/* How to Increase Credit Limit */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            How to Increase Your Credit Limit (????? ???? ??????)
+            How to Increase Your Credit Limit (लिमिट कैसे बढ़ाएं)
           </h2>
 
           <div className="bg-white border-2 border-green-400 rounded-xl p-6">
@@ -423,9 +424,9 @@ const CreditLimit: React.FC = () => {
                   Higher credit score = automatic limit increases. Focus on improving score:
                 </p>
                 <ul className="text-xs text-gray-600 mt-2 space-y-1">
-                  <li>� Pay all loans/EMIs on time</li>
-                  <li>� Keep credit utilization under 30%</li>
-                  <li>� Don't apply for multiple cards simultaneously</li>
+                  <li>• Pay all loans/EMIs on time</li>
+                  <li>• Keep credit utilization under 30%</li>
+                  <li>• Don't apply for multiple cards simultaneously</li>
                 </ul>
               </div>
 
@@ -438,9 +439,9 @@ const CreditLimit: React.FC = () => {
                   After 6 months of good usage, call and request increase. Be prepared with:
                 </p>
                 <ul className="text-xs text-gray-700 space-y-1">
-                  <li>� Current income details</li>
-                  <li>� Reason for increase (travel, large purchase planned)</li>
-                  <li>� Latest ITR/salary slips if asked</li>
+                  <li>• Current income details</li>
+                  <li>• Reason for increase (travel, large purchase planned)</li>
+                  <li>• Latest ITR/salary slips if asked</li>
                 </ul>
                 <div className="bg-white p-2 rounded text-xs text-blue-700 mt-2">
                   Success rate: 60-70% if all criteria met!
@@ -502,7 +503,7 @@ const CreditLimit: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-score/how-calculated" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-green-200">
                 <p className="font-semibold text-green-600 mb-1">How Credit Score Calculated</p>
@@ -526,11 +527,11 @@ const CreditLimit: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Credit limit = Maximum spend allowed, typically 2-5� monthly income for salaried</span>
+              <span className="text-gray-800">Credit limit = Maximum spend allowed, typically 2-5× monthly income for salaried</span>
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -557,7 +558,7 @@ const CreditLimit: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Master Your Credit Limit! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Master Your Credit Limit! 📈</h2>
           <p className="text-blue-100 mb-6">
             Use these strategies to get higher limits and maintain perfect utilization ratio!
           </p>

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './EMICalculatorGuideClient';
 
 export const metadata: Metadata = {
-  title: 'EMICalculator Guide',
-  description: "Explore EMICalculator Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Home Loans: EMI Calculator',
+  description: "Home Loans: EMI Calculator — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/emicalculator-guide/'
   }

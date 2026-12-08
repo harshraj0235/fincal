@@ -42,6 +42,7 @@ const EMICalculatorGuide: React.FC = () => {
         category="home-loans"
         currentLesson="emi-calculator-guide"
         breadcrumb={['Learn', 'Home Loans', 'EMI Calculator']}
+        pageTitle="Home Loans: EMI Calculator"
       >
         {/* What is EMI */}
         <section className="mb-12">

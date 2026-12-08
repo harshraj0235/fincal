@@ -13,6 +13,7 @@ const DisputeErrors: React.FC = () => {
         category="credit-score"
         currentLesson="dispute-errors"
         breadcrumb={['Learn', 'Credit Score', 'Dispute Errors']}
+        pageTitle="Credit Score: Dispute Errors"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-orange-50 to-red-50 border-l-4 border-orange-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const DisputeErrors: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">30% of Credit Reports Have Errors - Fix Them!</h3>
           <p className="text-gray-700">
                 Wrong loan entries, incorrect late payments, identity theft - errors can cost you lakhs in higher interest rates! 
-                Learn how to spot and fix them in 30 days. ???
+                Learn how to spot and fix them in 30 days. 🔍✅
           </p>
         </div>
           </div>
@@ -31,7 +32,7 @@ const DisputeErrors: React.FC = () => {
         {/* Common Errors */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            10 Most Common Credit Report Errors (??????? ???????)
+            10 Most Common Credit Report Errors (सामान्य गलतियां)
           </h2>
 
           <div className="bg-white border-2 border-purple-400 rounded-xl p-6">
@@ -42,10 +43,10 @@ const DisputeErrors: React.FC = () => {
                 { error: "Wrong Payment Status", example: "Shows late when you paid on time", impact: "Very High" },
                 { error: "Closed Accounts Showing as Open", example: "Loan fully paid but still showing active", impact: "Medium" },
                 { error: "Duplicate Accounts", example: "Same loan listed twice", impact: "High" },
-                { error: "Incorrect Credit Limit", example: "?50K limit shown as ?25K", impact: "Medium" },
+                { error: "Incorrect Credit Limit", example: "₹50K limit shown as ₹25K", impact: "Medium" },
                 { error: "Wrong Ownership Type", example: "Joint account shown as individual or vice versa", impact: "Medium" },
                 { error: "Outdated Information", example: "Old defaults still showing after 7 years", impact: "Very High" },
-                { error: "Incorrect Balance Amount", example: "Shows ?50K outstanding when it's ?10K", impact: "High" },
+                { error: "Incorrect Balance Amount", example: "Shows ₹50K outstanding when it's ₹10K", impact: "High" },
                 { error: "Account Not Updated After Closure", example: "Paid & closed but report doesn't reflect", impact: "High" }
               ].map((item, idx) => (
                 <div key={idx} className="bg-blue-50 p-3 rounded-lg">
@@ -69,7 +70,7 @@ const DisputeErrors: React.FC = () => {
         {/* Dispute Process */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Step-by-Step Dispute Process (????? ?????????)
+            Step-by-Step Dispute Process (विवाद प्रक्रिया)
           </h2>
 
           <div className="bg-white border-2 border-green-400 rounded-xl p-6">
@@ -89,9 +90,9 @@ const DisputeErrors: React.FC = () => {
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900 text-sm mb-2">Where to Get:</p>
                       <ul className="text-xs text-gray-700 space-y-1">
-                        <li>� CIBIL: <a href="https://www.cibil.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">www.cibil.com</a> (?550 or 1 free/year)</li>
-                        <li>� Experian: <a href="https://www.experian.in" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">www.experian.in</a></li>
-                        <li>� Free via: Paisabazaar, BankBazaar, OneScore</li>
+                        <li>• CIBIL: <a href="https://www.cibil.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">www.cibil.com</a> (₹550 or 1 free/year)</li>
+                        <li>• Experian: <a href="https://www.experian.in" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">www.experian.in</a></li>
+                        <li>• Free via: Paisabazaar, BankBazaar, OneScore</li>
                       </ul>
                     </div>
                   </div>
@@ -111,10 +112,10 @@ const DisputeErrors: React.FC = () => {
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900 text-sm mb-2">Gather Proof:</p>
                       <ul className="text-xs text-gray-700 space-y-1">
-                        <li>� Payment receipts (if shows late but you paid on time)</li>
-                        <li>� Loan closure certificate (if shows open but closed)</li>
-                        <li>� Bank statements (showing payments made)</li>
-                        <li>� Police report (if identity theft/fraud)</li>
+                        <li>• Payment receipts (if shows late but you paid on time)</li>
+                        <li>• Loan closure certificate (if shows open but closed)</li>
+                        <li>• Bank statements (showing payments made)</li>
+                        <li>• Police report (if identity theft/fraud)</li>
                       </ul>
                     </div>
                   </div>
@@ -165,10 +166,10 @@ const DisputeErrors: React.FC = () => {
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900 text-sm mb-2">Timeline:</p>
                       <ul className="text-xs text-gray-700 space-y-1">
-                        <li>� Bureau forwards dispute to lender: 3-5 days</li>
-                        <li>� Lender investigates: 15-20 days</li>
-                        <li>� Bureau updates report: 5-7 days</li>
-                        <li>� <strong>Total: Maximum 30 days by law</strong></li>
+                        <li>• Bureau forwards dispute to lender: 3-5 days</li>
+                        <li>• Lender investigates: 15-20 days</li>
+                        <li>• Bureau updates report: 5-7 days</li>
+                        <li>• <strong>Total: Maximum 30 days by law</strong></li>
                       </ul>
                     </div>
                   </div>
@@ -188,10 +189,10 @@ const DisputeErrors: React.FC = () => {
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900 text-sm mb-2">If Not Resolved:</p>
                       <ul className="text-xs text-gray-700 space-y-1">
-                        <li>� Contact lender directly with proof</li>
-                        <li>� File complaint with RBI Ombudsman</li>
-                        <li>� Legal notice to bureau/lender (last resort)</li>
-                        <li>� Add statement of dispute to report (your side of story)</li>
+                        <li>• Contact lender directly with proof</li>
+                        <li>• File complaint with RBI Ombudsman</li>
+                        <li>• Legal notice to bureau/lender (last resort)</li>
+                        <li>• Add statement of dispute to report (your side of story)</li>
                       </ul>
                     </div>
                   </div>
@@ -275,7 +276,7 @@ const DisputeErrors: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-score/check-score-free" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-blue-200">
                 <p className="font-semibold text-blue-600 mb-1">Check Score Free</p>
@@ -299,7 +300,7 @@ const DisputeErrors: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -330,7 +331,7 @@ const DisputeErrors: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-orange-500 to-red-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Fix Errors, Boost Score! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Fix Errors, Boost Score! 🔍</h2>
           <p className="text-orange-100 mb-6">
             Check your report now and dispute any errors you find!
           </p>

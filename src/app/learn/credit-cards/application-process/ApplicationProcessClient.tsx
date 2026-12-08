@@ -13,6 +13,7 @@ const ApplicationProcess: React.FC = () => {
         category="credit-cards"
         currentLesson="application-process"
         breadcrumb={['Learn', 'Credit Cards', 'Application Process']}
+        pageTitle="Credit Cards: Application Process"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-green-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const ApplicationProcess: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Get Your First Credit Card in 15 Minutes!</h3>
           <p className="text-gray-700">
                 Learn the complete credit card application process - from checking eligibility to getting approved. 
-                This step-by-step guide ensures you get the best card with highest approval chances! ???
+                This step-by-step guide ensures you get the best card with highest approval chances! 💳✨
           </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const ApplicationProcess: React.FC = () => {
         {/* Pre-Application Checklist */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Pre-Application Checklist (????? ?? ????)
+            Pre-Application Checklist (आवेदन से पहले)
           </h2>
 
           <div className="bg-gradient-to-br from-green-50 to-emerald-100 border-2 border-green-400 rounded-xl p-6">
@@ -48,10 +49,10 @@ const ApplicationProcess: React.FC = () => {
                     <strong>Minimum Required:</strong> 650+ for most cards
                   </p>
                   <ul className="text-xs text-gray-600 space-y-1">
-                    <li>� 750+: Premium cards (Infinia, Magnus)</li>
-                    <li>� 700+: Mid-range cards (Regalia, Millennia)</li>
-                    <li>� 650+: Basic cards (SimplyCLICK, Amazon Pay)</li>
-                    <li>� Below 650: Secured cards only</li>
+                    <li>• 750+: Premium cards (Infinia, Magnus)</li>
+                    <li>• 700+: Mid-range cards (Regalia, Millennia)</li>
+                    <li>• 650+: Basic cards (SimplyCLICK, Amazon Pay)</li>
+                    <li>• Below 650: Secured cards only</li>
                   </ul>
                   <p className="text-xs text-blue-600 mt-2">
                     Check free: <a href="/learn/credit-score/check-score-free" className="hover:underline">Paisabazaar, BankBazaar</a>
@@ -66,11 +67,11 @@ const ApplicationProcess: React.FC = () => {
                   <div className="space-y-2 text-sm text-gray-700">
                     <div className="bg-blue-50 p-2 rounded">
                       <p className="font-semibold text-gray-900">Salaried:</p>
-                      <p className="text-xs text-gray-600">?25K-50K/month (varies by card)</p>
+                      <p className="text-xs text-gray-600">₹25K-50K/month (varies by card)</p>
                     </div>
                     <div className="bg-purple-50 p-2 rounded">
                       <p className="font-semibold text-gray-900">Self-employed:</p>
-                      <p className="text-xs text-gray-600">?3-6 lakhs/year ITR</p>
+                      <p className="text-xs text-gray-600">₹3-6 lakhs/year ITR</p>
                     </div>
                   </div>
                 </div>
@@ -81,10 +82,10 @@ const ApplicationProcess: React.FC = () => {
                     <h4 className="font-bold text-gray-900">3. Age & Employment</h4>
                   </div>
                   <ul className="text-sm text-gray-700 space-y-1">
-                    <li>� Age: 21-65 years</li>
-                    <li>� Employment: 6+ months at current job</li>
-                    <li>� Indian citizen or NRI</li>
-                    <li>� No recent defaults or settlements</li>
+                    <li>• Age: 21-65 years</li>
+                    <li>• Employment: 6+ months at current job</li>
+                    <li>• Indian citizen or NRI</li>
+                    <li>• No recent defaults or settlements</li>
                   </ul>
                 </div>
               </div>
@@ -117,11 +118,11 @@ const ApplicationProcess: React.FC = () => {
                     <h4 className="font-bold text-gray-900">5. Prepare Documents</h4>
                   </div>
                   <ul className="text-sm text-gray-700 space-y-1">
-                    <li>� PAN card (mandatory)</li>
-                    <li>� Aadhaar card</li>
-                    <li>� Latest salary slip</li>
-                    <li>� Bank statements (3-6 months)</li>
-                    <li>� Address proof</li>
+                    <li>• PAN card (mandatory)</li>
+                    <li>• Aadhaar card</li>
+                    <li>• Latest salary slip</li>
+                    <li>• Bank statements (3-6 months)</li>
+                    <li>• Address proof</li>
                   </ul>
                 </div>
 
@@ -131,10 +132,10 @@ const ApplicationProcess: React.FC = () => {
                     <h4 className="font-bold text-gray-900">6. Check Existing Cards</h4>
                   </div>
                   <ul className="text-sm text-gray-700 space-y-1">
-                    <li>� Don't apply for multiple cards simultaneously</li>
-                    <li>� Wait 6 months between applications</li>
-                    <li>� Close unused cards before applying</li>
-                    <li>� Maintain low credit utilization</li>
+                    <li>• Don't apply for multiple cards simultaneously</li>
+                    <li>• Wait 6 months between applications</li>
+                    <li>• Close unused cards before applying</li>
+                    <li>• Maintain low credit utilization</li>
                   </ul>
                 </div>
               </div>
@@ -145,7 +146,7 @@ const ApplicationProcess: React.FC = () => {
         {/* Application Methods */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            How to Apply (????? ???? ????)
+            How to Apply (आवेदन कैसे करें)
           </h2>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -193,11 +194,11 @@ const ApplicationProcess: React.FC = () => {
               <div className="mt-4 p-3 bg-green-100 rounded border border-green-400">
                 <p className="font-bold text-green-900 text-sm mb-1">? Advantages:</p>
                 <ul className="text-xs text-gray-700 space-y-1">
-                  <li>� Faster processing (7-10 days)</li>
-                  <li>� 24/7 application</li>
-                  <li>� Real-time status tracking</li>
-                  <li>� Digital document upload</li>
-                  <li>� Instant eligibility check</li>
+                  <li>• Faster processing (7-10 days)</li>
+                  <li>• 24/7 application</li>
+                  <li>• Real-time status tracking</li>
+                  <li>• Digital document upload</li>
+                  <li>• Instant eligibility check</li>
                 </ul>
               </div>
             </div>
@@ -244,13 +245,13 @@ const ApplicationProcess: React.FC = () => {
               </div>
 
               <div className="mt-4 p-3 bg-yellow-100 rounded border border-yellow-400">
-                <p className="font-bold text-yellow-900 text-sm mb-1">?? Considerations:</p>
+                <p className="font-bold text-yellow-900 text-sm mb-1">⚠️ Considerations:</p>
                 <ul className="text-xs text-gray-700 space-y-1">
-                  <li>� Slower processing (10-15 days)</li>
-                  <li>� Physical document submission</li>
-                  <li>� Branch visit required</li>
-                  <li>� Manual verification process</li>
-                  <li>� Less convenient</li>
+                  <li>• Slower processing (10-15 days)</li>
+                  <li>• Physical document submission</li>
+                  <li>• Branch visit required</li>
+                  <li>• Manual verification process</li>
+                  <li>• Less convenient</li>
                 </ul>
               </div>
             </div>
@@ -260,7 +261,7 @@ const ApplicationProcess: React.FC = () => {
         {/* Step-by-Step Online Process */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Detailed Online Application Process (??????? ?????????)
+            Detailed Online Application Process (विस्तृत प्रक्रिया)
           </h2>
 
           <div className="bg-white border-2 border-gray-300 rounded-xl p-6">
@@ -281,26 +282,26 @@ const ApplicationProcess: React.FC = () => {
                         <div className="space-y-1">
                           <div className="bg-green-50 p-2 rounded">
                             <p className="font-bold text-gray-900">First-time Users:</p>
-                            <p className="text-gray-600">� Flipkart Axis Bank Credit Card</p>
-                            <p className="text-gray-600">� Amazon Pay ICICI Credit Card</p>
-                            <p className="text-gray-600">� SBI SimplyCLICK Credit Card</p>
+                            <p className="text-gray-600">• Flipkart Axis Bank Credit Card</p>
+                            <p className="text-gray-600">• Amazon Pay ICICI Credit Card</p>
+                            <p className="text-gray-600">• SBI SimplyCLICK Credit Card</p>
                           </div>
                           <div className="bg-blue-50 p-2 rounded">
                             <p className="font-bold text-gray-900">Cashback Lovers:</p>
-                            <p className="text-gray-600">� HDFC Millennia Credit Card</p>
-                            <p className="text-gray-600">� SBI Cashback Credit Card</p>
+                            <p className="text-gray-600">• HDFC Millennia Credit Card</p>
+                            <p className="text-gray-600">• SBI Cashback Credit Card</p>
                           </div>
                         </div>
                         <div className="space-y-1">
                           <div className="bg-purple-50 p-2 rounded">
                             <p className="font-bold text-gray-900">Travel Enthusiasts:</p>
-                            <p className="text-gray-600">� Axis Magnus Credit Card</p>
-                            <p className="text-gray-600">� HDFC Diners Black Credit Card</p>
+                            <p className="text-gray-600">• Axis Magnus Credit Card</p>
+                            <p className="text-gray-600">• HDFC Diners Black Credit Card</p>
                           </div>
                           <div className="bg-orange-50 p-2 rounded">
                             <p className="font-bold text-gray-900">Premium Users:</p>
-                            <p className="text-gray-600">� HDFC Infinia Credit Card</p>
-                            <p className="text-gray-600">� American Express Platinum</p>
+                            <p className="text-gray-600">• HDFC Infinia Credit Card</p>
+                            <p className="text-gray-600">• American Express Platinum</p>
                           </div>
                         </div>
                       </div>
@@ -323,17 +324,17 @@ const ApplicationProcess: React.FC = () => {
                       <p className="font-semibold text-gray-900 mb-2">Required Information:</p>
                       <div className="grid md:grid-cols-2 gap-3 text-sm">
                         <div className="space-y-1">
-                          <p className="text-gray-700">� Full Name (as per PAN)</p>
-                          <p className="text-gray-700">� Date of Birth</p>
-                          <p className="text-gray-700">� PAN Number</p>
-                          <p className="text-gray-700">� Mobile Number</p>
-                          <p className="text-gray-700">� Email Address</p>
+                          <p className="text-gray-700">• Full Name (as per PAN)</p>
+                          <p className="text-gray-700">• Date of Birth</p>
+                          <p className="text-gray-700">• PAN Number</p>
+                          <p className="text-gray-700">• Mobile Number</p>
+                          <p className="text-gray-700">• Email Address</p>
                         </div>
                         <div className="space-y-1">
-                          <p className="text-gray-700">� Current Address</p>
-                          <p className="text-gray-700">� Permanent Address</p>
-                          <p className="text-gray-700">� Marital Status</p>
-                          <p className="text-gray-700">� Mother's Maiden Name</p>
+                          <p className="text-gray-700">• Current Address</p>
+                          <p className="text-gray-700">• Permanent Address</p>
+                          <p className="text-gray-700">• Marital Status</p>
+                          <p className="text-gray-700">• Mother's Maiden Name</p>
                         </div>
                       </div>
                     </div>
@@ -356,21 +357,21 @@ const ApplicationProcess: React.FC = () => {
                         <div className="bg-blue-50 p-3 rounded">
                           <p className="font-bold text-gray-900 mb-1">For Salaried:</p>
                           <ul className="text-sm text-gray-700 space-y-1">
-                            <li>� Company name and address</li>
-                            <li>� Job designation</li>
-                            <li>� Monthly salary</li>
-                            <li>� Employment duration</li>
-                            <li>� Official email ID</li>
+                            <li>• Company name and address</li>
+                            <li>• Job designation</li>
+                            <li>• Monthly salary</li>
+                            <li>• Employment duration</li>
+                            <li>• Official email ID</li>
                           </ul>
                         </div>
                         <div className="bg-green-50 p-3 rounded">
                           <p className="font-bold text-gray-900 mb-1">For Self-employed:</p>
                           <ul className="text-sm text-gray-700 space-y-1">
-                            <li>� Business name and nature</li>
-                            <li>� Annual income (ITR)</li>
-                            <li>� Business address</li>
-                            <li>� Years in business</li>
-                            <li>� Bank statements</li>
+                            <li>• Business name and nature</li>
+                            <li>• Annual income (ITR)</li>
+                            <li>• Business address</li>
+                            <li>• Years in business</li>
+                            <li>• Bank statements</li>
                           </ul>
                         </div>
                       </div>
@@ -478,7 +479,7 @@ const ApplicationProcess: React.FC = () => {
         {/* Approval Timeline */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Approval Timeline (??????? ???)
+            Approval Timeline (अनुमोदन समय)
           </h2>
 
           <div className="bg-gradient-to-br from-yellow-50 to-orange-100 border-2 border-yellow-400 rounded-xl p-6">
@@ -542,13 +543,13 @@ const ApplicationProcess: React.FC = () => {
             </div>
 
             <div className="mt-4 p-4 bg-green-100 rounded border border-green-400">
-              <p className="font-bold text-gray-900 mb-2">?? Pro Tips for Faster Approval:</p>
+              <p className="font-bold text-gray-900 mb-2">💡 Pro Tips for Faster Approval:</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>� Apply during business hours (Monday-Friday)</li>
-                <li>� Ensure all documents are clear and complete</li>
-                <li>� Apply when your credit score is at its best</li>
-                <li>� Choose cards you're likely to qualify for</li>
-                <li>� Respond quickly to verification calls</li>
+                <li>• Apply during business hours (Monday-Friday)</li>
+                <li>• Ensure all documents are clear and complete</li>
+                <li>• Apply when your credit score is at its best</li>
+                <li>• Choose cards you're likely to qualify for</li>
+                <li>• Respond quickly to verification calls</li>
               </ul>
             </div>
           </div>
@@ -557,7 +558,7 @@ const ApplicationProcess: React.FC = () => {
         {/* Approval Tips */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Tips to Increase Approval Chances (??????? ?? ??????? ?????? ?? ?????)
+            Tips to Increase Approval Chances (अनुमोदन की संभावना बढ़ाने के टिप्स)
           </h2>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -626,7 +627,7 @@ const ApplicationProcess: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/eligibility-criteria" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-green-200">
                 <p className="font-semibold text-green-600 mb-1">Eligibility Criteria</p>
@@ -650,7 +651,7 @@ const ApplicationProcess: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -681,7 +682,7 @@ const ApplicationProcess: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-blue-500 to-green-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Ready to Apply? Let's Go! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Ready to Apply? Let's Go! 💳</h2>
           <p className="text-blue-100 mb-6">
             Now that you know the process, choose the right card and apply with confidence!
           </p>

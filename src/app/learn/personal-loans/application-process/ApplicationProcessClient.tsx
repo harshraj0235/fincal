@@ -13,6 +13,7 @@ const ApplicationProcess: React.FC = () => {
         category="personal-loans"
         currentLesson="application-process"
         breadcrumb={['Learn', 'Personal Loans', 'Application Process']}
+        pageTitle="Personal Loans: Application Process"
       >
         {/* Introduction */}
         <section className="mb-12">

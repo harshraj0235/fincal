@@ -4,7 +4,7 @@ import ClientComponent from './BestCreditCardsClient';
 
 export const metadata: Metadata = {
   title: 'Best Credit Cards',
-  description: "Explore Best Credit Cards on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Best Credit Cards — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/best-credit-cards/'
   }

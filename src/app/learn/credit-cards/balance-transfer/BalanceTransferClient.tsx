@@ -13,16 +13,17 @@ const BalanceTransfer: React.FC = () => {
         category="credit-cards"
         currentLesson="balance-transfer"
         breadcrumb={['Learn', 'Credit Cards', 'Balance Transfer']}
+        pageTitle="Credit Cards: Balance Transfer"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-green-50 to-blue-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
           <div className="flex items-start">
             <ArrowRightLeft className="h-6 w-6 text-green-600 mr-3 flex-shrink-0 mt-1" />
             <div>
-              <h3 className="font-bold text-lg text-gray-900 mb-2">Save ?10 Lakhs+ with Balance Transfer!</h3>
+              <h3 className="font-bold text-lg text-gray-900 mb-2">Save ₹10 Lakhs+ with Balance Transfer!</h3>
           <p className="text-gray-700">
                 Transfer high-interest credit card debt to lower rates and save thousands! This comprehensive guide shows exactly how to do it, 
-                which banks offer best rates, and common mistakes to avoid. ????
+                which banks offer best rates, and common mistakes to avoid. 💰📈
               </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const BalanceTransfer: React.FC = () => {
         {/* What is Balance Transfer */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            What is Credit Card Balance Transfer? (?????? ???????? ???? ???)
+            What is Credit Card Balance Transfer? (बैलेंस ट्रांसफर क्या है?)
           </h2>
 
           <div className="bg-gradient-to-br from-blue-50 to-cyan-100 border-2 border-blue-400 rounded-xl p-6 mb-6">
@@ -47,33 +48,33 @@ const BalanceTransfer: React.FC = () => {
                 <div className="bg-red-50 p-4 rounded border-2 border-red-300">
                   <p className="font-bold text-red-900 mb-2">? Current Situation:</p>
                   <div className="space-y-1 text-sm text-gray-700">
-                    <p>� HDFC Card: ?1,00,000 outstanding</p>
-                    <p>� Interest Rate: 42% per annum (3.5% monthly)</p>
-                    <p>� Monthly Interest: ?3,500</p>
-                    <p>� Annual Interest: ?42,000</p>
+                    <p>• HDFC Card: ₹1,00,000 outstanding</p>
+                    <p>• Interest Rate: 42% per annum (3.5% monthly)</p>
+                    <p>• Monthly Interest: ₹3,500</p>
+                    <p>• Annual Interest: ₹42,000</p>
                   </div>
                 </div>
 
                 <div className="bg-green-50 p-4 rounded border-2 border-green-300">
                   <p className="font-bold text-green-900 mb-2">? After Balance Transfer:</p>
                   <div className="space-y-1 text-sm text-gray-700">
-                    <p>� SBI Card: 0% interest for 12 months</p>
-                    <p>� Processing Fee: 2% (?2,000)</p>
-                    <p>� Monthly Payment: ?8,333 (?1,00,000 � 12)</p>
-                    <p>� Total Interest Saved: ?40,000 in first year!</p>
+                    <p>• SBI Card: 0% interest for 12 months</p>
+                    <p>• Processing Fee: 2% (₹2,000)</p>
+                    <p>• Monthly Payment: ₹8,333 (₹1,00,000 ÷ 12)</p>
+                    <p>• Total Interest Saved: ₹40,000 in first year!</p>
                   </div>
                 </div>
               </div>
             </div>
 
             <div className="bg-yellow-100 p-4 rounded-lg border-2 border-yellow-400 mt-4">
-              <p className="font-bold text-gray-900 mb-2">?? Key Benefits:</p>
+              <p className="font-bold text-gray-900 mb-2">💡 Key Benefits:</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>� Lower interest rate (0-15% vs 36-42%)</li>
-                <li>� Fixed repayment period (6-24 months)</li>
-                <li>� Single EMI instead of minimum payments</li>
-                <li>� Improve credit score (better utilization)</li>
-                <li>� Reduce financial stress</li>
+                <li>• Lower interest rate (0-15% vs 36-42%)</li>
+                <li>• Fixed repayment period (6-24 months)</li>
+                <li>• Single EMI instead of minimum payments</li>
+                <li>• Improve credit score (better utilization)</li>
+                <li>• Reduce financial stress</li>
               </ul>
             </div>
           </div>
@@ -82,7 +83,7 @@ const BalanceTransfer: React.FC = () => {
         {/* How It Works */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            How Balance Transfer Works (???? ??? ???? ??)
+            How Balance Transfer Works (कैसे काम करता है)
           </h2>
 
           <div className="bg-white border-2 border-purple-400 rounded-xl p-6">
@@ -100,10 +101,10 @@ const BalanceTransfer: React.FC = () => {
                     <div className="bg-white p-3 rounded border-2 border-purple-300">
                       <p className="font-semibold text-gray-900 mb-2">Best Options:</p>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� SBI Cards: 0% for 12 months</li>
-                        <li>� ICICI Cards: 1% for 12 months</li>
-                        <li>� HDFC Cards: 1.5% for 12 months</li>
-                        <li>� Axis Cards: 2% for 12 months</li>
+                        <li>• SBI Cards: 0% for 12 months</li>
+                        <li>• ICICI Cards: 1% for 12 months</li>
+                        <li>• HDFC Cards: 1.5% for 12 months</li>
+                        <li>• Axis Cards: 2% for 12 months</li>
                       </ul>
                     </div>
                   </div>
@@ -121,10 +122,10 @@ const BalanceTransfer: React.FC = () => {
                     <div className="bg-white p-3 rounded border-2 border-blue-300">
                       <p className="font-semibold text-gray-900 mb-2">Required Information:</p>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� Old card number</li>
-                        <li>� Outstanding amount</li>
-                        <li>� Old card bank details</li>
-                        <li>� Latest statement copy</li>
+                        <li>• Old card number</li>
+                        <li>• Outstanding amount</li>
+                        <li>• Old card bank details</li>
+                        <li>• Latest statement copy</li>
                       </ul>
                     </div>
                   </div>
@@ -142,10 +143,10 @@ const BalanceTransfer: React.FC = () => {
                     <div className="bg-white p-3 rounded border-2 border-green-300">
                       <p className="font-semibold text-gray-900 mb-2">Timeline:</p>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� Processing time: 7-15 working days</li>
-                        <li>� Old card gets paid automatically</li>
-                        <li>� New card shows transferred amount</li>
-                        <li>� EMI starts from next billing cycle</li>
+                        <li>• Processing time: 7-15 working days</li>
+                        <li>• Old card gets paid automatically</li>
+                        <li>• New card shows transferred amount</li>
+                        <li>• EMI starts from next billing cycle</li>
                       </ul>
                     </div>
                   </div>
@@ -163,10 +164,10 @@ const BalanceTransfer: React.FC = () => {
                     <div className="bg-white p-3 rounded border-2 border-orange-300">
                       <p className="font-semibold text-gray-900 mb-2">Benefits:</p>
                       <ul className="text-sm text-gray-700 space-y-1">
-                        <li>� Fixed monthly payment</li>
-                        <li>� Lower interest rate</li>
-                        <li>� Clear debt in defined period</li>
-                        <li>� Improve credit utilization ratio</li>
+                        <li>• Fixed monthly payment</li>
+                        <li>• Lower interest rate</li>
+                        <li>• Clear debt in defined period</li>
+                        <li>• Improve credit utilization ratio</li>
                       </ul>
                     </div>
                   </div>
@@ -179,7 +180,7 @@ const BalanceTransfer: React.FC = () => {
         {/* Best Balance Transfer Offers */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Best Balance Transfer Offers 2024 (???? ????? ???)
+            Best Balance Transfer Offers 2024 (सबसे अच्छे ऑफर)
           </h2>
 
           <div className="bg-gradient-to-br from-green-50 to-emerald-100 border-2 border-green-400 rounded-xl p-6">
@@ -239,11 +240,11 @@ const BalanceTransfer: React.FC = () => {
             <div className="mt-4 p-4 bg-yellow-100 border-2 border-yellow-400 rounded-lg">
               <p className="font-bold text-gray-900 mb-2">?? Important Notes:</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>� Offers change frequently - check current rates</li>
-                <li>� Processing fee is one-time, added to transferred amount</li>
-                <li>� After promotional period, normal interest rate applies</li>
-                <li>� Minimum transfer amount usually ?25,000</li>
-                <li>� Maximum transfer amount up to credit limit</li>
+                <li>• Offers change frequently - check current rates</li>
+                <li>• Processing fee is one-time, added to transferred amount</li>
+                <li>• After promotional period, normal interest rate applies</li>
+                <li>• Minimum transfer amount usually ₹25,000</li>
+                <li>• Maximum transfer amount up to credit limit</li>
               </ul>
             </div>
           </div>
@@ -252,11 +253,11 @@ const BalanceTransfer: React.FC = () => {
         {/* Savings Calculation */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Calculate Your Savings (??? ?? ????)
+            Calculate Your Savings (बचत की गणना)
           </h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-400 rounded-xl p-6">
-            <h3 className="text-xl font-bold text-gray-900 mb-4">Real Example: ?2 Lakhs Debt</h3>
+            <h3 className="text-xl font-bold text-gray-900 mb-4">Real Example: ₹2 Lakhs Debt</h3>
 
             <div className="space-y-4">
               <div className="bg-red-50 p-5 rounded-lg border-2 border-red-400">
@@ -265,7 +266,7 @@ const BalanceTransfer: React.FC = () => {
                   <div className="space-y-2 text-sm">
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Outstanding Amount:</p>
-                      <p className="font-bold text-red-700">?2,00,000</p>
+                      <p className="font-bold text-red-700">₹2,00,000</p>
                     </div>
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Interest Rate:</p>
@@ -273,13 +274,13 @@ const BalanceTransfer: React.FC = () => {
                     </div>
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Monthly Interest:</p>
-                      <p className="font-bold text-red-700">?7,000</p>
+                      <p className="font-bold text-red-700">₹7,000</p>
                     </div>
                   </div>
                   <div className="space-y-2 text-sm">
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">If paying minimum (5%):</p>
-                      <p className="font-bold text-red-700">?10,000/month</p>
+                      <p className="font-bold text-red-700">₹10,000/month</p>
                     </div>
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Time to clear:</p>
@@ -287,7 +288,7 @@ const BalanceTransfer: React.FC = () => {
                     </div>
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Total interest paid:</p>
-                      <p className="font-bold text-red-700">?8+ lakhs!</p>
+                      <p className="font-bold text-red-700">₹8+ lakhs!</p>
                     </div>
                   </div>
                 </div>
@@ -299,38 +300,38 @@ const BalanceTransfer: React.FC = () => {
                   <div className="space-y-2 text-sm">
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Transfer Amount:</p>
-                      <p className="font-bold text-gray-700">?2,00,000</p>
+                      <p className="font-bold text-gray-700">₹2,00,000</p>
                     </div>
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Processing Fee (2%):</p>
-                      <p className="font-bold text-gray-700">?4,000</p>
+                      <p className="font-bold text-gray-700">₹4,000</p>
                     </div>
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Total Amount:</p>
-                      <p className="font-bold text-gray-700">?2,04,000</p>
+                      <p className="font-bold text-gray-700">₹2,04,000</p>
                     </div>
                   </div>
                   <div className="space-y-2 text-sm">
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Monthly EMI (12 months):</p>
-                      <p className="font-bold text-green-700">?17,000</p>
+                      <p className="font-bold text-green-700">₹17,000</p>
                     </div>
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Total Payment:</p>
-                      <p className="font-bold text-green-700">?2,04,000</p>
+                      <p className="font-bold text-green-700">₹2,04,000</p>
                     </div>
                     <div className="bg-white p-3 rounded">
                       <p className="font-semibold text-gray-900">Interest Saved:</p>
-                      <p className="font-bold text-green-700">?6,96,000!</p>
+                      <p className="font-bold text-green-700">₹6,96,000!</p>
                     </div>
                   </div>
                 </div>
               </div>
 
               <div className="bg-gradient-to-r from-green-200 to-emerald-200 p-6 rounded-lg border-2 border-green-500">
-                <h4 className="font-bold text-gray-900 text-xl mb-3 text-center">?? Total Savings in First Year:</h4>
+                <h4 className="font-bold text-gray-900 text-xl mb-3 text-center">🎉 Total Savings in First Year:</h4>
                 <div className="text-center">
-                  <p className="text-4xl font-bold text-green-700 mb-2">?6,96,000</p>
+                  <p className="text-4xl font-bold text-green-700 mb-2">₹6,96,000</p>
                   <p className="text-lg text-gray-700">That's 6.96 lakhs saved just in the first year!</p>
                   <p className="text-sm text-gray-600 mt-2">Plus you clear the entire debt in just 12 months vs 10+ years!</p>
                 </div>
@@ -342,7 +343,7 @@ const BalanceTransfer: React.FC = () => {
         {/* Eligibility & Requirements */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Eligibility & Requirements (???????)
+            Eligibility & Requirements (पात्रता)
           </h2>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -367,7 +368,7 @@ const BalanceTransfer: React.FC = () => {
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-                  <span>Minimum outstanding: ?25,000</span>
+                  <span>Minimum outstanding: ₹25,000</span>
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -377,7 +378,7 @@ const BalanceTransfer: React.FC = () => {
             </div>
 
             <div className="bg-orange-50 border-2 border-orange-400 rounded-xl p-6">
-              <h3 className="font-bold text-lg text-gray-900 mb-4">?? Required Documents:</h3>
+              <h3 className="font-bold text-lg text-gray-900 mb-4">📋 Required Documents:</h3>
               <ul className="space-y-2 text-sm text-gray-700">
                 <li className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-orange-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -411,7 +412,7 @@ const BalanceTransfer: React.FC = () => {
         {/* Common Mistakes */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Common Mistakes to Avoid (??????? ? ????)
+            Common Mistakes to Avoid (गलतियां न करें)
           </h2>
 
           <div className="space-y-4">
@@ -470,11 +471,11 @@ const BalanceTransfer: React.FC = () => {
         {/* When NOT to Do Balance Transfer */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            When NOT to Do Balance Transfer (?? ? ????)
+            When NOT to Do Balance Transfer (कब न करें)
           </h2>
 
           <div className="bg-yellow-50 border-2 border-yellow-400 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Avoid Balance Transfer If:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">⚠️ Avoid Balance Transfer If:</h3>
 
             <div className="space-y-3">
               <div className="bg-white p-4 rounded border-2 border-yellow-300">
@@ -518,7 +519,7 @@ const BalanceTransfer: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/interest-rates-charges" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-red-200">
                 <p className="font-semibold text-red-600 mb-1">Interest Rates & Charges</p>
@@ -542,11 +543,11 @@ const BalanceTransfer: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Balance transfer can save ?6+ lakhs on ?2L debt in first year alone!</span>
+              <span className="text-gray-800">Balance transfer can save ₹6+ lakhs on ₹2L debt in first year alone!</span>
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -558,7 +559,7 @@ const BalanceTransfer: React.FC = () => {
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Requirements: Good credit score (650+), regular income, ?25K+ debt</span>
+              <span className="text-gray-800">Requirements: Good credit score (650+), regular income, ₹25K+ debt</span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -573,7 +574,7 @@ const BalanceTransfer: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-green-500 to-blue-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Start Saving Today! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Start Saving Today! 💰</h2>
           <p className="text-green-100 mb-6">
             Don't let high interest eat your money! Transfer your balance and save thousands in interest charges.
           </p>

@@ -16,7 +16,7 @@ export const recycledHomeDecorBlog: BlogPost = {
   authorImage: 'https://images.pexels.com/photos/3756678/pexels-photo-3756678.jpeg?auto=compress&cs=tinysrgb&w=150',
   authorBio: '8+ years in upcycling and sustainable products. Active advocate of Zero-waste movement.',
   coverImage: 'https://images.pexels.com/photos/3965543/pexels-photo-3965543.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Recycle waste into beautiful home decor items! ?1000 investment, ?25,000-45,000/month income. Eco-friendly, trending, unlimited creativity in business!',
+  excerpt: 'Recycle waste into beautiful home decor items! ₹1000 investment, ₹25,000-45,000/month income. Eco-friendly, trending, unlimited creativity in business!',
   categories: ['Small Business', 'Eco-Friendly', 'Upcycling', 'Home D?cor'],
   content: [
     {
@@ -77,7 +77,7 @@ export const recycledHomeDecorBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Painted Vases: ?10 bottle   ?250-400 vase',
+        'Painted Vases: ₹10 bottle   ₹250-400 vase',
         'Hanging Planters: Rope    ',
         'Candle Holders: Cut bottles',
         'Table Lamps: Wire   bulb add  ',
@@ -91,7 +91,7 @@ export const recycledHomeDecorBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Tote Bags: Jeans     (?5 cloth   ?300-500 bag)',
+        'Tote Bags: Jeans     (₹5 cloth   ₹300-500 bag)',
         'Cushion Covers: Old sarees/dresses  ',
         'Quilts: Fabric pieces   patch  ',
         'Rugs: T-shirts   cut  ',
@@ -133,7 +133,7 @@ export const recycledHomeDecorBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Coffee Tables: ?200 pallet   ?2000-3000 table',
+        'Coffee Tables: ₹200 pallet   ₹2000-3000 table',
         'Wall Shelves: Simple mounting',
         'Planters: Vertical garden',
         'Shoe Racks: Multi-tier',
@@ -160,16 +160,16 @@ export const recycledHomeDecorBlog: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Initial Investment (?1500):'
+      content: 'Initial Investment (₹1500):'
     },
     {
       type: 'list',
       items: [
-        'Paint: ?400 (acrylic, spray)',
-        'Glue & Adhesives: ?200',
-        'Tools: ?400 (scissors, cutter, drill)',
-        'Decorative Items: ?300 (ribbons, lace, buttons)',
-        'Varnish: ?200'
+        'Paint: ₹400 (acrylic, spray)',
+        'Glue & Adhesives: ₹200',
+        'Tools: ₹400 (scissors, cutter, drill)',
+        'Decorative Items: ₹300 (ribbons, lace, buttons)',
+        'Varnish: ₹200'
       ]
     },
     {
@@ -182,7 +182,7 @@ export const recycledHomeDecorBlog: BlogPost = {
         'Collection Sources:',
         '?       waste',
         '? Neighbors    ',
-        '? Scrap dealers (bulk   free/?1-2/kg)',
+        '? Scrap dealers (bulk   free/₹1-2/kg)',
         '? Society waste segregation',
         '? Offices (old files, newspapers)',
         '? Restaurants (glass bottles)',
@@ -202,27 +202,27 @@ export const recycledHomeDecorBlog: BlogPost = {
       items: [
         'Wine Bottle Vase:',
         '? Bottle: Free',
-        '? Paint: ?10',
-        '? Decorations: ?5',
-        '? Total Cost: ?15',
-        '? Selling Price: ?300-500',
-        '? Profit: ?285-485 (1900-3200% margin!)',
+        '• Paint: ₹10',
+        '• Decorations: ₹5',
+        '• Total Cost: ₹15',
+        '• Selling Price: ₹300-500',
+        '• Profit: ₹285-485 (1900-3200% margin!)',
         '',
         'Jeans Tote Bag:',
         '? Old jeans: Free',
-        '? Thread: ?5',
-        '? Decorations: ?10',
-        '? Total Cost: ?15',
-        '? Selling Price: ?400-600',
-        '? Profit: ?385-585',
+        '• Thread: ₹5',
+        '• Decorations: ₹10',
+        '• Total Cost: ₹15',
+        '• Selling Price: ₹400-600',
+        '• Profit: ₹385-585',
         '',
         'Wooden Pallet Coffee Table:',
-        '? Pallet: ?200',
-        '? Paint/Polish: ?150',
-        '? Hardware: ?100',
-        '? Total Cost: ?450',
-        '? Selling Price: ?2500-3500',
-        '? Profit: ?2050-3050'
+        '• Pallet: ₹200',
+        '• Paint/Polish: ₹150',
+        '• Hardware: ₹100',
+        '• Total Cost: ₹450',
+        '• Selling Price: ₹2500-3500',
+        '• Profit: ₹2050-3050'
       ]
     },
     {
@@ -233,16 +233,16 @@ export const recycledHomeDecorBlog: BlogPost = {
       type: 'list',
       items: [
         'Part-Time (20 small items/month):',
-        '? Profit per item: ?300',
-        '? Monthly: ?6,000',
+        '• Profit per item: ₹300',
+        '• Monthly: ₹6,000',
         '',
         'Regular (50 items + 5 furniture pieces):',
-        '? Small items: 50 ? ?300 = ?15,000',
-        '? Furniture: 5 ? ?2000 = ?10,000',
-        '? Total: ?25,000',
+        '• Small items: 50 × ₹300 = ₹15,000',
+        '• Furniture: 5 × ₹2000 = ₹10,000',
+        '• Total: ₹25,000',
         '',
         'Full-Time (100 items + 10 furniture):',
-        '? Monthly: ?50,000-70,000'
+        '• Monthly: ₹50,000-70,000'
       ]
     },
     {
@@ -319,7 +319,7 @@ export const recycledHomeDecorBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Bangalore   2021   lockdown   hobby       wine bottles   vases       Instagram   post  , 50,000 views  ! Orders flood      -  furniture         "ReCraft Studio" brand   Monthly ?60,000-80,000     3 helpers       Biggest satisfaction - environment   contribute       Customers   appreciate     "sustainability" factor     B2B   expand       - cafes   offices   supply!',
+      content: '     , Bangalore   2021   lockdown   hobby       wine bottles   vases       Instagram   post  , 50,000 views  ! Orders flood      -  furniture         "ReCraft Studio" brand   Monthly ₹60,000-80,000     3 helpers       Biggest satisfaction - environment   contribute       Customers   appreciate     "sustainability" factor     B2B   expand       - cafes   offices   supply!',
       author: '   , Bangalore'
     },
     {
@@ -397,7 +397,7 @@ export const recycledHomeDecorBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        '[PM Mudra Loan](/government-schemes): ?50,000-10  ',
+        '[PM Mudra Loan](/government-schemes): ₹50,000-10  ',
         'Swachh Bharat Mission: Waste management initiatives',
         'MSME Schemes: Sustainable business support',
         'Skill India: Upcycling training programs',

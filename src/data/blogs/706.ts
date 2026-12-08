@@ -8,7 +8,7 @@ const getCurrentDate = () => {
 
 export const stockPhotosBlog: BlogPost = {
   id: 706,
-  title: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month',
+  title: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month',
   slug: 'stock-photos-videos-selling-passive-income-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
@@ -42,38 +42,38 @@ export const stockPhotosBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Shutterstock: ?10-50 per download',
-        'Adobe Stock: ?20-80 per download',
-        'Getty Images: ?50-300 per download',
-        'iStock: ?15-60 per download'
+        'Shutterstock: ₹10-50 per download',
+        'Adobe Stock: ₹20-80 per download',
+        'Getty Images: ₹50-300 per download',
+        'iStock: ₹15-60 per download'
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ?20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Stock Photos & Videos Selling - Passive Income ₹20,000-80,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, stock photos & videos selling - passive income ?20,000-80,000/month becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, stock photos & videos selling - passive income ₹20,000-80,000/month becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'subheading',
       content: 'Monthly Potential:'
@@ -83,15 +83,15 @@ export const stockPhotosBlog: BlogPost = {
       items: [
         '100 Photos Uploaded:',
         '? Downloads: 50-100/month',
-        '? Earning: ?1,500-5,000',
+        '• Earning: ₹1,500-5,000',
         '',
         '500 Photos:',
         '? Downloads: 300-500/month',
-        '? Earning: ?9,000-25,000',
+        '• Earning: ₹9,000-25,000',
         '',
         '2000+ Photos (Professional Level):',
         '? Downloads: 1000-2000/month',
-        '? Earning: ?30,000-?1,00,000'
+        '• Earning: ₹30,000-₹1,00,000'
       ]
     },
     {
@@ -134,7 +134,7 @@ export const stockPhotosBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Bangalore   Hobby photographer   2021     stock photography       100 photos upload   Shutterstock   First month ?850 earning (excited  !)? Consistently upload       3000+ photos   Monthly $800-1200 (?65,000-?1,00,000) passive       active work   Traveling    , photos    , upload     Dream lifestyle!',
+      content: '     , Bangalore   Hobby photographer   2021     stock photography       100 photos upload   Shutterstock   First month ₹850 earning (excited  !)? Consistently upload       3000+ photos   Monthly $800-1200 (₹65,000-₹1,00,000) passive       active work   Traveling    , photos    , upload     Dream lifestyle!',
       author: '   , Bangalore'
     },
     {
@@ -151,7 +151,7 @@ export const stockPhotosBlog: BlogPost = {
         'Keywords: Proper tagging crucial  ',
         'Quality: Sharp, well-lit, professional',
         'Multiple Platforms: 5-7 platforms   simultaneous upload',
-        'Videos: Photos       (?100-500 per download)'
+        'Videos: Photos       (₹100-500 per download)'
       ]
     },
     {
@@ -176,7 +176,7 @@ export const stockPhotosBlog: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'Answer:  ! Modern phones (?15K+)   quality     Many successful contributors phone          '
+      content: 'Answer:  ! Modern phones (₹15K+)   quality     Many successful contributors phone          '
     },
     {
       type: 'subheading',

@@ -1,14 +1,13 @@
 import React from 'react';
 import { Metadata } from 'next';
-import ClientComponent from '../market/market-rates-hub/MarketRatesHubClient';
+import MetalRateGuide from '@/components/market/MetalRateGuide';
 
 export const metadata: Metadata = {
-  title: 'Gold Rate Today India - 22K & 24K Gold Price',
-  description: 'Check today\'s gold rate in India. 22K & 24K gold price per gram in Mumbai, Delhi, Bangalore, Chennai & all cities. Historical gold price chart & analysis.',
-  keywords: 'gold rate today, gold price today India, 22K gold rate, 24K gold rate, gold rate Mumbai, gold rate Delhi, gold price per gram',
+  title: 'Gold Rate Today in India: How It Is Set and Your Final Jewellery Bill',
+  description: "How India's daily gold rate is set, where to check the official benchmark, and a calculator for the final jewellery bill with making charges and 3% GST.",
   alternates: { canonical: 'https://moneycal.in/gold-rate/' }
 };
 
 export default function Page() {
-  return <ClientComponent />;
+  return <MetalRateGuide metal="gold" />;
 }

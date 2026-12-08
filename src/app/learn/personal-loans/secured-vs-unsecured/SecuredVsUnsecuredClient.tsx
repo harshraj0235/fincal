@@ -13,6 +13,7 @@ const SecuredVsUnsecured: React.FC = () => {
         category="personal-loans"
         currentLesson="secured-vs-unsecured"
         breadcrumb={['Learn', 'Personal Loans', 'Secured vs Unsecured']}
+        pageTitle="Personal Loans: Secured vs Unsecured"
       >
         {/* Introduction */}
         <section className="mb-12">

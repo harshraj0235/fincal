@@ -8,7 +8,7 @@ const getCurrentDate = () => {
 
 export const homeBeautyServiceBlog: BlogPost = {
   id: 696,
-  title: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month',
+  title: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month',
   slug: 'home-beauty-hair-cutting-service-business-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
@@ -16,7 +16,7 @@ export const homeBeautyServiceBlog: BlogPost = {
   authorImage: 'https://images.pexels.com/photos/3756678/pexels-photo-3756678.jpeg?auto=compress&cs=tinysrgb&w=150',
   authorBio: '12+ years in beauty parlor. Helped 300+ women setup home salon business.',
   coverImage: 'https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Start beauty and hair cutting service from home. Earn ?35,000-50,000/month! Low investment, high demand, flexible timing. Complete guide with training, equipment list, pricing, and legal requirements.',
+  excerpt: 'Start beauty and hair cutting service from home. Earn ₹35,000-50,000/month! Low investment, high demand, flexible timing. Complete guide with training, equipment list, pricing, and legal requirements.',
   categories: ['Service Business', 'Beauty', 'Home Salon', 'Women Business'],
   content: [
     {
@@ -30,9 +30,9 @@ export const homeBeautyServiceBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Low Investment: ?8,000-15,000   complete setup',
+        'Low Investment: ₹8,000-15,000   complete setup',
         'High Demand:   locality   100s potential customers',
-        'Good Earnings: ?35,000-?1,00,000 per month',
+        'Good Earnings: ₹35,000-₹1,00,000 per month',
         'Flexible Timing:   slots   decide  ',
         'Repeat Business: Monthly regular customers',
         'Word of Mouth: Satisfied customers refer    ',
@@ -41,31 +41,31 @@ export const homeBeautyServiceBlog: BlogPost = {
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ?8000 Investment ?50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Home Beauty & Hair Cutting Service Business - ₹8000 Investment ₹50,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, home beauty & hair cutting service business - ?8000 investment ?50,000/month becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, home beauty & hair cutting service business - ₹8000 investment ₹50,000/month becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'heading',
       content: '    Services Offer  '
@@ -77,13 +77,13 @@ export const homeBeautyServiceBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Hair Cut: Ladies ?200-400, Gents ?100-200, Kids ?80-150',
-        'Hair Color: ?800-2000 (material extra)',
-        'Hair Spa: ?600-1200',
-        'Straightening/Smoothening: ?2000-5000',
-        'Keratin Treatment: ?3000-8000',
-        'Hair Styling: ?300-800',
-        'Bridal Hair: ?2000-8000'
+        'Hair Cut: Ladies ₹200-400, Gents ₹100-200, Kids ₹80-150',
+        'Hair Color: ₹800-2000 (material extra)',
+        'Hair Spa: ₹600-1200',
+        'Straightening/Smoothening: ₹2000-5000',
+        'Keratin Treatment: ₹3000-8000',
+        'Hair Styling: ₹300-800',
+        'Bridal Hair: ₹2000-8000'
       ]
     },
     {
@@ -93,13 +93,13 @@ export const homeBeautyServiceBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Basic Facial: ?400-800',
-        'Fruit Facial: ?600-1200',
-        'Gold Facial: ?1200-2500',
-        'Cleanup: ?300-600',
-        'Bleach: ?200-400',
-        'De-tan: ?500-1000',
-        'Anti-aging Facial: ?1500-3000'
+        'Basic Facial: ₹400-800',
+        'Fruit Facial: ₹600-1200',
+        'Gold Facial: ₹1200-2500',
+        'Cleanup: ₹300-600',
+        'Bleach: ₹200-400',
+        'De-tan: ₹500-1000',
+        'Anti-aging Facial: ₹1500-3000'
       ]
     },
     {
@@ -109,12 +109,12 @@ export const homeBeautyServiceBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Full Body: ?800-1500',
-        'Half Body: ?500-900',
-        'Arms: ?150-300',
-        'Legs: ?300-600',
-        'Underarms: ?100-200',
-        'Bikini: ?400-800'
+        'Full Body: ₹800-1500',
+        'Half Body: ₹500-900',
+        'Arms: ₹150-300',
+        'Legs: ₹300-600',
+        'Underarms: ₹100-200',
+        'Bikini: ₹400-800'
       ]
     },
     {
@@ -124,11 +124,11 @@ export const homeBeautyServiceBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Party Makeup: ?1500-3000',
-        'Bridal Makeup: ?8,000-25,000',
-        'Pre-wedding Events: ?3000-8000 per function',
-        'Engagement: ?5000-12,000',
-        'Natural/Office Makeup: ?800-1500'
+        'Party Makeup: ₹1500-3000',
+        'Bridal Makeup: ₹8,000-25,000',
+        'Pre-wedding Events: ₹3000-8000 per function',
+        'Engagement: ₹5000-12,000',
+        'Natural/Office Makeup: ₹800-1500'
       ]
     },
     {
@@ -138,85 +138,85 @@ export const homeBeautyServiceBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Threading: ?30-80',
-        'Manicure: ?300-600',
-        'Pedicure: ?400-800',
-        'Nail Art: ?200-600',
-        'Eyebrow Shaping: ?100-200',
-        'Mehendi: ?300-2000 (design      )'
+        'Threading: ₹30-80',
+        'Manicure: ₹300-600',
+        'Pedicure: ₹400-800',
+        'Nail Art: ₹200-600',
+        'Eyebrow Shaping: ₹100-200',
+        'Mehendi: ₹300-2000 (design      )'
       ]
     },
     {
       type: 'heading',
-      content: '  Equipment & Materials (?8000-12000 Setup)'
+      content: '  Equipment & Materials (₹8000-12000 Setup)'
     },
     {
       type: 'subheading',
-      content: 'Hair Cutting Tools (?2500):'
+      content: 'Hair Cutting Tools (₹2500):'
     },
     {
       type: 'list',
       items: [
-        'Professional Scissors: ?800',
-        'Hair Clipper: ?1200',
-        'Combs Set: ?200',
-        'Spray Bottle: ?100',
-        'Cape/Cloth: ?200'
+        'Professional Scissors: ₹800',
+        'Hair Clipper: ₹1200',
+        'Combs Set: ₹200',
+        'Spray Bottle: ₹100',
+        'Cape/Cloth: ₹200'
       ]
     },
     {
       type: 'subheading',
-      content: 'Facial & Skincare (?3000):'
+      content: 'Facial & Skincare (₹3000):'
     },
     {
       type: 'list',
       items: [
-        'Facial Kits: ?1500 (VLCC, Oriflamme)',
-        'Towels: ?400',
-        'Bowls, Brushes: ?300',
-        'Steamer (Small): ?800'
+        'Facial Kits: ₹1500 (VLCC, Oriflamme)',
+        'Towels: ₹400',
+        'Bowls, Brushes: ₹300',
+        'Steamer (Small): ₹800'
       ]
     },
     {
       type: 'subheading',
-      content: 'Waxing Supplies (?1500):'
+      content: 'Waxing Supplies (₹1500):'
     },
     {
       type: 'list',
       items: [
-        'Wax (Rica): ?600',
-        'Wax Heater: ?500',
-        'Strips: ?200',
-        'Pre/Post Wax Lotion: ?200'
+        'Wax (Rica): ₹600',
+        'Wax Heater: ₹500',
+        'Strips: ₹200',
+        'Pre/Post Wax Lotion: ₹200'
       ]
     },
     {
       type: 'subheading',
-      content: 'Makeup Kit (?4000-5000):'
+      content: 'Makeup Kit (₹4000-5000):'
     },
     {
       type: 'list',
       items: [
-        'Foundation, Concealer: ?1500',
-        'Eyeshadow Palette: ?800',
-        'Lipsticks, Liners: ?600',
-        'Brushes Set: ?1000',
-        'Setting Spray, Powder: ?500',
-        'False Lashes: ?300'
+        'Foundation, Concealer: ₹1500',
+        'Eyeshadow Palette: ₹800',
+        'Lipsticks, Liners: ₹600',
+        'Brushes Set: ₹1000',
+        'Setting Spray, Powder: ₹500',
+        'False Lashes: ₹300'
       ]
     },
     {
       type: 'subheading',
-      content: 'Miscellaneous (?1000):'
+      content: 'Miscellaneous (₹1000):'
     },
     {
       type: 'list',
       items: [
-        'Carry Bag: ?300',
-        'Business Cards: ?200',
-        'Sanitizer, Tissues: ?200',
-        'Apron: ?150',
-        'Emergency Kit: ?150'
+        'Carry Bag: ₹300',
+        'Business Cards: ₹200',
+        'Sanitizer, Tissues: ₹200',
+        'Apron: ₹150',
+        'Emergency Kit: ₹150'
       ]
     },
     {
@@ -230,7 +230,7 @@ export const homeBeautyServiceBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'VLCC Institute: 3-6 months courses (?25,000-60,000)',
+        'VLCC Institute: 3-6 months courses (₹25,000-60,000)',
         'Lakme Academy: Professional certification',
         'Shahnaz Husain: Skincare specialist courses',
         'Jawed Habib: Hair styling academy',
@@ -246,8 +246,8 @@ export const homeBeautyServiceBlog: BlogPost = {
       type: 'list',
       items: [
         'YouTube: Free tutorials (basic skills    )',
-        'Local Beauticians: Apprenticeship (?0-5000)',
-        'Online Courses: Udemy, Coursera (?500-2000)',
+        'Local Beauticians: Apprenticeship (₹0-5000)',
+        'Online Courses: Udemy, Coursera (₹500-2000)',
         'Government ITIs: Free   minimal fees',
         'Practice: Friends, family   practice  '
       ]
@@ -264,7 +264,7 @@ export const homeBeautyServiceBlog: BlogPost = {
       type: 'list',
       items: [
         'Setup:       room dedicated  ',
-        'Investment: ?15,000-25,000',
+        'Investment: ₹15,000-25,000',
         'Advantages: No travel, comfortable environment',
         'Challenges: Privacy, space   need',
         'Best For:       extra room  '
@@ -278,7 +278,7 @@ export const homeBeautyServiceBlog: BlogPost = {
       type: 'list',
       items: [
         'Setup: Portable kit  ',
-        'Investment: ?8,000-12,000',
+        'Investment: ₹8,000-12,000',
         'Advantages:   investment, wider reach',
         'Transport: Two-wheeler   auto',
         'Service Area: 3-5 km radius',
@@ -295,7 +295,7 @@ export const homeBeautyServiceBlog: BlogPost = {
         '   : Regular customers    ',
         'Door-to-Door: Bridal, special occasions',
         'Flexibility: Customer preference',
-        'Premium: Home visit     extra ?100-200 charge'
+        'Premium: Home visit     extra ₹100-200 charge'
       ]
     },
     {
@@ -310,9 +310,9 @@ export const homeBeautyServiceBlog: BlogPost = {
       type: 'list',
       items: [
         'Services per Day: 3-4 customers',
-        'Average Billing: ?600 per customer',
-        'Daily: ?1,800-2,400',
-        'Monthly: ?36,000-48,000 (20 days)',
+        'Average Billing: ₹600 per customer',
+        'Daily: ₹1,800-2,400',
+        'Monthly: ₹36,000-48,000 (20 days)',
         'Popular Days: Saturday-Sunday (bookings  )'
       ]
     },
@@ -324,10 +324,10 @@ export const homeBeautyServiceBlog: BlogPost = {
       type: 'list',
       items: [
         'Customers per Day: 6-8',
-        'Average Billing: ?700',
-        'Daily: ?4,200-5,600',
-        'Monthly: ?1,00,000-?1,34,000 (24 days)',
-        'Wedding Season: ?1,50,000-?2,00,000/month'
+        'Average Billing: ₹700',
+        'Daily: ₹4,200-5,600',
+        'Monthly: ₹1,00,000-₹1,34,000 (24 days)',
+        'Wedding Season: ₹1,50,000-₹2,00,000/month'
       ]
     },
     {
@@ -337,11 +337,11 @@ export const homeBeautyServiceBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Per Bridal: ?10,000-25,000',
-        'Pre-wedding Functions: 3-4 ? ?5000 = ?15,000-20,000',
-        'Total per Wedding: ?25,000-45,000',
+        'Per Bridal: ₹10,000-25,000',
+        'Pre-wedding Functions: 3-4 × ₹5000 = ₹15,000-20,000',
+        'Total per Wedding: ₹25,000-45,000',
         'Wedding Season (Dec-Mar): 8-12 weddings',
-        'Season Earning: ?2,00,000-?5,00,000'
+        'Season Earning: ₹2,00,000-₹5,00,000'
       ]
     },
     {
@@ -353,11 +353,11 @@ export const homeBeautyServiceBlog: BlogPost = {
       items: [
         'WhatsApp Status: Daily   services   photos',
         'Society Groups: Local WhatsApp groups join  ',
-        'Pamphlets: 500 pamphlets distribute   (?300)',
+        'Pamphlets: 500 pamphlets distribute   (₹300)',
         'Instagram Page: Before-after transformations post  ',
         'Facebook Local Groups: "Women in [YourCity]" groups',
         'Google My Business: Free local listing',
-        'Referral Program:   referral   ?200 discount',
+        'Referral Program:   referral   ₹200 discount',
         'First Time Discount: 20% off   service  ',
         'Combo Packages: Facial + Waxing combo (discount)',
         'Loyalty Card: 5th service free   50% off'
@@ -369,7 +369,7 @@ export const homeBeautyServiceBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Lucknow     VLCC   6 months   course     (?35,000)?   job           Decided         start   ?12,000   basic kit   Society   WhatsApp group   post   - "Home Beauty Services - 20% Off"? 8 inquiries  !   week   ?4500   Slow start     quality       word spread   6 months   40+ regular customers       monthly ?55,000-70,000     Wedding season   ?1,00,000+?         room   mini salon       1 helper       Life completely change     Best decision -   business start  !',
+      content: '     , Lucknow     VLCC   6 months   course     (₹35,000)?   job           Decided         start   ₹12,000   basic kit   Society   WhatsApp group   post   - "Home Beauty Services - 20% Off"? 8 inquiries  !   week   ₹4500   Slow start     quality       word spread   6 months   40+ regular customers       monthly ₹55,000-70,000     Wedding season   ₹1,00,000+?         room   mini salon       1 helper       Life completely change     Best decision -   business start  !',
       author: '   , Lucknow'
     },
     {
@@ -397,7 +397,7 @@ export const homeBeautyServiceBlog: BlogPost = {
       type: 'list',
       items: [
         'Beautician License: State government   (  states   mandatory)',
-        'GST Registration: ?20  + turnover',
+        'GST Registration: ₹20  + turnover',
         'Trade License: Local municipal corporation',
         'Health Certificate: Medical fitness certificate',
         'Insurance: Professional liability insurance recommended',
@@ -478,7 +478,7 @@ export const homeBeautyServiceBlog: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'Answer:   states   beautician license mandatory     state   rules check   GST ?20L+  '
+      content: 'Answer:   states   beautician license mandatory     state   rules check   GST ₹20L+  '
     },
     {
       type: 'heading',

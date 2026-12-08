@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './EligibilityCriteriaClient';
 
 export const metadata: Metadata = {
-  title: 'Eligibility Criteria',
-  description: "Explore Eligibility Criteria on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Cards: Eligibility Criteria',
+  description: "Credit Cards: Eligibility Criteria — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/eligibility-criteria/'
   }

@@ -8,7 +8,7 @@ const getCurrentDate = () => {
 
 export const crossStitchCrochetBlog: BlogPost = {
   id: 688,
-  title: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide',
+  title: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide',
   slug: 'cross-stitch-crochet-products-business-earn-money-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
@@ -16,7 +16,7 @@ export const crossStitchCrochetBlog: BlogPost = {
   authorImage: 'https://images.pexels.com/photos/3756678/pexels-photo-3756678.jpeg?auto=compress&cs=tinysrgb&w=150',
   authorBio: '12+ years in cross-stitch and crochet work. Helped 600+ women learn the skill.',
   coverImage: 'https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Cross-stitch and crochet products in high demand! ?2000 investment to start. Earn ?20,000-35,000 monthly! Complete guide with patterns, materials, pricing, and selling tips.',
+  excerpt: 'Cross-stitch and crochet products in high demand! ₹2000 investment to start. Earn ₹20,000-35,000 monthly! Complete guide with patterns, materials, pricing, and selling tips.',
   categories: ['Small Business', 'DIY', 'Handicraft', 'Needlework'],
   content: [
     {
@@ -29,44 +29,44 @@ export const crossStitchCrochetBlog: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Material Required (?1000):'
+      content: 'Material Required (₹1000):'
     },
     {
       type: 'list',
       items: [
-        'Aida Cloth: ?300 (5 pieces)',
-        'Embroidery Threads (DMC): ?400 (20-25 colors)',
-        'Needles: ?50',
-        'Embroidery Hoops: ?150 (3 sizes)',
-        'Patterns: ?100 (printouts   books)'
+        'Aida Cloth: ₹300 (5 pieces)',
+        'Embroidery Threads (DMC): ₹400 (20-25 colors)',
+        'Needles: ₹50',
+        'Embroidery Hoops: ₹150 (3 sizes)',
+        'Patterns: ₹100 (printouts   books)'
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ?2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Cross-Stitch & Crochet Business from Home - ₹2000 Investment Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, cross-stitch & crochet business from home - ?2000 investment guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, cross-stitch & crochet business from home - ₹2000 investment guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'subheading',
       content: 'Popular Cross-Stitch Products:'
@@ -74,13 +74,13 @@ export const crossStitchCrochetBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Wall Hangings: Quotes, religious, nature scenes (?300-800)',
-        'Cushion Covers: Decorative designs (?400-700)',
-        'Bookmarks: Simple, quick to make (?80-150)',
-        'Baby Bibs: Personalized names (?200-350)',
-        'Table Runners: Festive designs (?500-1200)',
-        'Photo Frames: Decorative borders (?300-600)',
-        'Greeting Cards: Special occasions (?100-200)'
+        'Wall Hangings: Quotes, religious, nature scenes (₹300-800)',
+        'Cushion Covers: Decorative designs (₹400-700)',
+        'Bookmarks: Simple, quick to make (₹80-150)',
+        'Baby Bibs: Personalized names (₹200-350)',
+        'Table Runners: Festive designs (₹500-1200)',
+        'Photo Frames: Decorative borders (₹300-600)',
+        'Greeting Cards: Special occasions (₹100-200)'
       ]
     },
     {
@@ -90,10 +90,10 @@ export const crossStitchCrochetBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Bookmark: 2-3 hours, Cost ?20, Sell ?100, Profit ?80',
-        'Small Wall Hanging: 8-10 hours, Cost ?50, Sell ?400, Profit ?350',
-        'Cushion Cover: 15-20 hours, Cost ?100, Sell ?600, Profit ?500',
-        'Large Design: 40-50 hours, Cost ?200, Sell ?1500-2000, Profit ?1300-1800'
+        'Bookmark: 2-3 hours, Cost ₹20, Sell ₹100, Profit ₹80',
+        'Small Wall Hanging: 8-10 hours, Cost ₹50, Sell ₹400, Profit ₹350',
+        'Cushion Cover: 15-20 hours, Cost ₹100, Sell ₹600, Profit ₹500',
+        'Large Design: 40-50 hours, Cost ₹200, Sell ₹1500-2000, Profit ₹1300-1800'
       ]
     },
     {
@@ -102,16 +102,16 @@ export const crossStitchCrochetBlog: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Material Required (?1000):'
+      content: 'Material Required (₹1000):'
     },
     {
       type: 'list',
       items: [
-        'Yarn: ?600 (10-15 balls different colors)',
-        'Crochet Hooks: ?200 (set of 10 sizes)',
-        'Stitch Markers: ?50',
-        'Stuffing: ?100 (for toys)',
-        'Accessories: ?50 (buttons, eyes for toys)'
+        'Yarn: ₹600 (10-15 balls different colors)',
+        'Crochet Hooks: ₹200 (set of 10 sizes)',
+        'Stitch Markers: ₹50',
+        'Stuffing: ₹100 (for toys)',
+        'Accessories: ₹50 (buttons, eyes for toys)'
       ]
     },
     {
@@ -121,13 +121,13 @@ export const crossStitchCrochetBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Amigurumi (Toys): Animals, cartoon characters (?300-800)',
-        'Baby Items: Booties, caps, blankets (?250-600)',
-        'Home D?cor: Coasters, baskets, wall hangings (?150-500)',
-        'Fashion: Bags, headbands, scrunchies (?200-600)',
-        'Plant Hangers: Macram?-crochet mix (?300-700)',
-        'Doilies: Table d?cor (?200-400)',
-        'Keychains: Quick items (?80-150)'
+        'Amigurumi (Toys): Animals, cartoon characters (₹300-800)',
+        'Baby Items: Booties, caps, blankets (₹250-600)',
+        'Home Décor: Coasters, baskets, wall hangings (₹150-500)',
+        'Fashion: Bags, headbands, scrunchies (₹200-600)',
+        'Plant Hangers: Macramé-crochet mix (₹300-700)',
+        'Doilies: Table décor (₹200-400)',
+        'Keychains: Quick items (₹80-150)'
       ]
     },
     {
@@ -137,11 +137,11 @@ export const crossStitchCrochetBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Keychain: 30 mins, Cost ?15, Sell ?100, Profit ?85',
-        'Baby Booties: 2-3 hours, Cost ?30, Sell ?250, Profit ?220',
-        'Amigurumi Small: 4-5 hours, Cost ?50, Sell ?400, Profit ?350',
-        'Bag: 8-10 hours, Cost ?80, Sell ?600, Profit ?520',
-        'Baby Blanket: 20-25 hours, Cost ?150, Sell ?1200, Profit ?1050'
+        'Keychain: 30 mins, Cost ₹15, Sell ₹100, Profit ₹85',
+        'Baby Booties: 2-3 hours, Cost ₹30, Sell ₹250, Profit ₹220',
+        'Amigurumi Small: 4-5 hours, Cost ₹50, Sell ₹400, Profit ₹350',
+        'Bag: 8-10 hours, Cost ₹80, Sell ₹600, Profit ₹520',
+        'Baby Blanket: 20-25 hours, Cost ₹150, Sell ₹1200, Profit ₹1050'
       ]
     },
     {
@@ -216,9 +216,9 @@ export const crossStitchCrochetBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Month 1: 10-15 products, Profit ?8,000-12,000',
-        'Month 3: 25-30 products, Profit ?18,000-25,000',
-        'Month 6: 40-50 products, Profit ?30,000-40,000'
+        'Month 1: 10-15 products, Profit ₹8,000-12,000',
+        'Month 3: 25-30 products, Profit ₹18,000-25,000',
+        'Month 6: 40-50 products, Profit ₹30,000-40,000'
       ]
     },
     {
@@ -229,9 +229,9 @@ export const crossStitchCrochetBlog: BlogPost = {
       type: 'list',
       items: [
         'Monthly Production: 80-100 products',
-        'Average Profit per Product: ?300-500',
-        'Monthly Earnings: ?50,000-80,000',
-        'With Helper: ?1,00,000+ possible'
+        'Average Profit per Product: ₹300-500',
+        'Monthly Earnings: ₹50,000-80,000',
+        'With Helper: ₹1,00,000+ possible'
       ]
     },
     {
@@ -265,7 +265,7 @@ export const crossStitchCrochetBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Pune     software engineer  ,   pregnancy     job         bore      ,   crochet   YouTube           toys  ,   friends   gift     Instagram   post  , orders    !   1.5       Monthly average ?35,000-45,000     1500+ Instagram followers   Best part -       time      , income      !',
+      content: '     , Pune     software engineer  ,   pregnancy     job         bore      ,   crochet   YouTube           toys  ,   friends   gift     Instagram   post  , orders    !   1.5       Monthly average ₹35,000-45,000     1500+ Instagram followers   Best part -       time      , income      !',
       author: '   , Pune'
     },
     {
@@ -343,7 +343,7 @@ export const crossStitchCrochetBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        '[PM Mudra Loan](/government-schemes): ?50,000-10  ',
+        '[PM Mudra Loan](/government-schemes): ₹50,000-10  ',
         'Handicraft Board: Training   exhibitions',
         'MSME Registration: Benefits   recognition',
         'Skill India: Free handicraft courses',
@@ -384,7 +384,7 @@ export const crossStitchCrochetBlog: BlogPost = {
     },
     {
       type: 'paragraph',
-      content: 'Answer: Minimum 2-3 hours for part-time (?15K-20K/month)? Full-time 6-8 hours   ?40K-60K possible?'
+      content: 'Answer: Minimum 2-3 hours for part-time (₹15K-20K/month)? Full-time 6-8 hours   ₹40K-60K possible?'
     },
     {
       type: 'subheading',

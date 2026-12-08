@@ -13,16 +13,17 @@ const CommonMistakes: React.FC = () => {
         category="credit-cards"
         currentLesson="common-mistakes"
         breadcrumb={['Learn', 'Credit Cards', 'Common Mistakes']}
+        pageTitle="Credit Cards: Common Mistakes"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500 p-6 rounded-r-lg mb-8">
           <div className="flex items-start">
             <AlertTriangle className="h-6 w-6 text-red-600 mr-3 flex-shrink-0 mt-1" />
             <div>
-              <h3 className="font-bold text-lg text-gray-900 mb-2">Avoid These Mistakes - Save ?10 Lakhs+!</h3>
+              <h3 className="font-bold text-lg text-gray-900 mb-2">Avoid These Mistakes - Save ₹10 Lakhs+!</h3>
           <p className="text-gray-700">
                 These common credit card mistakes cost Indians lakhs every year! Learn what NOT to do, 
-                why it's costly, and the right alternative. Don't learn the hard way! ????
+                why it's costly, and the right alternative. Don't learn the hard way! ⚠️💰
           </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const CommonMistakes: React.FC = () => {
         {/* Top 10 Mistakes */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            10 Costly Credit Card Mistakes (????? ???????)
+            10 Costly Credit Card Mistakes (महंगी गलतियां)
           </h2>
 
           <div className="space-y-4">
@@ -42,23 +43,23 @@ const CommonMistakes: React.FC = () => {
                   <span className="font-bold text-red-700 text-xl">1</span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold">Paying Only Minimum Due (???? ???? ????!)</h3>
-                  <p className="text-sm text-red-100">Costs ?10+ lakhs over time!</p>
+                  <h3 className="text-xl font-bold">Paying Only Minimum Due (सबसे बड़ी गलती!)</h3>
+                  <p className="text-sm text-red-100">Costs ₹10+ lakhs over time!</p>
                 </div>
               </div>
               <div className="bg-white p-4 rounded text-gray-700">
                 <div className="grid md:grid-cols-2 gap-3 text-sm">
                   <div>
                     <p className="font-bold text-red-900 mb-2">? The Trap:</p>
-                    <p className="text-xs text-gray-700">?1L balance ? Pay ?5K minimum ? Remaining ?95K @ 42% interest = ?3,325/month wasted!</p>
+                    <p className="text-xs text-gray-700">₹1L balance → Pay ₹5K minimum → Remaining ₹95K @ 42% interest = ₹3,325/month wasted!</p>
                   </div>
                   <div>
                     <p className="font-bold text-green-900 mb-2">? Right Way:</p>
-                    <p className="text-xs text-gray-700">ALWAYS pay full ?1L ? Zero interest ? Save ?40K/year!</p>
+                    <p className="text-xs text-gray-700">ALWAYS pay full ₹1L → Zero interest → Save ₹40K/year!</p>
                   </div>
                 </div>
                 <div className="bg-red-100 p-2 rounded mt-2 text-xs text-center">
-                  <p className="text-red-800 font-bold">Lifetime cost: ?10+ lakhs wasted on interest!</p>
+                  <p className="text-red-800 font-bold">Lifetime cost: ₹10+ lakhs wasted on interest!</p>
                 </div>
               </div>
             </div>
@@ -75,19 +76,19 @@ const CommonMistakes: React.FC = () => {
                 <div className="bg-red-50 p-3 rounded">
                   <p className="font-bold text-gray-900 mb-2">? Consequences:</p>
                   <ul className="text-xs text-gray-700 space-y-1">
-                    <li>� Late fee: ?500-1,500</li>
-                    <li>� Interest @ 42% from day 1</li>
-                    <li>� Credit score drops 50-100 points</li>
-                    <li>� Stays on report 7 years</li>
+                    <li>• Late fee: ₹500-1,500</li>
+                    <li>• Interest @ 42% from day 1</li>
+                    <li>• Credit score drops 50-100 points</li>
+                    <li>• Stays on report 7 years</li>
                   </ul>
                 </div>
                 <div className="bg-green-50 p-3 rounded">
                   <p className="font-bold text-gray-900 mb-2">? Solution:</p>
                   <ul className="text-xs text-gray-700 space-y-1">
-                    <li>� Set auto-pay for full amount</li>
-                    <li>� Set 3 calendar reminders</li>
-                    <li>� Pay 3 days before due date</li>
-                    <li>� Enable SMS/email alerts</li>
+                    <li>• Set auto-pay for full amount</li>
+                    <li>• Set 3 calendar reminders</li>
+                    <li>• Pay 3 days before due date</li>
+                    <li>• Enable SMS/email alerts</li>
                   </ul>
                 </div>
               </div>
@@ -105,20 +106,20 @@ const CommonMistakes: React.FC = () => {
                 <div className="bg-red-50 p-3 rounded">
                   <p className="font-bold text-gray-900 mb-2">? The Cost:</p>
                   <ul className="text-xs text-gray-700 space-y-1">
-                    <li>� Cash advance fee: 2.5-3%</li>
-                    <li>� Interest: 42% from DAY 1</li>
-                    <li>� No free period at all</li>
-                    <li>� Total: 6%+ for 1 month!</li>
+                    <li>• Cash advance fee: 2.5-3%</li>
+                    <li>• Interest: 42% from DAY 1</li>
+                    <li>• No free period at all</li>
+                    <li>• Total: 6%+ for 1 month!</li>
                   </ul>
-                  <p className="text-red-700 font-bold text-xs mt-2">Withdraw ?10K ? Costs ?645 in 1 month!</p>
+                  <p className="text-red-700 font-bold text-xs mt-2">Withdraw ₹10K → Costs ₹645 in 1 month!</p>
                 </div>
                 <div className="bg-green-50 p-3 rounded">
                   <p className="font-bold text-gray-900 mb-2">? Better Alternatives:</p>
                   <ul className="text-xs text-gray-700 space-y-1">
-                    <li>� Use debit card (free)</li>
-                    <li>� Personal loan (11-15%)</li>
-                    <li>� Gold loan (7-12%)</li>
-                    <li>� Borrow from family/friends</li>
+                    <li>• Use debit card (free)</li>
+                    <li>• Personal loan (11-15%)</li>
+                    <li>• Gold loan (7-12%)</li>
+                    <li>• Borrow from family/friends</li>
                   </ul>
                 </div>
               </div>
@@ -137,7 +138,7 @@ const CommonMistakes: React.FC = () => {
                   Using full credit limit signals financial stress, drops credit score by 80-120 points!
                 </p>
                 <p className="font-bold text-green-700 text-sm">
-                  ? Keep below 30%: ?30K of ?1L limit = Excellent score impact
+                  ✅ Keep below 30%: ₹30K of ₹1L limit = Excellent score impact
                 </p>
               </div>
             </div>
@@ -242,7 +243,7 @@ const CommonMistakes: React.FC = () => {
               </div>
               <div className="bg-purple-50 p-3 rounded">
                 <p className="text-sm text-gray-700 mb-2">
-                  Reward points expire in 2-3 years. Many lose ?5,000-20,000 worth of points!
+                  Reward points expire in 2-3 years. Many lose ₹5,000-20,000 worth of points!
                 </p>
                 <p className="font-bold text-green-700 text-sm">
                   ? Redeem points every 6-12 months or before expiry
@@ -259,7 +260,7 @@ const CommonMistakes: React.FC = () => {
           </h2>
 
           <div className="bg-gradient-to-br from-red-50 to-pink-100 border-2 border-red-400 rounded-xl p-6">
-            <h3 className="text-xl font-bold text-red-900 mb-4">?? How Much Each Mistake Costs You:</h3>
+            <h3 className="text-xl font-bold text-red-900 mb-4">💸 How Much Each Mistake Costs You:</h3>
 
             <div className="overflow-x-auto">
               <table className="w-full border-2 border-gray-300 text-sm">
@@ -273,36 +274,36 @@ const CommonMistakes: React.FC = () => {
                 <tbody>
                   <tr className="bg-white">
                     <td className="border border-gray-300 p-3 font-semibold">Minimum Payment Trap</td>
-                    <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">?40,000</td>
-                    <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">?10+ lakhs</td>
+                    <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">₹40,000</td>
+                    <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">₹10+ lakhs</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3 font-semibold">Missing Payments (3/year)</td>
-                    <td className="border border-gray-300 p-3 text-center text-red-700">?4,500</td>
-                    <td className="border border-gray-300 p-3 text-center text-red-700">?50,000+</td>
+                    <td className="border border-gray-300 p-3 text-center text-red-700">₹4,500</td>
+                    <td className="border border-gray-300 p-3 text-center text-red-700">₹50,000+</td>
                   </tr>
                   <tr className="bg-white">
-                    <td className="border border-gray-300 p-3 font-semibold">Cash Withdrawals (?10K/month)</td>
-                    <td className="border border-gray-300 p-3 text-center text-red-700">?7,740</td>
-                    <td className="border border-gray-300 p-3 text-center text-red-700">?77,400</td>
+                    <td className="border border-gray-300 p-3 font-semibold">Cash Withdrawals (₹10K/month)</td>
+                    <td className="border border-gray-300 p-3 text-center text-red-700">₹7,740</td>
+                    <td className="border border-gray-300 p-3 text-center text-red-700">₹77,400</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-300 p-3 font-semibold">Maxing Out Cards</td>
                     <td className="border border-gray-300 p-3 text-center text-orange-700">Score -100 pts</td>
-                    <td className="border border-gray-300 p-3 text-center text-orange-700">?7L+ (loan rates)</td>
+                    <td className="border border-gray-300 p-3 text-center text-orange-700">₹7L+ (loan rates)</td>
                   </tr>
                   <tr className="bg-white">
                     <td className="border border-gray-300 p-3 font-semibold">Not Using Rewards</td>
-                    <td className="border border-gray-300 p-3 text-center text-yellow-700">?20,000 lost</td>
-                    <td className="border border-gray-300 p-3 text-center text-yellow-700">?2 lakhs lost</td>
+                    <td className="border border-gray-300 p-3 text-center text-yellow-700">₹20,000 lost</td>
+                    <td className="border border-gray-300 p-3 text-center text-yellow-700">₹2 lakhs lost</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
             <div className="mt-4 p-4 bg-gradient-to-r from-red-200 to-orange-200 rounded-lg border-2 border-red-500">
-              <p className="font-bold text-gray-900 text-center mb-2 text-xl">?? Total Potential Loss:</p>
-              <p className="text-center text-3xl font-bold text-red-700">?20+ Lakhs!</p>
+              <p className="font-bold text-gray-900 text-center mb-2 text-xl">💔 Total Potential Loss:</p>
+              <p className="text-center text-3xl font-bold text-red-700">₹20+ Lakhs!</p>
               <p className="text-center text-sm text-gray-700">These mistakes combined can cost you over 20 lakhs in lifetime!</p>
             </div>
           </div>
@@ -311,11 +312,11 @@ const CommonMistakes: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/minimum-vs-full-payment" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-red-200">
                 <p className="font-semibold text-red-600 mb-1">Minimum Payment Trap</p>
-                <p className="text-sm text-gray-600">Avoid ?10L loss</p>
+                <p className="text-sm text-gray-600">Avoid ₹10L loss</p>
               </a>
               <a href="/learn/credit-cards/fraud-safety" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-orange-200">
                 <p className="font-semibold text-orange-600 mb-1">Fraud Protection</p>
@@ -335,11 +336,11 @@ const CommonMistakes: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">#1 Mistake: Minimum payments (costs ?10+ lakhs lifetime in interest)</span>
+              <span className="text-gray-800">#1 Mistake: Minimum payments (costs ₹10+ lakhs lifetime in interest)</span>
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -347,7 +348,7 @@ const CommonMistakes: React.FC = () => {
             </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Total potential loss: ?20+ lakhs if you make all these mistakes!</span>
+              <span className="text-gray-800">Total potential loss: ₹20+ lakhs if you make all these mistakes!</span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -366,7 +367,7 @@ const CommonMistakes: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-red-500 to-orange-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Avoid These Mistakes - Save Lakhs! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Avoid These Mistakes - Save Lakhs! 💰</h2>
           <p className="text-red-100 mb-6">
             Learn the right way to use credit cards and maximize benefits!
           </p>

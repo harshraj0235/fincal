@@ -13,6 +13,7 @@ const ClosureProcess: React.FC = () => {
         category="credit-cards"
         currentLesson="closure-process"
         breadcrumb={['Learn', 'Credit Cards', 'Closure Process']}
+        pageTitle="Credit Cards: Closure Process"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-orange-50 to-red-50 border-l-4 border-orange-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const ClosureProcess: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Think Before You Close - It Affects Your Credit Score!</h3>
           <p className="text-gray-700">
                 Closing a credit card can drop your CIBIL score by 20-100 points! Learn the right way to close, 
-                when to close (and when NOT to), and how to minimize impact. ????
+                when to close (and when NOT to), and how to minimize impact. ⚠️📉
               </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const ClosureProcess: React.FC = () => {
         {/* Should You Close */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Should You Close Your Credit Card? (???? ??? ???? ??????)
+            Should You Close Your Credit Card? (क्या बंद करना चाहिए?)
           </h2>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -40,7 +41,7 @@ const ClosureProcess: React.FC = () => {
               <div className="space-y-2 text-sm text-gray-700">
                 <div className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-                  <span>High annual fee (&gt; ?5,000) and can't waive it</span>
+                  <span>High annual fee (&gt; ₹5,000) and can't waive it</span>
                 </div>
                 <div className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -89,7 +90,7 @@ const ClosureProcess: React.FC = () => {
           </div>
 
           <div className="mt-4 p-4 bg-yellow-100 rounded-lg border-2 border-yellow-400">
-            <p className="font-bold text-gray-900 mb-2">?? Alternative to Closing:</p>
+            <p className="font-bold text-gray-900 mb-2">💡 Alternative to Closing:</p>
             <p className="text-sm text-gray-700">
               Instead of closing, keep card active with 1 small purchase every 3-6 months and set auto-pay. 
               This maintains credit history without management hassle!
@@ -100,11 +101,11 @@ const ClosureProcess: React.FC = () => {
         {/* Impact on Credit Score */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Impact on Credit Score (CIBIL ?? ??????)
+            Impact on Credit Score (CIBIL पर प्रभाव)
           </h2>
 
           <div className="bg-gradient-to-br from-red-50 to-orange-100 border-2 border-red-400 rounded-xl p-6">
-            <h3 className="text-xl font-bold text-red-900 mb-4">?? Closing Can Drop Score by 20-100 Points!</h3>
+            <h3 className="text-xl font-bold text-red-900 mb-4">⚠️ Closing Can Drop Score by 20-100 Points!</h3>
 
             <div className="space-y-4">
               <div className="bg-white p-5 rounded-lg border-2 border-red-300">
@@ -114,11 +115,11 @@ const ClosureProcess: React.FC = () => {
                   <div className="bg-red-50 p-3 rounded">
                     <p className="font-bold text-red-900 mb-1">1. Reduced Total Credit Limit</p>
                     <p className="text-sm text-gray-700 mb-2">
-                      Close ?1L limit card ? Total limit decreases ? Utilization ratio increases ? Score drops
+                      Close ₹1L limit card → Total limit decreases → Utilization ratio increases → Score drops
                     </p>
                     <div className="bg-white p-2 rounded text-xs">
-                      <p className="text-gray-700">Example: ?30K used of ?3L limit = 10% ?</p>
-                      <p className="text-gray-700">After closing ?1L card: ?30K of ?2L = 15% ?? (worse!)</p>
+                      <p className="text-gray-700">Example: ₹30K used of ₹3L limit = 10% ✅</p>
+                      <p className="text-gray-700">After closing ₹1L card: ₹30K of ₹2L = 15% ⚠️ (worse!)</p>
                     </div>
                   </div>
 
@@ -142,12 +143,12 @@ const ClosureProcess: React.FC = () => {
               </div>
 
               <div className="bg-gradient-to-r from-blue-100 to-cyan-100 p-4 rounded-lg border-2 border-blue-400">
-                <p className="font-bold text-gray-900 mb-2">?? Expected Score Drop:</p>
+                <p className="font-bold text-gray-900 mb-2">📉 Expected Score Drop:</p>
                 <div className="space-y-1 text-sm text-gray-700">
-                  <p>� Newest card (1-2 years old): <strong>10-20 points</strong></p>
-                  <p>� Mid-age card (3-5 years old): <strong>20-50 points</strong></p>
-                  <p>� Oldest card (5+ years old): <strong>50-100 points</strong></p>
-                  <p className="text-red-700 font-bold mt-2">?? NEVER close your oldest credit card!</p>
+                  <p>• Newest card (1-2 years old): <strong>10-20 points</strong></p>
+                  <p>• Mid-age card (3-5 years old): <strong>20-50 points</strong></p>
+                  <p>• Oldest card (5+ years old): <strong>50-100 points</strong></p>
+                  <p className="text-red-700 font-bold mt-2">⚠️ NEVER close your oldest credit card!</p>
                 </div>
               </div>
             </div>
@@ -157,7 +158,7 @@ const ClosureProcess: React.FC = () => {
         {/* Proper Closure Process */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Proper Credit Card Closure Process (??? ?????????)
+            Proper Credit Card Closure Process (सही प्रक्रिया)
           </h2>
 
           <div className="bg-white border-2 border-blue-400 rounded-xl p-6">
@@ -298,7 +299,7 @@ const ClosureProcess: React.FC = () => {
         {/* Alternatives to Closing */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Alternatives to Closing (??????)
+            Alternatives to Closing (विकल्प)
           </h2>
 
           <div className="bg-gradient-to-br from-green-50 to-emerald-100 border-2 border-green-400 rounded-xl p-6">
@@ -330,7 +331,7 @@ const ClosureProcess: React.FC = () => {
                 <div>
                   <p className="font-bold text-gray-900 mb-1">3. Keep Active with Minimal Usage</p>
                   <p className="text-sm text-gray-700">
-                    One ?100 purchase every 3 months, set auto-pay. Maintains history with zero effort.
+                    One ₹100 purchase every 3 months, set auto-pay. Maintains history with zero effort.
                   </p>
                 </div>
               </div>
@@ -361,7 +362,7 @@ const ClosureProcess: React.FC = () => {
         {/* Common Mistakes */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Common Closure Mistakes (???????)
+            Common Closure Mistakes (गलतियां)
           </h2>
 
           <div className="space-y-3">
@@ -420,7 +421,7 @@ const ClosureProcess: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-score/how-calculated" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-purple-200">
                 <p className="font-semibold text-purple-600 mb-1">How Score Calculated</p>
@@ -444,7 +445,7 @@ const ClosureProcess: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -475,7 +476,7 @@ const ClosureProcess: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-orange-500 to-red-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Think Carefully Before Closing! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Think Carefully Before Closing! ⚠️</h2>
           <p className="text-orange-100 mb-6">
             Explore alternatives first. If you must close, follow the proper process to minimize credit score impact!
           </p>

@@ -13,6 +13,7 @@ const CibilImpact: React.FC = () => {
         category="credit-cards"
         currentLesson="cibil-impact"
         breadcrumb={['Learn', 'Credit Cards', 'CIBIL Impact']}
+        pageTitle="Credit Cards: CIBIL Impact"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const CibilImpact: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Credit Cards: Your Score's Best Friend or Worst Enemy!</h3>
           <p className="text-gray-700">
                 Credit cards can boost your score by 100+ points OR destroy it by 200+ points! It all depends on HOW you use them. 
-                This guide shows exactly how credit cards affect CIBIL and how to optimize usage. ???
+                This guide shows exactly how credit cards affect CIBIL and how to optimize usage. 📊✨
               </p>
             </div>
           </div>
@@ -63,8 +64,8 @@ const CibilImpact: React.FC = () => {
                   New credit card increases total credit limit, automatically lowering utilization ratio.
                 </p>
                 <div className="bg-green-50 p-3 rounded text-xs">
-                  <p className="text-gray-700">Before: ?50K used of ?1L limit = 50% (poor)</p>
-                  <p className="text-gray-700">New ?1L card: ?50K used of ?2L = 25% (excellent!) ?</p>
+                  <p className="text-gray-700">Before: ₹50K used of ₹1L limit = 50% (poor)</p>
+                  <p className="text-gray-700">New ₹1L card: ₹50K used of ₹2L = 25% (excellent!) ?</p>
                   <p className="text-green-700 font-bold mt-1">Score boost: +40-60 points</p>
                 </div>
               </div>
@@ -255,7 +256,7 @@ const CibilImpact: React.FC = () => {
         {/* Optimization Strategies */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            How to Use Credit Cards to BOOST Score (????? ?????? ?? ??????)
+            How to Use Credit Cards to BOOST Score (स्कोर बढ़ाने की रणनीति)
           </h2>
 
           <div className="bg-white border-2 border-blue-400 rounded-xl p-6">

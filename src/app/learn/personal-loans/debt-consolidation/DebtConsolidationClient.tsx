@@ -13,6 +13,7 @@ const DebtConsolidation: React.FC = () => {
         category="personal-loans"
         currentLesson="debt-consolidation"
         breadcrumb={['Learn', 'Personal Loans', 'Debt Consolidation']}
+        pageTitle="Personal Loans: Debt Consolidation"
       >
         {/* Introduction */}
         <section className="mb-12">

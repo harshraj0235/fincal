@@ -13,6 +13,7 @@ const WhatIsCreditScore: React.FC = () => {
         category="credit-score"
         currentLesson="what-is-credit-score"
         breadcrumb={['Learn', 'Credit Score', 'What is Credit Score?']}
+        pageTitle="What is Credit Score?"
       >
         <div className="bg-gradient-to-r from-green-50 to-blue-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
           <div className="flex items-start">

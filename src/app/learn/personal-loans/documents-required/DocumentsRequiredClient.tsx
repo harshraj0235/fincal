@@ -13,6 +13,7 @@ const DocumentsRequired: React.FC = () => {
         category="personal-loans"
         currentLesson="documents-required"
         breadcrumb={['Learn', 'Personal Loans', 'Documents Required']}
+        pageTitle="Personal Loans: Documents Required"
       >
         {/* Introduction */}
         <section className="mb-12">

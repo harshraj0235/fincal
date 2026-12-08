@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './TaxBenefitsClient';
 
 export const metadata: Metadata = {
-  title: 'Tax Benefits',
-  description: "Explore Tax Benefits on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Gold Loans: Tax Benefits',
+  description: "Gold Loans: Tax Benefits — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/gold-loans/tax-benefits/'
   }

@@ -13,6 +13,7 @@ const ScoreRanges: React.FC = () => {
         category="credit-score"
         currentLesson="score-ranges"
         breadcrumb={['Learn', 'Credit Score', 'Score Ranges']}
+        pageTitle="Credit Score: Score Ranges"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
@@ -150,7 +151,7 @@ const ScoreRanges: React.FC = () => {
                 </div>
 
                 <div className="bg-white p-4 rounded-lg border-2 border-green-300">
-                  <p className="font-bold text-gray-900 mb-3">?? Interest Rate Examples:</p>
+                  <p className="font-bold text-gray-900 mb-3">💰 Interest Rate Examples:</p>
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between bg-green-50 p-2 rounded">
                       <span className="text-gray-700">Home Loan:</span>
@@ -172,7 +173,7 @@ const ScoreRanges: React.FC = () => {
 
                   <div className="mt-3 p-2 bg-green-100 rounded">
                     <p className="text-xs text-gray-700">
-                      <strong>Annual Savings:</strong> ?2-5 lakhs on home loans vs poor credit!
+                      <strong>Annual Savings:</strong> ₹2-5 lakhs on home loans vs poor credit!
           </p>
         </div>
                 </div>
@@ -225,7 +226,7 @@ const ScoreRanges: React.FC = () => {
                 </div>
 
                 <div className="bg-white p-4 rounded-lg border-2 border-blue-300">
-                  <p className="font-bold text-gray-900 mb-3">?? Interest Rate Examples:</p>
+                  <p className="font-bold text-gray-900 mb-3">💰 Interest Rate Examples:</p>
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between bg-blue-50 p-2 rounded">
                       <span className="text-gray-700">Home Loan:</span>
@@ -248,7 +249,7 @@ const ScoreRanges: React.FC = () => {
               </div>
 
               <div className="bg-blue-100 p-3 rounded border border-blue-400 mt-4">
-                <p className="font-bold text-gray-900 mb-2">?? How to Improve to 750+:</p>
+                <p className="font-bold text-gray-900 mb-2">📈 How to Improve to 750+:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
                   <li>? Reduce credit utilization to under 30%</li>
                   <li>? Pay off any outstanding dues</li>
@@ -293,7 +294,7 @@ const ScoreRanges: React.FC = () => {
                 </div>
 
                 <div className="bg-white p-4 rounded-lg border-2 border-yellow-300">
-                  <p className="font-bold text-gray-900 mb-3">?? Interest Rate Examples:</p>
+                  <p className="font-bold text-gray-900 mb-3">💰 Interest Rate Examples:</p>
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between bg-yellow-50 p-2 rounded">
                       <span className="text-gray-700">Home Loan:</span>
@@ -316,7 +317,7 @@ const ScoreRanges: React.FC = () => {
               </div>
 
               <div className="bg-yellow-100 p-3 rounded border border-yellow-400 mt-4">
-                <p className="font-bold text-gray-900 mb-2">?? Action Plan to Improve:</p>
+                <p className="font-bold text-gray-900 mb-2">🚀 Action Plan to Improve:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
                   <li>? Clear all outstanding dues immediately</li>
                   <li>? Reduce credit card balances to under 30%</li>
@@ -362,7 +363,7 @@ const ScoreRanges: React.FC = () => {
                 </div>
 
                 <div className="bg-white p-4 rounded-lg border-2 border-orange-300">
-                  <p className="font-bold text-gray-900 mb-3">?? Interest Rate Examples:</p>
+                  <p className="font-bold text-gray-900 mb-3">💰 Interest Rate Examples:</p>
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between bg-orange-50 p-2 rounded">
                       <span className="text-gray-700">Home Loan:</span>
@@ -405,7 +406,7 @@ const ScoreRanges: React.FC = () => {
 
               <div className="grid md:grid-cols-2 gap-4">
                 <div className="bg-white p-4 rounded-lg border-2 border-red-300">
-                  <p className="font-bold text-gray-900 mb-3">?? Major Challenges:</p>
+                  <p className="font-bold text-gray-900 mb-3">🚨 Major Challenges:</p>
                   <ul className="space-y-2 text-sm text-gray-700">
                     <li className="flex items-start">
                       <AlertCircle className="h-4 w-4 text-red-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -431,7 +432,7 @@ const ScoreRanges: React.FC = () => {
                 </div>
 
                 <div className="bg-white p-4 rounded-lg border-2 border-red-300">
-                  <p className="font-bold text-gray-900 mb-3">?? Interest Rate Examples:</p>
+                  <p className="font-bold text-gray-900 mb-3">💰 Interest Rate Examples:</p>
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between bg-red-50 p-2 rounded">
                       <span className="text-gray-700">Home Loan:</span>
@@ -454,7 +455,7 @@ const ScoreRanges: React.FC = () => {
               </div>
 
               <div className="bg-red-100 p-3 rounded border border-red-400 mt-4">
-                <p className="font-bold text-gray-900 mb-2">?? Emergency Recovery Plan:</p>
+                <p className="font-bold text-gray-900 mb-2">🆘 Emergency Recovery Plan:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
                   <li>? Pay off all outstanding dues immediately</li>
                   <li>? Get secured credit card with fixed deposit</li>
@@ -501,10 +502,10 @@ const ScoreRanges: React.FC = () => {
                 </tr>
                 <tr className="bg-yellow-100">
                   <td className="border border-gray-300 p-3 font-semibold">650-699</td>
-                  <td className="border border-gray-300 p-3 text-center text-yellow-700 font-bold">?? Fair</td>
-                  <td className="border border-gray-300 p-3 text-center text-yellow-700 font-bold">?? Fair</td>
-                  <td className="border border-gray-300 p-3 text-center text-yellow-700 font-bold">?? Fair</td>
-                  <td className="border border-gray-300 p-3 text-center text-yellow-700 font-bold">?? Basic</td>
+                  <td className="border border-gray-300 p-3 text-center text-yellow-700 font-bold">⚠️ Fair</td>
+                  <td className="border border-gray-300 p-3 text-center text-yellow-700 font-bold">⚠️ Fair</td>
+                  <td className="border border-gray-300 p-3 text-center text-yellow-700 font-bold">⚠️ Fair</td>
+                  <td className="border border-gray-300 p-3 text-center text-yellow-700 font-bold">⚠️ Basic</td>
                 </tr>
                 <tr className="bg-orange-100">
                   <td className="border border-gray-300 p-3 font-semibold">550-649</td>
@@ -515,17 +516,17 @@ const ScoreRanges: React.FC = () => {
                 </tr>
                 <tr className="bg-red-100">
                   <td className="border border-gray-300 p-3 font-semibold">300-549</td>
-                  <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">?? Very Hard</td>
-                  <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">?? Very Hard</td>
-                  <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">?? Very Hard</td>
-                  <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">?? None</td>
+                  <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">🚫 Very Hard</td>
+                  <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">🚫 Very Hard</td>
+                  <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">🚫 Very Hard</td>
+                  <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">🚫 None</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
           <div className="mt-4 p-4 bg-blue-50 border-2 border-blue-300 rounded-lg">
-            <p className="font-bold text-gray-900 mb-2">?? Key Insights:</p>
+            <p className="font-bold text-gray-900 mb-2">💡 Key Insights:</p>
             <ul className="text-sm text-gray-700 space-y-1">
               <li>? <strong>750+ score:</strong> Get best rates and instant approvals</li>
               <li>? <strong>700+ score:</strong> Good approval chances with reasonable rates</li>
@@ -543,7 +544,7 @@ const ScoreRanges: React.FC = () => {
           </h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-400 rounded-xl p-6">
-            <h3 className="text-xl font-bold text-gray-900 mb-4">Real Example: ?30 Lakhs Home Loan for 20 Years</h3>
+            <h3 className="text-xl font-bold text-gray-900 mb-4">Real Example: ₹30 Lakhs Home Loan for 20 Years</h3>
 
             <div className="overflow-x-auto">
               <table className="w-full border-2 border-gray-300 text-sm">
@@ -560,37 +561,37 @@ const ScoreRanges: React.FC = () => {
                   <tr className="bg-green-100">
                     <td className="border border-gray-300 p-3 font-semibold">750-900</td>
                     <td className="border border-gray-300 p-3 text-center font-bold text-green-700">8.5%</td>
-                    <td className="border border-gray-300 p-3 text-center">?26,072</td>
-                    <td className="border border-gray-300 p-3 text-center text-green-700">?32.57L</td>
-                    <td className="border border-gray-300 p-3 text-center">?62.57L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹26,072</td>
+                    <td className="border border-gray-300 p-3 text-center text-green-700">₹32.57L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹62.57L</td>
                   </tr>
                   <tr className="bg-blue-100">
                     <td className="border border-gray-300 p-3 font-semibold">700-749</td>
                     <td className="border border-gray-300 p-3 text-center font-bold text-blue-700">9.5%</td>
-                    <td className="border border-gray-300 p-3 text-center">?27,999</td>
-                    <td className="border border-gray-300 p-3 text-center text-blue-700">?37.20L</td>
-                    <td className="border border-gray-300 p-3 text-center">?67.20L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹27,999</td>
+                    <td className="border border-gray-300 p-3 text-center text-blue-700">₹37.20L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹67.20L</td>
                   </tr>
                   <tr className="bg-yellow-100">
                     <td className="border border-gray-300 p-3 font-semibold">650-699</td>
                     <td className="border border-gray-300 p-3 text-center font-bold text-yellow-700">10.5%</td>
-                    <td className="border border-gray-300 p-3 text-center">?29,998</td>
-                    <td className="border border-gray-300 p-3 text-center text-yellow-700">?41.99L</td>
-                    <td className="border border-gray-300 p-3 text-center">?71.99L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹29,998</td>
+                    <td className="border border-gray-300 p-3 text-center text-yellow-700">₹41.99L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹71.99L</td>
                   </tr>
                   <tr className="bg-orange-100">
                     <td className="border border-gray-300 p-3 font-semibold">550-649</td>
                     <td className="border border-gray-300 p-3 text-center font-bold text-orange-700">12%</td>
-                    <td className="border border-gray-300 p-3 text-center">?33,032</td>
-                    <td className="border border-gray-300 p-3 text-center text-orange-700">?49.28L</td>
-                    <td className="border border-gray-300 p-3 text-center">?79.28L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹33,032</td>
+                    <td className="border border-gray-300 p-3 text-center text-orange-700">₹49.28L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹79.28L</td>
                   </tr>
                   <tr className="bg-red-100">
                     <td className="border border-gray-300 p-3 font-semibold">300-549</td>
                     <td className="border border-gray-300 p-3 text-center font-bold text-red-700">14%</td>
-                    <td className="border border-gray-300 p-3 text-center">?37,293</td>
-                    <td className="border border-gray-300 p-3 text-center text-red-700">?59.50L</td>
-                    <td className="border border-gray-300 p-3 text-center">?89.50L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹37,293</td>
+                    <td className="border border-gray-300 p-3 text-center text-red-700">₹59.50L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹89.50L</td>
                   </tr>
                 </tbody>
               </table>
@@ -599,9 +600,9 @@ const ScoreRanges: React.FC = () => {
             <div className="mt-4 p-4 bg-gradient-to-r from-green-200 to-emerald-200 rounded-lg border-2 border-green-500">
               <p className="font-bold text-gray-900 text-center mb-2">EXTRA COST OF POOR CREDIT SCORE:</p>
               <div className="text-center">
-                <p className="text-2xl font-bold text-red-700 mb-1">?26.93 Lakhs Extra!</p>
+                <p className="text-2xl font-bold text-red-700 mb-1">₹26.93 Lakhs Extra!</p>
                 <p className="text-sm text-gray-700">
-                  Poor credit (300-549) costs ?26.93 lakhs MORE than excellent credit (750-900)!
+                  Poor credit (300-549) costs ₹26.93 lakhs MORE than excellent credit (750-900)!
                 </p>
               </div>
             </div>
@@ -647,7 +648,7 @@ const ScoreRanges: React.FC = () => {
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Poor credit can cost ?26+ lakhs extra on a ?30L home loan over 20 years!</span>
+              <span className="text-gray-800">Poor credit can cost ₹26+ lakhs extra on a ₹30L home loan over 20 years!</span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />

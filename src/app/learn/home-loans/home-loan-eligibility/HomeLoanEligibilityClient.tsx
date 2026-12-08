@@ -85,6 +85,7 @@ const HomeLoanEligibility: React.FC = () => {
         category="home-loans"
         currentLesson="home-loan-eligibility"
         breadcrumb={['Learn', 'Home Loans', 'Home Loan Eligibility']}
+        pageTitle="Home Loan Eligibility"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">

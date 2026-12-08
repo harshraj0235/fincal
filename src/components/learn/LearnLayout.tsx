@@ -9,13 +9,16 @@ interface LearnLayoutProps {
   category: string;
   currentLesson?: string;
   breadcrumb: string[];
+  /** Page H1, for lessons whose content has no title of its own. */
+  pageTitle?: string;
 }
 
 const LearnLayout: React.FC<LearnLayoutProps> = ({ 
   children, 
   category, 
   currentLesson,
-  breadcrumb 
+  breadcrumb,
+  pageTitle
 }) => {
   const [sidebarOpen, setSidebarOpen] = React.useState(false);
 
@@ -161,6 +164,7 @@ const LearnLayout: React.FC<LearnLayoutProps> = ({
         {/* Main Content */}
         <main className="flex-1 p-6 lg:p-8 min-h-screen">
           <div className="max-w-4xl">
+            {pageTitle && <h1 className="text-3xl font-bold text-gray-900 mb-6">{pageTitle}</h1>}
             {children}
           </div>
         </main>

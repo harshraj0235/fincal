@@ -13,6 +13,7 @@ const BalanceTransfer: React.FC = () => {
         category="home-loans"
         currentLesson="balance-transfer"
         breadcrumb={['Learn', 'Home Loans', 'Balance Transfer']}
+        pageTitle="Home Loans: Balance Transfer"
       >
         {/* What is Balance Transfer */}
         <section className="mb-12">

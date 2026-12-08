@@ -8,15 +8,15 @@ const getCurrentDate = () => {
 
 export const whatsappBusinessBlog: BlogPost = {
   id: 710,
-  title: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide',
+  title: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide',
   slug: 'whatsapp-business-app-earn-money-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
   authorTitle: 'WhatsApp Business Expert & Digital Entrepreneur',
   authorImage: 'https://images.pexels.com/photos/3760069/pexels-photo-3760069.jpeg?auto=compress&cs=tinysrgb&w=150',
-  authorBio: 'WhatsApp Business - ?5L+ monthly revenue. 500+ small businesses setup.',
+  authorBio: 'WhatsApp Business - ₹5L+ monthly revenue. 500+ small businesses setup.',
   coverImage: 'https://images.pexels.com/photos/887751/pexels-photo-887751.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'WhatsApp Business App - Earn ?30,000-50,000/month! Complete setup guide - catalog creation, marketing strategies, payment integration, customer management. 2 billion users on platform, unlimited opportunities!',
+  excerpt: 'WhatsApp Business App - Earn ₹30,000-50,000/month! Complete setup guide - catalog creation, marketing strategies, payment integration, customer management. 2 billion users on platform, unlimited opportunities!',
   categories: ['Online Business', 'WhatsApp Business', 'Social Commerce', 'Mobile Business'],
   content: [
     {
@@ -43,31 +43,31 @@ export const whatsappBusinessBlog: BlogPost = {
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ?50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'WhatsApp Business App - Earn Money Online - Zero Investment ₹50,000/month Complete Guide requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, whatsapp business app - earn money online - zero investment ?50,000/month complete guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, whatsapp business app - earn money online - zero investment ₹50,000/month complete guide becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'heading',
       content: '  WhatsApp Business Setup (Step-by-Step)'
@@ -151,7 +151,7 @@ export const whatsappBusinessBlog: BlogPost = {
         'Margin: 20-40%',
         'Products: Fashion, electronics, home items',
         'Target: Friends, family, WhatsApp groups',
-        'Monthly: ?15,000-40,000'
+        'Monthly: ₹15,000-40,000'
       ]
     },
     {
@@ -166,7 +166,7 @@ export const whatsappBusinessBlog: BlogPost = {
         'Beauty: Homemade soaps, candles',
         'Advantage: Higher margins (60-80%)',
         'Catalog     products',
-        'Monthly: ?20,000-60,000'
+        'Monthly: ₹20,000-60,000'
       ]
     },
     {
@@ -181,7 +181,7 @@ export const whatsappBusinessBlog: BlogPost = {
         'Freelancing: Writing, design, VA',
         'Home Services: Beauty, repair, cleaning',
         'Booking: Appointments WhatsApp  ',
-        'Monthly: ?25,000-70,000'
+        'Monthly: ₹25,000-70,000'
       ]
     },
     {
@@ -211,10 +211,10 @@ export const whatsappBusinessBlog: BlogPost = {
       type: 'list',
       items: [
         'Orders: 50-80/month',
-        'Average Order: ?600',
-        'Revenue: ?30,000-48,000',
+        'Average Order: ₹600',
+        'Revenue: ₹30,000-48,000',
         'Margin: 30%',
-        'Profit: ?9,000-14,400',
+        'Profit: ₹9,000-14,400',
         'Time: 2-3 hours/day'
       ]
     },
@@ -226,10 +226,10 @@ export const whatsappBusinessBlog: BlogPost = {
       type: 'list',
       items: [
         'Orders: 100-150/month',
-        'Average: ?400',
-        'Revenue: ?40,000-60,000',
+        'Average: ₹400',
+        'Revenue: ₹40,000-60,000',
         'Margin: 60%',
-        'Profit: ?24,000-36,000'
+        'Profit: ₹24,000-36,000'
       ]
     },
     {
@@ -240,10 +240,10 @@ export const whatsappBusinessBlog: BlogPost = {
       type: 'list',
       items: [
         'Clients: 20-30/month',
-        'Average Bill: ?1500',
-        'Revenue: ?30,000-45,000',
+        'Average Bill: ₹1500',
+        'Revenue: ₹30,000-45,000',
         'Margin: 80% (service business)',
-        'Profit: ?24,000-36,000'
+        'Profit: ₹24,000-36,000'
       ]
     },
     {
@@ -319,7 +319,7 @@ export const whatsappBusinessBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Patna   Housewife  , 2     Meesho reselling         WhatsApp Business download   Society   5 ladies groups       week   simple     photos share   8 orders   (?4800)? Commission ?1200   Excited    ! Consistently products share     6 months   150 regular customers     Monthly 200-250 orders     ?35,000-45,000 profit? Best part -      ,       time? Husband   salary          ! WhatsApp Business   financially independent    ',
+      content: '     , Patna   Housewife  , 2     Meesho reselling         WhatsApp Business download   Society   5 ladies groups       week   simple     photos share   8 orders   (₹4800)? Commission ₹1200   Excited    ! Consistently products share     6 months   150 regular customers     Monthly 200-250 orders     ₹35,000-45,000 profit? Best part -      ,       time? Husband   salary          ! WhatsApp Business   financially independent    ',
       author: '   , Patna'
     },
     {
@@ -402,7 +402,7 @@ export const whatsappBusinessBlog: BlogPost = {
         'Flash Sales: "Next 2 hours - 20% off"',
         'Limited Stock: "Only 5 left" urgency create',
         'Combo Offers: "Buy 2 Get 1 Free"',
-        'Referral Program: Per referral ?50-100 discount',
+        'Referral Program: Per referral ₹50-100 discount',
         'VIP Group: Top customers   exclusive group',
         'Early Access: New products   VIPs  ',
         'Birthday Wishes: Personal touch',
@@ -417,7 +417,7 @@ export const whatsappBusinessBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Surat   Garments manufacturing     B2B business slow   Decided - direct customers     WhatsApp Business app setup     200 contacts   message   Catalog share   First week   12 orders (?8400)? Slowly customers       1500+ customers list   Daily 15-25 orders     Monthly ?2.5-3.5L revenue, ?60,000-90,000 profit? Warehouse   direct customer   No middleman? WhatsApp   business model change       B2C focus  , B2B secondary!',
+      content: '     , Surat   Garments manufacturing     B2B business slow   Decided - direct customers     WhatsApp Business app setup     200 contacts   message   Catalog share   First week   12 orders (₹8400)? Slowly customers       1500+ customers list   Daily 15-25 orders     Monthly ₹2.5-3.5L revenue, ₹60,000-90,000 profit? Warehouse   direct customer   No middleman? WhatsApp   business model change       B2C focus  , B2B secondary!',
       author: '   , Surat'
     },
     {
@@ -433,7 +433,7 @@ export const whatsappBusinessBlog: BlogPost = {
       items: [
         'When: 500+ daily messages',
         'Features: Multiple devices, automated flows, CRM integration',
-        'Cost: ?2000-10,000/month (provider dependent)',
+        'Cost: ₹2000-10,000/month (provider dependent)',
         'Providers: AiSensy, Interakt, Wati',
         'Worth it:   scale  '
       ]
@@ -492,7 +492,7 @@ export const whatsappBusinessBlog: BlogPost = {
       type: 'list',
       items: [
         'GST Registration:',
-        '? Mandatory: ?20  + turnover',
+        '? Mandatory: ₹20  + turnover',
         '? Recommended: Professional image    ',
         '',
         'Terms & Conditions:',

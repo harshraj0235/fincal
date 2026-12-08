@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './RewardsCashbackClient';
 
 export const metadata: Metadata = {
-  title: 'Rewards Cashback',
-  description: "Explore Rewards Cashback on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Cards: Rewards & Cashback',
+  description: "Credit Cards: Rewards & Cashback — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/rewards-cashback/'
   }

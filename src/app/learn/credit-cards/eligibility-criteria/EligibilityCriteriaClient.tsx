@@ -13,6 +13,7 @@ const EligibilityCriteria: React.FC = () => {
         category="credit-cards"
         currentLesson="eligibility-criteria"
         breadcrumb={['Learn', 'Credit Cards', 'Eligibility Criteria']}
+        pageTitle="Credit Cards: Eligibility Criteria"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-green-50 to-blue-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const EligibilityCriteria: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Check Before You Apply - Save Your Credit Score!</h3>
           <p className="text-gray-700">
                 Wrong applications hurt your credit score! Know exact eligibility criteria to apply only when you'll be approved. 
-                This guide covers all requirements for every card type. ???
+                This guide covers all requirements for every card type. ✅📊
           </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const EligibilityCriteria: React.FC = () => {
         {/* Basic Eligibility Criteria */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Basic Eligibility Criteria (???????? ???????)
+            Basic Eligibility Criteria (बुनियादी पात्रता)
           </h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-400 rounded-xl p-6">
@@ -41,23 +42,23 @@ const EligibilityCriteria: React.FC = () => {
               <div className="bg-white p-5 rounded-lg border-2 border-green-300">
                 <div className="flex items-center mb-3">
                   <User className="h-7 w-7 text-green-600 mr-3" />
-                  <h4 className="text-lg font-bold text-gray-900">1. Age Requirement (???)</h4>
+                  <h4 className="text-lg font-bold text-gray-900">1. Age Requirement (आयु)</h4>
                 </div>
                 <div className="grid md:grid-cols-2 gap-4">
                   <div className="bg-green-50 p-3 rounded">
                     <p className="font-bold text-green-900 mb-2">? Minimum Age:</p>
                     <ul className="text-sm text-gray-700 space-y-1">
-                      <li>� Primary Cardholder: <strong>21 years</strong></li>
-                      <li>� Add-on Card: <strong>18 years</strong></li>
-                      <li>� Some banks: 18 years for students</li>
+                      <li>• Primary Cardholder: <strong>21 years</strong></li>
+                      <li>• Add-on Card: <strong>18 years</strong></li>
+                      <li>• Some banks: 18 years for students</li>
                     </ul>
                   </div>
                   <div className="bg-blue-50 p-3 rounded">
                     <p className="font-bold text-blue-900 mb-2">? Maximum Age:</p>
                     <ul className="text-sm text-gray-700 space-y-1">
-                      <li>� Salaried: <strong>60-65 years</strong></li>
-                      <li>� Self-employed: <strong>65-70 years</strong></li>
-                      <li>� Varies by bank and card type</li>
+                      <li>• Salaried: <strong>60-65 years</strong></li>
+                      <li>• Self-employed: <strong>65-70 years</strong></li>
+                      <li>• Varies by bank and card type</li>
                     </ul>
                   </div>
                 </div>
@@ -66,7 +67,7 @@ const EligibilityCriteria: React.FC = () => {
               <div className="bg-white p-5 rounded-lg border-2 border-blue-300">
                 <div className="flex items-center mb-3">
                   <DollarSign className="h-7 w-7 text-blue-600 mr-3" />
-                  <h4 className="text-lg font-bold text-gray-900">2. Income Requirement (??)</h4>
+                  <h4 className="text-lg font-bold text-gray-900">2. Income Requirement (आय)</h4>
                 </div>
                 <div className="overflow-x-auto">
                   <table className="w-full border border-gray-300 text-sm">
@@ -80,23 +81,23 @@ const EligibilityCriteria: React.FC = () => {
                     <tbody>
                       <tr className="bg-white">
                         <td className="border border-gray-300 p-2 font-semibold">Entry-Level</td>
-                        <td className="border border-gray-300 p-2 text-center text-green-700">?15,000-25,000</td>
-                        <td className="border border-gray-300 p-2 text-center text-green-700">?2-3 lakhs</td>
+                        <td className="border border-gray-300 p-2 text-center text-green-700">₹15,000-25,000</td>
+                        <td className="border border-gray-300 p-2 text-center text-green-700">₹2-3 lakhs</td>
                       </tr>
                       <tr className="bg-gray-50">
                         <td className="border border-gray-300 p-2 font-semibold">Mid-Range</td>
-                        <td className="border border-gray-300 p-2 text-center text-blue-700">?30,000-50,000</td>
-                        <td className="border border-gray-300 p-2 text-center text-blue-700">?4-6 lakhs</td>
+                        <td className="border border-gray-300 p-2 text-center text-blue-700">₹30,000-50,000</td>
+                        <td className="border border-gray-300 p-2 text-center text-blue-700">₹4-6 lakhs</td>
                       </tr>
                       <tr className="bg-white">
                         <td className="border border-gray-300 p-2 font-semibold">Premium</td>
-                        <td className="border border-gray-300 p-2 text-center text-purple-700">?75,000-1,00,000</td>
-                        <td className="border border-gray-300 p-2 text-center text-purple-700">?10-15 lakhs</td>
+                        <td className="border border-gray-300 p-2 text-center text-purple-700">₹75,000-1,00,000</td>
+                        <td className="border border-gray-300 p-2 text-center text-purple-700">₹10-15 lakhs</td>
                       </tr>
                       <tr className="bg-gray-50">
                         <td className="border border-gray-300 p-2 font-semibold">Super Premium</td>
-                        <td className="border border-gray-300 p-2 text-center text-red-700">?2,00,000+</td>
-                        <td className="border border-gray-300 p-2 text-center text-red-700">?25 lakhs+</td>
+                        <td className="border border-gray-300 p-2 text-center text-red-700">₹2,00,000+</td>
+                        <td className="border border-gray-300 p-2 text-center text-red-700">₹25 lakhs+</td>
                       </tr>
                     </tbody>
                   </table>
@@ -106,7 +107,7 @@ const EligibilityCriteria: React.FC = () => {
               <div className="bg-white p-5 rounded-lg border-2 border-purple-300">
                 <div className="flex items-center mb-3">
                   <TrendingUp className="h-7 w-7 text-purple-600 mr-3" />
-                  <h4 className="text-lg font-bold text-gray-900">3. Credit Score (??????? ?????)</h4>
+                  <h4 className="text-lg font-bold text-gray-900">3. Credit Score (क्रेडिट स्कोर)</h4>
                 </div>
                 <div className="grid md:grid-cols-3 gap-3">
                   <div className="bg-green-50 p-3 rounded border-2 border-green-400">
@@ -122,7 +123,7 @@ const EligibilityCriteria: React.FC = () => {
                   <div className="bg-yellow-50 p-3 rounded border-2 border-yellow-400">
                     <p className="font-bold text-yellow-900 mb-1">650-699</p>
                     <p className="text-xs text-gray-700 mb-2">Fair Score</p>
-                    <p className="text-xs text-yellow-700">?? Entry-level cards</p>
+                    <p className="text-xs text-yellow-700">⚠️ Entry-level cards</p>
                   </div>
                 </div>
                 <p className="text-sm text-gray-600 mt-3">
@@ -133,25 +134,25 @@ const EligibilityCriteria: React.FC = () => {
               <div className="bg-white p-5 rounded-lg border-2 border-orange-300">
                 <div className="flex items-center mb-3">
                   <CheckCircle className="h-7 w-7 text-orange-600 mr-3" />
-                  <h4 className="text-lg font-bold text-gray-900">4. Employment Status (?????? ??????)</h4>
+                  <h4 className="text-lg font-bold text-gray-900">4. Employment Status (रोजगार स्थिति)</h4>
                 </div>
                 <div className="grid md:grid-cols-2 gap-4">
                   <div className="bg-blue-50 p-3 rounded">
                     <p className="font-bold text-blue-900 mb-2">? For Salaried:</p>
                     <ul className="text-sm text-gray-700 space-y-1">
-                      <li>� Minimum 6 months in current job</li>
-                      <li>� Permanent/Confirmed employment preferred</li>
-                      <li>� Probation period may affect approval</li>
-                      <li>� Regular monthly salary credits</li>
+                      <li>• Minimum 6 months in current job</li>
+                      <li>• Permanent/Confirmed employment preferred</li>
+                      <li>• Probation period may affect approval</li>
+                      <li>• Regular monthly salary credits</li>
                     </ul>
                   </div>
                   <div className="bg-green-50 p-3 rounded">
                     <p className="font-bold text-green-900 mb-2">? For Self-Employed:</p>
                     <ul className="text-sm text-gray-700 space-y-1">
-                      <li>� Business age: Minimum 2 years</li>
-                      <li>� Stable income shown in ITR</li>
-                      <li>� Business registration required</li>
-                      <li>� Regular business transactions</li>
+                      <li>• Business age: Minimum 2 years</li>
+                      <li>• Stable income shown in ITR</li>
+                      <li>• Business registration required</li>
+                      <li>• Regular business transactions</li>
                     </ul>
                   </div>
                 </div>
@@ -160,7 +161,7 @@ const EligibilityCriteria: React.FC = () => {
               <div className="bg-white p-5 rounded-lg border-2 border-red-300">
                 <div className="flex items-center mb-3">
                   <AlertCircle className="h-7 w-7 text-red-600 mr-3" />
-                  <h4 className="text-lg font-bold text-gray-900">5. Residency Status (?????)</h4>
+                  <h4 className="text-lg font-bold text-gray-900">5. Residency Status (निवास)</h4>
                 </div>
                 <div className="space-y-2 text-sm">
                   <div className="bg-green-50 p-3 rounded flex items-center justify-between">
@@ -190,100 +191,100 @@ const EligibilityCriteria: React.FC = () => {
           <div className="space-y-4">
             {/* HDFC Bank */}
             <div className="bg-white border-2 border-blue-400 rounded-xl p-5">
-              <h3 className="text-lg font-bold text-blue-900 mb-4">?? HDFC Bank Credit Cards</h3>
+              <h3 className="text-lg font-bold text-blue-900 mb-4">🏦 HDFC Bank Credit Cards</h3>
               <div className="grid md:grid-cols-3 gap-3">
                 <div className="bg-green-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Entry Cards</p>
-                  <p className="text-xs text-gray-700">� Millennia: ?35K/month</p>
-                  <p className="text-xs text-gray-700">� Moneyback+: ?25K/month</p>
-                  <p className="text-xs text-gray-700">� Score: 700+</p>
+                  <p className="text-xs text-gray-700">• Millennia: ₹35K/month</p>
+                  <p className="text-xs text-gray-700">• Moneyback+: ₹25K/month</p>
+                  <p className="text-xs text-gray-700">• Score: 700+</p>
                 </div>
                 <div className="bg-purple-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Premium Cards</p>
-                  <p className="text-xs text-gray-700">� Regalia: ?1L/month</p>
-                  <p className="text-xs text-gray-700">� Diners Black: ?2L/month</p>
-                  <p className="text-xs text-gray-700">� Score: 750+</p>
+                  <p className="text-xs text-gray-700">• Regalia: ₹1L/month</p>
+                  <p className="text-xs text-gray-700">• Diners Black: ₹2L/month</p>
+                  <p className="text-xs text-gray-700">• Score: 750+</p>
                 </div>
                 <div className="bg-orange-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Super Premium</p>
-                  <p className="text-xs text-gray-700">� Infinia: ?3L/month</p>
-                  <p className="text-xs text-gray-700">� Score: 800+</p>
-                  <p className="text-xs text-gray-700">� By invitation only</p>
+                  <p className="text-xs text-gray-700">• Infinia: ₹3L/month</p>
+                  <p className="text-xs text-gray-700">• Score: 800+</p>
+                  <p className="text-xs text-gray-700">• By invitation only</p>
                 </div>
               </div>
             </div>
 
             {/* SBI Cards */}
             <div className="bg-white border-2 border-green-400 rounded-xl p-5">
-              <h3 className="text-lg font-bold text-green-900 mb-4">?? SBI Credit Cards</h3>
+              <h3 className="text-lg font-bold text-green-900 mb-4">🏦 SBI Credit Cards</h3>
               <div className="grid md:grid-cols-3 gap-3">
                 <div className="bg-blue-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Entry Cards</p>
-                  <p className="text-xs text-gray-700">� SimplyCLICK: ?20K/month</p>
-                  <p className="text-xs text-gray-700">� SimplySAVE: ?25K/month</p>
-                  <p className="text-xs text-gray-700">� Score: 650+</p>
+                  <p className="text-xs text-gray-700">• SimplyCLICK: ₹20K/month</p>
+                  <p className="text-xs text-gray-700">• SimplySAVE: ₹25K/month</p>
+                  <p className="text-xs text-gray-700">• Score: 650+</p>
                 </div>
                 <div className="bg-green-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Cashback Cards</p>
-                  <p className="text-xs text-gray-700">� Cashback: ?20K/month</p>
-                  <p className="text-xs text-gray-700">� Score: 700+</p>
-                  <p className="text-xs text-gray-700">� Best online shoppers</p>
+                  <p className="text-xs text-gray-700">• Cashback: ₹20K/month</p>
+                  <p className="text-xs text-gray-700">• Score: 700+</p>
+                  <p className="text-xs text-gray-700">• Best online shoppers</p>
                 </div>
                 <div className="bg-purple-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Premium Cards</p>
-                  <p className="text-xs text-gray-700">� Prime: ?50K/month</p>
-                  <p className="text-xs text-gray-700">� Elite: ?1L/month</p>
-                  <p className="text-xs text-gray-700">� Score: 750+</p>
+                  <p className="text-xs text-gray-700">• Prime: ₹50K/month</p>
+                  <p className="text-xs text-gray-700">• Elite: ₹1L/month</p>
+                  <p className="text-xs text-gray-700">• Score: 750+</p>
                 </div>
               </div>
             </div>
 
             {/* ICICI Bank */}
             <div className="bg-white border-2 border-purple-400 rounded-xl p-5">
-              <h3 className="text-lg font-bold text-purple-900 mb-4">?? ICICI Bank Credit Cards</h3>
+              <h3 className="text-lg font-bold text-purple-900 mb-4">🏦 ICICI Bank Credit Cards</h3>
               <div className="grid md:grid-cols-3 gap-3">
                 <div className="bg-green-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Lifetime Free</p>
-                  <p className="text-xs text-gray-700">� Amazon Pay: ?20K/month</p>
-                  <p className="text-xs text-gray-700">� Score: 650+</p>
-                  <p className="text-xs text-gray-700">� No annual fee</p>
+                  <p className="text-xs text-gray-700">• Amazon Pay: ₹20K/month</p>
+                  <p className="text-xs text-gray-700">• Score: 650+</p>
+                  <p className="text-xs text-gray-700">• No annual fee</p>
                 </div>
                 <div className="bg-blue-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Mid-Range</p>
-                  <p className="text-xs text-gray-700">� Coral: ?35K/month</p>
-                  <p className="text-xs text-gray-700">� Rubyx: ?50K/month</p>
-                  <p className="text-xs text-gray-700">� Score: 700+</p>
+                  <p className="text-xs text-gray-700">• Coral: ₹35K/month</p>
+                  <p className="text-xs text-gray-700">• Rubyx: ₹50K/month</p>
+                  <p className="text-xs text-gray-700">• Score: 700+</p>
                 </div>
                 <div className="bg-orange-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Premium</p>
-                  <p className="text-xs text-gray-700">� Sapphiro: ?1L/month</p>
-                  <p className="text-xs text-gray-700">� Emeralde: ?2L/month</p>
-                  <p className="text-xs text-gray-700">� Score: 750+</p>
+                  <p className="text-xs text-gray-700">• Sapphiro: ₹1L/month</p>
+                  <p className="text-xs text-gray-700">• Emeralde: ₹2L/month</p>
+                  <p className="text-xs text-gray-700">• Score: 750+</p>
                 </div>
               </div>
             </div>
 
             {/* Axis Bank */}
             <div className="bg-white border-2 border-orange-400 rounded-xl p-5">
-              <h3 className="text-lg font-bold text-orange-900 mb-4">?? Axis Bank Credit Cards</h3>
+              <h3 className="text-lg font-bold text-orange-900 mb-4">🏦 Axis Bank Credit Cards</h3>
               <div className="grid md:grid-cols-3 gap-3">
                 <div className="bg-green-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Lifetime Free</p>
-                  <p className="text-xs text-gray-700">� Flipkart: ?18K/month</p>
-                  <p className="text-xs text-gray-700">� Ace: ?20K/month</p>
-                  <p className="text-xs text-gray-700">� Score: 650+</p>
+                  <p className="text-xs text-gray-700">• Flipkart: ₹18K/month</p>
+                  <p className="text-xs text-gray-700">• Ace: ₹20K/month</p>
+                  <p className="text-xs text-gray-700">• Score: 650+</p>
                 </div>
                 <div className="bg-purple-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Travel Cards</p>
-                  <p className="text-xs text-gray-700">� Vistara: ?50K/month</p>
-                  <p className="text-xs text-gray-700">� Score: 700+</p>
-                  <p className="text-xs text-gray-700">� For frequent flyers</p>
+                  <p className="text-xs text-gray-700">• Vistara: ₹50K/month</p>
+                  <p className="text-xs text-gray-700">• Score: 700+</p>
+                  <p className="text-xs text-gray-700">• For frequent flyers</p>
                 </div>
                 <div className="bg-yellow-50 p-3 rounded">
                   <p className="font-semibold text-gray-900 text-sm mb-2">Super Premium</p>
-                  <p className="text-xs text-gray-700">� Magnus: ?1.5L/month</p>
-                  <p className="text-xs text-gray-700">� Reserve: ?3L/month</p>
-                  <p className="text-xs text-gray-700">� Score: 800+</p>
+                  <p className="text-xs text-gray-700">• Magnus: ₹1.5L/month</p>
+                  <p className="text-xs text-gray-700">• Reserve: ₹3L/month</p>
+                  <p className="text-xs text-gray-700">• Score: 800+</p>
                 </div>
               </div>
             </div>
@@ -364,7 +365,7 @@ const EligibilityCriteria: React.FC = () => {
         {/* Check Your Eligibility */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Self-Check: Are You Eligible? (???-????)
+            Self-Check: Are You Eligible? (स्व-जांच)
           </h2>
 
           <div className="bg-white border-2 border-green-400 rounded-xl p-6">
@@ -383,7 +384,7 @@ const EligibilityCriteria: React.FC = () => {
                     </div>
                   </div>
                   <div className="bg-white p-3 rounded flex justify-between items-center">
-                    <span className="text-gray-700">2. Monthly income ?15,000+ (salaried) or ?2L+ annual (self-employed)?</span>
+                    <span className="text-gray-700">2. Monthly income ₹15,000+ (salaried) or ₹2L+ annual (self-employed)?</span>
                     <div className="space-x-2">
                       <span className="text-green-700 font-bold">Yes ?</span>
                       <span className="text-gray-400">/</span>
@@ -420,10 +421,10 @@ const EligibilityCriteria: React.FC = () => {
               <div className="bg-gradient-to-r from-green-100 to-emerald-100 p-4 rounded-lg border-2 border-green-500">
                 <p className="font-bold text-gray-900 mb-2">? Results:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� <strong>5 Yes:</strong> Excellent! Apply for any card matching your income</li>
-                  <li>� <strong>4 Yes:</strong> Good! Apply for entry/mid-range cards</li>
-                  <li>� <strong>3 Yes:</strong> Fair! Start with secured/lifetime free cards</li>
-                  <li>� <strong>Below 3:</strong> Build credit history first (secured card or add-on card)</li>
+                  <li>• <strong>5 Yes:</strong> Excellent! Apply for any card matching your income</li>
+                  <li>• <strong>4 Yes:</strong> Good! Apply for entry/mid-range cards</li>
+                  <li>• <strong>3 Yes:</strong> Fair! Start with secured/lifetime free cards</li>
+                  <li>• <strong>Below 3:</strong> Build credit history first (secured card or add-on card)</li>
                 </ul>
               </div>
             </div>
@@ -433,7 +434,7 @@ const EligibilityCriteria: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/documents-required" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-green-200">
                 <p className="font-semibold text-green-600 mb-1">Documents Required</p>
@@ -457,15 +458,15 @@ const EligibilityCriteria: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Basic requirements: Age 21+, income ?15K+/month, credit score 650+, PAN card, stable employment</span>
+              <span className="text-gray-800">Basic requirements: Age 21+, income ₹15K+/month, credit score 650+, PAN card, stable employment</span>
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Income varies by card: Entry (?15-25K), Mid (?30-50K), Premium (?75K-1L), Super Premium (?2L+)</span>
+              <span className="text-gray-800">Income varies by card: Entry (₹15-25K), Mid (₹30-50K), Premium (₹75K-1L), Super Premium (₹2L+)</span>
             </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -488,7 +489,7 @@ const EligibilityCriteria: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-green-500 to-blue-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Eligible? Apply Now! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Eligible? Apply Now! 🎯</h2>
           <p className="text-green-100 mb-6">
             Check your credit score, gather documents, and apply for the perfect card!
           </p>

@@ -13,6 +13,7 @@ const LoanApproval: React.FC = () => {
         category="credit-score"
         currentLesson="loan-approval"
         breadcrumb={['Learn', 'Credit Score', 'Loan Approval Impact']}
+        pageTitle="Credit Score: Loan Approval Impact"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-green-50 to-blue-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
@@ -21,7 +22,7 @@ const LoanApproval: React.FC = () => {
             <div>
               <h3 className="font-bold text-lg text-gray-900 mb-2">Your Score = Your Loan Power!</h3>
           <p className="text-gray-700">
-                Credit score directly impacts loan approval chances AND interest rates. A 750+ score can save you ?7+ lakhs on a ?30L home loan! 
+                Credit score directly impacts loan approval chances AND interest rates. A 750+ score can save you ₹7+ lakhs on a ₹30L home loan!
                 Learn exactly how it affects every loan type.
           </p>
         </div>
@@ -227,7 +228,7 @@ const LoanApproval: React.FC = () => {
           </h2>
 
           <div className="bg-gradient-to-br from-blue-50 to-cyan-100 border-2 border-blue-400 rounded-xl p-6">
-            <h3 className="text-xl font-bold text-gray-900 mb-4">Real Savings Example: ?30 Lakhs Home Loan (20 Years)</h3>
+            <h3 className="text-xl font-bold text-gray-900 mb-4">Real Savings Example: ₹30 Lakhs Home Loan (20 Years)</h3>
 
             <div className="overflow-x-auto">
               <table className="w-full border-2 border-gray-300 text-sm">
@@ -244,36 +245,36 @@ const LoanApproval: React.FC = () => {
                   <tr className="bg-green-100">
                     <td className="border border-gray-300 p-3 font-semibold">750-900 ?</td>
                     <td className="border border-gray-300 p-3 text-center text-green-700 font-bold">8.5%</td>
-                    <td className="border border-gray-300 p-3 text-center">?26,072</td>
-                    <td className="border border-gray-300 p-3 text-center text-green-700">?32.57L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹26,072</td>
+                    <td className="border border-gray-300 p-3 text-center text-green-700">₹32.57L</td>
                     <td className="border border-gray-300 p-3 text-center font-bold text-green-700">Base</td>
                   </tr>
                   <tr className="bg-blue-50">
                     <td className="border border-gray-300 p-3 font-semibold">700-749</td>
                     <td className="border border-gray-300 p-3 text-center font-bold">9.5%</td>
-                    <td className="border border-gray-300 p-3 text-center">?27,999</td>
-                    <td className="border border-gray-300 p-3 text-center">?37.20L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹27,999</td>
+                    <td className="border border-gray-300 p-3 text-center">₹37.20L</td>
                     <td className="border border-gray-300 p-3 text-center text-orange-700">+?4.63L</td>
                   </tr>
                   <tr className="bg-yellow-50">
                     <td className="border border-gray-300 p-3 font-semibold">650-699</td>
                     <td className="border border-gray-300 p-3 text-center font-bold">10.5%</td>
-                    <td className="border border-gray-300 p-3 text-center">?29,998</td>
-                    <td className="border border-gray-300 p-3 text-center">?41.99L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹29,998</td>
+                    <td className="border border-gray-300 p-3 text-center">₹41.99L</td>
                     <td className="border border-gray-300 p-3 text-center text-orange-700">+?9.42L</td>
                   </tr>
                   <tr className="bg-orange-50">
                     <td className="border border-gray-300 p-3 font-semibold">550-649</td>
                     <td className="border border-gray-300 p-3 text-center font-bold">12%</td>
-                    <td className="border border-gray-300 p-3 text-center">?33,032</td>
-                    <td className="border border-gray-300 p-3 text-center">?49.28L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹33,032</td>
+                    <td className="border border-gray-300 p-3 text-center">₹49.28L</td>
                     <td className="border border-gray-300 p-3 text-center text-red-700">+?16.71L</td>
                   </tr>
                   <tr className="bg-red-100">
                     <td className="border border-gray-300 p-3 font-semibold">Below 550</td>
                     <td className="border border-gray-300 p-3 text-center font-bold text-red-700">14%</td>
-                    <td className="border border-gray-300 p-3 text-center">?37,293</td>
-                    <td className="border border-gray-300 p-3 text-center text-red-700">?59.50L</td>
+                    <td className="border border-gray-300 p-3 text-center">₹37,293</td>
+                    <td className="border border-gray-300 p-3 text-center text-red-700">₹59.50L</td>
                     <td className="border border-gray-300 p-3 text-center text-red-700 font-bold">+?26.93L</td>
                   </tr>
                 </tbody>
@@ -281,9 +282,9 @@ const LoanApproval: React.FC = () => {
             </div>
 
             <div className="mt-4 p-5 bg-gradient-to-r from-red-200 to-orange-200 rounded-lg border-2 border-red-500">
-              <p className="font-bold text-gray-900 text-center mb-2 text-xl">Poor Credit Score Costs You ?26.93 Lakhs Extra!</p>
+              <p className="font-bold text-gray-900 text-center mb-2 text-xl">Poor Credit Score Costs You ₹26.93 Lakhs Extra!</p>
               <p className="text-center text-gray-700">
-                On a ?30L home loan, the difference between excellent (750+) and poor (below 550) credit score is <strong>?26.93 LAKHS</strong> in extra interest over 20 years!
+                On a ₹30L home loan, the difference between excellent (750+) and poor (below 550) credit score is <strong>₹26.93 LAKHS</strong> in extra interest over 20 years!
               </p>
             </div>
           </div>
@@ -485,7 +486,7 @@ const LoanApproval: React.FC = () => {
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Poor credit score can cost ?26+ lakhs extra on ?30L home loan!</span>
+              <span className="text-gray-800">Poor credit score can cost ₹26+ lakhs extra on ₹30L home loan!</span>
             </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />

@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './WhatIsPersonalLoanClient';
 
 export const metadata: Metadata = {
-  title: 'What Is Personal Loan',
-  description: "Explore What Is Personal Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'What is a Personal Loan?',
+  description: "What is a Personal Loan? — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/personal-loans/what-is-personal-loan/'
   }

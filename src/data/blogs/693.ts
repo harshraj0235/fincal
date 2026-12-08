@@ -8,7 +8,7 @@ const getCurrentDate = () => {
 
 export const dogWalkingPetSittingBlog: BlogPost = {
   id: 693,
-  title: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month',
+  title: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month',
   slug: 'dog-walking-pet-sitting-service-business-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
@@ -16,7 +16,7 @@ export const dogWalkingPetSittingBlog: BlogPost = {
   authorImage: 'https://images.pexels.com/photos/3760069/pexels-photo-3760069.jpeg?auto=compress&cs=tinysrgb&w=150',
   authorBio: 'Pet lover and business consultant. Helped setup 100+ pet service businesses.',
   coverImage: 'https://images.pexels.com/photos/4498185/pexels-photo-4498185.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Pet lovers - perfect business! Dog walking and pet sitting service. Earn ?25,000-40,000 monthly! Zero investment, flexible hours, spend time with cute pets. Complete setup guide.',
+  excerpt: 'Pet lovers - perfect business! Dog walking and pet sitting service. Earn ₹25,000-40,000 monthly! Zero investment, flexible hours, spend time with cute pets. Complete setup guide.',
   categories: ['Service Business', 'Pet Care', 'Local Business', 'Side Income'],
   content: [
     {
@@ -30,42 +30,42 @@ export const dogWalkingPetSittingBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Zero Investment:   ?500-1000 basic supplies',
+        'Zero Investment:   ₹500-1000 basic supplies',
         'Growing Market: Metro cities   pet ownership      ',
         'High Demand: Working professionals   care  ',
         'Flexible Hours: Morning/evening slots',
-        'Good Money: ?200-500 per walk, ?500-1500 per day sitting',
+        'Good Money: ₹200-500 per walk, ₹500-1500 per day sitting',
         'Exercise:     fit  ',
         'Multiple Pets:     2-3 dogs walk  ',
         'Regular Income: Monthly recurring customers'
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ?1000 Investment ?40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Dog Walking & Pet Sitting Service Business - ₹1000 Investment ₹40,000/month requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, dog walking & pet sitting service business - ?1000 investment ?40,000/month becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, dog walking & pet sitting service business - ₹1000 investment ₹40,000/month becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'heading',
       content: '  Services   Offer      '
@@ -78,11 +78,11 @@ export const dogWalkingPetSittingBlog: BlogPost = {
       type: 'list',
       items: [
         'Duration: 30-60 minutes',
-        'Rate: ?200-400 per walk',
+        'Rate: ₹200-400 per walk',
         'Frequency: Daily, alternate days, weekly',
         'Time Slots: Morning 6-8 AM, Evening 5-7 PM',
-        'Multiple Dogs: ?150/dog discount on 2nd dog',
-        'Monthly Potential: 2 dogs ? 2 walks/day ? ?300 ? 25 days = ?30,000'
+        'Multiple Dogs: ₹150/dog discount on 2nd dog',
+        'Monthly Potential: 2 dogs × 2 walks/day × ₹300 × 25 days = ₹30,000'
       ]
     },
     {
@@ -93,10 +93,10 @@ export const dogWalkingPetSittingBlog: BlogPost = {
       type: 'list',
       items: [
         'Duration: 8-10 hours (owner   office time)',
-        'Rate: ?500-1000 per day',
+        'Rate: ₹500-1000 per day',
         'Services: Feeding, playing, bathroom breaks',
         'Location:       owner    ',
-        'Monthly Potential: 1 pet ? 20 days ? ?700 = ?14,000'
+        'Monthly Potential: 1 pet × 20 days × ₹700 = ₹14,000'
       ]
     },
     {
@@ -107,10 +107,10 @@ export const dogWalkingPetSittingBlog: BlogPost = {
       type: 'list',
       items: [
         'Duration: 24 hours',
-        'Rate: ?1500-3000 per night',
+        'Rate: ₹1500-3000 per night',
         'When: Owner travel  ',
         'Services: Complete care, medicines, emergency handling',
-        'High Earning: 1 booking/week = ?6,000-12,000/month extra'
+        'High Earning: 1 booking/week = ₹6,000-12,000/month extra'
       ]
     },
     {
@@ -120,11 +120,11 @@ export const dogWalkingPetSittingBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Grooming Pickup/Drop: ?100-200',
-        'Vet Visit Accompany: ?300-500',
-        'Pet Training Basic: ?500-1000/session',
-        'Pet Photography: ?1000-3000/session',
-        'Pet Party Organization: ?5000-15,000/event'
+        'Grooming Pickup/Drop: ₹100-200',
+        'Vet Visit Accompany: ₹300-500',
+        'Pet Training Basic: ₹500-1000/session',
+        'Pet Photography: ₹1000-3000/session',
+        'Pet Party Organization: ₹5000-15,000/event'
       ]
     },
     {
@@ -133,17 +133,17 @@ export const dogWalkingPetSittingBlog: BlogPost = {
     },
     {
       type: 'subheading',
-      content: 'Basic Supplies (?500-1000):'
+      content: 'Basic Supplies (₹500-1000):'
     },
     {
       type: 'list',
       items: [
-        'Leash ( ): ?200-400',
-        'Waste Bags: ?100',
-        'Water Bottle for Dogs: ?150',
-        'First Aid Kit: ?200',
-        'Treats/Snacks: ?150',
-        'Business Cards: ?100'
+        'Leash ( ): ₹200-400',
+        'Waste Bags: ₹100',
+        'Water Bottle for Dogs: ₹150',
+        'First Aid Kit: ₹200',
+        'Treats/Snacks: ₹150',
+        'Business Cards: ₹100'
       ]
     },
     {
@@ -186,7 +186,7 @@ export const dogWalkingPetSittingBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Pamphlets: 100 pamphlets print   (?200)',
+        'Pamphlets: 100 pamphlets print   (₹200)',
         'Distribution:   society, neighboring societies  ',
         'WhatsApp Status: Service announcement',
         'Instagram Page: @yourname_petcare  ',
@@ -220,19 +220,19 @@ export const dogWalkingPetSittingBlog: BlogPost = {
       type: 'list',
       items: [
         'Basic Package (30 min walk):',
-        '? Per walk: ?200',
-        '? Weekly (7 walks): ?1200 (save ?200)',
-        '? Monthly (25 walks): ?4000 (save ?1000)',
+        '• Per walk: ₹200',
+        '• Weekly (7 walks): ₹1200 (save ₹200)',
+        '• Monthly (25 walks): ₹4000 (save ₹1000)',
         '',
         'Premium Package (60 min walk + playtime):',
-        '? Per walk: ?400',
-        '? Weekly: ?2500',
-        '? Monthly: ?8000',
+        '• Per walk: ₹400',
+        '• Weekly: ₹2500',
+        '• Monthly: ₹8000',
         '',
         'Pet Sitting (per day):',
-        '? Day care (8 hours): ?700',
-        '? Overnight: ?1800',
-        '? Weekend (2 days): ?3000'
+        '• Day care (8 hours): ₹700',
+        '• Overnight: ₹1800',
+        '• Weekend (2 days): ₹3000'
       ]
     },
     {
@@ -246,10 +246,10 @@ export const dogWalkingPetSittingBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Morning Batch: 3 dogs ? ?250 = ?750',
-        'Evening Batch: 3 dogs ? ?250 = ?750',
-        'Daily: ?1,500',
-        'Monthly: ?37,500 (25 days)'
+        'Morning Batch: 3 dogs × ₹250 = ₹750',
+        'Evening Batch: 3 dogs × ₹250 = ₹750',
+        'Daily: ₹1,500',
+        'Monthly: ₹37,500 (25 days)'
       ]
     },
     {
@@ -259,11 +259,11 @@ export const dogWalkingPetSittingBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Morning: 5 dogs ? ?250 = ?1,250',
-        'Afternoon: 2 pet sitting ? ?700 = ?1,400',
-        'Evening: 5 dogs ? ?250 = ?1,250',
-        'Daily: ?3,900',
-        'Monthly: ?97,500'
+        'Morning: 5 dogs × ₹250 = ₹1,250',
+        'Afternoon: 2 pet sitting × ₹700 = ₹1,400',
+        'Evening: 5 dogs × ₹250 = ₹1,250',
+        'Daily: ₹3,900',
+        'Monthly: ₹97,500'
       ]
     },
     {
@@ -272,7 +272,7 @@ export const dogWalkingPetSittingBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Bangalore     dogs                     (rented flat)? 2023   idea   - neighbor   dog   walk         free     refer  , 2   clients    -  charging     - ?200/walk?   12 regular dogs  , morning-evening 2 batches? Monthly ?38,000-45,000     Best part -          ,      ! Dogs     time, fresh air, exercise,       Dream job    !',
+      content: '     , Bangalore     dogs                     (rented flat)? 2023   idea   - neighbor   dog   walk         free     refer  , 2   clients    -  charging     - ₹200/walk?   12 regular dogs  , morning-evening 2 batches? Monthly ₹38,000-45,000     Best part -          ,      ! Dogs     time, fresh air, exercise,       Dream job    !',
       author: '   , Bangalore'
     },
     {
@@ -285,7 +285,7 @@ export const dogWalkingPetSittingBlog: BlogPost = {
         'Society WhatsApp Groups: Join  , services offer  ',
         'Dog Parks Visit: Regular  , pet owners      ',
         'Instagram Content: Dogs   cute videos/photos post  ',
-        'Referral Program:   referral   ?500 discount',
+        'Referral Program:   referral   ₹500 discount',
         'Free Trial: First walk free   half price',
         'Pet Events: Local pet shows, adoption drives   participate',
         'Vet Partnerships: Vet clinics   pamphlets  ',

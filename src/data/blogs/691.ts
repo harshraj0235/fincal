@@ -8,20 +8,20 @@ const getCurrentDate = () => {
 
 export const freelanceContentWriterBlog: BlogPost = {
   id: 691,
-  title: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025',
+  title: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025',
   slug: 'freelance-content-writer-zero-investment-guide-hindi',
   date: getCurrentDate(),
   author: 'Harsh Raj',
   authorTitle: 'Senior Content Writer & Freelancing Expert',
   authorImage: 'https://images.pexels.com/photos/3760069/pexels-photo-3760069.jpeg?auto=compress&cs=tinysrgb&w=150',
-  authorBio: '8+ years in content writing. Served 500+ clients. Monthly ?1.5-2 lakh earnings.',
+  authorBio: '8+ years in content writing. Served 500+ clients. Monthly ₹1.5-2 lakh earnings.',
   coverImage: 'https://images.pexels.com/photos/7376/startup-photos.jpg?auto=compress&cs=tinysrgb&w=1260&h=750',
-  excerpt: 'Start freelance content writer with zero investment. Earn ?30,000-50,000/month! Complete guide with portfolio building, client finding, pricing strategy, and career growth roadmap.',
+  excerpt: 'Start freelance content writer with zero investment. Earn ₹30,000-50,000/month! Complete guide with portfolio building, client finding, pricing strategy, and career growth roadmap.',
   categories: ['Freelancing', 'Online Business', 'Content Writing', 'Zero Investment'],
   content: [
     {
       type: 'paragraph',
-      content: '          content writing     profession             invest               laptop, internet connection,     Hindi/English writing skill     article       complete roadmap         zero investment   freelance content writer             ?50,000+      '
+      content: '          content writing     profession             invest               laptop, internet connection,     Hindi/English writing skill     article       complete roadmap         zero investment   freelance content writer             ₹50,000+      '
     },
     {
       type: 'heading',
@@ -33,7 +33,7 @@ export const freelanceContentWriterBlog: BlogPost = {
         'Zero Investment:        ',
         'Work from Anywhere:  , cafe, travel        ',
         'Flexible Hours:   schedule    ',
-        'High Earning: ?30,000-?1,00,000+ per month',
+        'High Earning: ₹30,000-₹1,00,000+ per month',
         'No Degree Required: 12th pass          ',
         'Multiple Niches:     topic        ',
         'Global Clients: India   international  ',
@@ -41,31 +41,31 @@ export const freelanceContentWriterBlog: BlogPost = {
       ]
     },
 { type: 'heading', content: 'Expanded In-Depth Guide' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
-{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ?50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 1. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 2. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 3. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 4. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 5. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 6. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 7. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 8. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 9. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 10. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 11. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 12. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 13. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 14. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 15. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 16. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 17. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
+{ type: 'paragraph', content: 'Freelance Content Writer - Zero Investment Earn ₹50,000/month 2025 requires depth across fundamentals, regulatory context, practical workflows, and measurable outcomes. This expanded section strengthens substance with detailed explanations, illustrative scenarios, and action-oriented checklists so readers can apply concepts end-to-end. 18. Focus on clarity, quantify decisions, and align with Indian market realities—tax rules, product structures, disclosures, and risk controls.' },
 { type: 'list', items: ['Define objectives and constraints'] },
 { type: 'list', items: ['Collect inputs and validate sources'] },
 { type: 'list', items: ['Model scenarios and stress test'] },
 { type: 'list', items: ['Select instruments and platforms'] },
 { type: 'list', items: ['Track metrics and review cadence'] },
 { type: 'list', items: ['Document decisions and assumptions'] },
-{ type: 'paragraph', content: 'With structured processes, freelance content writer - zero investment earn ?50,000/month 2025 becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
+{ type: 'paragraph', content: 'With structured processes, freelance content writer - zero investment earn ₹50,000/month 2025 becomes predictable and auditable. This comprehensive approach improves outcomes and reduces soft-404-like thin content across the site.' },
     {
       type: 'heading',
       content: '    Type   Writing    '
@@ -78,9 +78,9 @@ export const freelanceContentWriterBlog: BlogPost = {
       type: 'list',
       items: [
         'Length: 800-2000 words',
-        'Rate: ?0.50-2 per word (    ?0.30-0.50)',
+        'Rate: ₹0.50-2 per word (    ₹0.30-0.50)',
         'Topics: Finance, Health, Technology, Lifestyle',
-        'Example Earning: 10 blogs/month ? 1000 words ? ?1 = ?10,000'
+        'Example Earning: 10 blogs/month × 1000 words × ₹1 = ₹10,000'
       ]
     },
     {
@@ -91,9 +91,9 @@ export const freelanceContentWriterBlog: BlogPost = {
       type: 'list',
       items: [
         'Types: About Us, Services, Product descriptions',
-        'Rate: ?500-2000 per page',
+        'Rate: ₹500-2000 per page',
         'Demand:     website    ',
-        'Example: 5 websites/month ? 5 pages ? ?800 = ?20,000'
+        'Example: 5 websites/month × 5 pages × ₹800 = ₹20,000'
       ]
     },
     {
@@ -104,9 +104,9 @@ export const freelanceContentWriterBlog: BlogPost = {
       type: 'list',
       items: [
         'Types: Instagram captions, Facebook posts, LinkedIn articles',
-        'Rate: ?100-500 per post',
+        'Rate: ₹100-500 per post',
         'Demand:     (  business    )',
-        'Example: 100 posts/month ? ?200 = ?20,000'
+        'Example: 100 posts/month × ₹200 = ₹20,000'
       ]
     },
     {
@@ -117,9 +117,9 @@ export const freelanceContentWriterBlog: BlogPost = {
       type: 'list',
       items: [
         'Types: User manuals, API documentation, tutorials',
-        'Rate: ?1.5-4 per word',
+        'Rate: ₹1.5-4 per word',
         'Requires: Technical knowledge',
-        'Highest Paying: ?50,000-?1,00,000+ per month'
+        'Highest Paying: ₹50,000-₹1,00,000+ per month'
       ]
     },
     {
@@ -130,9 +130,9 @@ export const freelanceContentWriterBlog: BlogPost = {
       type: 'list',
       items: [
         'Types: Newsletters, promotional emails',
-        'Rate: ?500-2000 per email',
+        'Rate: ₹500-2000 per email',
         'Demand: Regular, recurring work',
-        'Example: 30 emails/month ? ?800 = ?24,000'
+        'Example: 30 emails/month × ₹800 = ₹24,000'
       ]
     },
     {
@@ -190,7 +190,7 @@ export const freelanceContentWriterBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Start Low:   ?0.30-0.50/word rates  ',
+        'Start Low:   ₹0.30-0.50/word rates  ',
         'Apply Daily: Minimum 10 jobs/day apply  ',
         'Customized Proposals: Copy-paste    ',
         'Quick Response: Client message   1 hour   reply',
@@ -209,9 +209,9 @@ export const freelanceContentWriterBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Rate: ?0.30-0.50 per word',
+        'Rate: ₹0.30-0.50 per word',
         'Output: 15,000-20,000 words/month',
-        'Earnings: ?6,000-10,000',
+        'Earnings: ₹6,000-10,000',
         'Status: Learning phase, building reputation'
       ]
     },
@@ -222,9 +222,9 @@ export const freelanceContentWriterBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Rate: ?0.80-1.20 per word',
+        'Rate: ₹0.80-1.20 per word',
         'Output: 25,000-30,000 words/month',
-        'Earnings: ?20,000-35,000',
+        'Earnings: ₹20,000-35,000',
         'Regular Clients: 3-5',
         'Reviews: 10-15 positive reviews'
       ]
@@ -236,10 +236,10 @@ export const freelanceContentWriterBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Rate: ?1.50-2.50 per word',
+        'Rate: ₹1.50-2.50 per word',
         'Output: 30,000-40,000 words/month',
-        'Earnings: ?45,000-?1,00,000',
-        'Retainer Clients: 2-3 (monthly ?15,000-30,000 each)',
+        'Earnings: ₹45,000-₹1,00,000',
+        'Retainer Clients: 2-3 (monthly ₹15,000-30,000 each)',
         'Niche Expertise: Specialized topics (finance, tech, health)'
       ]
     },
@@ -250,8 +250,8 @@ export const freelanceContentWriterBlog: BlogPost = {
     {
       type: 'list',
       items: [
-        'Rate: ?3-5 per word   project basis',
-        'Earnings: ?1,00,000-?2,50,000/month',
+        'Rate: ₹3-5 per word   project basis',
+        'Earnings: ₹1,00,000-₹2,50,000/month',
         'Own Agency: Team hire   scale  ',
         'Passive Income: Old clients regular retainers'
       ]
@@ -262,7 +262,7 @@ export const freelanceContentWriterBlog: BlogPost = {
     },
     {
       type: 'quote',
-      content: '     , Jaipur   2021   job     (COVID),   savings     YouTube   freelancing        , content writing             ?4000   (?0.25/word  )? Frustrated     give up     4th month   ?20,000+, 8th month   ?45,000       3      , monthly average ?1.2-1.5     5 regular retainer clients   Best part - 10 AM   5 PM flexible schedule, travel           Freelancing   life change    !',
+      content: '     , Jaipur   2021   job     (COVID),   savings     YouTube   freelancing        , content writing             ₹4000   (₹0.25/word  )? Frustrated     give up     4th month   ₹20,000+, 8th month   ₹45,000       3      , monthly average ₹1.2-1.5     5 regular retainer clients   Best part - 10 AM   5 PM flexible schedule, travel           Freelancing   life change    !',
       author: '   , Jaipur'
     },
     {

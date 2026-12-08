@@ -13,6 +13,7 @@ const EmiOnCreditCard: React.FC = () => {
         category="credit-cards"
         currentLesson="emi-on-credit-card"
         breadcrumb={['Learn', 'Credit Cards', 'EMI on Credit Card']}
+        pageTitle="EMI on Credit Card"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-green-50 to-blue-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
@@ -22,7 +23,7 @@ const EmiOnCreditCard: React.FC = () => {
               <h3 className="font-bold text-lg text-gray-900 mb-2">Convert to EMI - Save on 42% Interest!</h3>
           <p className="text-gray-700">
                 Can't pay full bill? Convert to EMI at 13-18% instead of paying 42% revolving interest! 
-                This guide shows when to use EMI, how to convert, and real savings calculations. ????
+                This guide shows when to use EMI, how to convert, and real savings calculations. 💰📊
           </p>
             </div>
           </div>
@@ -31,7 +32,7 @@ const EmiOnCreditCard: React.FC = () => {
         {/* What is EMI on Credit Card */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            What is EMI on Credit Card? (??????? ????? ????? ???? ???)
+            What is EMI on Credit Card? (क्रेडिट कार्ड ईएमआई क्या है?)
           </h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-100 border-2 border-purple-400 rounded-xl p-6">
@@ -46,8 +47,8 @@ const EmiOnCreditCard: React.FC = () => {
               <div className="bg-purple-50 p-4 rounded">
                 <p className="font-bold text-gray-900 mb-2">Real Example:</p>
                 <p className="text-sm text-gray-700">
-                  Bought ?50,000 phone ? Can't pay full ? Convert to 12-month EMI @ 15% ? 
-                  Pay ?4,500/month instead of ?50K at once or paying 42% interest!
+                  Bought ₹50,000 phone → Can't pay full → Convert to 12-month EMI @ 15% →
+                  Pay ₹4,500/month instead of ₹50K at once or paying 42% interest!
           </p>
         </div>
             </div>
@@ -56,21 +57,21 @@ const EmiOnCreditCard: React.FC = () => {
               <div className="bg-green-50 p-4 rounded-lg">
                 <p className="font-bold text-green-900 mb-2">? Advantages:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� Much lower interest (13-18% vs 42%)</li>
-                  <li>� Fixed monthly payment</li>
-                  <li>� Clear debt timeline</li>
-                  <li>� Budget-friendly installments</li>
-                  <li>� No cost EMI options available</li>
+                  <li>• Much lower interest (13-18% vs 42%)</li>
+                  <li>• Fixed monthly payment</li>
+                  <li>• Clear debt timeline</li>
+                  <li>• Budget-friendly installments</li>
+                  <li>• No cost EMI options available</li>
                 </ul>
               </div>
               <div className="bg-red-50 p-4 rounded-lg">
                 <p className="font-bold text-red-900 mb-2">? Disadvantages:</p>
                 <ul className="text-sm text-gray-700 space-y-1">
-                  <li>� Processing fee (?99-499)</li>
-                  <li>� Credit limit blocked for EMI amount</li>
-                  <li>� Prepayment charges may apply</li>
-                  <li>� Still interest (13-18%)</li>
-                  <li>� GST on processing fee (18%)</li>
+                  <li>• Processing fee (₹99-499)</li>
+                  <li>• Credit limit blocked for EMI amount</li>
+                  <li>• Prepayment charges may apply</li>
+                  <li>• Still interest (13-18%)</li>
+                  <li>• GST on processing fee (18%)</li>
                 </ul>
               </div>
             </div>
@@ -80,14 +81,14 @@ const EmiOnCreditCard: React.FC = () => {
         {/* Types of EMI */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            3 Types of Credit Card EMI (????? ?? ??????)
+            3 Types of Credit Card EMI (ईएमआई के प्रकार)
           </h2>
 
           <div className="space-y-4">
             <div className="bg-gradient-to-r from-green-400 to-emerald-500 p-5 rounded-lg text-white">
               <div className="flex items-center justify-between mb-3">
                 <div>
-                  <h3 className="text-xl font-bold">1. No Cost EMI (???? ????????)</h3>
+                  <h3 className="text-xl font-bold">1. No Cost EMI (सबसे लोकप्रिय)</h3>
                   <p className="text-sm text-green-100">Zero interest - Merchant pays!</p>
                 </div>
                 <span className="bg-white text-green-700 px-4 py-2 rounded-full font-bold">Best Deal</span>
@@ -95,11 +96,11 @@ const EmiOnCreditCard: React.FC = () => {
               <div className="bg-white p-4 rounded text-gray-700">
                 <p className="font-semibold text-gray-900 mb-2">How It Works:</p>
                 <ul className="text-sm space-y-1">
-                  <li>� Product price: ?30,000</li>
-                  <li>� Interest: 0% (merchant absorbs cost)</li>
-                  <li>� Processing fee: Usually waived</li>
-                  <li>� Tenure: 3-12 months</li>
-                  <li>� Monthly EMI: ?30,000 � 12 = <strong className="text-green-700">?2,500</strong></li>
+                  <li>• Product price: ₹30,000</li>
+                  <li>• Interest: 0% (merchant absorbs cost)</li>
+                  <li>• Processing fee: Usually waived</li>
+                  <li>• Tenure: 3-12 months</li>
+                  <li>• Monthly EMI: ₹30,000 ÷ 12 = <strong className="text-green-700">₹2,500</strong></li>
                 </ul>
                 <div className="bg-green-100 p-2 rounded mt-2 text-xs">
                   <p className="text-green-800 font-bold">? Best Option: No extra cost, just pay in installments!</p>
@@ -118,12 +119,12 @@ const EmiOnCreditCard: React.FC = () => {
               <div className="bg-white p-4 rounded text-gray-700">
                 <p className="font-semibold text-gray-900 mb-2">How It Works:</p>
                 <ul className="text-sm space-y-1">
-                  <li>� Product price: ?50,000</li>
-                  <li>� Interest: 15% per annum</li>
-                  <li>� Processing fee: ?199 + ?36 GST</li>
-                  <li>� Tenure: 12 months</li>
-                  <li>� Monthly EMI: <strong className="text-blue-700">?4,509</strong></li>
-                  <li>� Total interest: ?4,108</li>
+                  <li>• Product price: ₹50,000</li>
+                  <li>• Interest: 15% per annum</li>
+                  <li>• Processing fee: ₹199 + ₹36 GST</li>
+                  <li>• Tenure: 12 months</li>
+                  <li>• Monthly EMI: <strong className="text-blue-700">₹4,509</strong></li>
+                  <li>• Total interest: ₹4,108</li>
                 </ul>
                 <div className="bg-blue-100 p-2 rounded mt-2 text-xs">
                   <p className="text-blue-800 font-bold">? Still better than 42% revolving interest!</p>
@@ -142,11 +143,11 @@ const EmiOnCreditCard: React.FC = () => {
               <div className="bg-white p-4 rounded text-gray-700">
                 <p className="font-semibold text-gray-900 mb-2">How It Works:</p>
                 <ul className="text-sm space-y-1">
-                  <li>� Outstanding balance: ?1,00,000</li>
-                  <li>� Interest: 18% per annum</li>
-                  <li>� Processing fee: ?999</li>
-                  <li>� Tenure: 12-24 months</li>
-                  <li>� Monthly EMI: <strong className="text-purple-700">?9,168</strong> (for 12 months)</li>
+                  <li>• Outstanding balance: ₹1,00,000</li>
+                  <li>• Interest: 18% per annum</li>
+                  <li>• Processing fee: ₹999</li>
+                  <li>• Tenure: 12-24 months</li>
+                  <li>• Monthly EMI: <strong className="text-purple-700">₹9,168</strong> (for 12 months)</li>
                 </ul>
                 <div className="bg-purple-100 p-2 rounded mt-2 text-xs">
                   <p className="text-purple-800 font-bold">? Avoid 42% interest trap, clear debt systematically!</p>
@@ -163,21 +164,21 @@ const EmiOnCreditCard: React.FC = () => {
           </h2>
 
           <div className="bg-gradient-to-br from-blue-50 to-cyan-100 border-2 border-blue-400 rounded-xl p-6">
-            <h3 className="text-xl font-bold text-gray-900 mb-4">Real Example: ?50,000 Purchase</h3>
+            <h3 className="text-xl font-bold text-gray-900 mb-4">Real Example: ₹50,000 Purchase</h3>
 
             <div className="space-y-4">
               <div className="bg-red-50 p-5 rounded-lg border-2 border-red-400">
                 <h4 className="font-bold text-red-900 mb-3">? Option 1: Pay Minimum (Revolving Credit)</h4>
                 <div className="grid md:grid-cols-2 gap-3">
                   <div className="bg-white p-3 rounded text-sm">
-                    <p className="text-gray-700">Amount: ?50,000</p>
+                    <p className="text-gray-700">Amount: ₹50,000</p>
                     <p className="text-gray-700">Interest: 42% p.a. (3.5% monthly)</p>
-                    <p className="text-gray-700">Minimum payment: ?2,500/month</p>
+                    <p className="text-gray-700">Minimum payment: ₹2,500/month</p>
                   </div>
                   <div className="bg-white p-3 rounded text-sm">
                     <p className="text-gray-700">Time to clear: <strong className="text-red-700">4+ years</strong></p>
-                    <p className="text-gray-700">Total interest: <strong className="text-red-700">?67,000+</strong></p>
-                    <p className="text-gray-700">Total paid: <strong className="text-red-700">?1,17,000</strong></p>
+                    <p className="text-gray-700">Total interest: <strong className="text-red-700">₹67,000+</strong></p>
+                    <p className="text-gray-700">Total paid: <strong className="text-red-700">₹1,17,000</strong></p>
                   </div>
                 </div>
               </div>
@@ -186,24 +187,24 @@ const EmiOnCreditCard: React.FC = () => {
                 <h4 className="font-bold text-green-900 mb-3">? Option 2: Convert to 12-Month EMI @ 15%</h4>
                 <div className="grid md:grid-cols-2 gap-3">
                   <div className="bg-white p-3 rounded text-sm">
-                    <p className="text-gray-700">Amount: ?50,000</p>
+                    <p className="text-gray-700">Amount: ₹50,000</p>
                     <p className="text-gray-700">Interest: 15% p.a.</p>
-                    <p className="text-gray-700">Monthly EMI: ?4,509</p>
-                    <p className="text-gray-700">Processing fee: ?235</p>
+                    <p className="text-gray-700">Monthly EMI: ₹4,509</p>
+                    <p className="text-gray-700">Processing fee: ₹235</p>
                   </div>
                   <div className="bg-white p-3 rounded text-sm">
                     <p className="text-gray-700">Time to clear: <strong className="text-green-700">12 months</strong></p>
-                    <p className="text-gray-700">Total interest: <strong className="text-green-700">?4,108</strong></p>
-                    <p className="text-gray-700">Total paid: <strong className="text-green-700">?54,343</strong></p>
+                    <p className="text-gray-700">Total interest: <strong className="text-green-700">₹4,108</strong></p>
+                    <p className="text-gray-700">Total paid: <strong className="text-green-700">₹54,343</strong></p>
                   </div>
                 </div>
               </div>
 
               <div className="bg-gradient-to-r from-green-200 to-emerald-200 p-5 rounded-lg border-2 border-green-500">
-                <h4 className="font-bold text-gray-900 text-center mb-2 text-xl">?? Total Savings with EMI:</h4>
+                <h4 className="font-bold text-gray-900 text-center mb-2 text-xl">💰 Total Savings with EMI:</h4>
                 <div className="text-center">
-                  <p className="text-4xl font-bold text-green-700 mb-2">?62,657</p>
-                  <p className="text-lg text-gray-700">(?1,17,000 - ?54,343)</p>
+                  <p className="text-4xl font-bold text-green-700 mb-2">₹62,657</p>
+                  <p className="text-lg text-gray-700">(₹1,17,000 - ₹54,343)</p>
                   <p className="text-sm text-gray-600 mt-2">Plus you clear debt in 12 months vs 4+ years!</p>
                 </div>
               </div>
@@ -214,7 +215,7 @@ const EmiOnCreditCard: React.FC = () => {
         {/* How to Convert to EMI */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            How to Convert Purchase to EMI (????? ??? ???? ?????)
+            How to Convert Purchase to EMI (ईएमआई में कैसे बदलें)
           </h2>
 
           <div className="bg-white border-2 border-green-400 rounded-xl p-6">
@@ -227,7 +228,7 @@ const EmiOnCreditCard: React.FC = () => {
                   <div className="bg-white p-3 rounded">
                     <p className="font-semibold text-gray-900 mb-2">Step-by-Step:</p>
                     <ol className="text-sm text-gray-700 space-y-1 list-decimal ml-4">
-                      <li>Choose product worth ?5,000+ (minimum varies)</li>
+                      <li>Choose product worth ₹5,000+ (minimum varies)</li>
                       <li>At checkout, select "Credit Card EMI" option</li>
                       <li>Choose your bank and card</li>
                       <li>Select tenure (3, 6, 9, 12 months)</li>
@@ -272,7 +273,7 @@ const EmiOnCreditCard: React.FC = () => {
         {/* EMI Charges Breakdown */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            EMI Charges Breakdown (????? ?????)
+            EMI Charges Breakdown (शुल्क विवरण)
           </h2>
 
           <div className="bg-white border-2 border-orange-400 rounded-xl p-6">
@@ -284,7 +285,7 @@ const EmiOnCreditCard: React.FC = () => {
                   <div className="bg-white p-3 rounded border-2 border-orange-300">
                     <div className="flex justify-between items-center">
                       <span className="text-gray-700 font-semibold">Processing Fee</span>
-                      <span className="font-bold text-gray-900">?99-499</span>
+                      <span className="font-bold text-gray-900">₹99-499</span>
                     </div>
                     <p className="text-xs text-gray-600 mt-1">One-time, added to EMI amount</p>
                   </div>
@@ -316,13 +317,13 @@ const EmiOnCreditCard: React.FC = () => {
               </div>
 
               <div className="bg-blue-100 p-4 rounded border-2 border-blue-400">
-                <p className="font-bold text-gray-900 mb-2">?? Full Cost Example (?50K @ 15% for 12 months):</p>
+                <p className="font-bold text-gray-900 mb-2">📊 Full Cost Example (₹50K @ 15% for 12 months):</p>
                 <div className="space-y-1 text-sm text-gray-700">
-                  <p>Principal: ?50,000</p>
-                  <p>Processing fee: ?199 + ?36 GST = ?235</p>
-                  <p>Interest (15%): ?4,108</p>
-                  <p className="font-bold text-blue-700 text-lg mt-2">Total Cost: ?54,343</p>
-                  <p className="text-xs text-green-600">vs ?1,17,000+ with minimum payments!</p>
+                  <p>Principal: ₹50,000</p>
+                  <p>Processing fee: ₹199 + ₹36 GST = ₹235</p>
+                  <p>Interest (15%): ₹4,108</p>
+                  <p className="font-bold text-blue-700 text-lg mt-2">Total Cost: ₹54,343</p>
+                  <p className="text-xs text-green-600">vs ₹1,17,000+ with minimum payments!</p>
                 </div>
               </div>
             </div>
@@ -332,7 +333,7 @@ const EmiOnCreditCard: React.FC = () => {
         {/* When to Use EMI */}
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            When to Use Credit Card EMI (?? ????? ????)
+            When to Use Credit Card EMI (कब उपयोग करें)
           </h2>
 
           <div className="grid md:grid-cols-2 gap-6">
@@ -345,7 +346,7 @@ const EmiOnCreditCard: React.FC = () => {
                 </div>
                 <div className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-                  <span>Large purchase (?20K+ appliance, electronics)</span>
+                  <span>Large purchase (₹20K+ appliance, electronics)</span>
                 </div>
                 <div className="flex items-start">
                   <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -375,7 +376,7 @@ const EmiOnCreditCard: React.FC = () => {
                 </div>
                 <div className="flex items-start">
                   <AlertCircle className="h-4 w-4 text-red-600 mr-2 flex-shrink-0 mt-0.5" />
-                  <span>Small purchases (under ?5,000)</span>
+                  <span>Small purchases (under ₹5,000)</span>
                 </div>
                 <div className="flex items-start">
                   <AlertCircle className="h-4 w-4 text-red-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -401,7 +402,7 @@ const EmiOnCreditCard: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-cards/interest-rates-charges" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-red-200">
                 <p className="font-semibold text-red-600 mb-1">Interest & Charges</p>
@@ -425,7 +426,7 @@ const EmiOnCreditCard: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -437,11 +438,11 @@ const EmiOnCreditCard: React.FC = () => {
             </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Huge savings: ?62K+ on ?50K purchase (EMI vs minimum payments)</span>
+              <span className="text-gray-800">Huge savings: ₹62K+ on ₹50K purchase (EMI vs minimum payments)</span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">Charges: Processing fee ?99-499, GST 18%, Interest 13-18%, Prepayment penalty 2-5%</span>
+              <span className="text-gray-800">Charges: Processing fee ₹99-499, GST 18%, Interest 13-18%, Prepayment penalty 2-5%</span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -456,7 +457,7 @@ const EmiOnCreditCard: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-green-500 to-blue-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Save Thousands with Smart EMI! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Save Thousands with Smart EMI! 💰</h2>
           <p className="text-green-100 mb-6">
             Use EMI strategically to manage cash flow and avoid the 42% interest trap!
           </p>

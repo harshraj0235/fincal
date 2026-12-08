@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './ChooseBestLoanClient';
 
 export const metadata: Metadata = {
-  title: 'Choose Best Loan',
-  description: "Explore Choose Best Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Home Loans: Choose Best Loan',
+  description: "Home Loans: Choose Best Loan — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/home-loans/choose-best-loan/'
   }

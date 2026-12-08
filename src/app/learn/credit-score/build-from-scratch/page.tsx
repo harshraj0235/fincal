@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './BuildFromScratchClient';
 
 export const metadata: Metadata = {
-  title: 'Build From Scratch',
-  description: "Explore Build From Scratch on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  title: 'Credit Score: Build From Scratch',
+  description: "Credit Score: Build From Scratch — a plain-English MoneyCal Learn guide with worked examples for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-score/build-from-scratch/'
   }

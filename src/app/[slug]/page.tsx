@@ -6,7 +6,7 @@ import { INDIAN_CITIES, SILVER_CITIES } from '@/data/market/marketData';
 import { newsCategories } from '@/data/newsCategories';
 
 // We import the clients lazily or directly.
-import CityRateDetailClient from '../market/city-rate-detail/CityRateDetailClient';
+import MetalRateGuide from '@/components/market/MetalRateGuide';
 import NewsCategoryPageClient from '../news/news-category-page/NewsCategoryPageClient';
 
 export async function generateStaticParams() {
@@ -37,8 +37,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const goldCity = INDIAN_CITIES.find(c => c.slug === slug);
   if (goldCity) {
     return {
-      title: `${goldCity.name} Gold Rate Today | 22K & 24K Price | MoneyCal`,
-      description: goldCity.description,
+      title: `Gold Rate in ${goldCity.name} Today: How It's Set and Your Final Bill`,
+      description: `How the gold rate in ${goldCity.name} is set, where to check the official daily benchmark, and a calculator for the final jewellery bill with making charges and 3% GST.`,
       keywords: goldCity.keywords.join(', '),
       alternates: { canonical: `https://moneycal.in/${slug}/` }
     };
@@ -47,8 +47,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const silverCity = SILVER_CITIES.find(c => c.slug === slug);
   if (silverCity) {
     return {
-      title: `${silverCity.name} Silver Rate Today | 1KG Price | MoneyCal`,
-      description: silverCity.description,
+      title: `Silver Rate in ${silverCity.name} Today: How It's Set and Your Final Bill`,
+      description: `How the silver rate in ${silverCity.name} is set, where to check the official daily benchmark, and a calculator for the final bill with making charges and 3% GST.`,
       keywords: silverCity.keywords.join(', '),
       alternates: { canonical: `https://moneycal.in/${slug}/` }
     };
@@ -82,5 +82,7 @@ export default async function TopLevelDynamicPage({ params }: { params: Promise<
     return <NewsCategoryPageClient />;
   }
 
-  return <CityRateDetailClient />;
+  const goldCity = INDIAN_CITIES.find((c) => c.slug === slug);
+  const silverCity = SILVER_CITIES.find((c) => c.slug === slug);
+  return <MetalRateGuide metal={goldCity ? 'gold' : 'silver'} city={goldCity ?? INDIAN_CITIES.find((c) => c.id === silverCity!.id)} />;
 }

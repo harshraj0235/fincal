@@ -13,6 +13,7 @@ const ImproveScore: React.FC = () => {
         category="credit-score"
         currentLesson="improve-score"
         breadcrumb={['Learn', 'Credit Score', 'Improve Score in 6 Months']}
+        pageTitle="Credit Score: Improve Score in 6 Months"
       >
         {/* Introduction */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
@@ -21,7 +22,7 @@ const ImproveScore: React.FC = () => {
             <div>
               <h3 className="font-bold text-lg text-gray-900 mb-2">Transform Your Financial Future!</h3>
           <p className="text-gray-700">
-                Improving your credit score from 650 to 750+ can save you ?5-7 lakhs on a home loan! This proven 6-month plan will boost your score and open doors to better financial opportunities.
+                Improving your credit score from 650 to 750+ can save you ₹5-7 lakhs on a home loan! This proven 6-month plan will boost your score and open doors to better financial opportunities.
           </p>
             </div>
           </div>
@@ -45,7 +46,7 @@ const ImproveScore: React.FC = () => {
                 <li>? Higher loan amounts (20-30% more)</li>
                 <li>? Premium credit cards approved</li>
                 <li>? Pre-approved loan offers</li>
-                <li>? Save ?5-7L on ?50L home loan</li>
+                <li>✅ Save ₹5-7L on ₹50L home loan</li>
               </ul>
             </div>
 
@@ -60,7 +61,7 @@ const ImproveScore: React.FC = () => {
                 <li>? Lower loan amounts</li>
                 <li>? Premium cards rejected</li>
                 <li>? More documentation needed</li>
-                <li>? Pay ?5-7L extra in interest</li>
+                <li>❌ Pay ₹5-7L extra in interest</li>
               </ul>
             </div>
           </div>
@@ -70,20 +71,20 @@ const ImproveScore: React.FC = () => {
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-white p-4 rounded-lg">
                 <p className="font-semibold text-green-700 mb-2">750+ Credit Score:</p>
-                <p className="text-gray-700">?50L home loan @ 8.5% for 20 years</p>
-                <p className="font-bold text-gray-900">EMI: ?43,391</p>
-                <p className="text-gray-600 text-sm">Total Interest: ?54.14L</p>
+                <p className="text-gray-700">₹50L home loan @ 8.5% for 20 years</p>
+                <p className="font-bold text-gray-900">EMI: ₹43,391</p>
+                <p className="text-gray-600 text-sm">Total Interest: ₹54.14L</p>
               </div>
               <div className="bg-white p-4 rounded-lg">
                 <p className="font-semibold text-red-700 mb-2">650 Credit Score:</p>
-                <p className="text-gray-700">?50L home loan @ 11% for 20 years</p>
-                <p className="font-bold text-gray-900">EMI: ?51,579</p>
-                <p className="text-gray-600 text-sm">Total Interest: ?73.79L</p>
+                <p className="text-gray-700">₹50L home loan @ 11% for 20 years</p>
+                <p className="font-bold text-gray-900">EMI: ₹51,579</p>
+                <p className="text-gray-600 text-sm">Total Interest: ₹73.79L</p>
               </div>
             </div>
             <div className="mt-4 p-3 bg-green-200 rounded-lg text-center">
               <p className="font-bold text-green-900 text-xl">
-                You SAVE ?19.65 LAKHS with better credit score!
+                You SAVE ₹19.65 LAKHS with better credit score!
               </p>
             </div>
           </div>
@@ -125,7 +126,7 @@ const ImproveScore: React.FC = () => {
                     </div>
                     <div className="mt-3 p-3 bg-yellow-100 rounded">
                       <p className="text-sm text-gray-800">
-                        <strong>?? Impact:</strong> Disputing errors can instantly boost score by 20-50 points!
+                        <strong>💡 Impact:</strong> Disputing errors can instantly boost score by 20-50 points!
                       </p>
                     </div>
                   </div>
@@ -153,7 +154,7 @@ const ImproveScore: React.FC = () => {
                     </div>
                     <div className="mt-3 p-3 bg-blue-100 rounded">
                       <p className="text-sm text-gray-800">
-                        <strong>?? Tip:</strong> Borrow from family if needed - better than ruining credit score!
+                        <strong>💡 Tip:</strong> Borrow from family if needed - better than ruining credit score!
                       </p>
                     </div>
                   </div>
@@ -211,7 +212,7 @@ const ImproveScore: React.FC = () => {
                         <div>
                           <div className="flex justify-between text-sm mb-1">
                             <span className="text-red-700 font-bold">? Bad: 80% Usage</span>
-                            <span className="text-red-700">?40,000 / ?50,000</span>
+                            <span className="text-red-700">₹40,000 / ₹50,000</span>
                           </div>
                           <div className="w-full bg-gray-200 rounded-full h-3">
                             <div className="bg-red-500 h-3 rounded-full" style={{width: '80%'}}></div>
@@ -220,7 +221,7 @@ const ImproveScore: React.FC = () => {
                         <div>
                           <div className="flex justify-between text-sm mb-1">
                             <span className="text-green-700 font-bold">? Good: 25% Usage</span>
-                            <span className="text-green-700">?12,500 / ?50,000</span>
+                            <span className="text-green-700">₹12,500 / ₹50,000</span>
                           </div>
                           <div className="w-full bg-gray-200 rounded-full h-3">
                             <div className="bg-green-500 h-3 rounded-full" style={{width: '25%'}}></div>
@@ -243,10 +244,10 @@ const ImproveScore: React.FC = () => {
             </div>
 
             <div className="mt-6 p-5 bg-green-100 border-2 border-green-400 rounded-xl">
-              <p className="font-bold text-gray-900 mb-2">?? Expected Score Change (Month 1-2):</p>
+              <p className="font-bold text-gray-900 mb-2">📊 Expected Score Change (Month 1-2):</p>
               <div className="bg-white p-3 rounded">
                 <p className="text-gray-700">Starting Score: 650</p>
-                <p className="text-green-700 font-bold text-lg">After Month 2: 670-680 (+20-30 points) ??</p>
+                <p className="text-green-700 font-bold text-lg">After Month 2: 670-680 (+20-30 points) 📈</p>
                 <p className="text-sm text-gray-600 mt-2">
                   Main boost from: Clearing dues, fixing errors, reducing utilization
                 </p>
@@ -257,7 +258,7 @@ const ImproveScore: React.FC = () => {
           {/* Month 3-4 */}
           <div className="mb-8">
             <div className="bg-gradient-to-r from-blue-100 to-cyan-100 border-l-4 border-blue-500 p-4 rounded-r-lg mb-4">
-              <h3 className="font-bold text-xl text-gray-900">Month 3-4: Building Positive History ??</h3>
+              <h3 className="font-bold text-xl text-gray-900">Month 3-4: Building Positive History 📈</h3>
               <p className="text-gray-600">Focus: Establish consistent good behavior</p>
             </div>
 
@@ -273,7 +274,7 @@ const ImproveScore: React.FC = () => {
                       Make EVERY payment 3-4 days BEFORE due date. This shows responsibility to credit bureaus.
                     </p>
                     <div className="bg-blue-50 p-4 rounded">
-                      <p className="font-semibold text-gray-900 mb-3">?? Payment Checklist (Do This Monthly):</p>
+                      <p className="font-semibold text-gray-900 mb-3">🎯 Payment Checklist (Do This Monthly):</p>
                       <div className="space-y-2">
                         <label className="flex items-start cursor-pointer">
                           <input type="checkbox" className="mt-1 mr-3" />
@@ -355,10 +356,10 @@ const ImproveScore: React.FC = () => {
             </div>
 
             <div className="mt-6 p-5 bg-blue-100 border-2 border-blue-400 rounded-xl">
-              <p className="font-bold text-gray-900 mb-2">?? Expected Score Change (Month 3-4):</p>
+              <p className="font-bold text-gray-900 mb-2">📊 Expected Score Change (Month 3-4):</p>
               <div className="bg-white p-3 rounded">
                 <p className="text-gray-700">After Month 2: 670-680</p>
-                <p className="text-blue-700 font-bold text-lg">After Month 4: 700-720 (+30-40 points) ??</p>
+                <p className="text-blue-700 font-bold text-lg">After Month 4: 700-720 (+30-40 points) 📈</p>
                 <p className="text-sm text-gray-600 mt-2">
                   Main boost from: Consistent on-time payments, maintained low utilization
                 </p>
@@ -369,7 +370,7 @@ const ImproveScore: React.FC = () => {
           {/* Month 5-6 */}
           <div className="mb-8">
             <div className="bg-gradient-to-r from-purple-100 to-pink-100 border-l-4 border-purple-500 p-4 rounded-r-lg mb-4">
-              <h3 className="font-bold text-xl text-gray-900">Month 5-6: Final Push to 750+ ??</h3>
+              <h3 className="font-bold text-xl text-gray-900">Month 5-6: Final Push to 750+ 🚀</h3>
               <p className="text-gray-600">Focus: Optimize and perfect your credit profile</p>
             </div>
 
@@ -399,7 +400,7 @@ const ImproveScore: React.FC = () => {
                     </div>
                     <div className="mt-3 p-3 bg-yellow-100 rounded">
                       <p className="text-sm text-gray-800">
-                        <strong>?? Don't:</strong> Take a loan JUST for credit mix. Only if you genuinely need it.
+                        <strong>⚠️ Don't:</strong> Take a loan JUST for credit mix. Only if you genuinely need it.
                       </p>
                     </div>
                   </div>
@@ -421,7 +422,7 @@ const ImproveScore: React.FC = () => {
                       <ul className="text-sm text-gray-700 space-y-2">
                         <li className="flex items-start">
                           <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-                          <span>Use once every 3-6 months for small purchase (?100-500)</span>
+                          <span>Use once every 3-6 months for small purchase (₹100-500)</span>
                         </li>
                         <li className="flex items-start">
                           <CheckCircle className="h-4 w-4 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -456,12 +457,12 @@ const ImproveScore: React.FC = () => {
                       <div className="space-y-3">
                         <div className="bg-white p-3 rounded border border-red-300">
                           <p className="text-sm font-bold text-red-700 mb-1">Before Limit Increase:</p>
-                          <p className="text-sm text-gray-700">Spending: ?20,000 | Limit: ?50,000</p>
+                          <p className="text-sm text-gray-700">Spending: ₹20,000 | Limit: ₹50,000</p>
                           <p className="text-sm font-bold text-red-700">Utilization: 40% ? (Bad)</p>
                         </div>
                         <div className="bg-white p-3 rounded border border-green-300">
                           <p className="text-sm font-bold text-green-700 mb-1">After Limit Increase:</p>
-                          <p className="text-sm text-gray-700">Spending: ?20,000 | Limit: ?1,00,000</p>
+                          <p className="text-sm text-gray-700">Spending: ₹20,000 | Limit: ₹1,00,000</p>
                           <p className="text-sm font-bold text-green-700">Utilization: 20% ? (Excellent!)</p>
                         </div>
                       </div>
@@ -479,10 +480,10 @@ const ImproveScore: React.FC = () => {
             </div>
 
             <div className="mt-6 p-5 bg-gradient-to-r from-green-100 to-emerald-100 border-2 border-green-500 rounded-xl">
-              <p className="font-bold text-gray-900 mb-2 text-lg">?? Expected Score Change (Month 5-6):</p>
+              <p className="font-bold text-gray-900 mb-2 text-lg">🎉 Expected Score Change (Month 5-6):</p>
               <div className="bg-white p-4 rounded">
                 <p className="text-gray-700">After Month 4: 700-720</p>
-                <p className="text-green-700 font-bold text-2xl">After Month 6: 750-780! ??</p>
+                <p className="text-green-700 font-bold text-2xl">After Month 6: 750-780! 🚀</p>
                 <p className="text-sm text-gray-600 mt-3">
                   <strong>Congratulations!</strong> You've achieved excellent credit score. You now qualify for:
                 </p>
@@ -532,7 +533,7 @@ const ImproveScore: React.FC = () => {
 
         {/* What NOT to Do */}
         <section className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 mb-6">What NOT to Do ??</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">What NOT to Do ⚠️</h2>
 
           <div className="space-y-3">
             <div className="bg-red-50 border-2 border-red-300 rounded-lg p-4 flex items-start">
@@ -579,7 +580,7 @@ const ImproveScore: React.FC = () => {
 
         {/* Track Progress */}
         <section className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 mb-6">Track Your Progress ??</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">Track Your Progress 📊</h2>
 
           <div className="bg-gradient-to-br from-purple-50 to-pink-50 border-2 border-purple-300 rounded-xl p-6">
             <h3 className="font-bold text-lg text-gray-900 mb-4">Free Credit Score Check Platforms:</h3>
@@ -609,7 +610,7 @@ const ImproveScore: React.FC = () => {
 
             <div className="bg-yellow-100 p-3 rounded">
               <p className="text-sm text-gray-800">
-                <strong>?? Tip:</strong> Check score once a month to track progress. Don't check too frequently (doesn't update daily).
+                <strong>💡 Tip:</strong> Check score once a month to track progress. Don't check too frequently (doesn't update daily).
               </p>
             </div>
           </div>
@@ -618,7 +619,7 @@ const ImproveScore: React.FC = () => {
         {/* Internal Links */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-50 to-purple-50 border-2 border-blue-300 rounded-xl p-6">
-            <h3 className="font-bold text-lg text-gray-900 mb-4">?? Related Lessons:</h3>
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📚 Related Lessons:</h3>
             <div className="grid md:grid-cols-2 gap-4">
               <a href="/learn/credit-score/what-is-credit-score" className="bg-white p-4 rounded-lg hover:shadow-lg transition-shadow border-2 border-blue-200">
                 <p className="font-semibold text-blue-600 mb-1">What is Credit Score?</p>
@@ -642,11 +643,11 @@ const ImproveScore: React.FC = () => {
 
         {/* Key Takeaways */}
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-lg mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">?? Key Takeaways</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">🎯 Key Takeaways</h2>
           <ul className="space-y-2">
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
-              <span className="text-gray-800">750+ score can save you ?5-7 lakhs on home loan</span>
+              <span className="text-gray-800">750+ score can save you ₹5-7 lakhs on home loan</span>
             </li>
             <li className="flex items-start">
               <CheckCircle className="h-5 w-5 text-green-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -673,7 +674,7 @@ const ImproveScore: React.FC = () => {
 
         {/* Next Steps */}
         <div className="bg-gradient-to-r from-green-500 to-emerald-600 rounded-2xl p-8 text-white">
-          <h2 className="text-2xl font-bold mb-4">Start Your Journey to 750+ Today! ??</h2>
+          <h2 className="text-2xl font-bold mb-4">Start Your Journey to 750+ Today! 🚀</h2>
           <p className="text-green-100 mb-6">
             You now have the complete roadmap. Take action TODAY - check your credit report and start Month 1 immediately!
           </p>

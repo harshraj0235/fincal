@@ -13,6 +13,7 @@ const TaxBenefits: React.FC = () => {
         category="home-loans"
         currentLesson="tax-benefits"
         breadcrumb={['Learn', 'Home Loans', 'Tax Benefits']}
+        pageTitle="Home Loans: Tax Benefits"
       >
         {/* Main Benefits Overview */}
         <section className="mb-12">
