@@ -104,10 +104,6 @@
   "destination": "/blog/"
  },
  {
-  "source": "/calculators/cagr-calculator/",
-  "destination": "/cagrcalculator/"
- },
- {
   "source": "/calculators/car-loan-emi-calculator/",
   "destination": "/calculators/car-loan-calculator/"
  },

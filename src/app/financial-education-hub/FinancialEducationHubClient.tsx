@@ -272,53 +272,7 @@ export const FinancialEducationHub: React.FC = () => {
           </div>
 
           {/* Success Stories Section */}
-          <div className="mb-16">
-            <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Success Stories</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
-                <div className="flex items-center mb-4">
-                  <div className="h-12 w-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
-                    <Users className="h-6 w-6 text-green-600" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-900">Rajesh Kumar</h3>
-                    <p className="text-sm text-gray-600">Software Engineer</p>
-                  </div>
-                </div>
-                <p className="text-gray-600 italic">
-                  "Using MoneyCal's SIP Calculator helped me plan my investments better. I've been able to build a corpus of ₹50 lakhs in just 5 years!"
-                </p>
-              </div>
-              <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
-                <div className="flex items-center mb-4">
-                  <div className="h-12 w-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
-                    <Award className="h-6 w-6 text-blue-600" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-900">Priya Sharma</h3>
-                    <p className="text-sm text-gray-600">Marketing Manager</p>
-                  </div>
-                </div>
-                <p className="text-gray-600 italic">
-                  "The tax planning tools saved me ₹2 lakhs in taxes this year. The educational content helped me understand complex tax concepts easily."
-                </p>
-              </div>
-              <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
-                <div className="flex items-center mb-4">
-                  <div className="h-12 w-12 bg-purple-100 rounded-full flex items-center justify-center mr-4">
-                    <TrendingUp className="h-6 w-6 text-purple-600" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-900">Amit Patel</h3>
-                    <p className="text-sm text-gray-600">Business Owner</p>
-                  </div>
-                </div>
-                <p className="text-gray-600 italic">
-                  "The comprehensive guides on retirement planning helped me secure my family's future. Now I'm confident about my financial goals."
-                </p>
-              </div>
-            </div>
-          </div>
+          {/* Testimonials removed: they were not from real, identifiable users. */}
 
           {/* CTA Section */}
           <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-center text-white">

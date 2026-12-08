@@ -1,4 +1,6 @@
 group,route,indexed,component,similarity,action,target
+cagrcalculator,/cagrcalculator/,no,src/app/cagrcalculator/CAGRCalculatorClient.tsx,,review,/calculators/cagr-calculator/
+cagrcalculator,/calculators/cagr-calculator/,yes,calculators/[id] dispatcher,1.00,keep,
 chequebouncechargescalculator,/calculators/cheque-bounce-charges-calculator/,yes,src/app/calculators/cheque-bounce-charges-calculator/ChequeBounceChargesCalculatorClient.tsx,1.00,keep,
 chequebouncechargescalculator,/cheque-bounce-charges-calculator/,no,src/app/cheque-bounce-charges-calculator/ChequeBounceChargesCalculatorClient.tsx,0.92,redirect,/calculators/cheque-bounce-charges-calculator/
 breakevencalculator,/corporate/break-even-calculator/,no,src/app/corporate/break-even-calculator/BreakEvenCalculatorClient.tsx,0.94,redirect,/corporate-finance/break-even-calculator/

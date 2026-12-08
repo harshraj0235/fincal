@@ -38,8 +38,11 @@ export const SCHEMES: SchemeRate[] = [
   { id: 'mis', name: 'Monthly Income Scheme (POMIS)', rate: 7.4, compounding: 'Paid monthly', tenure: '5 years', tax80c: false, interestTaxFree: false, calculator: '/calculators/post-office-mis-calculator/' },
   { id: 'nsc', name: 'National Savings Certificate (NSC VIII)', rate: 7.7, compounding: 'Compounded yearly, paid at maturity', tenure: '5 years', tax80c: true, interestTaxFree: false, calculator: '/calculators/nsc-calculator/' },
   { id: 'ppf', name: 'Public Provident Fund (PPF)', rate: 7.1, compounding: 'Compounded yearly', tenure: '15 years', tax80c: true, interestTaxFree: true, calculator: '/calculators/ppf-calculator/' },
-  { id: 'kvp', name: 'Kisan Vikas Patra (KVP)', rate: 7.5, compounding: 'Compounded yearly; doubles in 115 months', tenure: '115 months', tax80c: false, interestTaxFree: false },
+  { id: 'kvp', name: 'Kisan Vikas Patra (KVP)', rate: 7.5, compounding: 'Compounded yearly; doubles in 115 months', tenure: '115 months', tax80c: false, interestTaxFree: false, calculator: '/calculators/kvp-calculator/' },
   { id: 'ssy', name: 'Sukanya Samriddhi Yojana (SSY)', rate: 8.2, compounding: 'Compounded yearly', tenure: '21 years from opening', tax80c: true, interestTaxFree: true, calculator: '/calculators/sukanya-samriddhi-calculator/' },
 ];
+
+/** KVP doubles the deposit in this many months at the current rate. */
+export const KVP_MONTHS = 115;
 
 export const rateOf = (id: SchemeId) => SCHEMES.find((s) => s.id === id)!.rate;
