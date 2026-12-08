@@ -1,7 +1,7 @@
 import { NewsGuideSection } from '@/components/NewsGuideTemplate';
 
 export const pmegpLoanSubsidy2026: NewsGuideSection = {
-    headline: "PMEGP Loan Subsidy 2026: The Ultimate 100% Approval Guide for New Entrepreneurs",
+    headline: "PMEGP Loan Subsidy 2026: Eligibility, Subsidy Rates and How to Apply",
     subheadline: "Get up to ₹50 Lakhs for your business with a 35% Govt. Subsidy. Here is the step-by-step 2026 procedural mastery guide.",
 
     featuredImage: {

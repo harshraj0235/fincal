@@ -16,7 +16,7 @@ export interface NewsArticleMetadata {
 
 export const contentRegistry: NewsArticleMetadata[] = [
   // 19 March 2026: Phase 6 - High Intent Matrix
-  { id: 'pmegp-loan-subsidy-2026-guide-100-percent-approval', slug: 'pmegp-loan-subsidy-2026-guide-100-percent-approval', category: 'economy', title: 'PMEGP Loan Subsidy 2026: The Ultimate 100% Approval Guide for New Entrepreneurs', authorId: 'harsh-raj', datePublished: '2026-03-19T10:00:00+05:30', image: 'https://images.unsplash.com/photo-1542744095-2ad39cbe4196?w=1200&h=630&fit=crop&q=80' },
+  { id: 'pmegp-loan-subsidy-2026-guide-100-percent-approval', slug: 'pmegp-loan-subsidy-2026-guide-100-percent-approval', category: 'economy', title: 'PMEGP Loan Subsidy 2026: Eligibility, Subsidy Rates and How to Apply', authorId: 'harsh-raj', datePublished: '2026-03-19T10:00:00+05:30', image: 'https://images.unsplash.com/photo-1542744095-2ad39cbe4196?w=1200&h=630&fit=crop&q=80' },
   { id: 'up-chikitsa-pratipoorti-yojana-2026-guide', slug: 'up-chikitsa-pratipoorti-yojana-2026-guide', category: 'economy', title: 'UP Chikitsa Pratipoorti Yojana 2026: रिटायर कर्मचारियों के लिए 100% मेडिकल रीइम्बर्समेंट गाइड', authorId: 'harsh-raj', datePublished: '2026-03-19T14:00:00+05:30', image: 'https://images.unsplash.com/photo-1576091160550-217359f42f8c?w=1200&h=630&fit=crop&q=80' },
 
   // 2 March 2026: 5 New Market Impact News Articles
