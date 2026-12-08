@@ -27,5 +27,7 @@ jobs:
         run: node growth/redirects.mjs --check
       - name: public/_redirects (Cloudflare Pages) is up to date and within limits
         run: node growth/pages-redirects.mjs --check
+      - name: Calculator H1 list is up to date
+        run: node growth/calculator-h1.mjs --check
       - name: Show which drafts would publish
         run: node growth/publish.mjs --check

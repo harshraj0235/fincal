@@ -182,10 +182,10 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
           <p className="text-gray-600">{subtitle || 'Calculate your monthly loan EMI (Equated Monthly Installment) for home loan, car loan, personal loan, education loan, and business loan. Free, instant, accurate — uses the standard reducing balance formula as per RBI guidelines.'}</p>
           
           <div className="flex items-center gap-3 mt-4 pt-4 border-t border-gray-100">
-            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold">CA</div>
+            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold">MC</div>
             <div>
-              <p className="text-sm font-bold text-gray-900">Reviewed by CA Rajesh Kumar</p>
-              <p className="text-xs text-gray-500">Chartered Accountant & Financial Advisor | Updated: July 2026</p>
+              <p className="text-sm font-bold text-gray-900">Maintained by the MoneyCal editorial team</p>
+              <p className="text-xs text-gray-500">Standard reducing-balance EMI formula, checked by automated tests | Updated: December 2026</p>
             </div>
           </div>
         </div>

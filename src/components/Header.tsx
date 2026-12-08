@@ -110,6 +110,16 @@ export const Header: React.FC<HeaderProps> = () => {
   // ── Desktop Navigation Items ──
   const mainNavItems = [
     {
+      name: 'Topics', href: '/income-tax', color: 'text-emerald-600', hoverBg: 'hover:bg-emerald-50', submenu: [
+        { name: 'Income Tax', href: '/income-tax' },
+        { name: 'Salary', href: '/salary' },
+        { name: 'Loans & EMI', href: '/loans' },
+        { name: 'Mutual Funds & SIP', href: '/mutual-funds' },
+        { name: 'Savings Schemes', href: '/savings-schemes' },
+        { name: 'Retirement', href: '/retirement' }
+      ]
+    },
+    {
       name: t('nav.calculators', 'Calculators'), href: '/calculators', color: 'text-blue-600', hoverBg: 'hover:bg-blue-50', submenu: [
         { name: 'EMI Calculator', href: '/calculators/emi-calculator' },
         { name: 'SIP Calculator', href: '/calculators/sip-calculator' },
@@ -128,11 +138,11 @@ export const Header: React.FC<HeaderProps> = () => {
         { name: 'All Tools →', href: '/tools' }
       ]
     },
-    { name: t('nav.ipo', 'IPO Dashboard'), href: '/ipo', color: 'text-rose-600', hoverBg: 'hover:bg-rose-50' },
     {
       name: 'Market Rates', href: '/gold-rate', color: 'text-amber-600', hoverBg: 'hover:bg-amber-50', submenu: [
         { name: 'Gold Rate Today', href: '/gold-rate' },
-        { name: 'Silver Rate Today', href: '/silver-rate' }
+        { name: 'Silver Rate Today', href: '/silver-rate' },
+        { name: t('nav.ipo', 'IPO Dashboard'), href: '/ipo' }
       ]
     },
     {
@@ -159,9 +169,13 @@ export const Header: React.FC<HeaderProps> = () => {
       ]
     },
     { name: t('nav.blog', 'Finance Blog'), href: '/blog', color: 'text-blue-500', hoverBg: 'hover:bg-blue-50' },
-    { name: 'Discover', href: '/discover', color: 'text-pink-600', hoverBg: 'hover:bg-pink-50' },
-    { name: 'Games', href: '/games', color: 'text-purple-600', hoverBg: 'hover:bg-purple-50' },
-    { name: t('nav.schemes', 'Govt Schemes'), href: '/government-schemes', color: 'text-sky-600', hoverBg: 'hover:bg-sky-50' }
+    {
+      name: 'More', href: '/government-schemes', color: 'text-sky-600', hoverBg: 'hover:bg-sky-50', submenu: [
+        { name: t('nav.schemes', 'Govt Schemes'), href: '/government-schemes' },
+        { name: 'Discover', href: '/discover' },
+        { name: 'Games', href: '/games' }
+      ]
+    }
   ];
 
   const isActive = (href: string) => {
@@ -379,6 +393,29 @@ export const Header: React.FC<HeaderProps> = () => {
                     </div>
                     Home
                   </Link>
+
+                  {/* Topic hubs */}
+                  <p className="px-3 pt-2 pb-1 text-xs font-bold uppercase tracking-wide text-gray-400">Topics</p>
+                  <div className="grid grid-cols-2 gap-1 px-1 pb-2">
+                    {[
+                      { name: 'Income Tax', href: '/income-tax/' },
+                      { name: 'Salary', href: '/salary/' },
+                      { name: 'Loans & EMI', href: '/loans/' },
+                      { name: 'Mutual Funds', href: '/mutual-funds/' },
+                      { name: 'Savings Schemes', href: '/savings-schemes/' },
+                      { name: 'Retirement', href: '/retirement/' },
+                    ].map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors ${pathname.startsWith(item.href.slice(0, -1)) ? 'bg-emerald-50 text-emerald-700' : 'text-gray-700 hover:bg-gray-50'}`}
+                      >
+                        {item.name}
+                      </Link>
+                    ))}
+                  </div>
+                  <div className="h-px bg-gray-100 my-2" />
 
                   {/* Games Link */}
                   <Link

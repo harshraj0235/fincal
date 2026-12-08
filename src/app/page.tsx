@@ -136,6 +136,16 @@ const ORG_SCHEMA = {
   },
 };
 
+// Topic hubs: each fact is computed or stated on the hub page itself.
+const TOPIC_HUBS = [
+  { href: '/income-tax/', name: 'Income tax', icon: Landmark, color: 'from-red-500 to-rose-600', fact: 'No tax on salary up to ₹12.75 lakh under the new regime in FY 2026-27.', covers: 'Slabs, old vs new regime, tax on ₹5L to ₹50L salary' },
+  { href: '/salary/', name: 'Salary', icon: Banknote, color: 'from-green-500 to-emerald-600', fact: 'What a CTC offer pays in hand each month, after PF and tax.', covers: 'In-hand salary for ₹3L to ₹50L CTC, gratuity' },
+  { href: '/loans/', name: 'Loans', icon: HomeIcon, color: 'from-sky-500 to-blue-600', fact: 'EMI tables by amount, rate and tenure, and what prepaying saves.', covers: 'Home, car and personal loan EMIs' },
+  { href: '/mutual-funds/', name: 'Mutual funds', icon: TrendingUp, color: 'from-emerald-500 to-teal-600', fact: 'What a monthly SIP or a lump sum could grow to, at stated returns.', covers: 'SIP from ₹500 to ₹50,000, step-up SIP, lump sum' },
+  { href: '/savings-schemes/', name: 'Savings schemes', icon: PiggyBank, color: 'from-amber-500 to-orange-600', fact: 'Current PPF, SSY, SCSS, NSC and post office rates, with maturity tables.', covers: 'PPF, Sukanya Samriddhi, SCSS, MIS, NSC' },
+  { href: '/retirement/', name: 'Retirement', icon: Award, color: 'from-teal-500 to-cyan-600', fact: 'The corpus you need for your monthly expenses, and the SIP to build it.', covers: 'Corpus by age, NPS, EPF, pension' },
+];
+
 // ───────────────────────────────────────────────────────────────────────
 // Home Component
 // ───────────────────────────────────────────────────────────────────────
@@ -157,7 +167,7 @@ export default function Home() {
             {/* Badge */}
             <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-gradient-to-r from-blue-50 to-teal-50 border border-blue-200/60 rounded-full mb-6 shadow-sm">
               <Sparkles className="w-4 h-4 text-blue-600" />
-              <span className="text-xs font-bold text-blue-700 tracking-wide">INDIA'S #1 FREE FINANCIAL PLATFORM</span>
+              <span className="text-xs font-bold text-blue-700 tracking-wide">FREE CALCULATORS FOR INDIA · UPDATED FOR FY 2026-27</span>
             </div>
 
             {/* H1 — Primary SEO heading */}
@@ -203,6 +213,31 @@ export default function Home() {
           </div>
         </section>
 
+
+        {/* ════════════════════════════════════════════════════════════════
+            SECTION 1b — BROWSE BY TOPIC (topic hubs)
+        ════════════════════════════════════════════════════════════════ */}
+        <section className="py-10 sm:py-14 px-4" id="topics">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">Browse by topic</h2>
+            <p className="text-sm sm:text-base text-gray-500 mt-1.5 mb-6">Rules, current rates, worked examples and every related calculator on one page.</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+              {TOPIC_HUBS.map((t) => (
+                <Link key={t.href} href={t.href} className="group block p-5 bg-white border border-gray-200/80 hover:border-blue-300 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300">
+                  <div className="flex items-center gap-3 mb-2">
+                    <div className={`shrink-0 w-10 h-10 rounded-xl bg-gradient-to-br ${t.color} flex items-center justify-center shadow-md`}>
+                      <t.icon className="w-5 h-5 text-white" />
+                    </div>
+                    <h3 className="text-base font-bold text-gray-900 group-hover:text-blue-700 transition-colors">{t.name}</h3>
+                  </div>
+                  <p className="text-sm text-gray-600 leading-relaxed">{t.fact}</p>
+                  <p className="text-xs text-gray-400 mt-2">{t.covers}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ════════════════════════════════════════════════════════════════
             SECTION 2 — POPULAR CALCULATORS
         ════════════════════════════════════════════════════════════════ */}
@@ -213,7 +248,7 @@ export default function Home() {
                 <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">
                   Popular Financial Calculators
                 </h2>
-                <p className="text-sm sm:text-base text-gray-500 mt-1.5">SIP, EMI, Tax, PPF, NPS — India's most-used free calculators</p>
+                <p className="text-sm sm:text-base text-gray-500 mt-1.5">SIP, EMI, income tax, PPF and NPS, tested against official rules</p>
               </div>
               <Link href="/calculators" className="hidden sm:flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-700 bg-blue-50 hover:bg-blue-100 px-4 py-2 rounded-xl transition-colors">
                 All Calculators <ChevronRight className="w-4 h-4" />
@@ -233,9 +268,6 @@ export default function Home() {
                   <div className="min-w-0 flex-1">
                     <h3 className="text-sm font-bold text-gray-900 group-hover:text-blue-700 transition-colors">{calc.name}</h3>
                     <p className="text-xs text-gray-500 mt-0.5 line-clamp-2 leading-relaxed">{calc.desc}</p>
-                    <span className="inline-flex items-center gap-1 mt-2 text-[10px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">
-                      <TrendingUp className="w-3 h-3" /> {calc.searches}
-                    </span>
                   </div>
                   <ChevronRight className="w-4 h-4 text-gray-300 group-hover:text-blue-500 shrink-0 mt-1 transition-colors" />
                 </Link>
@@ -550,15 +582,15 @@ export default function Home() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-10">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">
-                Why 10 Lakh+ Indians Trust MoneyCal
+                How MoneyCal works
               </h2>
-              <p className="text-sm sm:text-base text-gray-500 mt-2">India's most trusted free financial calculator platform</p>
+              <p className="text-sm sm:text-base text-gray-500 mt-2">What you can expect from every calculator</p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
-                { icon: CheckCircle2, title: '100% Accurate', desc: 'Bank-grade formulas verified by financial experts. Same results as your bank.', color: 'text-emerald-600', bg: 'bg-emerald-50' },
-                { icon: Shield, title: 'Privacy First', desc: 'All calculations run in your browser. We never store your financial data.', color: 'text-blue-600', bg: 'bg-blue-50' },
+                { icon: CheckCircle2, title: 'Tested formulas', desc: 'Tax, loan, SIP, salary and savings formulas are checked by automated tests against worked examples and official figures.', color: 'text-emerald-600', bg: 'bg-emerald-50' },
+                { icon: Shield, title: 'Privacy First', desc: 'Calculations run in your browser. No sign-up, and the numbers you type are not stored.', color: 'text-blue-600', bg: 'bg-blue-50' },
                 { icon: Sparkles, title: 'AI-Powered', desc: 'Gemini AI answers your finance questions in Hindi & English instantly.', color: 'text-purple-600', bg: 'bg-purple-50' },
                 { icon: Heart, title: 'Free Forever', desc: 'No registration, no premium plans, no hidden charges. 200+ tools, always free.', color: 'text-rose-600', bg: 'bg-rose-50' },
               ].map(item => (

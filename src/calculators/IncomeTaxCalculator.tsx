@@ -96,10 +96,10 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
           <p className="text-gray-600">{subtitle || 'Compare your tax liability under the Old Regime vs New Regime (New Income Tax Act 2025). Find out how much you can save.'}</p>
           
           <div className="flex items-center gap-3 mt-4 pt-4 border-t border-gray-100">
-            <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 font-bold">CA</div>
+            <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 font-bold">MC</div>
             <div>
-              <p className="text-sm font-bold text-gray-900">Reviewed by CA Neha Gupta</p>
-              <p className="text-xs text-gray-500">Tax Expert & Consultant | Updated: July 2026</p>
+              <p className="text-sm font-bold text-gray-900">Maintained by the MoneyCal editorial team</p>
+              <p className="text-xs text-gray-500">Slabs, rebate and surcharge per the Finance Act 2025 (unchanged for FY 2026-27), checked by automated tests | Updated: December 2026</p>
             </div>
           </div>
         </div>
