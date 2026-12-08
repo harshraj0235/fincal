@@ -4,7 +4,7 @@ import ClientComponent from './NPSTaxBenefitVsGrowthEstimatorClient';
 
 export const metadata: Metadata = {
   title: 'NPSTax Benefit Vs Growth Estimator',
-  description: "Explore NPSTax Benefit Vs Growth Estimator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore NPSTax Benefit Vs Growth Estimator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/npstax-benefit-vs-growth-estimator/'
   }

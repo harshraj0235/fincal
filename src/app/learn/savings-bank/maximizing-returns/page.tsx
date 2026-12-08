@@ -4,7 +4,7 @@ import ClientComponent from './MaximizingReturnsClient';
 
 export const metadata: Metadata = {
   title: 'Maximizing Returns',
-  description: "Explore Maximizing Returns on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Maximizing Returns on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/savings-bank/maximizing-returns/'
   }

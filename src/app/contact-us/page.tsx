@@ -4,7 +4,7 @@ import ClientComponent from './ContactUsClient';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: "Explore Contact Us on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Contact Us on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/contact-us/'
   }

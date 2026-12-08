@@ -4,7 +4,7 @@ import ClientComponent from './EPFGuideClient';
 
 export const metadata: Metadata = {
   title: 'EPFGuide',
-  description: "Explore EPFGuide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore EPFGuide on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/insurance/epfguide/'
   }

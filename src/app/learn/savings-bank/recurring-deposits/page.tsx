@@ -4,7 +4,7 @@ import ClientComponent from './RecurringDepositsClient';
 
 export const metadata: Metadata = {
   title: 'Recurring Deposits',
-  description: "Explore Recurring Deposits on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Recurring Deposits on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/savings-bank/recurring-deposits/'
   }

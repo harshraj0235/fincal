@@ -4,7 +4,7 @@ import ClientComponent from './IpoTargetPageClient';
 
 export const metadata: Metadata = {
   title: 'Ipo Target Page',
-  description: "Explore Ipo Target Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Ipo Target Page on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/ipo/ipo-target-page/'
   }

@@ -4,7 +4,7 @@ import ClientComponent from './HelpCenterClient';
 
 export const metadata: Metadata = {
   title: 'Help Center',
-  description: "Explore Help Center on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Help Center on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/help-center/'
   }

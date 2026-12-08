@@ -4,7 +4,7 @@ import ClientComponent from './ResumeBuilderClient';
 
 export const metadata: Metadata = {
   title: 'Resume Builder',
-  description: "Explore Resume Builder on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Resume Builder on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/resume-builder/'
   }

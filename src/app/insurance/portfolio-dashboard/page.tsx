@@ -4,7 +4,7 @@ import ClientComponent from './PortfolioDashboardClient';
 
 export const metadata: Metadata = {
   title: 'Portfolio Dashboard',
-  description: "Explore Portfolio Dashboard on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Portfolio Dashboard on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/insurance/portfolio-dashboard/'
   }

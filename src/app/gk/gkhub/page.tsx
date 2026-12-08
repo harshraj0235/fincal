@@ -4,7 +4,7 @@ import ClientComponent from './GKHubClient';
 
 export const metadata: Metadata = {
   title: 'GKHub',
-  description: "Explore GKHub on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore GKHub on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/gk/gkhub/'
   }

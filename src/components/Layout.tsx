@@ -116,7 +116,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
         '/bank-tools': { title: 'Bank Tools - IFSC Finder, Holiday Calendar & Banking Help', desc: 'Free banking tools: IFSC code finder, bank holiday calendar, FD rates comparison, and banking utility tools for India.' },
         '/gold-tools': { title: 'Gold Tools - Gold Calculators & Price Estimators', desc: 'Free gold tools: purity calculator, weight converter, gold SIP planner, jewellery price estimator, and sovereign gold bond calculator.' },
         '/financial-education': { title: 'Financial Education - Learn Personal Finance India', desc: 'Comprehensive financial education hub. Learn about investments, savings, loans, insurance, and tax planning for Indian users.' },
-        '/about-us': { title: 'About MoneyCal.in - India\'s Financial Platform', desc: 'Learn about MoneyCal.in — India\'s most comprehensive free financial platform with 200+ calculators and tools.' },
+        '/about-us': { title: 'About MoneyCal.in - India\'s Financial Platform', desc: 'Learn about MoneyCal.in — a free financial platform for India with 200+ calculators and tools.' },
         '/contact-us': { title: 'Contact Us - MoneyCal.in', desc: 'Get in touch with the MoneyCal.in team. We\'re here to help with your financial planning needs.' },
         '/privacy-policy': { title: 'Privacy Policy - MoneyCal.in', desc: 'Read MoneyCal.in\'s privacy policy. We respect your privacy and protect your data.' },
         '/terms-of-service': { title: 'Terms of Service - MoneyCal.in', desc: 'Read MoneyCal.in\'s terms of service for using our financial calculators and tools.' },

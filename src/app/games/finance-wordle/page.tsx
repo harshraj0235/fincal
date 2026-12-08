@@ -4,7 +4,7 @@ import ClientComponent from './FinanceWordleClient';
 
 export const metadata: Metadata = {
   title: 'Finance Wordle',
-  description: "Explore Finance Wordle on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Finance Wordle on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/games/finance-wordle/'
   }

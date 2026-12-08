@@ -4,7 +4,7 @@ import ClientComponent from './CryptoClient';
 
 export const metadata: Metadata = {
   title: 'Crypto',
-  description: "Explore Crypto on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Crypto on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/crypto/'
   }

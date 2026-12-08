@@ -4,7 +4,7 @@ import ClientComponent from './SimpleFeedbackFormGeneratorClient';
 
 export const metadata: Metadata = {
   title: 'Simple Feedback Form Generator',
-  description: "Explore Simple Feedback Form Generator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Simple Feedback Form Generator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/simple-feedback-form-generator/'
   }

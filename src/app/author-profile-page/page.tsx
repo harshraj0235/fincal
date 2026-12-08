@@ -4,7 +4,7 @@ import ClientComponent from './AuthorProfilePageClient';
 
 export const metadata: Metadata = {
   title: 'Author Profile Page',
-  description: "Explore Author Profile Page on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Author Profile Page on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/author-profile-page/'
   }

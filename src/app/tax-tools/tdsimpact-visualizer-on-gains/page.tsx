@@ -4,7 +4,7 @@ import ClientComponent from './TDSImpactVisualizerOnGainsClient';
 
 export const metadata: Metadata = {
   title: 'TDSImpact Visualizer On Gains',
-  description: "Explore TDSImpact Visualizer On Gains on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore TDSImpact Visualizer On Gains on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/tdsimpact-visualizer-on-gains/'
   }

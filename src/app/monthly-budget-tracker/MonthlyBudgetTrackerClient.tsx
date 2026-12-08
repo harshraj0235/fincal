@@ -62,7 +62,7 @@ const MonthlyBudgetTracker = () => {
   }, []);
 
   // Render
-  if (loading) return <div className="p-8 text-center">Loading...</div>;
+  if (loading) return <div className="p-8 text-center"><h1 className="text-2xl font-bold mb-4 text-blue-700">Monthly Budget Tracker</h1>Loading...</div>;
   if (error) return <div className="p-8 text-center text-red-600">{error}</div>;
   return (
     <div className="max-w-3xl mx-auto p-4 bg-white rounded-xl shadow-lg mt-6 mb-8">

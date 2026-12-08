@@ -4,7 +4,7 @@ import ClientComponent from './MoneycalGKClient';
 
 export const metadata: Metadata = {
   title: 'Moneycal GK',
-  description: "Explore Moneycal GK on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Moneycal GK on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/moneycal-gk/'
   }

@@ -4,7 +4,7 @@ import ClientComponent from './LoanClosureProcessClient';
 
 export const metadata: Metadata = {
   title: 'Loan Closure Process',
-  description: "Explore Loan Closure Process on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Loan Closure Process on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/personal-loans/loan-closure-process/'
   }

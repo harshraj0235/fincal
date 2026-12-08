@@ -4,7 +4,7 @@ import ClientComponent from './BankToolsClient';
 
 export const metadata: Metadata = {
   title: 'Bank Tools',
-  description: "Explore Bank Tools on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Bank Tools on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/bank-tools/'
   }

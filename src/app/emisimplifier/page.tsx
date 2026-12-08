@@ -4,7 +4,7 @@ import ClientComponent from './EMISimplifierClient';
 
 export const metadata: Metadata = {
   title: 'EMISimplifier',
-  description: "Explore EMISimplifier on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore EMISimplifier on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/emisimplifier/'
   }

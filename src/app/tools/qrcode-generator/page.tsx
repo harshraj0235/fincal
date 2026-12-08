@@ -4,7 +4,7 @@ import ClientComponent from './QRCodeGeneratorClient';
 
 export const metadata: Metadata = {
   title: 'QRCode Generator',
-  description: "Explore QRCode Generator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore QRCode Generator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/qrcode-generator/'
   }

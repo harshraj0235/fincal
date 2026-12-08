@@ -4,7 +4,7 @@ import ClientComponent from './GovernmentSchemesClient';
 
 export const metadata: Metadata = {
   title: 'Government Schemes',
-  description: "Explore Government Schemes on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Government Schemes on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/business-loans/government-schemes/'
   }

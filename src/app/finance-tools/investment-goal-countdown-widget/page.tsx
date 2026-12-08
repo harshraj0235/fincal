@@ -4,7 +4,7 @@ import ClientComponent from './InvestmentGoalCountdownWidgetClient';
 
 export const metadata: Metadata = {
   title: 'Investment Goal Countdown Widget',
-  description: "Explore Investment Goal Countdown Widget on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Investment Goal Countdown Widget on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/investment-goal-countdown-widget/'
   }

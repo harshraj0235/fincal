@@ -4,7 +4,7 @@ import ClientComponent from './ULIPVsTermInsuranceReturnCalculatorClient';
 
 export const metadata: Metadata = {
   title: 'ULIPVs Term Insurance Return Calculator',
-  description: "Explore ULIPVs Term Insurance Return Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore ULIPVs Term Insurance Return Calculator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/ulipvs-term-insurance-return-calculator/'
   }

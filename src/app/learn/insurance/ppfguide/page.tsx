@@ -4,7 +4,7 @@ import ClientComponent from './PPFGuideClient';
 
 export const metadata: Metadata = {
   title: 'PPFGuide',
-  description: "Explore PPFGuide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore PPFGuide on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/insurance/ppfguide/'
   }

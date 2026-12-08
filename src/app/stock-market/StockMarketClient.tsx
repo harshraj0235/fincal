@@ -233,7 +233,7 @@ const StockMarket: React.FC = () => {
               Stock Market Course
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
-              India's most comprehensive stock market education platform. Learn everything from beginner to expert level 
+              A free stock market education platform. Learn everything from beginner to expert level 
               and enhance your investment knowledge with our structured courses.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

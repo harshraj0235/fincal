@@ -4,7 +4,7 @@ import ClientComponent from './AdSenseVerificationClient';
 
 export const metadata: Metadata = {
   title: 'Ad Sense Verification',
-  description: "Explore Ad Sense Verification on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Ad Sense Verification on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/ad-sense-verification/'
   }

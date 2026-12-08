@@ -4,7 +4,7 @@ import ClientComponent from './GoldVsEquityTenYearReturnComparatorClient';
 
 export const metadata: Metadata = {
   title: 'Gold Vs Equity Ten Year Return Comparator',
-  description: "Explore Gold Vs Equity Ten Year Return Comparator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Gold Vs Equity Ten Year Return Comparator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/gold-vs-equity-ten-year-return-comparator/'
   }

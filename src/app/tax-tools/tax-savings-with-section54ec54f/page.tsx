@@ -4,7 +4,7 @@ import ClientComponent from './TaxSavingsWithSection54EC54FClient';
 
 export const metadata: Metadata = {
   title: 'Tax Savings With Section54EC54F',
-  description: "Explore Tax Savings With Section54EC54F on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Tax Savings With Section54EC54F on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tax-tools/tax-savings-with-section54ec54f/'
   }

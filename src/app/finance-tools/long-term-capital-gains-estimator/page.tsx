@@ -4,7 +4,7 @@ import ClientComponent from './LongTermCapitalGainsEstimatorClient';
 
 export const metadata: Metadata = {
   title: 'Long Term Capital Gains Estimator',
-  description: "Explore Long Term Capital Gains Estimator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Long Term Capital Gains Estimator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/long-term-capital-gains-estimator/'
   }

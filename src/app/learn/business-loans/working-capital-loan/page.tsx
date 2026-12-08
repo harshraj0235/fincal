@@ -4,7 +4,7 @@ import ClientComponent from './WorkingCapitalLoanClient';
 
 export const metadata: Metadata = {
   title: 'Working Capital Loan',
-  description: "Explore Working Capital Loan on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Working Capital Loan on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/business-loans/working-capital-loan/'
   }

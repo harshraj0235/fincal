@@ -4,7 +4,7 @@ import ClientComponent from './MutualFundTrackerClient';
 
 export const metadata: Metadata = {
   title: 'Mutual Fund Tracker',
-  description: "Explore Mutual Fund Tracker on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Mutual Fund Tracker on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/mutual-fund-tracker/'
   }

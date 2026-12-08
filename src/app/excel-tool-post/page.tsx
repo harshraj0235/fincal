@@ -4,7 +4,7 @@ import ClientComponent from './ExcelToolPostClient';
 
 export const metadata: Metadata = {
   title: 'Excel Tool Post',
-  description: "Explore Excel Tool Post on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Excel Tool Post on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/excel-tool-post/'
   }

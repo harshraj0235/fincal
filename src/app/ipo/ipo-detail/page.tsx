@@ -4,7 +4,7 @@ import ClientComponent from './IpoDetailClient';
 
 export const metadata: Metadata = {
   title: 'Ipo Detail',
-  description: "Explore Ipo Detail on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Ipo Detail on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/ipo/ipo-detail/'
   }

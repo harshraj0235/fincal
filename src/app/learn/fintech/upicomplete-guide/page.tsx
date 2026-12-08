@@ -4,7 +4,7 @@ import ClientComponent from './UPICompleteGuideClient';
 
 export const metadata: Metadata = {
   title: 'UPIComplete Guide',
-  description: "Explore UPIComplete Guide on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore UPIComplete Guide on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/fintech/upicomplete-guide/'
   }

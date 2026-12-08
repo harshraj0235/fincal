@@ -4,7 +4,7 @@ import ClientComponent from './ELSSVsPPFReturnVisualizerClient';
 
 export const metadata: Metadata = {
   title: 'ELSSVs PPFReturn Visualizer',
-  description: "Explore ELSSVs PPFReturn Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore ELSSVs PPFReturn Visualizer on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/elssvs-ppfreturn-visualizer/'
   }

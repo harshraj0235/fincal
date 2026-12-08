@@ -4,7 +4,7 @@ import ClientComponent from './ToolsPracticalApplicationClient';
 
 export const metadata: Metadata = {
   title: 'Tools Practical Application',
-  description: "Explore Tools Practical Application on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Tools Practical Application on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools-practical-application/'
   }

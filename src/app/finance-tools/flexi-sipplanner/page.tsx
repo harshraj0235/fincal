@@ -4,7 +4,7 @@ import ClientComponent from './FlexiSIPPlannerClient';
 
 export const metadata: Metadata = {
   title: 'Flexi SIPPlanner',
-  description: "Explore Flexi SIPPlanner on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Flexi SIPPlanner on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/flexi-sipplanner/'
   }

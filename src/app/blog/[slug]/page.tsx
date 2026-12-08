@@ -87,5 +87,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     .filter((p: any) => p && p.slug && p.slug !== post.slug && p.title)
     .slice(0, 3)
     .map((p: any) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt ?? '', coverImage: p.coverImage ?? '', date: p.date ?? '' }));
-  return <BlogPostClient initialPost={post} related={related} />;
+  // The client never shows author bios; many stored bios carry credentials we can't verify, so they stay out of the page.
+  const { authorBio: _bio, authorTitle: _title, authorImage: _img, ...publicPost } = post as any;
+  return <BlogPostClient initialPost={publicPost} related={related} />;
 }

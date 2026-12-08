@@ -4,7 +4,7 @@ import ClientComponent from './TaxSimplifierClient';
 
 export const metadata: Metadata = {
   title: 'Tax Simplifier',
-  description: "Explore Tax Simplifier on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Tax Simplifier on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tax-simplifier/'
   }

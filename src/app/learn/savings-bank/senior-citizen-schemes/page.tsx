@@ -4,7 +4,7 @@ import ClientComponent from './SeniorCitizenSchemesClient';
 
 export const metadata: Metadata = {
   title: 'Senior Citizen Schemes',
-  description: "Explore Senior Citizen Schemes on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Senior Citizen Schemes on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/savings-bank/senior-citizen-schemes/'
   }

@@ -4,7 +4,7 @@ import ClientComponent from './EducationCostVisualizerClient';
 
 export const metadata: Metadata = {
   title: 'Education Cost Visualizer',
-  description: "Explore Education Cost Visualizer on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Education Cost Visualizer on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/marketing/education-cost-visualizer/'
   }

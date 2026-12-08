@@ -4,7 +4,7 @@ import ClientComponent from './CryptoVsEquityInvestmentRiskToolClient';
 
 export const metadata: Metadata = {
   title: 'Crypto Vs Equity Investment Risk Tool',
-  description: "Explore Crypto Vs Equity Investment Risk Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Crypto Vs Equity Investment Risk Tool on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/crypto-vs-equity-investment-risk-tool/'
   }

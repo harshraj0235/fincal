@@ -4,7 +4,7 @@ import ClientComponent from './PortfolioRebalancingReminderToolClient';
 
 export const metadata: Metadata = {
   title: 'Portfolio Rebalancing Reminder Tool',
-  description: "Explore Portfolio Rebalancing Reminder Tool on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Portfolio Rebalancing Reminder Tool on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/finance-tools/portfolio-rebalancing-reminder-tool/'
   }

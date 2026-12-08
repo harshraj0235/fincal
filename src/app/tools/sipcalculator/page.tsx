@@ -4,7 +4,7 @@ import ClientComponent from './SIPCalculatorClient';
 
 export const metadata: Metadata = {
   title: 'SIPCalculator',
-  description: "Explore SIPCalculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore SIPCalculator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/sipcalculator/'
   }

@@ -4,7 +4,7 @@ import ClientComponent from './CompetitiveAnalysisCheatSheetClient';
 
 export const metadata: Metadata = {
   title: 'Competitive Analysis Cheat Sheet',
-  description: "Explore Competitive Analysis Cheat Sheet on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Competitive Analysis Cheat Sheet on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/competitive-analysis-cheat-sheet/'
   }

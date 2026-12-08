@@ -4,7 +4,7 @@ import ClientComponent from './SweepInAccountsClient';
 
 export const metadata: Metadata = {
   title: 'Sweep In Accounts',
-  description: "Explore Sweep In Accounts on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Sweep In Accounts on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/savings-bank/sweep-in-accounts/'
   }

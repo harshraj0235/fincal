@@ -4,7 +4,7 @@ import ClientComponent from './StockSimulatorClient';
 
 export const metadata: Metadata = {
   title: 'Stock Simulator',
-  description: "Explore Stock Simulator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Stock Simulator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/games/stock-simulator/'
   }

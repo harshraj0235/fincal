@@ -4,7 +4,7 @@ import ClientComponent from './LoanAmortizationGeneratorClient';
 
 export const metadata: Metadata = {
   title: 'Loan Amortization Generator',
-  description: "Explore Loan Amortization Generator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Loan Amortization Generator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/corporate/loan-amortization-generator/'
   }

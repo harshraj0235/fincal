@@ -4,7 +4,7 @@ import ClientComponent from './TimeZoneConverterClient';
 
 export const metadata: Metadata = {
   title: 'Time Zone Converter',
-  description: "Explore Time Zone Converter on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Time Zone Converter on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/time-zone-converter/'
   }

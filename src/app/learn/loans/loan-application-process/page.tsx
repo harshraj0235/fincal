@@ -4,7 +4,7 @@ import ClientComponent from './LoanApplicationProcessClient';
 
 export const metadata: Metadata = {
   title: 'Loan Application Process',
-  description: "Explore Loan Application Process on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Loan Application Process on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/learn/loans/loan-application-process/'
   }

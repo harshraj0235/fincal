@@ -4,7 +4,7 @@ import ClientComponent from './POToInvoiceConverterClient';
 
 export const metadata: Metadata = {
   title: 'POTo Invoice Converter',
-  description: "Explore POTo Invoice Converter on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore POTo Invoice Converter on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/invoicing-tools/poto-invoice-converter/'
   }

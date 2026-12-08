@@ -4,7 +4,7 @@ import ClientComponent from './ProgrammaticMasterDispatcherClient';
 
 export const metadata: Metadata = {
   title: 'Programmatic Master Dispatcher',
-  description: "Explore Programmatic Master Dispatcher on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Programmatic Master Dispatcher on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/calculators/programmatic-master-dispatcher/'
   }

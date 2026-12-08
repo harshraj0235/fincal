@@ -694,7 +694,7 @@ const ComprehensiveFinanceHub: React.FC = () => {
                 Why Choose MoneyCal India?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                India's most comprehensive financial platform with cutting-edge tools and expert guidance
+                A free financial platform with cutting-edge tools and expert guidance
               </p>
             </div>
 

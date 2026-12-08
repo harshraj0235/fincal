@@ -4,7 +4,7 @@ import ClientComponent from './SolarLunarConverterNewClient';
 
 export const metadata: Metadata = {
   title: 'Solar Lunar Converter New',
-  description: "Explore Solar Lunar Converter New on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Solar Lunar Converter New on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/festival/solar-lunar-converter-new/'
   }

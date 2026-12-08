@@ -4,7 +4,7 @@ import ClientComponent from './DiscountProfitCalculatorClient';
 
 export const metadata: Metadata = {
   title: 'Discount Profit Calculator',
-  description: "Explore Discount Profit Calculator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Discount Profit Calculator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/discount-profit-calculator/'
   }

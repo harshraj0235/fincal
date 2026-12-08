@@ -4,7 +4,7 @@ import ClientComponent from './ProgrammaticEmiDispatcherClient';
 
 export const metadata: Metadata = {
   title: 'Programmatic Emi Dispatcher',
-  description: "Explore Programmatic Emi Dispatcher on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Programmatic Emi Dispatcher on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/calculators/programmatic-emi-dispatcher/'
   }

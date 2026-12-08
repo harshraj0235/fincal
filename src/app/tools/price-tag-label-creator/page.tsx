@@ -4,7 +4,7 @@ import ClientComponent from './PriceTagLabelCreatorClient';
 
 export const metadata: Metadata = {
   title: 'Price Tag Label Creator',
-  description: "Explore Price Tag Label Creator on MoneyCal, India's most comprehensive financial tools and calculators platform.",
+  description: "Explore Price Tag Label Creator on MoneyCal: free financial tools and guides for India.",
   alternates: {
     canonical: 'https://moneycal.in/tools/price-tag-label-creator/'
   }
