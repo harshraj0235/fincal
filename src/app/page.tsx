@@ -19,6 +19,7 @@ const PAGE_DESCRIPTION = 'Free financial calculators for India: SIP calculator, 
 const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2026-27, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2026, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2026, financial literacy India, AI financial assistant, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
 
 import { discoverMetadata } from '@/data/discover/metadata';
+import { guides } from '@/data/guides';
 const trendingArticles = discoverMetadata.slice(0, 3);
 
 export const metadata: Metadata = {
@@ -214,8 +215,33 @@ export default function Home() {
         </section>
 
 
-        {/* ════════════════════════════════════════════════════════════════
-            SECTION 1b — BROWSE BY TOPIC (topic hubs)
+
+        <section className="px-4 py-8" id="latest-finance-news" aria-label="Latest finance news">
+          <div className="mx-auto max-w-6xl">
+            <div className="mb-5 flex items-end justify-between gap-4">
+              <div><p className="text-xs font-bold uppercase tracking-widest text-red-600">MoneyCal Finance Hub</p>
+              <h2 className="text-2xl font-extrabold sm:text-3xl">Latest finance news &amp; guides</h2></div>
+              <Link href="/guides/" className="shrink-0 text-sm font-semibold text-blue-700 hover:underline">All guides →</Link>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2">
+              {guides.slice(0,4).map((g,i)=>(
+                <article key={g.slug} className="overflow-hidden rounded-2xl border bg-white shadow-sm">
+                  <Link href={`/guides/${g.slug}/`}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src="/images/blog-default.jpg" alt={g.title} width={1200} height={675} loading={i===0?'eager':'lazy'} className="aspect-[16/9] w-full object-cover" />
+                    <div className="p-5"><p className="text-xs font-semibold uppercase text-blue-700">{g.kind.replace('-',' ')} · {new Date(g.published_at).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</p>
+                    <h3 className="mt-2 text-xl font-bold leading-snug hover:text-blue-700">{g.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-slate-600">{g.meta_description}</p></div>
+                  </Link>
+                </article>))}
+            </div>
+            <nav className="mt-5 flex flex-wrap gap-2 text-sm" aria-label="Finance categories">
+              {[['Markets','/guides/'],['Mutual Funds','/guides/'],['Tax','/tax-tools/'],['Loans & EMI','/loan-tools/'],['Banking','/bank-tools/'],['Calculators','/calculators/']].map(([n,h])=><Link key={n} href={h} className="rounded-full border bg-white px-3 py-1.5 font-medium hover:border-blue-400">{n}</Link>)}
+            </nav>
+          </div>
+        </section>
+
+        {/* SECTION 1b — BROWSE BY TOPIC (topic hubs)
         ════════════════════════════════════════════════════════════════ */}
         <section className="py-10 sm:py-14 px-4" id="topics">
           <div className="max-w-6xl mx-auto">

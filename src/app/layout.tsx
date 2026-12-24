@@ -20,10 +20,12 @@ export const metadata: Metadata = {
   description: 'Free financial calculators for India: SIP, EMI, income tax (FY 2026-27), PPF, NPS, FD, GST and more, with plain-language guides, gold rates, IPO details and government schemes.',
   keywords: 'SIP calculator, EMI calculator, income tax calculator, gold rate today, IPO GMP, mutual fund calculator, financial calculator India, MoneyCal',
   metadataBase: new URL('https://moneycal.in'),
+  alternates: { types: { 'application/rss+xml': 'https://moneycal.in/feed.xml' } },
   openGraph: {
     siteName: 'MoneyCal.in',
     locale: 'en_IN',
     type: 'website',
+    images: [{ url: '/images/blog-default.jpg', width: 1200, height: 675, alt: 'MoneyCal finance news and calculators' }],
   },
   robots: {
     index: true,

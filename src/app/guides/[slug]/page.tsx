@@ -34,6 +34,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       siteName: 'MoneyCal.in',
       locale: 'en_IN',
       publishedTime: guide.published_at,
+      authors: guide.reviewed_by ? [guide.reviewed_by] : undefined,
+      images: [{ url: `${BASE_URL}/images/blog-default.jpg`, width: 1200, height: 675, alt: guide.title }],
       modifiedTime: guide.updated_at,
     },
   };
@@ -52,7 +54,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Article',
+        '@type': guide.kind === 'news-explainer' ? 'NewsArticle' : 'Article',
+        image: [`${BASE_URL}/images/blog-default.jpg`],
+        inLanguage: 'en-IN',
         headline: guide.title,
         description: guide.meta_description,
         datePublished: guide.published_at,
@@ -61,6 +65,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL },
         ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by } } : {}),
         citation: guide.sources.map((s) => s.url),
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: [{ '@type': 'Question', name: guide.title, acceptedAnswer: { '@type': 'Answer', text: guide.summary_answer } }],
       },
       {
         '@type': 'BreadcrumbList',
@@ -84,10 +92,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         Facts as of {formatDate(guide.as_of)} · Updated {formatDate(guide.updated_at)}
         {guide.reviewed_by ? <> · Reviewed by {guide.reviewed_by}</> : null}
       </p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/images/blog-default.jpg" alt={guide.title} width={1200} height={675} className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
       <p className="mt-6 rounded-lg border-l-4 border-blue-600 bg-blue-50 p-4 text-base">{guide.summary_answer}</p>
       <div className="guide-body mt-8 space-y-4 leading-relaxed [&_a]:text-blue-700 [&_a]:underline [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_li]:ml-6 [&_ol]:list-decimal [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:bg-slate-100 [&_th]:p-2 [&_ul]:list-disc">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{guide.body_markdown}</ReactMarkdown>
       </div>
+      <section className="mt-12 rounded-2xl bg-slate-50 p-5"><h2 className="font-semibold">Try the related calculators</h2><p className="mt-2 text-sm"><Link className="text-blue-700 underline" href="/calculators/">All calculators</Link> · <Link className="text-blue-700 underline" href="/loan-tools/e-m-i-calculator/">EMI calculator</Link> · <Link className="text-blue-700 underline" href="/cagrcalculator/">CAGR calculator</Link> · <Link className="text-blue-700 underline" href="/about-us/">About MoneyCal</Link> · <Link className="text-blue-700 underline" href="/contact-us/">Contact</Link></p></section>
       <section className="mt-12 border-t pt-6 text-sm text-slate-600">
         <h2 className="mb-2 font-semibold text-slate-800">Sources checked</h2>
         <ul className="list-disc space-y-1 pl-6">
