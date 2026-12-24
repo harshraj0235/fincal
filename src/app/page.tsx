@@ -155,89 +155,67 @@ export default function Home() {
     <div className="bg-gray-50 min-h-screen font-sans antialiased text-gray-900 selection:bg-blue-200 selection:text-blue-900 overflow-x-hidden">
       <div className="min-h-screen bg-gradient-to-b from-[#fafbff] via-white to-[#f0f4ff]">
 
-        {/* ════════════════════════════════════════════════════════════════
-            SECTION 1 — HERO
-        ════════════════════════════════════════════════════════════════ */}
-        <section className="relative overflow-hidden pt-10 sm:pt-16 pb-14 sm:pb-20 px-4">
-          {/* Background decorations */}
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-gradient-radial from-blue-100/40 via-transparent to-transparent rounded-full pointer-events-none" />
-          <div className="absolute top-20 right-0 w-72 h-72 bg-gradient-to-br from-teal-100/30 to-transparent rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute top-40 left-0 w-64 h-64 bg-gradient-to-br from-purple-100/20 to-transparent rounded-full blur-3xl pointer-events-none" />
-
-          <div className="relative max-w-5xl mx-auto text-center">
-            {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-gradient-to-r from-blue-50 to-teal-50 border border-blue-200/60 rounded-full mb-6 shadow-sm">
-              <Sparkles className="w-4 h-4 text-blue-600" />
-              <span className="text-xs font-bold text-blue-700 tracking-wide">FREE CALCULATORS FOR INDIA · UPDATED FOR FY 2026-27</span>
+        {/* GENZ FINANCE NEWS HERO */}
+        <div className="bg-slate-950 text-white">
+          <div className="mx-auto flex max-w-6xl items-center gap-3 overflow-x-auto px-4 py-2 text-xs font-semibold whitespace-nowrap" aria-label="Trending topics">
+            <span className="rounded bg-red-600 px-2 py-0.5">TRENDING</span>
+            <Link href="/guides/gold-silver-etf-november-2026-18355-crore-hindi-guide/" className="hover:text-lime-300">Gold-Silver ETF ₹18,355 Cr</Link><span className="text-slate-600">•</span>
+            <Link href="/guides/" className="hover:text-lime-300">RBI Repo Rate 6%</Link><span className="text-slate-600">•</span>
+            <Link href="/calculators/sip-calculator" className="hover:text-lime-300">SIP Calculator</Link><span className="text-slate-600">•</span>
+            <Link href="/calculators/emi-calculator" className="hover:text-lime-300">EMI Calculator</Link><span className="text-slate-600">•</span>
+            <Link href="/gold-rate" className="hover:text-lime-300">Gold Rate Today</Link><span className="text-slate-600">•</span>
+            <Link href="/ipo" className="hover:text-lime-300">IPO GMP</Link>
+          </div>
+        </div>
+        <section className="bg-slate-950 px-4 pb-12 pt-8 text-white sm:pt-12">
+          <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[1.15fr_.85fr] lg:items-center">
+            <div>
+              <p className="mb-3 inline-flex rounded-full border border-lime-400/40 bg-lime-400/10 px-3 py-1 text-xs font-bold tracking-widest text-lime-300">PAISA, SIMPLE LANGUAGE MEIN · HINDI + ENGLISH</p>
+              <h1 className="text-4xl font-black leading-[1.05] tracking-tight sm:text-6xl">Money news jo <span className="text-lime-300">samajh</span> aaye, calculators jo <span className="text-sky-300">kaam</span> aayein.</h1>
+              <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">SIP, EMI, tax, gold, IPO aur daily finance updates — bina boring jargon ke. 200+ free tools, no login, seedha kaam ki baat.</p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Link href="/guides/" className="rounded-full bg-lime-300 px-6 py-3 font-bold text-slate-950 hover:bg-lime-200">Aaj ki finance khabar →</Link>
+                <Link href="/calculators" className="rounded-full border border-slate-600 px-6 py-3 font-bold hover:border-lime-300 hover:text-lime-300">200+ Calculators</Link>
+              </div>
+              <div className="mt-6 flex flex-wrap gap-2 text-xs font-semibold">
+                {['Markets','Mutual Funds','Tax','Loans & EMI','Banking','Gold','IPO'].map(c=><Link key={c} href="/guides/" className="rounded-full bg-white/10 px-3 py-1.5 hover:bg-white/20">{c}</Link>)}
+              </div>
             </div>
-
-            {/* H1 — Primary SEO heading */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-5 tracking-tight">
-              Free <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-500">SIP Calculator</span>,{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-500">EMI Calculator</span>{' '}
-              <span className="hidden sm:inline">&</span>
-              <br className="sm:hidden" />
-              <span className="sm:hidden">&</span>{' '}
-              200+ Financial Tools
-            </h1>
-
-            {/* Sub-heading */}
-            <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed mb-8">
-              Income Tax Calculator 2026-27, Mutual Fund Returns, PPF, NPS, FD Calculator, Gold Rate Today, IPO GMP —{' '}
-              <strong className="text-gray-800">सब कुछ एक जगह, 100% Free</strong>। AI-powered answers in Hindi & English।
-            </p>
-
-            {/* AI Assistant CTA */}
-            <Link
-              href="/finance-gpt"
-              className="group inline-flex items-center gap-3 px-6 sm:px-8 py-3.5 sm:py-4 bg-gradient-to-r from-blue-600 via-indigo-600 to-teal-500 hover:from-blue-700 hover:via-indigo-700 hover:to-teal-600 text-white rounded-2xl shadow-xl shadow-blue-500/25 hover:shadow-2xl hover:shadow-blue-500/30 transition-all duration-300 transform hover:-translate-y-0.5 text-base sm:text-lg font-semibold"
-            >
-              <Search className="w-5 h-5" />
-              <span>AI से कोई भी Financial सवाल पूछें</span>
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Link>
-
-            {/* Trust Badges */}
-            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8 mt-8">
-              {[
-                { icon: Calculator, label: '200+ Tools' },
-                { icon: Users, label: 'English & Hindi' },
-                { icon: Shield, label: '100% Free' },
-                { icon: Sparkles, label: 'AI Powered' },
-              ].map((badge) => (
-                <div key={badge.label} className="flex items-center gap-2 text-sm text-gray-500">
-                  <badge.icon className="w-4 h-4 text-blue-600" />
-                  <span className="font-semibold">{badge.label}</span>
-                </div>
-              ))}
-            </div>
+            {guides[0] && (
+              <article className="overflow-hidden rounded-3xl border border-white/10 bg-white text-slate-900 shadow-2xl">
+                <Link href={`/guides/${guides[0].slug}/`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/images/blog-default.jpg" alt={guides[0].title} width={1200} height={675} className="aspect-[16/9] w-full object-cover" />
+                  <div className="p-5">
+                    <p className="text-xs font-black uppercase tracking-widest text-red-600">Top story · {new Date(guides[0].published_at).toLocaleDateString('hi-IN',{day:'numeric',month:'short',year:'numeric'})}</p>
+                    <h2 className="mt-2 text-2xl font-black leading-snug">{guides[0].title}</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-slate-600">{guides[0].meta_description}</p>
+                    <p className="mt-3 font-bold text-blue-700">Poori khabar padho →</p>
+                  </div>
+                </Link>
+              </article>
+            )}
           </div>
         </section>
-
-
-
-        <section className="px-4 py-8" id="latest-finance-news" aria-label="Latest finance news">
+        <section className="px-4 py-10" id="latest-finance-news" aria-label="Latest finance news">
           <div className="mx-auto max-w-6xl">
             <div className="mb-5 flex items-end justify-between gap-4">
-              <div><p className="text-xs font-bold uppercase tracking-widest text-red-600">MoneyCal Finance Hub</p>
-              <h2 className="text-2xl font-extrabold sm:text-3xl">Latest finance news &amp; guides</h2></div>
-              <Link href="/guides/" className="shrink-0 text-sm font-semibold text-blue-700 hover:underline">All guides →</Link>
+              <div><p className="text-xs font-black uppercase tracking-widest text-red-600">MoneyCal Finance Hub</p>
+              <h2 className="text-2xl font-black sm:text-3xl">Latest khabar &amp; guides</h2></div>
+              <Link href="/guides/" className="shrink-0 text-sm font-bold text-blue-700 hover:underline">Sab guides →</Link>
             </div>
-            <div className="grid gap-4 md:grid-cols-2">
-              {guides.slice(0,4).map((g,i)=>(
-                <article key={g.slug} className="overflow-hidden rounded-2xl border bg-white shadow-sm">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {guides.slice(0,6).map((g,i)=>(
+                <article key={g.slug} className="overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
                   <Link href={`/guides/${g.slug}/`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src="/images/blog-default.jpg" alt={g.title} width={1200} height={675} loading={i===0?'eager':'lazy'} className="aspect-[16/9] w-full object-cover" />
-                    <div className="p-5"><p className="text-xs font-semibold uppercase text-blue-700">{g.kind.replace('-',' ')} · {new Date(g.published_at).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</p>
-                    <h3 className="mt-2 text-xl font-bold leading-snug hover:text-blue-700">{g.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-slate-600">{g.meta_description}</p></div>
+                    <div className="p-5"><p className="text-xs font-bold uppercase text-blue-700">{g.kind.replace('-',' ')} · {new Date(g.published_at).toLocaleDateString('hi-IN',{day:'numeric',month:'short',year:'numeric'})}</p>
+                    <h3 className="mt-2 text-lg font-extrabold leading-snug">{g.title}</h3>
+                    <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600">{g.meta_description}</p></div>
                   </Link>
                 </article>))}
             </div>
-            <nav className="mt-5 flex flex-wrap gap-2 text-sm" aria-label="Finance categories">
-              {[['Markets','/guides/'],['Mutual Funds','/guides/'],['Tax','/tax-tools/'],['Loans & EMI','/loan-tools/'],['Banking','/bank-tools/'],['Calculators','/calculators/']].map(([n,h])=><Link key={n} href={h} className="rounded-full border bg-white px-3 py-1.5 font-medium hover:border-blue-400">{n}</Link>)}
-            </nav>
           </div>
         </section>
 
@@ -563,6 +541,15 @@ export default function Home() {
                 <p className="text-xs text-white/50 mt-4">No login required • Unlimited questions • Hindi & English</p>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section className="px-4 py-10">
+          <div className="mx-auto max-w-6xl rounded-3xl bg-slate-950 p-6 text-center text-white sm:p-10">
+            <p className="text-xs font-black uppercase tracking-widest text-lime-300">MoneyCal Daily</p>
+            <h2 className="mt-2 text-2xl font-black sm:text-3xl">Roz subah paisa wali khabar, 2 minute mein</h2>
+            <p className="mx-auto mt-2 max-w-xl text-sm text-slate-300">Market, SIP, tax aur loan updates simple Hindi mein. Spam nahi, sirf kaam ki baat.</p>
+            <Link href="/guides/" className="mt-5 inline-block rounded-full bg-lime-300 px-6 py-3 font-bold text-slate-950 hover:bg-lime-200">Guides padhna shuru karo →</Link>
           </div>
         </section>
 
