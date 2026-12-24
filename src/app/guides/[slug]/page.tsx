@@ -22,9 +22,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const guide = getGuide(slug);
   if (!guide) return { title: 'Guide not found' };
   const url = `${BASE_URL}/guides/${guide.slug}/`;
+  const image = `${url}opengraph-image`;
+  const imageAlt = guide.image_alt || guide.title;
   return {
     title: guide.title,
     description: guide.meta_description,
+    keywords: guide.primary_keyword ? [guide.primary_keyword] : undefined,
     alternates: { canonical: url },
     openGraph: {
       title: guide.title,
@@ -32,11 +35,19 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url,
       type: 'article',
       siteName: 'MoneyCal.in',
-      locale: 'en_IN',
+      locale: guide.language === 'hi-IN' ? 'hi_IN' : 'en_IN',
       publishedTime: guide.published_at,
       authors: guide.reviewed_by ? [guide.reviewed_by] : undefined,
-      images: [{ url: `${BASE_URL}/images/blog-default.jpg`, width: 1200, height: 675, alt: guide.title }],
+      // The per-guide opengraph-image.tsx generates a 1200x675 PNG for sharing/Discover;
+      // Next merges it in. The topic SVG stays the visible thumbnail.
+      images: [{ url: image, width: 1200, height: 675, alt: imageAlt }],
       modifiedTime: guide.updated_at,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: guide.title,
+      description: guide.meta_description,
+      images: [{ url: image, alt: imageAlt }],
     },
   };
 }
@@ -50,13 +61,21 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   if (!guide) notFound();
 
   const url = `${BASE_URL}/guides/${guide.slug}/`;
+  const image = `${url}opengraph-image`;
+  const imageAlt = guide.image_alt || guide.title;
+  const faqs = guide.faqs && guide.faqs.length ? guide.faqs : [{ q: guide.title, a: guide.summary_answer }];
+  const related = guide.related && guide.related.length ? guide.related : [
+    { label: 'EMI calculator', href: '/calculators/emi-calculator/' },
+    { label: 'SIP calculator', href: '/calculators/sip-calculator/' },
+    { label: 'Income tax calculator', href: '/calculators/income-tax-calculator/' },
+  ];
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': guide.kind === 'news-explainer' ? 'NewsArticle' : 'Article',
-        image: [`${BASE_URL}/images/blog-default.jpg`],
-        inLanguage: 'en-IN',
+        image: [image],
+        inLanguage: guide.language || 'en-IN',
         headline: guide.title,
         description: guide.meta_description,
         datePublished: guide.published_at,
@@ -68,7 +87,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       },
       {
         '@type': 'FAQPage',
-        mainEntity: [{ '@type': 'Question', name: guide.title, acceptedAnswer: { '@type': 'Answer', text: guide.summary_answer } }],
+        mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
       },
       {
         '@type': 'BreadcrumbList',
@@ -82,7 +101,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   };
 
   return (
-    <article className="mx-auto max-w-3xl px-4 py-10 text-slate-800">
+    <article className="mx-auto max-w-3xl px-4 py-10 text-slate-800" lang={guide.language || 'en-IN'}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-slate-500">
         <Link href="/" className="hover:underline">Home</Link> / <Link href="/guides/" className="hover:underline">Guides</Link>
@@ -93,12 +112,20 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         {guide.reviewed_by ? <> · Reviewed by {guide.reviewed_by}</> : null}
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/blog-default.jpg" alt={guide.title} width={1200} height={675} className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
+      <img src={guide.image || '/images/blog-default.jpg'} alt={imageAlt} width={1200} height={675} fetchPriority="high" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
       <p className="mt-6 rounded-lg border-l-4 border-blue-600 bg-blue-50 p-4 text-base">{guide.summary_answer}</p>
       <div className="guide-body mt-8 space-y-4 leading-relaxed [&_a]:text-blue-700 [&_a]:underline [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_li]:ml-6 [&_ol]:list-decimal [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:bg-slate-100 [&_th]:p-2 [&_ul]:list-disc">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{guide.body_markdown}</ReactMarkdown>
       </div>
-      <section className="mt-12 rounded-2xl bg-slate-50 p-5"><h2 className="font-semibold">Try the related calculators</h2><p className="mt-2 text-sm"><Link className="text-blue-700 underline" href="/calculators/">All calculators</Link> · <Link className="text-blue-700 underline" href="/loan-tools/e-m-i-calculator/">EMI calculator</Link> · <Link className="text-blue-700 underline" href="/cagrcalculator/">CAGR calculator</Link> · <Link className="text-blue-700 underline" href="/about-us/">About MoneyCal</Link> · <Link className="text-blue-700 underline" href="/contact-us/">Contact</Link></p></section>
+      <section className="mt-12 rounded-2xl bg-slate-50 p-5">
+        <h2 className="font-semibold">Related calculators — apne numbers khud check karo</h2>
+        <ul className="mt-3 grid gap-2 text-sm sm:grid-cols-3">
+          {related.map((r) => (
+            <li key={r.href}><Link className="block rounded-xl border bg-white px-4 py-3 font-semibold text-blue-700 hover:underline" href={r.href}>{r.label} →</Link></li>
+          ))}
+        </ul>
+        <p className="mt-3 text-sm"><Link className="text-blue-700 underline" href="/calculators/">All calculators</Link> · <Link className="text-blue-700 underline" href="/guides/">Sab guides</Link> · <Link className="text-blue-700 underline" href="/about-us/">About MoneyCal</Link></p>
+      </section>
       <section className="mt-12 border-t pt-6 text-sm text-slate-600">
         <h2 className="mb-2 font-semibold text-slate-800">Sources checked</h2>
         <ul className="list-disc space-y-1 pl-6">

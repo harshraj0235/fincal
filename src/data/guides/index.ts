@@ -20,6 +20,12 @@ export interface Guide {
   as_of: string;
   sources: GuideSource[];
   body_markdown: string;
+  image?: string;
+  image_alt?: string;
+  og_title?: string;
+  language?: string;
+  faqs?: { q: string; a: string }[];
+  related?: { label: string; href: string }[];
   reviewed_by: string | null;
   approved_at: string;
   published_at: string;

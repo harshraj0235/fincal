@@ -185,7 +185,7 @@ export default function Home() {
               <article className="overflow-hidden rounded-3xl border border-white/10 bg-white text-slate-900 shadow-2xl">
                 <Link href={`/guides/${guides[0].slug}/`}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src="/images/blog-default.jpg" alt={guides[0].title} width={1200} height={675} className="aspect-[16/9] w-full object-cover" />
+                  <img src={guides[0].image || "/images/blog-default.jpg"} alt={guides[0].image_alt || guides[0].title} width={1200} height={675} className="aspect-[16/9] w-full object-cover" />
                   <div className="p-5">
                     <p className="text-xs font-black uppercase tracking-widest text-red-600">Top story · {new Date(guides[0].published_at).toLocaleDateString('hi-IN',{day:'numeric',month:'short',year:'numeric'})}</p>
                     <h2 className="mt-2 text-2xl font-black leading-snug">{guides[0].title}</h2>
@@ -209,7 +209,7 @@ export default function Home() {
                 <article key={g.slug} className="overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
                   <Link href={`/guides/${g.slug}/`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/images/blog-default.jpg" alt={g.title} width={1200} height={675} loading={i===0?'eager':'lazy'} className="aspect-[16/9] w-full object-cover" />
+                    <img src={g.image || "/images/blog-default.jpg"} alt={g.image_alt || g.title} width={1200} height={675} loading={i===0?'eager':'lazy'} className="aspect-[16/9] w-full object-cover" />
                     <div className="p-5"><p className="text-xs font-bold uppercase text-blue-700">{g.kind.replace('-',' ')} · {new Date(g.published_at).toLocaleDateString('hi-IN',{day:'numeric',month:'short',year:'numeric'})}</p>
                     <h3 className="mt-2 text-lg font-extrabold leading-snug">{g.title}</h3>
                     <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600">{g.meta_description}</p></div>

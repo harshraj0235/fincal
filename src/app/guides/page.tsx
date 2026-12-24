@@ -20,7 +20,7 @@ export default function GuidesIndexPage() {
       ) : (
         <ul className="mt-8 grid gap-5 md:grid-cols-2">
           {guides.map((g) => (
-            <li key={g.slug} className="overflow-hidden rounded-2xl border bg-white shadow-sm"><Link href={`/guides/${g.slug}/`}>{/* eslint-disable-next-line @next/next/no-img-element */}<img src="/images/blog-default.jpg" alt={g.title} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" /></Link><div className="p-5">
+            <li key={g.slug} className="overflow-hidden rounded-2xl border bg-white shadow-sm"><Link href={`/guides/${g.slug}/`}>{/* eslint-disable-next-line @next/next/no-img-element */}<img src={g.image || "/images/blog-default.jpg"} alt={g.image_alt || g.title} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" /></Link><div className="p-5">
               <Link href={`/guides/${g.slug}/`} className="text-xl font-semibold text-blue-700 hover:underline">{g.title}</Link>
               <p className="mt-1 text-slate-600">{g.meta_description}</p>
             </div></li>
