@@ -199,7 +199,7 @@ export const SalaryCalculator: React.FC = () => {
           {/* ===== RESULTS ===== */}
           <div className="w-full md:w-1/2">
             <div className="bg-white border border-gray-200 rounded-lg shadow-md flex flex-col h-full overflow-hidden">
-              <div className="bg-gradient-to-r from-blue-700 to-indigo-800 p-6 text-white text-center">
+              <div className="bg-gradient-to-r from-blue-700 to-blue-800 p-6 text-white text-center">
                 <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-blue-200">Net Take-Home Salary (In-Hand)</h2>
                 <div className="text-4xl font-black mb-1">
                   ₹{fmtNum(calculations.netMonthlySalary)} <span className="text-xl font-medium">/ month</span>

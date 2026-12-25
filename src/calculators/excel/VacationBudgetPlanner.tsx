@@ -315,7 +315,7 @@ const VacationBudgetPlanner: React.FC = () => {
             
             <div>
               <h3 className="text-lg font-semibold text-gray-800 mb-3 flex items-center">
-                <Camera className="h-5 w-5 mr-2 text-purple-600" />
+                <Camera className="h-5 w-5 mr-2 text-sky-600" />
                 Activities & Entertainment
               </h3>
               <ul className="space-y-2 text-gray-700">
@@ -339,6 +339,8 @@ const VacationBudgetPlanner: React.FC = () => {
           </p>
         </div>
       </div>
+
+      <section data-batch3="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">Hindi me aam sawal</h2><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Trip ke liye budget kaise banayein taaki karz na lena pade?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Trip se kuch mahine pehle har mahine thoda-thoda alag rakhein. Aane-jaane, hotel, khana aur ghumne ka alag-alag andaza lagakar kul budget banayein aur 10% extra rakhein.</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Credit card par trip karna sahi hai kya?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Agar bill samay par pura bhar sakte hain to theek hai, warna byaj trip ko bahut mehenga kar deta hai. Pehle bachat, phir trip, yehi surakshit tareeka hai.</p></div></div></section>
     </div>
   );
 };

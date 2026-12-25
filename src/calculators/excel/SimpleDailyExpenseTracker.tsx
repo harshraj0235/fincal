@@ -120,7 +120,7 @@ const SimpleDailyExpenseTracker: React.FC = () => {
           
           <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
             <div className="flex items-center">
-              <BarChart3 className="h-8 w-8 text-purple-600 mr-3" />
+              <BarChart3 className="h-8 w-8 text-sky-600 mr-3" />
               <div>
                 <p className="text-sm text-gray-600">Total Entries</p>
                 <p className="text-2xl font-bold text-gray-800">{rows.length}</p>
@@ -247,7 +247,7 @@ const SimpleDailyExpenseTracker: React.FC = () => {
             {/* Category Breakdown */}
             <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
               <h3 className="text-xl font-bold text-gray-800 mb-4 flex items-center">
-                <BarChart3 className="h-5 w-5 mr-2 text-purple-600" />
+                <BarChart3 className="h-5 w-5 mr-2 text-sky-600" />
                 Spending by Category
               </h3>
               
@@ -263,7 +263,7 @@ const SimpleDailyExpenseTracker: React.FC = () => {
                       <div className="flex items-center gap-3">
                         <div className="w-24 bg-gray-200 rounded-full h-2">
                           <div 
-                            className="bg-purple-600 h-2 rounded-full" 
+                            className="bg-sky-600 h-2 rounded-full" 
                             style={{ width: `${percentage}%` }}
                           ></div>
                         </div>
@@ -330,8 +330,8 @@ const SimpleDailyExpenseTracker: React.FC = () => {
             </div>
             
             <div className="text-center">
-              <div className="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <BarChart3 className="h-8 w-8 text-purple-600" />
+              <div className="bg-sky-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                <BarChart3 className="h-8 w-8 text-sky-600" />
               </div>
               <h3 className="font-bold text-gray-800 mb-2">Goal Achievement</h3>
               <p className="text-gray-600 text-sm">Track progress towards savings and financial goals</p>
@@ -349,6 +349,8 @@ const SimpleDailyExpenseTracker: React.FC = () => {
           </p>
         </div>
       </div>
+
+      <section data-batch3="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">Hindi me aam sawal</h2><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Roz ka kharcha likhne se paisa kaise bachega?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Jab har kharcha dikhta hai to faltu kharche apne aap kam hote hain. Ek mahina track karke dekhein sabse zyada paisa kahan ja raha hai, wahi pehle sudharein.</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Chhote kharche bhi likhne chahiye kya?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Haan, chai, auto aur online order jaise chhote kharche hi mahine me badi rakam ban jate hain. Inhe likhne se asal tasveer saamne aati hai.</p></div></div></section>
     </div>
   );
 };

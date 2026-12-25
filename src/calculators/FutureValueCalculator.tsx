@@ -14,7 +14,9 @@ const FAQ_DATA = [
   { question: "What is Future Value?", answer: "Future Value (FV) is the value of a current asset at a future date based on an assumed rate of growth. It answers the question: 'If I invest ₹X today at Y% return, how much will it be worth in Z years?'" },
   { question: "What is the Future Value Formula?", answer: "The formula is FV = PV × (1 + r)^n, where PV is the Present Value (initial investment), r is the annual rate of return (as a decimal), and n is the number of years." },
   { question: "Why is the 'Real' (Inflation-Adjusted) value important?", answer: "Because of inflation, ₹1 Crore in 2040 will not buy what ₹1 Crore buys today. At 6% average inflation, ₹1 Crore in 15 years is only worth about ₹42 Lakhs in today's purchasing power. The Real FV shows you the true buying power of your future wealth." },
-  { question: "Is this calculator for SIP?", answer: "No. This calculator is strictly for a one-time Lumpsum investment. For monthly SIP investments, use our dedicated SIP Calculator which uses the geometric series (annuity) formula." }
+  { question: "Is this calculator for SIP?", answer: "No. This calculator is strictly for a one-time Lumpsum investment. For monthly SIP investments, use our dedicated SIP Calculator which uses the geometric series (annuity) formula." },
+  { question: "Aaj ke 1 lakh ki value 10 saal baad kitni hogi?", answer: "Agar paisa 8% saalana badhe to 1 lakh 10 saal me lagbhag 2.16 lakh hoga. Lekin mehengai bhi badhti hai, isliye asal kharidne ki takat isse kam hogi. Upar amount, rate aur saal badal kar dekhein." },
+  { question: "Future value aur present value me kya farak hai?", answer: "Future value batata hai aaj ka paisa aage kitna hoga, present value batata hai aage milne wala paisa aaj ke hisab se kitna hai. Dono me interest rate aur samay sabse bada role nibhate hain." }
 ];
 
 export const FutureValueCalculator: React.FC = () => {
@@ -73,9 +75,9 @@ export const FutureValueCalculator: React.FC = () => {
 
       <div className="container mx-auto px-4 py-8 max-w-5xl">
         <nav className="mb-4 text-sm text-gray-500" aria-label="Breadcrumb">
-          <Link href="/" className="hover:text-indigo-600">Home</Link>
+          <Link href="/" className="hover:text-blue-600">Home</Link>
           <span className="mx-1">/</span>
-          <Link href="/calculators" className="hover:text-indigo-600">Calculators</Link>
+          <Link href="/calculators" className="hover:text-blue-600">Calculators</Link>
           <span className="mx-1">/</span>
           <span className="text-gray-800 font-semibold">Future Value</span>
         </nav>
@@ -91,7 +93,7 @@ export const FutureValueCalculator: React.FC = () => {
           <div className="flex flex-wrap gap-2">
             {presets.map((preset, idx) => (
               <button key={idx} onClick={() => { setPrincipal(preset.p); setRate(preset.r); setTime(preset.t); }}
-                className="px-3 py-1.5 text-sm border border-gray-300 rounded bg-white hover:bg-indigo-50 hover:border-indigo-400 text-gray-700 transition-colors font-semibold">
+                className="px-3 py-1.5 text-sm border border-gray-300 rounded bg-white hover:bg-blue-50 hover:border-blue-400 text-gray-700 transition-colors font-semibold">
                 {preset.label}
               </button>
             ))}
@@ -101,38 +103,38 @@ export const FutureValueCalculator: React.FC = () => {
         <div className="flex flex-col md:flex-row gap-8">
           {/* ===== INPUT FORM ===== */}
           <div className="w-full md:w-1/2">
-            <div className="bg-indigo-50 border border-indigo-200 rounded-lg p-5 shadow-sm mb-6">
-              <h2 className="text-xl font-semibold mb-4 text-indigo-900 border-b border-indigo-200 pb-2">Investment Inputs</h2>
+            <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 shadow-sm mb-6">
+              <h2 className="text-xl font-semibold mb-4 text-blue-900 border-b border-blue-200 pb-2">Investment Inputs</h2>
               <table className="w-full text-left border-collapse">
                 <tbody>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium w-1/2">
                       <label htmlFor="principal">Present Value / Lumpsum (₹)</label>
                     </td>
                     <td className="py-3">
                       <input id="principal" type="number" value={principal}
                         onChange={(e) => setPrincipal(Math.max(100, Number(e.target.value) || 0))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500 text-lg font-bold" min="100" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500 text-lg font-bold" min="100" />
                     </td>
                   </tr>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium">
                       <label htmlFor="rate">Expected CAGR (% p.a.)</label>
                     </td>
                     <td className="py-3">
                       <input id="rate" type="number" step="0.5" value={rate}
                         onChange={(e) => setRate(Math.max(1, Math.min(50, Number(e.target.value) || 0)))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="1" max="50" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="1" max="50" />
                     </td>
                   </tr>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium">
                       <label htmlFor="time">Investment Horizon (Years)</label>
                     </td>
                     <td className="py-3">
                       <input id="time" type="number" value={time}
                         onChange={(e) => setTime(Math.max(1, Math.min(50, Number(e.target.value) || 0)))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="1" max="50" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="1" max="50" />
                     </td>
                   </tr>
                   <tr>
@@ -143,7 +145,7 @@ export const FutureValueCalculator: React.FC = () => {
                     <td className="py-3">
                       <input id="inflation" type="number" step="0.5" value={inflationRate}
                         onChange={(e) => setInflationRate(Math.max(0, Math.min(15, Number(e.target.value) || 0)))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="0" max="15" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="0" max="15" />
                     </td>
                   </tr>
                 </tbody>
@@ -154,8 +156,8 @@ export const FutureValueCalculator: React.FC = () => {
           {/* ===== RESULTS ===== */}
           <div className="w-full md:w-1/2">
             <div className="bg-white border border-gray-200 rounded-lg shadow-md flex flex-col h-full overflow-hidden">
-              <div className="bg-gradient-to-r from-indigo-600 to-purple-700 p-6 text-white text-center">
-                <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-indigo-200">Nominal Future Value</h2>
+              <div className="bg-gradient-to-r from-blue-600 to-sky-700 p-6 text-white text-center">
+                <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-blue-200">Nominal Future Value</h2>
                 <div className="text-4xl font-black mb-1">₹{fmtNum(calculations.futureValue)}</div>
                 <div className="mt-2 inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/20 text-xs font-bold">
                   {calculations.growthMultiple.toFixed(1)}× Growth
@@ -206,7 +208,7 @@ export const FutureValueCalculator: React.FC = () => {
                       <td className="p-3 text-center font-medium">{row.year}</td>
                       <td className="p-3 text-right font-semibold text-gray-800">{fmtNum(row.nominalValue)}</td>
                       <td className="p-3 text-right text-orange-600">{fmtNum(row.realValue)}</td>
-                      <td className="p-3 text-center font-bold text-indigo-600">{row.growthMultiple}×</td>
+                      <td className="p-3 text-center font-bold text-blue-600">{row.growthMultiple}×</td>
                     </tr>
                   ))}
                 </tbody>
@@ -229,7 +231,7 @@ export const FutureValueCalculator: React.FC = () => {
 
           <h3>The Future Value Formula</h3>
           <p>The calculation is based on the power of compound interest:</p>
-          <div className="bg-gray-100 p-4 rounded-lg my-4 font-mono text-center text-lg border-l-4 border-indigo-600">
+          <div className="bg-gray-100 p-4 rounded-lg my-4 font-mono text-center text-lg border-l-4 border-blue-600">
             <strong>FV = PV × (1 + r)<sup>n</sup></strong>
           </div>
           <ul>
@@ -295,10 +297,10 @@ export const FutureValueCalculator: React.FC = () => {
         <div className="mt-8 p-6 bg-gray-50 rounded-lg border">
           <h3 className="text-lg font-bold text-gray-900 mb-4">Related Calculators</h3>
           <div className="flex flex-wrap gap-2 text-sm">
-            <a href="/calculators/sip-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">SIP Calculator</a>
-            <a href="/calculators/compound-interest-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">Compound Interest Calculator</a>
-            <a href="/calculators/lumpsum-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">Lumpsum Calculator</a>
-            <a href="/calculators/cagr-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">CAGR Calculator</a>
+            <a href="/calculators/sip-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">SIP Calculator</a>
+            <a href="/calculators/compound-interest-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">Compound Interest Calculator</a>
+            <a href="/calculators/lumpsum-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">Lumpsum Calculator</a>
+            <a href="/calculators/cagr-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">CAGR Calculator</a>
           </div>
         </div>
       </div>

@@ -127,10 +127,10 @@ export const XirrTracker: React.FC = () => {
       <style>{`
         .xirr-premium { font-family: 'Inter', sans-serif; background-color: #0b1326; color: #dae2fd; }
         .xirr-glass { background: rgba(17, 13, 35, 0.4); backdrop-filter: blur(24px); border: 1px solid rgba(255, 255, 255, 0.08); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4); border-radius: 2rem; }
-        .xirr-hero { background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #3730a3 100%); border-bottom: 1px solid rgba(192, 193, 255, 0.1); }
+        .xirr-hero { background: linear-gradient(135deg, #1e1b4b 0%, #172554 50%, #3730a3 100%); border-bottom: 1px solid rgba(192, 193, 255, 0.1); }
         .xirr-input { width: 100%; padding: 10px 14px; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; font-size: 14px; font-weight: 700; color: #fff; background: rgba(0, 0, 0, 0.3); outline: none; transition: all 0.3s; }
         .xirr-input:focus { border-color: #c0c1ff; box-shadow: 0 0 10px rgba(192, 193, 255, 0.2); }
-        .xirr-btn-primary { background: linear-gradient(to right, #6366f1, #4f46e5); color: white; font-weight: 800; border-radius: 9999px; transition: all 0.3s; }
+        .xirr-btn-primary { background: linear-gradient(to right, #2563eb, #1d4ed8); color: white; font-weight: 800; border-radius: 9999px; transition: all 0.3s; }
         .xirr-btn-primary:hover { transform: scale(1.02); box-shadow: 0 0 20px rgba(99, 102, 241, 0.4); }
         .glass-text { background: linear-gradient(to bottom right, #fff 30%, rgba(255,255,255,0.4) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
@@ -138,23 +138,23 @@ export const XirrTracker: React.FC = () => {
         
         {/* Breadcrumbs */}
         <div className="pt-6 px-6 md:px-12 max-w-7xl mx-auto relative z-10">
-            <nav className="flex items-center gap-2 mb-8 text-xs font-semibold tracking-widest uppercase text-indigo-300/60">
-                <Link href="/" className="hover:text-indigo-200 transition-colors">Home</Link>
+            <nav className="flex items-center gap-2 mb-8 text-xs font-semibold tracking-widest uppercase text-blue-300/60">
+                <Link href="/" className="hover:text-blue-200 transition-colors">Home</Link>
                 <span className="text-[10px]">/</span>
-                <Link href="/calculators" className="hover:text-indigo-200 transition-colors">Calculators</Link>
+                <Link href="/calculators" className="hover:text-blue-200 transition-colors">Calculators</Link>
                 <span className="text-[10px]">/</span>
-                <span className="text-indigo-200">XIRR Tracker</span>
+                <span className="text-blue-200">XIRR Tracker</span>
             </nav>
         </div>
 
         {/* Hero Section */}
         <section className="xirr-hero pt-4 pb-24 px-6 md:px-12 rounded-b-[40px] relative overflow-hidden -mt-20">
-            <div className="absolute top-[-50%] left-[-10%] w-[600px] h-[600px] bg-indigo-500/10 blur-[130px] rounded-full"></div>
+            <div className="absolute top-[-50%] left-[-10%] w-[600px] h-[600px] bg-blue-500/10 blur-[130px] rounded-full"></div>
             <div className="max-w-7xl mx-auto pt-24 text-center md:text-left">
               <h1 className="text-5xl md:text-8xl font-black tracking-tighter text-white mb-4 leading-none">
-                  XIRR <span className="text-indigo-300">Tracker 2026</span>
+                  XIRR <span className="text-blue-300">Tracker 2026</span>
               </h1>
-              <p className="text-xl md:text-2xl text-indigo-200/60 font-medium max-w-xl">
+              <p className="text-xl md:text-2xl text-blue-200/60 font-medium max-w-xl">
                   The Precision Timing Engine for Irregular Cash Flows.
               </p>
             </div>
@@ -169,21 +169,21 @@ export const XirrTracker: React.FC = () => {
               <div className="xirr-glass p-8">
                 <div className="flex items-center justify-between mb-10">
                   <div className="flex items-center gap-4">
-                    <div className="p-3 bg-indigo-500/20 rounded-2xl">
-                      <Calendar className="text-indigo-400 w-6 h-6" />
+                    <div className="p-3 bg-blue-500/20 rounded-2xl">
+                      <Calendar className="text-blue-400 w-6 h-6" />
                     </div>
                     <h3 className="text-2xl font-bold">Cash Flow Log</h3>
                   </div>
                   <button 
                     onClick={addTransaction}
-                    className="flex items-center gap-2 py-3 px-6 bg-white/5 hover:bg-white/10 text-indigo-200 font-bold rounded-full border border-white/5 transition-all"
+                    className="flex items-center gap-2 py-3 px-6 bg-white/5 hover:bg-white/10 text-blue-200 font-bold rounded-full border border-white/5 transition-all"
                   >
                     <Plus className="w-4 h-4" /> Add Transaction
                   </button>
                 </div>
 
                 {/* Table Header */}
-                <div className="grid grid-cols-12 gap-4 px-4 py-3 mb-4 text-[10px] font-black text-indigo-300/40 uppercase tracking-[0.2em] border-b border-white/5">
+                <div className="grid grid-cols-12 gap-4 px-4 py-3 mb-4 text-[10px] font-black text-blue-300/40 uppercase tracking-[0.2em] border-b border-white/5">
                   <div className="col-span-4">Date</div>
                   <div className="col-span-3">Amount (₹)</div>
                   <div className="col-span-3 text-center">Type</div>
@@ -216,7 +216,7 @@ export const XirrTracker: React.FC = () => {
                       <div className="col-span-3 flex justify-center">
                         <button 
                           onClick={() => updateTransaction(cf.id, 'type', cf.type === 'investment' ? 'redemption' : 'investment')}
-                          className={`px-4 py-1.5 rounded-full text-[9px] font-black uppercase tracking-tighter border transition-all ${cf.type === 'investment' ? 'bg-indigo-500/20 text-indigo-200 border-indigo-500/30' : 'bg-rose-500/20 text-rose-200 border-rose-500/30'}`}
+                          className={`px-4 py-1.5 rounded-full text-[9px] font-black uppercase tracking-tighter border transition-all ${cf.type === 'investment' ? 'bg-blue-500/20 text-blue-200 border-blue-500/30' : 'bg-rose-500/20 text-rose-200 border-rose-500/30'}`}
                         >
                           {cf.type}
                         </button>
@@ -231,21 +231,21 @@ export const XirrTracker: React.FC = () => {
                       </div>
                     </div>
                   ))}
-                  {cashFlows.length === 0 && <p className="text-center py-10 text-indigo-300/40 font-medium">No transactions added.</p>}
+                  {cashFlows.length === 0 && <p className="text-center py-10 text-blue-300/40 font-medium">No transactions added.</p>}
                 </div>
 
                 {/* Final Market Value */}
                 <div className="mt-10 pt-10 border-t border-white/5">
                   <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
                     <div>
-                      <label className="text-xs font-black uppercase tracking-[0.2em] text-indigo-300/40 mb-2 block text-center md:text-left">Final Market Value</label>
-                      <p className="text-sm text-indigo-200/50 mb-4 text-center md:text-left">The current total valuation of this portfolio.</p>
+                      <label className="text-xs font-black uppercase tracking-[0.2em] text-blue-300/40 mb-2 block text-center md:text-left">Final Market Value</label>
+                      <p className="text-sm text-blue-200/50 mb-4 text-center md:text-left">The current total valuation of this portfolio.</p>
                     </div>
                     <div className="relative w-full md:w-72">
-                      <span className="absolute left-6 top-1/2 -translate-y-1/2 text-indigo-400 font-bold">₹</span>
+                      <span className="absolute left-6 top-1/2 -translate-y-1/2 text-blue-400 font-bold">₹</span>
                       <input 
                         type="text" 
-                        className="w-full bg-indigo-900/30 border-2 border-indigo-400/40 rounded-2xl pl-12 pr-6 py-4 text-2xl font-black text-white focus:outline-none focus:border-indigo-400/80 transition-all shadow-[0_0_30px_rgba(99,102,241,0.1)]"
+                        className="w-full bg-blue-900/30 border-2 border-blue-400/40 rounded-2xl pl-12 pr-6 py-4 text-2xl font-black text-white focus:outline-none focus:border-blue-400/80 transition-all shadow-[0_0_30px_rgba(99,102,241,0.1)]"
                         value={currentValue.toLocaleString('en-IN')}
                         onChange={(e) => {
                           const val = parseInt(e.target.value.replace(/[^0-9]/g, ''));
@@ -259,10 +259,10 @@ export const XirrTracker: React.FC = () => {
 
               {/* Method Note */}
               <div className="xirr-glass p-8 flex items-start gap-5">
-                <ShieldCheck className="w-8 h-8 text-indigo-400 shrink-0" />
+                <ShieldCheck className="w-8 h-8 text-blue-400 shrink-0" />
                 <div>
                   <h4 className="font-bold mb-1">Newton-Raphson Verification</h4>
-                  <p className="text-xs text-indigo-200/50 leading-relaxed">
+                  <p className="text-xs text-blue-200/50 leading-relaxed">
                     Our tracker uses a precision iterative solver (Newton-Raphson) to find the internal rate of return for irregular periods. This is the industry standard used by banks and wealth management platforms for IRR reporting.
                   </p>
                 </div>
@@ -271,16 +271,16 @@ export const XirrTracker: React.FC = () => {
 
             {/* Sticky Result Panel */}
             <div className="lg:col-span-4">
-              <div className="xirr-glass p-8 sticky top-24 overflow-hidden border-indigo-400/20">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-indigo-500/10 blur-3xl rounded-full"></div>
+              <div className="xirr-glass p-8 sticky top-24 overflow-hidden border-blue-400/20">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 blur-3xl rounded-full"></div>
                 
-                <p className="text-[10px] font-black uppercase tracking-[0.3em] text-indigo-300/40 mb-4">Annualized Returns</p>
+                <p className="text-[10px] font-black uppercase tracking-[0.3em] text-blue-300/40 mb-4">Annualized Returns</p>
                 <div className="mb-10">
                   <span className="text-7xl font-black glass-text block mb-2">
                     {xirrValue ? xirrValue.toFixed(2) : '--'}
                     <span className="text-2xl font-light ml-1">%</span>
                   </span>
-                  <div className="flex items-center gap-2 text-indigo-300 font-bold text-sm">
+                  <div className="flex items-center gap-2 text-blue-300 font-bold text-sm">
                     <TrendingUp className="w-4 h-4" />
                     <span>Real-time XIRR Yield</span>
                   </div>
@@ -289,19 +289,19 @@ export const XirrTracker: React.FC = () => {
                 {/* Stats Grid */}
                 <div className="grid grid-cols-2 gap-3 mb-10">
                   <div className="bg-white/5 p-4 rounded-3xl border border-white/5">
-                    <p className="text-[9px] font-black text-indigo-300/40 uppercase mb-1">Absolute Gain</p>
+                    <p className="text-[9px] font-black text-blue-300/40 uppercase mb-1">Absolute Gain</p>
                     <p className="text-[14px] font-bold text-white">₹{Math.round(absoluteGain).toLocaleString('en-IN')}</p>
                   </div>
                   <div className="bg-white/5 p-4 rounded-3xl border border-white/5">
-                    <p className="text-[9px] font-black text-indigo-300/40 uppercase mb-1">Horizon</p>
+                    <p className="text-[9px] font-black text-blue-300/40 uppercase mb-1">Horizon</p>
                     <p className="text-[14px] font-bold text-white">{horizon.toFixed(1)} Yrs</p>
                   </div>
                   <div className="bg-white/5 p-4 rounded-3xl border border-white/5">
-                    <p className="text-[9px] font-black text-indigo-300/40 uppercase mb-1">Total Invested</p>
-                    <p className="text-[14px] font-bold text-indigo-300">₹{Math.round(totalInvested).toLocaleString('en-IN')}</p>
+                    <p className="text-[9px] font-black text-blue-300/40 uppercase mb-1">Total Invested</p>
+                    <p className="text-[14px] font-bold text-blue-300">₹{Math.round(totalInvested).toLocaleString('en-IN')}</p>
                   </div>
                   <div className="bg-white/5 p-4 rounded-3xl border border-white/5">
-                    <p className="text-[9px] font-black text-indigo-300/40 uppercase mb-1">Redeemed</p>
+                    <p className="text-[9px] font-black text-blue-300/40 uppercase mb-1">Redeemed</p>
                     <p className="text-[14px] font-bold text-rose-300">₹{Math.round(totalRedeemed).toLocaleString('en-IN')}</p>
                   </div>
                 </div>
@@ -309,22 +309,22 @@ export const XirrTracker: React.FC = () => {
                 <div className="space-y-4">
                   <button 
                     onClick={() => window.print()}
-                    className="w-full xirr-btn-primary py-5 px-6 flex items-center justify-center gap-3 shadow-xl shadow-indigo-500/20 active:scale-95 transition-all text-sm uppercase tracking-widest font-black"
+                    className="w-full xirr-btn-primary py-5 px-6 flex items-center justify-center gap-3 shadow-xl shadow-blue-500/20 active:scale-95 transition-all text-sm uppercase tracking-widest font-black"
                   >
                     <ShieldCheck className="w-5 h-5" /> Generate Performance Audit
                   </button>
                   
                   <div className="grid grid-cols-3 gap-3">
                     <button onClick={loadSample} className="bg-white/5 hover:bg-white/10 p-4 rounded-2xl flex flex-col items-center gap-2 transition-all">
-                      <History className="w-4 h-4 text-indigo-300/60" />
+                      <History className="w-4 h-4 text-blue-300/60" />
                       <span className="text-[8px] font-bold uppercase tracking-tighter">Sample</span>
                     </button>
                     <button className="bg-white/5 hover:bg-white/10 p-4 rounded-2xl flex flex-col items-center gap-2 transition-all">
-                      <Download className="w-4 h-4 text-indigo-300/60" />
+                      <Download className="w-4 h-4 text-blue-300/60" />
                       <span className="text-[8px] font-bold uppercase tracking-tighter">Export</span>
                     </button>
                     <button onClick={clearAll} className="bg-white/5 hover:bg-white/10 p-4 rounded-2xl flex flex-col items-center gap-2 transition-all">
-                      <RefreshCw className="w-4 h-4 text-indigo-300/60" />
+                      <RefreshCw className="w-4 h-4 text-blue-300/60" />
                       <span className="text-[8px] font-bold uppercase tracking-tighter">Clear</span>
                     </button>
                   </div>
@@ -342,6 +342,8 @@ export const XirrTracker: React.FC = () => {
           </div>
         </div>
       )}
+
+      <section data-batch3="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">Hindi me aam sawal</h2><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">XIRR aur CAGR me kya farak hai?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">CAGR ek baar lagaye paise ki growth batata hai, XIRR alag-alag samay par lagaye aur nikale paise ka asal return batata hai. SIP ke liye XIRR zyada sahi tasveer deta hai.</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">SIP ka return XIRR se kaise check karein?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Har SIP ki date aur rakam, aur aaj ki kul value daalein. XIRR saalana return percent me dikhayega, jise aap FD ya dusre fund se compare kar sakte hain.</p></div></div></section>
     </div>
   );
 };

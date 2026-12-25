@@ -246,7 +246,7 @@ export const GSTLiabilityCalculator: React.FC = () => {
                       <span className="text-2xl font-bold text-white">{formatCurrency(refundAmount)}</span>
                     </div>
                   ) : (
-                    <div className="flex justify-between items-center p-5 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl shadow-lg">
+                    <div className="flex justify-between items-center p-5 bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl shadow-lg">
                       <span className="font-bold text-white text-lg flex items-center">
                         <CheckCircle className="w-5 h-5 mr-2" />
                         Liability Cleared!

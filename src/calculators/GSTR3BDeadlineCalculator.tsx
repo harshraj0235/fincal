@@ -202,10 +202,10 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
             transition={{ duration: 0.6 }}
             className="flex items-center justify-center mb-6"
           >
-            <div className="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
+            <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-sky-600 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
               <Calendar className="w-8 h-8 text-white" />
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
+            <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 to-sky-600 bg-clip-text text-transparent">
               GSTR-3B Deadline Calculator
             </h1>
           </motion.div>
@@ -230,7 +230,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
           >
             <div className="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
               <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
-                <IndianRupee className="w-6 h-6 mr-3 text-indigo-600" />
+                <IndianRupee className="w-6 h-6 mr-3 text-blue-600" />
                 Filing Details
               </h2>
               
@@ -245,8 +245,8 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
                       onClick={() => setFilingType('monthly')}
                       className={`p-4 rounded-xl border-2 transition-all ${
                         filingType === 'monthly'
-                          ? 'border-indigo-500 bg-indigo-50 text-indigo-700'
-                          : 'border-gray-200 hover:border-indigo-300'
+                          ? 'border-blue-500 bg-blue-50 text-blue-700'
+                          : 'border-gray-200 hover:border-blue-300'
                       }`}
                     >
                       <div className="text-center">
@@ -259,8 +259,8 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
                       onClick={() => setFilingType('qrmp')}
                       className={`p-4 rounded-xl border-2 transition-all ${
                         filingType === 'qrmp'
-                          ? 'border-indigo-500 bg-indigo-50 text-indigo-700'
-                          : 'border-gray-200 hover:border-indigo-300'
+                          ? 'border-blue-500 bg-blue-50 text-blue-700'
+                          : 'border-gray-200 hover:border-blue-300'
                       }`}
                     >
                       <div className="text-center">
@@ -282,7 +282,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
                     id="filing-month"
                     value={filingMonth}
                     onChange={(e) => setFilingMonth(e.target.value)}
-                    className="w-full px-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all"
+                    className="w-full px-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all"
                     required
                   />
                 </div>
@@ -298,7 +298,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
                     value={turnover || ''}
                     onChange={(e) => setTurnover(Number(e.target.value))}
                     placeholder="Enter your annual turnover"
-                    className="w-full px-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all"
+                    className="w-full px-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all"
                     min="0"
                   />
                   <p className="text-xs text-gray-500 mt-2">
@@ -327,7 +327,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
                     value={taxLiability || ''}
                     onChange={(e) => setTaxLiability(Number(e.target.value))}
                     placeholder="Enter tax liability"
-                    className="w-full px-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all"
+                    className="w-full px-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all"
                     min="0"
                   />
                   <p className="text-xs text-gray-500 mt-1">
@@ -389,7 +389,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
                 {/* Main Result Card */}
                 <div className="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
                   <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
-                    <Clock className="w-6 h-6 mr-3 text-indigo-600" />
+                    <Clock className="w-6 h-6 mr-3 text-blue-600" />
                     Filing Status
                   </h2>
                   
@@ -429,7 +429,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
                       href="https://www.gst.gov.in/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-center p-4 bg-indigo-600 text-white rounded-xl hover:bg-indigo-700 transition-colors font-semibold"
+                      className="flex items-center justify-center p-4 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-colors font-semibold"
                     >
                       <FileText className="w-5 h-5 mr-2" />
                       File GSTR-3B
@@ -481,7 +481,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
                     className="bg-white rounded-2xl shadow-xl p-6 border border-gray-100"
                   >
                     <h3 className="text-lg font-semibold text-gray-900 mb-4 flex items-center">
-                      <TrendingUp className="w-5 h-5 mr-2 text-indigo-600" />
+                      <TrendingUp className="w-5 h-5 mr-2 text-blue-600" />
                       Recent Calculations
                     </h3>
                     <div className="space-y-2 max-h-64 overflow-y-auto">
@@ -514,7 +514,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
           className="mt-16 bg-white rounded-2xl shadow-xl p-8 border border-gray-100"
         >
           <h2 className="text-2xl font-semibold text-gray-900 flex items-center mb-6">
-            <Info className="w-6 h-6 mr-2 text-indigo-600" />
+            <Info className="w-6 h-6 mr-2 text-blue-600" />
             GSTR-3B Deadline Calculator - FAQs
           </h2>
           <div className="space-y-6 text-sm">
@@ -563,21 +563,21 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <a
               href="https://moneycal.in/tools/gstr-1-deadline-calculator"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-indigo-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 transition-colors"
             >
               <div className="font-medium text-gray-900">GSTR-1 Deadline Calculator</div>
               <div className="text-sm text-gray-600">Calculate GSTR-1 filing deadlines</div>
             </a>
             <a
               href="https://moneycal.in/tools/gst-interest-calculator"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-indigo-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 transition-colors"
             >
               <div className="font-medium text-gray-900">GST Interest Calculator</div>
               <div className="text-sm text-gray-600">Calculate interest on delayed payments</div>
             </a>
             <a
               href="https://moneycal.in/tools/gst-liability-calculator"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-indigo-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 transition-colors"
             >
               <div className="font-medium text-gray-900">GST Liability Calculator</div>
               <div className="text-sm text-gray-600">Calculate net GST liability</div>

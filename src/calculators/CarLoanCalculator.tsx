@@ -167,7 +167,7 @@ export const CarLoanCalculator: React.FC = () => {
             <div className="flex flex-wrap justify-center gap-3 mt-6">
               <span className="clc-badge bg-emerald-500/20 text-emerald-200">✓ New & Used Cars</span>
               <span className="clc-badge bg-amber-500/20 text-amber-200">✓ EV Discount</span>
-              <span className="clc-badge bg-purple-500/20 text-purple-200">✓ Bank Rates</span>
+              <span className="clc-badge bg-sky-500/20 text-sky-200">✓ Bank Rates</span>
               <span className="clc-badge bg-pink-500/20 text-pink-200">✓ Down Payment</span>
             </div>
           </div>

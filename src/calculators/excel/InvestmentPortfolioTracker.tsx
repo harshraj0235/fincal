@@ -117,7 +117,7 @@ const InvestmentPortfolioTracker: React.FC = () => {
           
           <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
             <div className="flex items-center">
-              <Target className="h-8 w-8 text-purple-600 mr-3" />
+              <Target className="h-8 w-8 text-sky-600 mr-3" />
               <div>
                 <p className="text-sm text-gray-600">Total Gain/Loss</p>
                 <p className={`text-2xl font-bold ${getTotalGain() >= 0 ? 'text-green-600' : 'text-red-600'}`}>
@@ -264,7 +264,7 @@ const InvestmentPortfolioTracker: React.FC = () => {
             {/* Performance Analysis */}
             <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
               <h3 className="text-xl font-bold text-gray-800 mb-4 flex items-center">
-                <BarChart3 className="h-5 w-5 mr-2 text-purple-600" />
+                <BarChart3 className="h-5 w-5 mr-2 text-sky-600" />
                 Performance Analysis
               </h3>
               
@@ -279,9 +279,9 @@ const InvestmentPortfolioTracker: React.FC = () => {
                   <span className="font-bold text-green-600">₹{getTotalDividends().toLocaleString()}</span>
                 </div>
                 
-                <div className="flex justify-between items-center p-3 bg-purple-50 rounded-lg">
+                <div className="flex justify-between items-center p-3 bg-sky-50 rounded-lg">
                   <span className="font-medium text-gray-700">Portfolio Value:</span>
-                  <span className="font-bold text-purple-600">₹{getCurrentValue().toLocaleString()}</span>
+                  <span className="font-bold text-sky-600">₹{getCurrentValue().toLocaleString()}</span>
                 </div>
               </div>
             </div>
@@ -323,6 +323,8 @@ const InvestmentPortfolioTracker: React.FC = () => {
           </p>
         </div>
       </div>
+
+      <section data-batch3="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">Hindi me aam sawal</h2><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Portfolio me kitne mutual fund rakhne chahiye?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Aam taur par 3-5 achhe fund kaafi hote hain, zyada fund se overlap badhta hai aur sambhalna mushkil hota hai. Har saal ek baar portfolio review karein.</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Portfolio ka return kaise check karein?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Sirf kul munafa na dekhein, XIRR dekhein kyunki paisa alag-alag samay par laga hota hai. Saath me apne goal ke hisab se equity aur debt ka anupaat bhi check karein.</p></div></div></section>
     </div>
   );
 };

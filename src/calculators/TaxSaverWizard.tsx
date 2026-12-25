@@ -149,8 +149,10 @@ export const TaxSaverWizard: React.FC = () => {
     faqs: [
         { question: "Is the New Tax Regime better for everyone in 2026?", answer: "Generally, yes, especially with the likely increase in slabs and standard deduction. However, those with Home Loans and high HRA may still find the Old Regime superior." },
         { question: "Can I switch regimes every year?", answer: "Salaried individuals can choose the optimal regime every year at the time of filing. Business owners usually have a one-time choice to switch." },
-        { question: "What is the maximum 80C benefit?", answer: "The benefit is capped at ₹1.5 Lakhs per financial year in the Old Regime." }
-    ],
+        { question: "What is the maximum 80C benefit?", answer: "The benefit is capped at ₹1.5 Lakhs per financial year in the Old Regime." },
+  { question: "12 lakh salary par new regime me tax kitna lagega?", answer: "New regime me standard deduction aur rebate ke baad 12 lakh tak ki taxable income par tax bahut kam ya shunya ho sakta hai, lekin ye aapki asal taxable income par nirbhar hai. Upar apni salary aur deductions daal kar dono regime compare karein." },
+  { question: "Old regime kab faydemand hota hai?", answer: "Jab HRA, home loan byaj aur 80C jaise bade deductions hon tab old regime fayda de sakta hai. Bina bade deductions ke aam taur par new regime sasta padta hai, isliye dono ka hisaab karke chunein." }
+],
     relatedCalculators: [
         { name: "Income Tax Calculator", url: "/calculators/income-tax-calculator", description: "Full slab breakdown" },
         { name: "Advance Tax Planner", url: "/calculators/advance-tax-calculator", description: "Quarterly shield" },
@@ -171,23 +173,23 @@ export const TaxSaverWizard: React.FC = () => {
         .shield-elite { background-color: #0d0e12; font-family: 'Manrope', sans-serif; }
         .shield-glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(40px); border: 1px solid rgba(99, 102, 241, 0.1); border-radius: 2rem; transition: all 0.3s ease; }
         .shield-glass:hover { border-color: rgba(99, 102, 241, 0.3); background: rgba(255, 255, 255, 0.04); }
-        .indigo-glow { filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.3)); }
+        .blue-glow { filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.3)); }
         .shield-slider { -webkit-appearance: none; width: 100%; height: 2px; background: rgba(99, 102, 241, 0.2); outline: none; }
-        .shield-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: #6366f1; cursor: pointer; box-shadow: 0 0 15px rgba(99, 102, 241, 0.5); }
+        .shield-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: #2563eb; cursor: pointer; box-shadow: 0 0 15px rgba(99, 102, 241, 0.5); }
       `}</style>
 
       <div className="shield-elite min-h-screen text-[#e3e2e7] pb-32">
         
         {/* Nav */}
         <nav className="p-6 max-w-7xl mx-auto flex justify-between items-center relative z-50">
-            <Link href="/calculators" className="flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 hover:text-[#6366f1] transition-all">
+            <Link href="/calculators" className="flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 hover:text-[#2563eb] transition-all">
                 <ChevronLeft className="w-4 h-4" /> Exit to Portfolio
             </Link>
             <div className="flex items-center gap-3">
-                 <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#6366f1] to-[#4f46e5] flex items-center justify-center shadow-lg shadow-[#6366f1]/20">
+                 <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2563eb] to-[#1d4ed8] flex items-center justify-center shadow-lg shadow-[#2563eb]/20">
                      <ShieldCheck className="text-white w-5 h-5" />
                  </div>
-                 <span className="text-xs font-black uppercase tracking-[0.3em] text-[#6366f1]">The Sovereign Shield</span>
+                 <span className="text-xs font-black uppercase tracking-[0.3em] text-[#2563eb]">The Sovereign Shield</span>
             </div>
         </nav>
 
@@ -197,7 +199,7 @@ export const TaxSaverWizard: React.FC = () => {
              <header className="space-y-4 max-w-2xl">
                 <h2 className="text-6xl md:text-8xl font-black leading-none tracking-tighter text-white">
                    The Horizon of <br/>
-                   <span className="text-[#6366f1] italic">Strategy.</span>
+                   <span className="text-[#2563eb] italic">Strategy.</span>
                 </h2>
                 <p className="text-slate-500 text-lg md:text-xl font-medium max-w-lg">
                    Neutralizing tax liability with clinical precision. Optimize your 80C, 80D, and NPS architecture for FY 2026-27.
@@ -207,21 +209,21 @@ export const TaxSaverWizard: React.FC = () => {
             {/* Recommendation Card */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
                 <div className="lg:col-span-12 xl:col-span-6">
-                    <div className={`shield-glass p-10 h-full relative overflow-hidden group border-2 ${calculations.recommended === 'NEW' ? 'border-[#6366f1]/40' : 'border-[#8b5cf6]/40'}`}>
+                    <div className={`shield-glass p-10 h-full relative overflow-hidden group border-2 ${calculations.recommended === 'NEW' ? 'border-[#2563eb]/40' : 'border-[#0ea5e9]/40'}`}>
                         <div className="absolute top-0 right-0 p-8 opacity-5">
-                             <ShieldCheck className="w-64 h-64 text-[#6366f1]" />
+                             <ShieldCheck className="w-64 h-64 text-[#2563eb]" />
                         </div>
                         <div className="space-y-6 relative z-10">
-                            <p className="text-[10px] uppercase tracking-[0.3em] font-black text-[#6366f1]/60">Shield Recommendation</p>
+                            <p className="text-[10px] uppercase tracking-[0.3em] font-black text-[#2563eb]/60">Shield Recommendation</p>
                             <h3 className="text-6xl font-black text-white leading-none">
                                 {calculations.recommended === 'NEW' ? 'OPTIMIZE NEW REGIME' : 'SECURE OLD REGIME'}
                             </h3>
                             <div className="pt-4 space-y-2">
                                 <p className="text-lg font-medium text-slate-400">Total Potential Savings:</p>
-                                <p className="text-5xl font-black text-[#6366f1]">{formatCurrency(calculations.savings)}</p>
+                                <p className="text-5xl font-black text-[#2563eb]">{formatCurrency(calculations.savings)}</p>
                             </div>
                             <div className="flex gap-4 pt-6">
-                                <span className="bg-[#6366f1]/10 text-[#6366f1] px-4 py-2 rounded-full text-xs font-bold border border-[#6366f1]/20">Audit Complete</span>
+                                <span className="bg-[#2563eb]/10 text-[#2563eb] px-4 py-2 rounded-full text-xs font-bold border border-[#2563eb]/20">Audit Complete</span>
                                 <span className="bg-white/5 text-white/40 px-4 py-2 rounded-full text-xs font-bold border border-white/5">FY 2026-27 Path</span>
                             </div>
                         </div>
@@ -231,7 +233,7 @@ export const TaxSaverWizard: React.FC = () => {
                 <div className="lg:col-span-12 xl:col-span-6">
                     <div className="shield-glass p-10 bg-gradient-to-br from-white/[0.03] to-transparent h-full flex flex-col justify-between">
                          <div className="space-y-6">
-                             <h4 className="text-[10px] uppercase font-black tracking-widest text-[#6366f1]">Comparative Liability</h4>
+                             <h4 className="text-[10px] uppercase font-black tracking-widest text-[#2563eb]">Comparative Liability</h4>
                              <div className="space-y-8">
                                  <div className="space-y-2">
                                      <div className="flex justify-between items-center text-xs font-black uppercase tracking-widest text-slate-500">
@@ -239,7 +241,7 @@ export const TaxSaverWizard: React.FC = () => {
                                          <span>{formatCurrency(calculations.finalNew)}</span>
                                      </div>
                                      <div className="h-2 w-full bg-white/5 rounded-full overflow-hidden">
-                                         <div className="h-full bg-[#6366f1]" style={{ width: `${Math.min(100, (calculations.finalNew / (calculations.finalNew + calculations.finalOld)) * 100)}%` }} />
+                                         <div className="h-full bg-[#2563eb]" style={{ width: `${Math.min(100, (calculations.finalNew / (calculations.finalNew + calculations.finalOld)) * 100)}%` }} />
                                      </div>
                                  </div>
                                  <div className="space-y-2">
@@ -248,21 +250,21 @@ export const TaxSaverWizard: React.FC = () => {
                                          <span>{formatCurrency(calculations.finalOld)}</span>
                                      </div>
                                      <div className="h-2 w-full bg-white/5 rounded-full overflow-hidden">
-                                         <div className="h-full bg-[#8b5cf6]" style={{ width: `${Math.min(100, (calculations.finalOld / (calculations.finalNew + calculations.finalOld)) * 100)}%` }} />
+                                         <div className="h-full bg-[#0ea5e9]" style={{ width: `${Math.min(100, (calculations.finalOld / (calculations.finalNew + calculations.finalOld)) * 100)}%` }} />
                                      </div>
                                  </div>
                              </div>
                          </div>
                          
-                         <div className="mt-12 p-6 rounded-2xl bg-[#6366f1]/5 border border-[#6366f1]/10 flex items-center gap-4 group">
-                             <div className="w-12 h-12 rounded-full bg-[#6366f1] flex items-center justify-center shrink-0 shadow-lg shadow-[#6366f1]/20">
+                         <div className="mt-12 p-6 rounded-2xl bg-[#2563eb]/5 border border-[#2563eb]/10 flex items-center gap-4 group">
+                             <div className="w-12 h-12 rounded-full bg-[#2563eb] flex items-center justify-center shrink-0 shadow-lg shadow-[#2563eb]/20">
                                  <Zap className="text-white w-6 h-6" />
                              </div>
                              <div>
-                                 <p className="text-xs font-black text-[#6366f1] uppercase tracking-widest">Alpha Strategy</p>
+                                 <p className="text-xs font-black text-[#2563eb] uppercase tracking-widest">Alpha Strategy</p>
                                  <p className="text-sm font-bold text-white mt-0.5">Deduct ₹{calculations.potentialNpsSaving.toLocaleString()} via NPS Top-up.</p>
                              </div>
-                             <ArrowUpRight className="ml-auto text-slate-600 group-hover:text-[#6366f1] transition-colors" />
+                             <ArrowUpRight className="ml-auto text-slate-600 group-hover:text-[#2563eb] transition-colors" />
                          </div>
                     </div>
                 </div>
@@ -276,7 +278,7 @@ export const TaxSaverWizard: React.FC = () => {
                     
                     <div className="space-y-8">
                         <div className="flex items-center gap-3 opacity-60">
-                            <div className="w-1.5 h-1.5 rounded-full bg-[#6366f1]" />
+                            <div className="w-1.5 h-1.5 rounded-full bg-[#2563eb]" />
                             <h2 className="text-[10px] uppercase tracking-[0.2em] font-black">Audit Foundations</h2>
                         </div>
                         
@@ -292,11 +294,11 @@ export const TaxSaverWizard: React.FC = () => {
                              <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                                  <div className="space-y-2">
                                      <label className="text-[10px] uppercase font-black tracking-widest text-slate-500">80C Investments (PPF, LIC...)</label>
-                                     <input type="number" value={investments80C} onChange={(e) => setInvestments80C(Number(e.target.value))} className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-black text-white outline-none focus:border-[#6366f1]/50 transition-all" />
+                                     <input type="number" value={investments80C} onChange={(e) => setInvestments80C(Number(e.target.value))} className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-black text-white outline-none focus:border-[#2563eb]/50 transition-all" />
                                  </div>
                                  <div className="space-y-2">
                                      <label className="text-[10px] uppercase font-black tracking-widest text-slate-500">80D Health Premium</label>
-                                     <input type="number" value={premium80D} onChange={(e) => setPremium80D(Number(e.target.value))} className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-black text-white outline-none focus:border-[#6366f1]/50 transition-all" />
+                                     <input type="number" value={premium80D} onChange={(e) => setPremium80D(Number(e.target.value))} className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-black text-white outline-none focus:border-[#2563eb]/50 transition-all" />
                                  </div>
                              </div>
 
@@ -318,7 +320,7 @@ export const TaxSaverWizard: React.FC = () => {
                     </div>
 
                     {/* PDF Report Call to Action */}
-                    <button className="w-full h-24 rounded-[2rem] bg-gradient-to-r from-[#6366f1] to-[#8b5cf6] flex items-center justify-center gap-4 text-[#0d0e12] font-black uppercase tracking-[0.3em] shadow-2xl shadow-[#6366f1]/20 group active:scale-95 transition-all">
+                    <button className="w-full h-24 rounded-[2rem] bg-gradient-to-r from-[#2563eb] to-[#0ea5e9] flex items-center justify-center gap-4 text-[#0d0e12] font-black uppercase tracking-[0.3em] shadow-2xl shadow-[#2563eb]/20 group active:scale-95 transition-all">
                         <Download className="w-6 h-6" />
                         Download Strategic Shield Plan (PDF)
                     </button>
@@ -329,16 +331,16 @@ export const TaxSaverWizard: React.FC = () => {
                 <div className="lg:col-span-4 space-y-12">
                      <div className="shield-glass p-8 space-y-6">
                          <div className="flex items-center gap-2">
-                              <Target className="w-4 h-4 text-[#6366f1]" />
+                              <Target className="w-4 h-4 text-[#2563eb]" />
                               <h3 className="text-[10px] font-black uppercase tracking-widest text-slate-500">Strategy Matrix</h3>
                          </div>
                          <div className="space-y-4">
                              {[
                                 { label: 'Net Taxable (New)', val: 1500000 - 75000, color: 'text-white' },
                                 { label: 'Net Taxable (Old)', val: taxableOldValue(income), color: 'text-slate-400' },
-                                { label: 'Active Shield Ratio', val: ((calculations.totalDeductions / income) * 100).toFixed(1) + '%', color: 'text-[#6366f1]' }
+                                { label: 'Active Shield Ratio', val: ((calculations.totalDeductions / income) * 100).toFixed(1) + '%', color: 'text-[#2563eb]' }
                              ].map((item, idx) => (
-                                 <div key={idx} className="p-5 rounded-2xl bg-white/[0.01] border border-white/5 flex justify-between items-center group hover:bg-[#6366f1]/5 transition-all">
+                                 <div key={idx} className="p-5 rounded-2xl bg-white/[0.01] border border-white/5 flex justify-between items-center group hover:bg-[#2563eb]/5 transition-all">
                                      <span className="text-[10px] font-black uppercase tracking-widest text-slate-600 group-hover:text-slate-400">{item.label}</span>
                                      <span className={`font-bold font-serif ${item.color}`}>{typeof item.val === 'number' ? formatCurrency(item.val) : item.val}</span>
                                  </div>
@@ -346,10 +348,10 @@ export const TaxSaverWizard: React.FC = () => {
                          </div>
                      </div>
 
-                     <div className="p-8 rounded-[2.5rem] bg-[#6366f1]/5 border border-[#6366f1]/20 relative overflow-hidden group">
-                         <AlertCircle className="absolute -right-4 -bottom-4 w-32 h-32 text-[#6366f1] opacity-5 group-hover:opacity-10 transition-opacity" />
+                     <div className="p-8 rounded-[2.5rem] bg-[#2563eb]/5 border border-[#2563eb]/20 relative overflow-hidden group">
+                         <AlertCircle className="absolute -right-4 -bottom-4 w-32 h-32 text-[#2563eb] opacity-5 group-hover:opacity-10 transition-opacity" />
                          <div className="space-y-4 relative z-10">
-                              <h5 className="text-xs font-black uppercase tracking-[0.2em] text-[#6366f1]">Market Insight</h5>
+                              <h5 className="text-xs font-black uppercase tracking-[0.2em] text-[#2563eb]">Market Insight</h5>
                               <p className="text-lg font-medium italic text-white leading-relaxed">
                                   "The 2025 Finance Act has pivoted the baseline toward the New Regime. Aggressive 80C is now only strategic if combined with HRA or Housing Debt."
                               </p>
@@ -363,21 +365,21 @@ export const TaxSaverWizard: React.FC = () => {
                  <div className="max-w-5xl mx-auto px-6">
                       
                       <div className="flex items-center gap-6 mb-16">
-                          <div className="w-20 h-20 rounded-[2.5rem] bg-[#6366f1] flex items-center justify-center shadow-2xl shadow-[#6366f1]/30">
+                          <div className="w-20 h-20 rounded-[2.5rem] bg-[#2563eb] flex items-center justify-center shadow-2xl shadow-[#2563eb]/30">
                               <HelpCircle className="w-10 h-10 text-white" />
                           </div>
                           <div>
-                              <h2 className="text-5xl font-black tracking-tighter">Your Sovereign Shield <br/><span className="text-[#6366f1]">Architecture.</span></h2>
+                              <h2 className="text-5xl font-black tracking-tighter">Your Sovereign Shield <br/><span className="text-[#2563eb]">Architecture.</span></h2>
                           </div>
                       </div>
 
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-16 mb-24">
                            <div className="space-y-6">
-                               <h4 className="text-2xl font-black tracking-tight flex items-center gap-2 cursor-help group"><ShieldCheck className="text-[#6366f1]" /> The Optimal Path</h4>
+                               <h4 className="text-2xl font-black tracking-tight flex items-center gap-2 cursor-help group"><ShieldCheck className="text-[#2563eb]" /> The Optimal Path</h4>
                                <p className="text-slate-500 text-lg leading-relaxed font-medium">Our engine conducts a raw mathematical race between regimes. For FY 2026-27, the New Regime (Section 115BAC) features zero tax up to ₹12L (including rebates), often outperforming the Old Regime's 30% slab.</p>
                            </div>
                            <div className="space-y-6">
-                               <h4 className="text-2xl font-black tracking-tight flex items-center gap-2"><Zap className="text-[#6366f1]" /> The NPS Shield</h4>
+                               <h4 className="text-2xl font-black tracking-tight flex items-center gap-2"><Zap className="text-[#2563eb]" /> The NPS Shield</h4>
                                <p className="text-slate-500 text-lg leading-relaxed font-medium">In the Old Regime, Section 80CCD(1B) provides an exclusive ₹50,000 window above the 80C limit. For high-bracket earners (30%), this is a critical capital preservation tool.</p>
                            </div>
                       </div>

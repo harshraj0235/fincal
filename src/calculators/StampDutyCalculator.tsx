@@ -93,7 +93,7 @@ export const StampDutyCalculator: React.FC = () => {
                       type="number"
                       value={propertyValue}
                       onChange={(e) => setPropertyValue(Number(e.target.value) || 0)}
-                      className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-[#9333ea]"
+                      className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-[#0369a1]"
                     />
                   </td>
                 </tr>
@@ -104,7 +104,7 @@ export const StampDutyCalculator: React.FC = () => {
                       id="state"
                       value={selectedState}
                       onChange={(e) => setSelectedState(e.target.value)}
-                      className="w-full p-2 border border-gray-300 rounded bg-white focus:outline-none focus:border-[#9333ea]"
+                      className="w-full p-2 border border-gray-300 rounded bg-white focus:outline-none focus:border-[#0369a1]"
                     >
                       {stateNames.map((s) => (
                         <option key={s} value={s}>{s}</option>
@@ -117,7 +117,7 @@ export const StampDutyCalculator: React.FC = () => {
                   <td className="py-3">
                     <div className="flex gap-3 flex-wrap">
                       {[{ value: 'male', label: 'Male' }, { value: 'female', label: 'Female' }, { value: 'joint', label: 'Joint' }].map((opt) => (
-                        <label key={opt.value} className={`flex items-center gap-1 px-3 py-1.5 rounded border cursor-pointer text-sm ${gender === opt.value ? 'bg-[#9333ea] text-white border-[#9333ea]' : 'bg-white border-gray-300 text-gray-700 hover:bg-gray-50'}`}>
+                        <label key={opt.value} className={`flex items-center gap-1 px-3 py-1.5 rounded border cursor-pointer text-sm ${gender === opt.value ? 'bg-[#0369a1] text-white border-[#0369a1]' : 'bg-white border-gray-300 text-gray-700 hover:bg-gray-50'}`}>
                           <input type="radio" name="gender" value={opt.value} checked={gender === opt.value} onChange={(e) => setGender(e.target.value)} className="sr-only" />
                           {opt.label}
                         </label>
@@ -163,7 +163,7 @@ export const StampDutyCalculator: React.FC = () => {
                 </tbody>
               </table>
 
-              <div className="mt-4 p-3 bg-gray-50 rounded-lg text-xs text-gray-600 border-l-4 border-[#9333ea]">
+              <div className="mt-4 p-3 bg-gray-50 rounded-lg text-xs text-gray-600 border-l-4 border-[#0369a1]">
                 <strong>Note for {selectedState}:</strong> {calculations.notes}
               </div>
             </div>
@@ -189,7 +189,7 @@ export const StampDutyCalculator: React.FC = () => {
             {stateNames.map((s) => {
               const d = stateData[s];
               return (
-                <tr key={s} className={s === selectedState ? 'bg-purple-50 font-semibold' : 'hover:bg-gray-50'}>
+                <tr key={s} className={s === selectedState ? 'bg-sky-50 font-semibold' : 'hover:bg-gray-50'}>
                   <td className="border border-gray-300 p-2">{s}</td>
                   <td className="border border-gray-300 p-2 text-center">{d.stampDutyMale}%</td>
                   <td className="border border-gray-300 p-2 text-center">{d.stampDutyFemale}%</td>
@@ -246,6 +246,8 @@ export const StampDutyCalculator: React.FC = () => {
           </tbody>
         </table>
       </div>
+
+      <section data-batch3="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">Hindi me aam sawal</h2><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Stamp duty aur registration charges me kya farak hai?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Stamp duty property ke kagaz par lagne wala tax hai, registration charge use Sub-Registrar ke paas darj karane ki fees hai. Dono alag-alag dene padte hain aur dar state ke hisab se badalti hai.</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Mahila ke naam property lene se stamp duty kam hoti hai kya?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Kuch states me mahila kharidar ko stamp duty me chhoot milti hai, lekin har state me nahi. Apne state ki latest dar aur chhoot registration se pehle confirm karein.</p></div></div></section>
     </div>
   );
 };

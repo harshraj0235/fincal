@@ -51,18 +51,18 @@ export const LoanComparisonCalculator: React.FC = () => {
       <style>{`
         .lcc { font-family: 'Inter', sans-serif; }
         .lcc-glass { background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border: 1px solid rgba(0,0,0,0.06); border-radius: 24px; box-shadow: 0 8px 32px rgba(0,0,0,0.04); }
-        .lcc-hero { background: linear-gradient(135deg, #312e81 0%, #4338ca 30%, #6366f1 60%, #a5b4fc 100%); }
+        .lcc-hero { background: linear-gradient(135deg, #172554 0%, #1e40af 30%, #2563eb 60%, #93c5fd 100%); }
         .lcc-badge { display: inline-flex; align-items: center; gap: 4px; padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 700; }
         @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
         .lcc-animate { animation: fadeUp 0.4s ease-out; }
       `}</style>
 
       <div className="lcc min-h-screen bg-gradient-to-b from-slate-50 to-white">
-        <nav className="max-w-6xl mx-auto px-4 pt-6 pb-3" aria-label="Breadcrumb"><ol className="flex items-center gap-2 text-sm"><li><Link href="/" className="text-slate-400 hover:text-indigo-700">Home</Link></li><li className="text-slate-300">/</li><li><Link href="/calculators" className="text-slate-400 hover:text-indigo-700">Calculators</Link></li><li className="text-slate-300">/</li><li className="text-indigo-700 font-semibold">Loan Comparison Calculator</li></ol></nav>
+        <nav className="max-w-6xl mx-auto px-4 pt-6 pb-3" aria-label="Breadcrumb"><ol className="flex items-center gap-2 text-sm"><li><Link href="/" className="text-slate-400 hover:text-blue-700">Home</Link></li><li className="text-slate-300">/</li><li><Link href="/calculators" className="text-slate-400 hover:text-blue-700">Calculators</Link></li><li className="text-slate-300">/</li><li className="text-blue-700 font-semibold">Loan Comparison Calculator</li></ol></nav>
 
         <header className="lcc-hero text-white py-12 px-4 rounded-b-[40px] mb-10" style={{ marginTop: '-1px' }}><div className="max-w-6xl mx-auto text-center">
           <h1 className="text-3xl md:text-5xl font-black mb-4">Loan Comparison Calculator India 2026</h1>
-          <p className="text-lg md:text-xl text-indigo-200 max-w-3xl mx-auto leading-relaxed font-medium">Compare up to 5 loan offers side by side. Find the cheapest total-cost option.</p>
+          <p className="text-lg md:text-xl text-blue-200 max-w-3xl mx-auto leading-relaxed font-medium">Compare up to 5 loan offers side by side. Find the cheapest total-cost option.</p>
         </div></header>
 
         <div className="max-w-6xl mx-auto px-4">
@@ -72,9 +72,9 @@ export const LoanComparisonCalculator: React.FC = () => {
                 {option.id === bestOption.id && <div className="lcc-badge bg-emerald-50 text-emerald-700 mb-3">✓ Best Total Cost</div>}
                 <div className="flex justify-between items-start mb-4"><input type="text" value={option.bank} onChange={(e) => updateLoanOption(option.id, { bank: e.target.value })} className="text-lg font-black bg-transparent border-none p-0 outline-none w-[80%] text-slate-900" />{loanOptions.length > 2 && <button onClick={() => removeLoanOption(option.id)} className="text-slate-300 hover:text-slate-600 text-lg">✕</button>}</div>
                 <div className="space-y-3">
-                  <div><label className="text-[10px] font-bold text-slate-400 uppercase">Loan Amount (₹)</label><input type="number" value={option.loanAmount} onChange={(e) => updateLoanOption(option.id, { loanAmount: Number(e.target.value) || 0 })} className="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm font-bold outline-none focus:border-indigo-500" /></div>
-                  <div><label className="text-[10px] font-bold text-slate-400 uppercase">Rate (% p.a.)</label><input type="number" value={option.interestRate} onChange={(e) => updateLoanOption(option.id, { interestRate: Number(e.target.value) || 0 })} className="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm font-bold outline-none focus:border-indigo-500" step="0.01" /></div>
-                  <div className="grid grid-cols-2 gap-2"><div><label className="text-[10px] font-bold text-slate-400 uppercase">Tenure (Yr)</label><input type="number" value={option.tenureYears} onChange={(e) => updateLoanOption(option.id, { tenureYears: Number(e.target.value) || 1 })} className="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm font-bold outline-none focus:border-indigo-500" /></div><div><label className="text-[10px] font-bold text-slate-400 uppercase">Fee (%)</label><input type="number" value={option.processingFeePercent} onChange={(e) => updateLoanOption(option.id, { processingFeePercent: Number(e.target.value) || 0 })} className="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm font-bold outline-none focus:border-indigo-500" step="0.01" /></div></div>
+                  <div><label className="text-[10px] font-bold text-slate-400 uppercase">Loan Amount (₹)</label><input type="number" value={option.loanAmount} onChange={(e) => updateLoanOption(option.id, { loanAmount: Number(e.target.value) || 0 })} className="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm font-bold outline-none focus:border-blue-500" /></div>
+                  <div><label className="text-[10px] font-bold text-slate-400 uppercase">Rate (% p.a.)</label><input type="number" value={option.interestRate} onChange={(e) => updateLoanOption(option.id, { interestRate: Number(e.target.value) || 0 })} className="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm font-bold outline-none focus:border-blue-500" step="0.01" /></div>
+                  <div className="grid grid-cols-2 gap-2"><div><label className="text-[10px] font-bold text-slate-400 uppercase">Tenure (Yr)</label><input type="number" value={option.tenureYears} onChange={(e) => updateLoanOption(option.id, { tenureYears: Number(e.target.value) || 1 })} className="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm font-bold outline-none focus:border-blue-500" /></div><div><label className="text-[10px] font-bold text-slate-400 uppercase">Fee (%)</label><input type="number" value={option.processingFeePercent} onChange={(e) => updateLoanOption(option.id, { processingFeePercent: Number(e.target.value) || 0 })} className="w-full px-3 py-2 border border-slate-200 rounded-xl text-sm font-bold outline-none focus:border-blue-500" step="0.01" /></div></div>
                 </div>
                 <div className="mt-5 pt-4 border-t border-slate-100 space-y-2">
                   <div className="flex justify-between text-sm"><span className="text-slate-500">Monthly EMI</span><span className="font-bold text-slate-900">{formatCurrency(option.emi)}</span></div>
@@ -84,7 +84,7 @@ export const LoanComparisonCalculator: React.FC = () => {
                 </div>
               </div>
             ))}
-            {loanOptions.length < 5 && <button onClick={addLoanOption} className="min-h-[300px] rounded-3xl border-2 border-dashed border-slate-200 flex items-center justify-center text-slate-400 hover:text-indigo-600 hover:border-indigo-300 transition-all"><div className="text-center"><div className="text-5xl mb-2">+</div><div className="font-bold">Add Lender</div></div></button>}
+            {loanOptions.length < 5 && <button onClick={addLoanOption} className="min-h-[300px] rounded-3xl border-2 border-dashed border-slate-200 flex items-center justify-center text-slate-400 hover:text-blue-600 hover:border-blue-300 transition-all"><div className="text-center"><div className="text-5xl mb-2">+</div><div className="font-bold">Add Lender</div></div></button>}
           </div>
 
           <div className="mt-10 lcc-glass p-8">
@@ -98,8 +98,8 @@ export const LoanComparisonCalculator: React.FC = () => {
           </div>
 
           <div className="mt-10 lcc-glass p-8">
-            <h2 className="text-xl font-black text-slate-900 mb-6 flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-indigo-500"></span> Total Payment Comparison</h2>
-            <div className="h-72"><BarChart data={computedOptions.map((o) => ({ label: o.bank || `Option ${o.id}`, value: o.totalPayment, color: o.id === bestOption.id ? '#22c55e' : '#6366f1' }))} xKey="label" yKey="value" color="color" xLabel="Lenders" yLabel="Total Payment (₹)" formatY={(v) => formatCurrency(v)} /></div>
+            <h2 className="text-xl font-black text-slate-900 mb-6 flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-blue-500"></span> Total Payment Comparison</h2>
+            <div className="h-72"><BarChart data={computedOptions.map((o) => ({ label: o.bank || `Option ${o.id}`, value: o.totalPayment, color: o.id === bestOption.id ? '#22c55e' : '#2563eb' }))} xKey="label" yKey="value" color="color" xLabel="Lenders" yLabel="Total Payment (₹)" formatY={(v) => formatCurrency(v)} /></div>
             
             <div className="mt-8 border-t border-slate-100 pt-6">
               <ExportButtons 
@@ -124,7 +124,7 @@ export const LoanComparisonCalculator: React.FC = () => {
           </div>
 
           <div className="mt-12"><CalculatorContentWrapper {...contentData} /></div>
-          <div className="mt-12 mb-16"><h2 className="text-xl font-black text-slate-900 mb-6">Related Calculators</h2><div className="grid grid-cols-2 md:grid-cols-3 gap-4">{contentData.relatedCalculators.map((c, i) => (<Link key={i} href={c.url} className="lcc-glass p-5 hover:shadow-lg transition-all group"><h3 className="font-bold text-slate-900 group-hover:text-indigo-700 mb-1">{c.name}</h3><p className="text-xs text-slate-500">{c.description}</p></Link>))}</div></div>
+          <div className="mt-12 mb-16"><h2 className="text-xl font-black text-slate-900 mb-6">Related Calculators</h2><div className="grid grid-cols-2 md:grid-cols-3 gap-4">{contentData.relatedCalculators.map((c, i) => (<Link key={i} href={c.url} className="lcc-glass p-5 hover:shadow-lg transition-all group"><h3 className="font-bold text-slate-900 group-hover:text-blue-700 mb-1">{c.name}</h3><p className="text-xs text-slate-500">{c.description}</p></Link>))}</div></div>
         </div>
         <footer className="max-w-6xl mx-auto px-4 pb-12"><div className="bg-slate-50 border border-slate-200 rounded-xl p-6"><p className="text-xs text-slate-500"><strong>Disclaimer:</strong> This is a decision-support tool. Final approval depends on lender underwriting. © 2026 MoneyCal India.</p></div></footer>
       </div>

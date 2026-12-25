@@ -132,10 +132,10 @@ export const CompositionSchemeChecker: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             className="flex items-center justify-center mb-6"
           >
-            <div className="w-16 h-16 bg-gradient-to-r from-violet-500 to-purple-600 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
+            <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-sky-600 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
               <ShieldCheck className="w-8 h-8 text-white" />
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-violet-600 to-purple-600 bg-clip-text text-transparent">
+            <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 to-sky-600 bg-clip-text text-transparent">
               Composition Scheme Eligibility Checker
             </h1>
           </motion.div>
@@ -159,7 +159,7 @@ export const CompositionSchemeChecker: React.FC = () => {
           >
             <div className="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
               <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
-                <IndianRupee className="w-6 h-6 mr-3 text-violet-600" />
+                <IndianRupee className="w-6 h-6 mr-3 text-blue-600" />
                 Business Details
               </h2>
               
@@ -174,7 +174,7 @@ export const CompositionSchemeChecker: React.FC = () => {
                     value={annualTurnover || ''}
                     onChange={(e) => setAnnualTurnover(Number(e.target.value))}
                     placeholder="Enter annual turnover"
-                    className="w-full px-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-violet-500 focus:border-violet-500"
+                    className="w-full px-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                     min="0"
                   />
                   {annualTurnover > 0 && (
@@ -207,8 +207,8 @@ export const CompositionSchemeChecker: React.FC = () => {
                         onClick={() => setBusinessType(type.value)}
                         className={`p-4 rounded-xl border-2 transition-all ${
                           businessType === type.value
-                            ? 'border-violet-500 bg-violet-50'
-                            : 'border-gray-200 hover:border-violet-300'
+                            ? 'border-blue-500 bg-blue-50'
+                            : 'border-gray-200 hover:border-blue-300'
                         }`}
                       >
                         <div className="font-semibold">{type.label}</div>
@@ -229,7 +229,7 @@ export const CompositionSchemeChecker: React.FC = () => {
                         type="checkbox"
                         checked={hasInterstate}
                         onChange={(e) => setHasInterstate(e.target.checked)}
-                        className="w-5 h-5 text-violet-600 rounded focus:ring-violet-500"
+                        className="w-5 h-5 text-blue-600 rounded focus:ring-blue-500"
                       />
                       <span className="ml-3 text-gray-800">Make inter-state supplies</span>
                     </label>
@@ -239,7 +239,7 @@ export const CompositionSchemeChecker: React.FC = () => {
                         type="checkbox"
                         checked={isEcommerce}
                         onChange={(e) => setIsEcommerce(e.target.checked)}
-                        className="w-5 h-5 text-violet-600 rounded focus:ring-violet-500"
+                        className="w-5 h-5 text-blue-600 rounded focus:ring-blue-500"
                       />
                       <span className="ml-3 text-gray-800">Sell through e-commerce platforms</span>
                     </label>
@@ -249,7 +249,7 @@ export const CompositionSchemeChecker: React.FC = () => {
                         type="checkbox"
                         checked={hasIceCream}
                         onChange={(e) => setHasIceCream(e.target.checked)}
-                        className="w-5 h-5 text-violet-600 rounded focus:ring-violet-500"
+                        className="w-5 h-5 text-blue-600 rounded focus:ring-blue-500"
                       />
                       <span className="ml-3 text-gray-800">Manufacture ice cream/pan masala</span>
                     </label>
@@ -332,7 +332,7 @@ export const CompositionSchemeChecker: React.FC = () => {
                 {result.isEligible && annualTurnover > 0 && (
                   <div className="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
                     <h3 className="text-xl font-bold text-gray-900 mb-6 flex items-center">
-                      <TrendingUp className="w-6 h-6 mr-3 text-violet-600" />
+                      <TrendingUp className="w-6 h-6 mr-3 text-blue-600" />
                       Tax Comparison & Savings
                     </h3>
                     
@@ -347,7 +347,7 @@ export const CompositionSchemeChecker: React.FC = () => {
                         <span className="font-bold text-green-900">{formatCurrency(result.estimatedTax)}</span>
                       </div>
 
-                      <div className="flex justify-between items-center p-5 bg-gradient-to-r from-violet-500 to-purple-600 rounded-xl shadow-lg">
+                      <div className="flex justify-between items-center p-5 bg-gradient-to-r from-blue-500 to-sky-600 rounded-xl shadow-lg">
                         <span className="font-bold text-white text-lg">Annual Savings:</span>
                         <span className="text-2xl font-bold text-white">{formatCurrency(result.savings)}</span>
                       </div>
@@ -403,7 +403,7 @@ export const CompositionSchemeChecker: React.FC = () => {
           className="mt-16 bg-white rounded-2xl shadow-xl p-8 border border-gray-100"
         >
           <h2 className="text-2xl font-semibold text-gray-900 flex items-center mb-6">
-            <Info className="w-6 h-6 mr-2 text-violet-600" />
+            <Info className="w-6 h-6 mr-2 text-blue-600" />
             Composition Scheme - FAQs
           </h2>
           <div className="space-y-6 text-sm">
@@ -449,21 +449,21 @@ export const CompositionSchemeChecker: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <a
               href="https://moneycal.in/tools/gst-liability-calculator"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-violet-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 transition-colors"
             >
               <div className="font-medium text-gray-900">GST Liability Calculator</div>
               <div className="text-sm text-gray-600">Calculate net GST liability</div>
             </a>
             <a
               href="https://moneycal.in/tools/gst-amount-calculator"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-violet-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 transition-colors"
             >
               <div className="font-medium text-gray-900">GST Amount Calculator</div>
               <div className="text-sm text-gray-600">Calculate GST on sales</div>
             </a>
             <a
               href="https://moneycal.in/tools/gstr-3b-deadline-calculator"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-violet-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 transition-colors"
             >
               <div className="font-medium text-gray-900">GSTR-3B Deadline</div>
               <div className="text-sm text-gray-600">Filing deadline calculator</div>

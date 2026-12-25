@@ -14,7 +14,9 @@ const FAQ_DATA = [
   { question: "What is the current interest rate for POMIS?", answer: "The current interest rate for POMIS is 7.4% per annum, payable monthly. Once you open the account, the interest rate remains fixed for the entire 5-year tenure." },
   { question: "What is the maximum amount I can invest in POMIS?", answer: "An individual can invest up to ₹9 Lakhs in a single account. For a joint account (up to 3 adults), the maximum investment limit is ₹15 Lakhs." },
   { question: "Is the monthly income from POMIS tax-free?", answer: "No, the monthly interest payout is fully taxable according to your income tax slab. Also, POMIS deposits do NOT qualify for Section 80C tax deductions." },
-  { question: "Can I prematurely close my POMIS account?", answer: "Yes. No withdrawal is allowed for the first year. Between 1-3 years, a 2% penalty is deducted from the principal. Between 3-5 years, a 1% penalty is deducted." }
+  { question: "Can I prematurely close my POMIS account?", answer: "Yes. No withdrawal is allowed for the first year. Between 1-3 years, a 2% penalty is deducted from the principal. Between 3-5 years, a 1% penalty is deducted." },
+  { question: "Post office MIS me 5 lakh lagane se har mahine kitna milega?", answer: "Monthly aamdani byaj dar par nirbhar karti hai. Misal ke taur par 7.4% saalana dar par 5 lakh se lagbhag 3083 rupaye mahina banta hai. Upar apni rakam aur latest dar daal kar sahi hisaab dekhein." },
+  { question: "Post office MIS ka paisa beech me nikal sakte hain kya?", answer: "Haan, lekin samay se pehle band karne par katauti lagti hai aur shartein samay ke hisab se badalti hain. Account kholne se pehle post office se premature closure ke niyam confirm karein." }
 ];
 
 export const PostOfficeMisCalculator: React.FC = () => {
@@ -90,33 +92,33 @@ export const PostOfficeMisCalculator: React.FC = () => {
         <div className="flex flex-col md:flex-row gap-8">
           {/* ===== INPUT FORM ===== */}
           <div className="w-full md:w-1/2">
-            <div className="bg-indigo-50 border border-indigo-200 rounded-lg p-5 shadow-sm mb-6">
-              <h2 className="text-xl font-semibold mb-4 text-indigo-900 border-b border-indigo-200 pb-2">POMIS Account Details</h2>
+            <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 shadow-sm mb-6">
+              <h2 className="text-xl font-semibold mb-4 text-blue-900 border-b border-blue-200 pb-2">POMIS Account Details</h2>
               <table className="w-full text-left border-collapse">
                 <tbody>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium"><label>Account Type</label></td>
                     <td className="py-3 flex gap-4">
                       <label className="flex items-center cursor-pointer">
-                        <input type="radio" name="accountType" checked={accountType === 'single'} onChange={() => handleAccountTypeChange('single')} className="mr-2 text-indigo-600 focus:ring-indigo-500" />
+                        <input type="radio" name="accountType" checked={accountType === 'single'} onChange={() => handleAccountTypeChange('single')} className="mr-2 text-blue-600 focus:ring-blue-500" />
                         Single (Max ₹9L)
                       </label>
                       <label className="flex items-center cursor-pointer">
-                        <input type="radio" name="accountType" checked={accountType === 'joint'} onChange={() => handleAccountTypeChange('joint')} className="mr-2 text-indigo-600 focus:ring-indigo-500" />
+                        <input type="radio" name="accountType" checked={accountType === 'joint'} onChange={() => handleAccountTypeChange('joint')} className="mr-2 text-blue-600 focus:ring-blue-500" />
                         Joint (Max ₹15L)
                       </label>
                     </td>
                   </tr>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium w-1/2"><label htmlFor="depositAmount">Total Investment (₹)</label><p className="text-xs text-gray-500 font-normal">Min ₹1,000</p></td>
                     <td className="py-3">
-                      <input id="depositAmount" type="number" value={depositAmount} onChange={(e) => setDepositAmount(Math.max(1000, Math.min(maxLimit, Number(e.target.value) || 0)))} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500 text-lg font-bold" min="1000" max={maxLimit} step="1000" />
+                      <input id="depositAmount" type="number" value={depositAmount} onChange={(e) => setDepositAmount(Math.max(1000, Math.min(maxLimit, Number(e.target.value) || 0)))} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500 text-lg font-bold" min="1000" max={maxLimit} step="1000" />
                     </td>
                   </tr>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium"><label htmlFor="interestRate">Interest Rate (%)</label><p className="text-xs text-gray-500 font-normal">Govt Rate: 7.4%</p></td>
                     <td className="py-3">
-                      <input id="interestRate" type="number" step="0.1" value={interestRate} onChange={(e) => setInterestRate(Math.max(1, Math.min(15, Number(e.target.value) || 7.4)))} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" />
+                      <input id="interestRate" type="number" step="0.1" value={interestRate} onChange={(e) => setInterestRate(Math.max(1, Math.min(15, Number(e.target.value) || 7.4)))} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" />
                     </td>
                   </tr>
                   <tr>
@@ -133,10 +135,10 @@ export const PostOfficeMisCalculator: React.FC = () => {
           {/* ===== RESULTS ===== */}
           <div className="w-full md:w-1/2">
             <div className="bg-white border border-gray-200 rounded-lg shadow-md flex flex-col h-full overflow-hidden">
-              <div className="bg-gradient-to-r from-indigo-600 to-blue-700 p-6 text-white text-center">
-                <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-indigo-200">Guaranteed Monthly Payout</h2>
+              <div className="bg-gradient-to-r from-blue-600 to-blue-700 p-6 text-white text-center">
+                <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-blue-200">Guaranteed Monthly Payout</h2>
                 <div className="text-4xl lg:text-5xl font-black mb-1 text-white">{fmt(calculations.monthlyPayout)}</div>
-                <p className="text-indigo-100 text-sm mt-2">Every month for 5 years</p>
+                <p className="text-blue-100 text-sm mt-2">Every month for 5 years</p>
               </div>
               <div className="p-0 flex-grow">
                 <table className="w-full text-left border-collapse">
@@ -170,7 +172,7 @@ export const PostOfficeMisCalculator: React.FC = () => {
                   <th className="border-b border-gray-300 p-3 text-center font-semibold">Year</th>
                   <th className="border-b border-gray-300 p-3 text-right font-semibold">Monthly Payout (₹)</th>
                   <th className="border-b border-gray-300 p-3 text-right font-semibold">Yearly Total (₹)</th>
-                  <th className="border-b border-gray-300 p-3 text-right font-semibold text-indigo-700">Cumulative Income Earned (₹)</th>
+                  <th className="border-b border-gray-300 p-3 text-right font-semibold text-blue-700">Cumulative Income Earned (₹)</th>
                 </tr>
               </thead>
               <tbody>
@@ -179,7 +181,7 @@ export const PostOfficeMisCalculator: React.FC = () => {
                     <td className="p-3 text-center font-medium">{row.year}</td>
                     <td className="p-3 text-right text-gray-600">{fmtNum(row.monthlyPayout)}</td>
                     <td className="p-3 text-right text-gray-600">{fmtNum(row.yearlyTotal)}</td>
-                    <td className="p-3 text-right font-bold text-indigo-700">{fmtNum(row.runningInterest)}</td>
+                    <td className="p-3 text-right font-bold text-blue-700">{fmtNum(row.runningInterest)}</td>
                   </tr>
                 ))}
               </tbody>
@@ -211,7 +213,7 @@ export const PostOfficeMisCalculator: React.FC = () => {
             <li><strong>Parents:</strong> To fund monthly recurring expenses for a child (like school fees or tuition). A minor above 10 years can also open an account in their own name.</li>
           </ul>
 
-          <div className="bg-indigo-50 p-4 rounded-lg my-4 text-base border-l-4 border-indigo-500">
+          <div className="bg-blue-50 p-4 rounded-lg my-4 text-base border-l-4 border-blue-500">
             <strong>Max Payout Strategy:</strong> If a married couple opens a joint account and maxes out the ₹15 Lakh limit at 7.4%, they will receive a guaranteed <strong>₹9,250 every single month</strong> for the next 5 years (totaling ₹5,55,000 in interest).
           </div>
 
@@ -249,10 +251,10 @@ export const PostOfficeMisCalculator: React.FC = () => {
         <div className="mt-8 p-6 bg-gray-50 rounded-lg border">
           <h3 className="text-lg font-bold text-gray-900 mb-4">Related Calculators</h3>
           <div className="flex flex-wrap gap-2 text-sm">
-            <a href="/calculators/scss-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">SCSS Calculator</a>
-            <a href="/calculators/post-office-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">Post Office Schemes</a>
-            <a href="/calculators/fd-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">FD Calculator</a>
-            <a href="/calculators/nsc-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">NSC Calculator</a>
+            <a href="/calculators/scss-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">SCSS Calculator</a>
+            <a href="/calculators/post-office-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">Post Office Schemes</a>
+            <a href="/calculators/fd-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">FD Calculator</a>
+            <a href="/calculators/nsc-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">NSC Calculator</a>
           </div>
         </div>
       </div>

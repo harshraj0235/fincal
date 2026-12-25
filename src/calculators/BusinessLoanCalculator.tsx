@@ -88,7 +88,7 @@ export const BusinessLoanCalculator: React.FC = () => {
           <div className="blc-badge bg-white/10 text-white/90 mb-4 mx-auto w-fit">🏢 Indicative rates — verify with lender (Dec 2026) — MUDRA & MSME Rates</div>
           <h1 className="text-3xl md:text-5xl font-black mb-4">Business Loan EMI Calculator India 2026</h1>
           <p className="text-lg md:text-xl text-amber-200 max-w-3xl mx-auto leading-relaxed font-medium">Calculate EMI for MUDRA loans, working capital, equipment finance & startup funding. SBI, HDFC, SIDBI rates.</p>
-          <div className="flex flex-wrap justify-center gap-3 mt-6"><span className="blc-badge bg-emerald-500/20 text-emerald-200">✓ MUDRA Presets</span><span className="blc-badge bg-blue-500/20 text-blue-200">✓ CGTMSE</span><span className="blc-badge bg-purple-500/20 text-purple-200">✓ Processing Fee</span></div>
+          <div className="flex flex-wrap justify-center gap-3 mt-6"><span className="blc-badge bg-emerald-500/20 text-emerald-200">✓ MUDRA Presets</span><span className="blc-badge bg-blue-500/20 text-blue-200">✓ CGTMSE</span><span className="blc-badge bg-sky-500/20 text-sky-200">✓ Processing Fee</span></div>
         </div></header>
 
         <div className="max-w-6xl mx-auto px-4">

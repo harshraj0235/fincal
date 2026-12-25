@@ -164,8 +164,10 @@ const NetWorthCalculator: React.FC = () => {
       { question: "What should I include as assets?", answer: "Include all items of value: Bank savings and FDs, mutual funds, stocks, bonds, EPF and PPF balances, NPS corpus, real estate (current market value), vehicles (current resale value, not purchase price), gold and jewelry (at current rates), business equity, insurance cash/surrender value, and any other valuable possessions. Don't include everyday items like phones or furniture unless they have significant resale value." },
       { question: "What counts as a liability?", answer: "Include all debts and obligations: Home loan outstanding principal, car loan, personal loans, education loans, credit card balances (full outstanding), buy-now-pay-later dues, loans from friends/family, any EMIs or installments pending, and tax liabilities if significant. Always use the outstanding principal (not the original loan amount) for accuracy." },
       { question: "What is a good net worth for my age in India?", answer: "A common benchmark: Your net worth should be at least (Age × Annual Income) ÷ 10. For example, a 30-year-old earning \u20b912L/year should target net worth of at least \u20b936L. By 40: 5-8x annual income. By 50: 10-15x annual income. By retirement (60): 20-25x annual expenses. These are rough guidelines — the key is consistent growth, not hitting exact numbers. If your net worth is growing by at least 15-20% per year, you're on track." },
-      { question: "How often should I calculate my net worth?", answer: "Monthly is ideal. Pick a fixed date (like the 1st of each month) and update all values. This creates a trend that helps you spot issues early — like creeping lifestyle inflation or insufficient savings. At minimum, calculate quarterly. Annual tracking misses important patterns and doesn't give you enough data points to course-correct." }
-    ],
+      { question: "How often should I calculate my net worth?", answer: "Monthly is ideal. Pick a fixed date (like the 1st of each month) and update all values. This creates a trend that helps you spot issues early — like creeping lifestyle inflation or insufficient savings. At minimum, calculate quarterly. Annual tracking misses important patterns and doesn't give you enough data points to course-correct." },
+  { question: "Excel me net worth kaise track karein?", answer: "Har 3-6 mahine me apni sampatti aur karz ki list update karein. Sampatti badh rahi hai aur karz ghat raha hai to disha sahi hai." },
+  { question: "Net worth badhane ka sabse tez tareeka kya hai?", answer: "Mehenga karz khatm karein, bachat ka percent badhayein aur aamdani badhane par dhyan dein. Teeno saath chalein to net worth tezi se badhta hai." }
+],
     
     relatedCalculators: [
       { name: "Retirement Calculator", url: "/tools/retirement-calculator", description: "Plan how much corpus you need for retirement." },
@@ -178,7 +180,7 @@ const NetWorthCalculator: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50">
+    <div className="min-h-screen bg-gradient-to-br from-sky-50 via-white to-blue-50">
       <SEOHelmet
         title="Net Worth Calculator - Calculate Your Financial Net Worth India 2025"
         description="Calculate your net worth by tracking assets and liabilities. Free online net worth calculator with category breakdown, financial health assessment, and wealth building tips for India."
@@ -206,7 +208,7 @@ const NetWorthCalculator: React.FC = () => {
         {/* Header Section */}
         <div className="text-center mb-12">
           <div className="flex items-center justify-center mb-4">
-            <Briefcase className="h-12 w-12 text-purple-600 mr-3" />
+            <Briefcase className="h-12 w-12 text-sky-600 mr-3" />
             <h1 className="text-4xl md:text-5xl font-bold text-gray-800">
               Net Worth Calculator
             </h1>
@@ -241,7 +243,7 @@ const NetWorthCalculator: React.FC = () => {
           
           <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
             <div className="flex items-center">
-              <DollarSign className="h-8 w-8 text-purple-600 mr-3" />
+              <DollarSign className="h-8 w-8 text-sky-600 mr-3" />
               <div>
                 <p className="text-sm text-gray-600">Net Worth</p>
                 <p className={`text-2xl font-bold ${getNetWorth() >= 0 ? 'text-green-600' : 'text-red-600'}`}>

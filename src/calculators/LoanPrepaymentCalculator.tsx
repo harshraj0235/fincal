@@ -178,19 +178,19 @@ export const LoanPrepaymentCalculator: React.FC = () => {
         .glass-card:hover { border-color: rgba(99, 102, 241, 0.2); background: rgba(255, 255, 255, 0.05); }
         .text-gradient { background: linear-gradient(135deg, #fff 30%, rgba(255,255,255,0.4) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
         .accent-slider { -webkit-appearance: none; width: 100%; height: 4px; border-radius: 10px; background: #1e293b; outline: none; }
-        .accent-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: #6366f1; border: 3px solid #080c14; box-shadow: 0 0 15px rgba(99, 102, 241, 0.5); cursor: pointer; }
+        .accent-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: #2563eb; border: 3px solid #080c14; box-shadow: 0 0 15px rgba(99, 102, 241, 0.5); cursor: pointer; }
       `}</style>
 
       <div className="lpc-premium min-h-screen text-slate-200">
         
         {/* Navigation */}
         <div className="pt-6 px-6 md:px-12 max-w-7xl mx-auto flex items-center justify-between relative z-50">
-            <Link href="/calculators" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-indigo-400 transition-colors">
+            <Link href="/calculators" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-blue-400 transition-colors">
                 <ChevronLeft className="w-4 h-4" /> Back to Calculators
             </Link>
             <div className="flex items-center gap-3">
                  <div className="hidden md:flex flex-col items-end">
-                    <span className="text-[10px] font-black tracking-widest text-indigo-400/60 uppercase">Strategy Engine</span>
+                    <span className="text-[10px] font-black tracking-widest text-blue-400/60 uppercase">Strategy Engine</span>
                     <span className="text-xs font-bold text-white">Advanced Optimization v4.1</span>
                  </div>
                  <Settings className="w-5 h-5 text-slate-500 hover:rotate-90 transition-all cursor-pointer" />
@@ -199,9 +199,9 @@ export const LoanPrepaymentCalculator: React.FC = () => {
 
         {/* Hero Section */}
         <div className="pt-16 pb-20 px-6 md:px-12 max-w-7xl mx-auto text-center md:text-left">
-           <p className="text-[10px] uppercase tracking-[0.4em] text-indigo-400/80 font-black mb-4">Financial Intelligence v4.0</p>
+           <p className="text-[10px] uppercase tracking-[0.4em] text-blue-400/80 font-black mb-4">Financial Intelligence v4.0</p>
            <h1 className="text-5xl md:text-8xl font-light tracking-tighter text-white leading-none mb-6">
-              Sovereign <span className="italic text-indigo-400 font-medium tracking-tight">Wealth</span><br/>Projection.
+              Sovereign <span className="italic text-blue-400 font-medium tracking-tight">Wealth</span><br/>Projection.
            </h1>
            <p className="text-lg md:text-2xl text-slate-400/80 max-w-2xl font-light leading-relaxed">
               A high-precision analysis engine designed to quantify the opportunity cost of debt vs. strategic market exposure.
@@ -216,7 +216,7 @@ export const LoanPrepaymentCalculator: React.FC = () => {
              {/* 01. Loan Architecture */}
              <div className="space-y-6">
                 <div className="flex items-center gap-3 opacity-60">
-                    <div className="w-2 h-2 rounded-full bg-indigo-500" />
+                    <div className="w-2 h-2 rounded-full bg-blue-500" />
                     <h2 className="text-xs uppercase tracking-[0.2em] font-black">01. Loan Architecture</h2>
                 </div>
                 <div className="glass-card p-10 space-y-10">
@@ -237,7 +237,7 @@ export const LoanPrepaymentCalculator: React.FC = () => {
                            <input 
                              type="number" value={interestRate} step="0.1"
                              onChange={(e) => setInterestRate(Number(e.target.value))}
-                             className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-medium text-white outline-none focus:border-indigo-500 transition-all"
+                             className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-medium text-white outline-none focus:border-blue-500 transition-all"
                            />
                         </div>
                         <div className="space-y-4">
@@ -245,7 +245,7 @@ export const LoanPrepaymentCalculator: React.FC = () => {
                            <input 
                              type="number" value={remainingTenure}
                              onChange={(e) => setRemainingTenure(Number(e.target.value))}
-                             className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-medium text-white outline-none focus:border-indigo-500 transition-all"
+                             className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-medium text-white outline-none focus:border-blue-500 transition-all"
                            />
                         </div>
                     </div>
@@ -255,14 +255,14 @@ export const LoanPrepaymentCalculator: React.FC = () => {
              {/* 02. Capital Allocation */}
              <div className="space-y-6">
                 <div className="flex items-center gap-3 opacity-60">
-                    <div className="w-2 h-2 rounded-full bg-indigo-500" />
+                    <div className="w-2 h-2 rounded-full bg-blue-500" />
                     <h2 className="text-xs uppercase tracking-[0.2em] font-black">02. Capital Allocation</h2>
                 </div>
-                <div className="glass-card p-10 space-y-10 border-indigo-500/10">
+                <div className="glass-card p-10 space-y-10 border-blue-500/10">
                     <div className="space-y-4">
                         <div className="flex justify-between items-end mb-2">
                            <label className="text-[10px] uppercase font-black tracking-widest text-slate-500">Monthly Extra Funds (SIP/Prepay)</label>
-                           <span className="text-3xl font-medium text-indigo-400">{formatCurrency(extraFunds)}</span>
+                           <span className="text-3xl font-medium text-blue-400">{formatCurrency(extraFunds)}</span>
                         </div>
                         <input 
                            type="range" min="1000" max="200000" step="1000"
@@ -276,7 +276,7 @@ export const LoanPrepaymentCalculator: React.FC = () => {
                            <input 
                              type="number" value={expectedReturn} step="0.5"
                              onChange={(e) => setExpectedReturn(Number(e.target.value))}
-                             className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-medium text-white outline-none focus:border-indigo-500 transition-all"
+                             className="w-full bg-transparent border-b border-white/10 pb-2 text-2xl font-medium text-white outline-none focus:border-blue-500 transition-all"
                            />
                         </div>
                         <div className="space-y-4">
@@ -286,7 +286,7 @@ export const LoanPrepaymentCalculator: React.FC = () => {
                                    <button 
                                      key={mode}
                                      onClick={() => setTaxBenefit(mode)}
-                                     className={`flex-1 py-2 text-[10px] font-black rounded-xl transition-all ${taxBenefit === mode ? 'bg-indigo-500 text-white shadow-lg' : 'text-slate-500 hover:text-white'}`}
+                                     className={`flex-1 py-2 text-[10px] font-black rounded-xl transition-all ${taxBenefit === mode ? 'bg-blue-500 text-white shadow-lg' : 'text-slate-500 hover:text-white'}`}
                                    >
                                        {mode}
                                    </button>
@@ -306,18 +306,18 @@ export const LoanPrepaymentCalculator: React.FC = () => {
                 {/* Prepayment Card */}
                 <div className="glass-card p-8 bg-gradient-to-br from-white/[0.04] to-transparent relative overflow-hidden group">
                    <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                      <Gauge className="w-20 h-20 text-indigo-400" />
+                      <Gauge className="w-20 h-20 text-blue-400" />
                    </div>
                    <div className="flex items-center gap-3 mb-6">
-                      <div className="p-2 bg-indigo-500/10 rounded-xl border border-indigo-500/20">
-                         <Zap className="w-5 h-5 text-indigo-400" />
+                      <div className="p-2 bg-blue-500/10 rounded-xl border border-blue-500/20">
+                         <Zap className="w-5 h-5 text-blue-400" />
                       </div>
                       <h3 className="font-bold text-white tracking-tight uppercase text-xs">Debt Liquidation</h3>
                    </div>
                    <div className="space-y-6">
                       <div>
                         <p className="text-[10px] font-black uppercase text-slate-500 tracking-widest mb-1">Interest Saved</p>
-                        <p className="text-4xl font-medium text-indigo-300 tracking-tighter">{formatCurrency(results.debtLiquidation.interestSaved)}</p>
+                        <p className="text-4xl font-medium text-blue-300 tracking-tighter">{formatCurrency(results.debtLiquidation.interestSaved)}</p>
                       </div>
                       <div className="flex justify-between items-end border-t border-white/5 pt-4">
                         <p className="text-[10px] font-black uppercase text-slate-500 tracking-widest">Time Reduction</p>
@@ -327,13 +327,13 @@ export const LoanPrepaymentCalculator: React.FC = () => {
                 </div>
 
                 {/* Investment Card */}
-                <div className="glass-card p-8 bg-gradient-to-br from-indigo-500/[0.05] to-transparent relative overflow-hidden group border-indigo-500/20">
+                <div className="glass-card p-8 bg-gradient-to-br from-blue-500/[0.05] to-transparent relative overflow-hidden group border-blue-500/20">
                    <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-30 transition-opacity">
-                      <TrendingUp className="w-24 h-24 text-indigo-400" />
+                      <TrendingUp className="w-24 h-24 text-blue-400" />
                    </div>
                    <div className="flex items-center gap-3 mb-6">
-                      <div className="p-2 bg-indigo-500/20 rounded-xl border border-indigo-500/30">
-                         <TrendingUp className="w-5 h-5 text-indigo-400" />
+                      <div className="p-2 bg-blue-500/20 rounded-xl border border-blue-500/30">
+                         <TrendingUp className="w-5 h-5 text-blue-400" />
                       </div>
                       <h3 className="font-bold text-white tracking-tight uppercase text-xs">Wealth Generation</h3>
                    </div>
@@ -354,25 +354,25 @@ export const LoanPrepaymentCalculator: React.FC = () => {
               </div>
 
               {/* Summary Insight */}
-              <div className="glass-card p-10 bg-[#121624] border-indigo-500/30 relative">
+              <div className="glass-card p-10 bg-[#121624] border-blue-500/30 relative">
                   <div className="absolute top-0 right-0 p-8 opacity-5">
-                      <CheckCircle2 className="w-40 h-40 text-indigo-400" />
+                      <CheckCircle2 className="w-40 h-40 text-blue-400" />
                   </div>
                   <div className="flex items-center gap-4 mb-8">
-                      <div className="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center border border-indigo-500/40">
-                         <Info className="w-6 h-6 text-indigo-400" />
+                      <div className="w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center border border-blue-500/40">
+                         <Info className="w-6 h-6 text-blue-400" />
                       </div>
                       <h4 className="text-2xl font-medium text-white tracking-tight leading-tight">
                          Analysis Complete: <br/>
-                         <span className="text-indigo-400">
+                         <span className="text-blue-400">
                              {results.recommendation === 'INVEST' ? 'Investments' : 'Debt Liquidation'}
                          </span> is superior.
                       </h4>
                   </div>
-                  <div className="p-6 bg-indigo-500/10 rounded-3xl border border-indigo-500/20 mb-8 italic text-indigo-100/90 leading-relaxed font-medium">
+                  <div className="p-6 bg-blue-500/10 rounded-3xl border border-blue-500/20 mb-8 italic text-blue-100/90 leading-relaxed font-medium">
                       "Investing the extra {formatCurrency(extraFunds)} monthly creates a {formatCurrency(results.wealthGeneration.projectedCorpus)} corpus, outperforming the {formatCurrency(results.debtLiquidation.interestSaved)} interest saving by {formatCurrency(Math.abs(results.wealthGeneration.netWealthDelta))}."
                   </div>
-                  <button onClick={() => window.print()} className="w-full py-5 rounded-[2rem] bg-indigo-500 text-white font-black text-xs uppercase tracking-[0.2em] shadow-xl shadow-indigo-600/20 hover:scale-[0.98] transition-all flex items-center justify-center gap-3">
+                  <button onClick={() => window.print()} className="w-full py-5 rounded-[2rem] bg-blue-500 text-white font-black text-xs uppercase tracking-[0.2em] shadow-xl shadow-blue-600/20 hover:scale-[0.98] transition-all flex items-center justify-center gap-3">
                       <Download className="w-4 h-4" /> Export Wealth Audit
                   </button>
               </div>
@@ -385,21 +385,21 @@ export const LoanPrepaymentCalculator: React.FC = () => {
         <div className="bg-white text-slate-900 rounded-t-[60px] pt-32 pb-32">
            <div className="max-w-5xl mx-auto px-6">
               <div className="flex items-center gap-4 mb-12">
-                 <div className="w-16 h-16 rounded-3xl bg-indigo-600 flex items-center justify-center shadow-2xl shadow-indigo-200">
+                 <div className="w-16 h-16 rounded-3xl bg-blue-600 flex items-center justify-center shadow-2xl shadow-blue-200">
                     <HelpCircle className="w-8 h-8 text-white" />
                  </div>
                  <div>
-                    <h2 className="text-4xl font-black tracking-tighter">Strategic Insights <br/><span className="text-indigo-600">for 2026 Portfolios.</span></h2>
+                    <h2 className="text-4xl font-black tracking-tighter">Strategic Insights <br/><span className="text-blue-600">for 2026 Portfolios.</span></h2>
                  </div>
               </div>
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
                  <div className="space-y-6">
-                    <h4 className="text-xl font-bold flex items-center gap-3"><ShieldCheck className="text-indigo-600" /> The spread threshold</h4>
+                    <h4 className="text-xl font-bold flex items-center gap-3"><ShieldCheck className="text-blue-600" /> The spread threshold</h4>
                     <p className="text-slate-500 leading-relaxed text-lg font-medium">In the current fiscal landscape, any loan under 9% interest is considered 'Strategic Debt'. If your investment appetite can generate &gt;12% returns, the 3% delta compounds into significant wealth over 15 years.</p>
                  </div>
                  <div className="space-y-6">
-                    <h4 className="text-xl font-bold flex items-center gap-3"><Zap className="text-indigo-600" /> Guaranteed vs Floating</h4>
+                    <h4 className="text-xl font-bold flex items-center gap-3"><Zap className="text-blue-600" /> Guaranteed vs Floating</h4>
                     <p className="text-slate-500 leading-relaxed text-lg font-medium">Prepayment offers a 100% 'Guaranteed' ROI equal to your interest rate. Investment returns are higher but subject to market volatility. Use this tool to find your personal risk-reward equilibrium.</p>
                  </div>
               </div>

@@ -57,7 +57,7 @@ export const HSNSACFinder: React.FC = () => {
     if (rate === 5) return 'bg-blue-100 text-blue-800';
     if (rate === 40) return 'bg-red-100 text-red-800';
     if (rate === 18) return 'bg-orange-100 text-orange-800';
-    return 'bg-purple-100 text-purple-800';
+    return 'bg-sky-100 text-sky-800';
   };
 
   const getRateBorderColor = (rate: number) => {
@@ -65,7 +65,7 @@ export const HSNSACFinder: React.FC = () => {
     if (rate === 5) return 'border-blue-300';
     if (rate === 40) return 'border-red-300';
     if (rate === 18) return 'border-orange-300';
-    return 'border-purple-300';
+    return 'border-sky-300';
   };
 
   const exportToCSV = () => {
@@ -553,17 +553,17 @@ export const HSNSACFinder: React.FC = () => {
   ];
 
   return (
-    <div className="min-h-screen w-full bg-gradient-to-br from-cyan-50 via-blue-50 to-purple-50 -mx-4 -my-4 md:-mx-8 md:-my-8">
+    <div className="min-h-screen w-full bg-gradient-to-br from-cyan-50 via-blue-50 to-sky-50 -mx-4 -my-4 md:-mx-8 md:-my-8">
       {/* Premium Hero Section */}
       <motion.div 
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        className="relative overflow-hidden bg-gradient-to-r from-cyan-600 via-blue-600 to-purple-600 text-white py-16 md:py-20 px-4 md:px-8"
+        className="relative overflow-hidden bg-gradient-to-r from-cyan-600 via-blue-600 to-sky-600 text-white py-16 md:py-20 px-4 md:px-8"
       >
         <div className="absolute inset-0 bg-black opacity-10"></div>
         <div className="absolute inset-0">
           <div className="absolute top-20 left-20 w-72 h-72 bg-white/10 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-20 right-20 w-96 h-96 bg-purple-400/20 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-20 right-20 w-96 h-96 bg-sky-400/20 rounded-full blur-3xl"></div>
         </div>
         
         <div className="relative max-w-7xl mx-auto text-center">
@@ -845,7 +845,7 @@ export const HSNSACFinder: React.FC = () => {
                       <div className="flex items-start justify-between mb-4">
                         <div className="flex items-center space-x-2">
                           <div className={`px-4 py-2 rounded-xl font-bold text-base ${
-                            item.type === 'HSN' ? 'bg-cyan-100 text-cyan-800' : 'bg-purple-100 text-purple-800'
+                            item.type === 'HSN' ? 'bg-cyan-100 text-cyan-800' : 'bg-sky-100 text-sky-800'
                           }`}>
                             {item.type}
                           </div>
@@ -948,7 +948,7 @@ export const HSNSACFinder: React.FC = () => {
 
                   <div>
                     <h3 className="font-bold text-xl text-gray-900 mb-4 flex items-center">
-                      <Tag className="w-6 h-6 mr-2 text-purple-700" />
+                      <Tag className="w-6 h-6 mr-2 text-sky-700" />
                       What is SAC Code?
                     </h3>
                     <p className="text-gray-700 mb-4 leading-relaxed">
@@ -963,8 +963,8 @@ export const HSNSACFinder: React.FC = () => {
                       <li><strong>GST Rates:</strong> Mostly 5% or 18% (40% only for specified goods)</li>
                       <li><strong>Scope:</strong> Covers IT, consulting, transport, hospitality, education, healthcare</li>
                     </ul>
-                    <div className="mt-4 p-4 bg-purple-50 rounded-xl border border-purple-200">
-                      <p className="text-sm text-purple-900 font-medium">
+                    <div className="mt-4 p-4 bg-sky-50 rounded-xl border border-sky-200">
+                      <p className="text-sm text-sky-900 font-medium">
                         <strong>Example:</strong> SAC 998313 = Software development services (18% GST)
                       </p>
                     </div>
@@ -994,7 +994,7 @@ export const HSNSACFinder: React.FC = () => {
                     </div>
                     <div className="bg-white p-4 rounded-lg">
                       <div className="flex items-start">
-                        <CheckCircle className="w-5 h-5 mr-2 mt-0.5 text-purple-600 flex-shrink-0" />
+                        <CheckCircle className="w-5 h-5 mr-2 mt-0.5 text-sky-600 flex-shrink-0" />
                         <div>
                           <p className="font-bold text-gray-900">Below ₹1.5 Crore</p>
                           <p className="text-sm text-gray-600">Optional (but recommended for clarity)</p>
@@ -1122,7 +1122,7 @@ export const HSNSACFinder: React.FC = () => {
                   initial={{ opacity: 0, x: 20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
-                  className="bg-gradient-to-br from-purple-500 to-pink-600 text-white rounded-2xl shadow-2xl p-8"
+                  className="bg-gradient-to-br from-sky-500 to-pink-600 text-white rounded-2xl shadow-2xl p-8"
                 >
                   <h3 className="text-2xl font-bold mb-4 flex items-center">
                     <Award className="w-7 h-7 mr-3" />
@@ -1203,7 +1203,7 @@ export const HSNSACFinder: React.FC = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mt-12 bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl p-8"
+          className="mt-12 bg-gradient-to-r from-blue-50 to-sky-50 rounded-2xl p-8"
         >
           <h3 className="text-3xl font-bold text-gray-900 mb-6 flex items-center">
             <IndianRupee className="w-8 h-8 mr-3 text-cyan-700" />

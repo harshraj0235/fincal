@@ -155,8 +155,10 @@ export const FinancialGoalCalculator: React.FC = () => {
       {
         question: 'Can I have multiple goals running simultaneously?',
         answer: 'Yes! It is recommended to use different mutual fund folios for different goals (e.g., Folio A for Retirement, Folio B for House). This prevents you from accidentally withdrawing retirement funds for a vacation.'
-      }
-    ],
+      },
+  { question: "1 crore ka goal kitne saal me pura hoga, monthly kitna lagayein?", answer: "Ye return aur samay par nirbhar hai. Misal ke taur par assumed 12% return par lagbhag 10000 ki monthly SIP 20 saal me 1 crore ke aas-paas pahunch sakti hai. Upar apna goal, saal aur return daal kar exact hisaab dekhein, return guaranteed nahi hota." },
+  { question: "Goal ke liye SIP ya FD, kaun sa behtar hai?", answer: "5 saal se lambe goal ke liye equity SIP me growth zyada ho sakti hai lekin risk bhi hai. 1-3 saal ke goal ke liye FD ya liquid fund zyada surakshit mana jata hai kyunki paisa samay par chahiye hota hai." }
+],
     relatedCalculators: [
       { name: 'SIP Calculator', url: '/calculators/sip-calculator', description: 'Calculate mutual fund SIP returns' },
       { name: 'Retirement Calculator', url: '/calculators/retirement-calculator', description: 'Plan your FIRE number' },
@@ -273,7 +275,7 @@ export const FinancialGoalCalculator: React.FC = () => {
               Your Goal Blueprint
             </h2>
 
-            <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 border-2 border-blue-100">
+            <div className="bg-gradient-to-br from-blue-50 to-blue-50 rounded-2xl p-6 border-2 border-blue-100">
               <div className="space-y-4">
                 <div className="bg-white rounded-xl p-5 shadow-sm border border-blue-50">
                   <p className="text-sm text-gray-600 mb-1">Required Monthly SIP (Year 1)</p>

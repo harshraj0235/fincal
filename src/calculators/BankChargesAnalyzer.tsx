@@ -171,7 +171,7 @@ export const BankChargesAnalyzer: React.FC = () => {
         tags={["bank charges", "minimum balance penalty", "ATM fees", "banking costs", "hidden charges", "bank comparison"]}
       />
 
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+      <div className="min-h-screen bg-gradient-to-br from-blue-50 to-blue-100">
         {/* Header Section */}
         <div className="bg-white shadow-lg">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
@@ -298,7 +298,7 @@ export const BankChargesAnalyzer: React.FC = () => {
                 {/* Analyze Button */}
                 <button
                   onClick={handleAnalyze}
-                  className="w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-3 px-6 rounded-lg font-semibold hover:from-blue-700 hover:to-indigo-700 transition-all duration-200 flex items-center justify-center"
+                  className="w-full bg-gradient-to-r from-blue-600 to-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:from-blue-700 hover:to-blue-700 transition-all duration-200 flex items-center justify-center"
                 >
                   <IndianRupee className="w-5 h-5 mr-2" />
                   Analyze Charges
@@ -460,8 +460,8 @@ export const BankChargesAnalyzer: React.FC = () => {
               </div>
 
               <div className="text-center">
-                <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Shield className="w-6 h-6 text-purple-600" />
+                <div className="w-12 h-12 bg-sky-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Shield className="w-6 h-6 text-sky-600" />
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">Make Informed Decisions</h3>
                 <p className="text-gray-600">
@@ -557,6 +557,8 @@ export const BankChargesAnalyzer: React.FC = () => {
           </div>
         </div>
       </div>
+
+      <section data-batch3="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">Hindi me aam sawal</h2><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Bank charges zyada kat rahe hain to kya karein?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Pehle statement me har charge ki date aur reason note karein, phir bank ki charges list se milayein. Galat charge lage to branch ya grievance portal par written complaint karein aur complaint number sambhal kar rakhein.</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Minimum balance na rakhne par kitna charge lagta hai?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Ye bank, account type aur sheher par nirbhar karta hai, isliye ek fixed rakam nahi hoti. Apne account ke schedule of charges me minimum balance aur penalty dono check karein, phir upar calculator me apna average balance daal kar andaza lagayein.</p></div></div></section>
     </>
   );
 };

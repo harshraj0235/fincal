@@ -17,7 +17,9 @@ const FAQ_DATA = [
   { question: "What are the common TDS rates in 2026-2027?", answer: "Common rates include: 10% on Professional/Technical fees (Sec 194J), 10% on Rent above ₹50K (Sec 194-I), 10% on FD Interest (Sec 194A), 2% on Commission (Sec 194H), 1% on Contractors (Sec 194C), and 1% on Crypto transfers (Sec 194S)." },
   { question: "What happens if I don't provide my PAN?", answer: "If you do not provide your Permanent Account Number (PAN) to the deductor, TDS will be deducted at a flat penal rate of 20% (or higher, depending on the section), instead of the standard 5% or 10%." },
   { question: "Can I claim a refund for TDS deducted?", answer: "Yes! TDS is not a final tax, but rather an advance tax. When you file your Income Tax Return (ITR), if your total tax liability is less than the TDS already deducted, the Income Tax Department will refund the excess amount to your bank account." },
-  { question: "What is Form 16 and Form 16A?", answer: "These are TDS certificates issued by the deductor. Form 16 is specifically for TDS on Salary, issued annually by employers. Form 16A is for TDS on all other payments (like FD interest, rent, professional fees), usually issued quarterly." }
+  { question: "What is Form 16 and Form 16A?", answer: "These are TDS certificates issued by the deductor. Form 16 is specifically for TDS on Salary, issued annually by employers. Form 16A is for TDS on all other payments (like FD interest, rent, professional fees), usually issued quarterly." },
+  { question: "Salary par TDS zyada kat gaya to refund kaise milega?", answer: "ITR bharte samay sahi income aur deductions dikhayein, zyada kata TDS refund ke roop me bank account me aata hai. Form 16 aur AIS me kata TDS milana zaroor check karein." },
+  { question: "FD ke byaj par TDS kab katata hai?", answer: "Bank FD byaj ek seema se zyada hone par TDS kaat sakta hai, seema aur dar samay ke saath badalti hai. Agar aapki kul income tax ke dayre me nahi hai to Form 15G/15H dekar TDS rukwa sakte hain." }
 ];
 
 export const TdsCalculator: React.FC = () => {
@@ -208,7 +210,7 @@ export const TdsCalculator: React.FC = () => {
           {/* ===== RESULTS ===== */}
           <div className="w-full md:w-1/2">
             <div className="bg-white border border-gray-200 rounded-lg shadow-md flex flex-col h-full overflow-hidden">
-              <div className="bg-gradient-to-r from-blue-700 to-indigo-800 p-6 text-white text-center">
+              <div className="bg-gradient-to-r from-blue-700 to-blue-800 p-6 text-white text-center">
                 <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-blue-200">Net Amount You Receive</h2>
                 <div className="text-4xl font-black mb-1">
                   ₹{fmtNum(netAmount)}

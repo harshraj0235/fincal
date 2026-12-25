@@ -175,15 +175,15 @@ export const PersonalLoanCalculator: React.FC = () => {
       />
 
       <style>{`
-        .plc { --plc-accent: #7c3aed; font-family: 'Inter', sans-serif; }
+        .plc { --plc-accent: #0284c7; font-family: 'Inter', sans-serif; }
         .plc-glass { background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border: 1px solid rgba(0,0,0,0.06); border-radius: 24px; box-shadow: 0 8px 32px rgba(0,0,0,0.04); }
-        .plc-hero { background: linear-gradient(135deg, #2e1065 0%, #4c1d95 30%, #6d28d9 60%, #8b5cf6 100%); }
+        .plc-hero { background: linear-gradient(135deg, #2e1065 0%, #4c1d95 30%, #6d28d9 60%, #0ea5e9 100%); }
         .plc-slider { -webkit-appearance: none; width: 100%; height: 6px; border-radius: 8px; outline: none; }
-        .plc-slider::-webkit-slider-track { background: linear-gradient(90deg, #ddd6fe, #7c3aed); border-radius: 8px; }
-        .plc-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: white; border: 3px solid #7c3aed; box-shadow: 0 2px 8px rgba(124,58,237,0.3); cursor: pointer; }
+        .plc-slider::-webkit-slider-track { background: linear-gradient(90deg, #ddd6fe, #0284c7); border-radius: 8px; }
+        .plc-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: white; border: 3px solid #0284c7; box-shadow: 0 2px 8px rgba(124,58,237,0.3); cursor: pointer; }
         .plc-slider::-webkit-slider-thumb:hover { transform: scale(1.15); }
         .plc-input { width: 120px; padding: 8px 12px; border: 1.5px solid #e2e8f0; border-radius: 10px; font-size: 14px; font-weight: 700; color: #1e293b; text-align: right; outline: none; }
-        .plc-input:focus { border-color: #7c3aed; box-shadow: 0 0 0 3px rgba(124,58,237,0.1); }
+        .plc-input:focus { border-color: #0284c7; box-shadow: 0 0 0 3px rgba(124,58,237,0.1); }
         .plc-stat { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; transition: all 0.2s; }
         .plc-stat:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
         .plc-table th { padding: 12px 16px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #94a3b8; }
@@ -198,11 +198,11 @@ export const PersonalLoanCalculator: React.FC = () => {
         {/* Breadcrumbs */}
         <nav className="max-w-6xl mx-auto px-4 pt-6 pb-3" aria-label="Breadcrumb">
           <ol className="flex items-center gap-2 text-sm">
-            <li><Link href="/" className="text-slate-400 hover:text-violet-700">Home</Link></li>
+            <li><Link href="/" className="text-slate-400 hover:text-blue-700">Home</Link></li>
             <li className="text-slate-300">/</li>
-            <li><Link href="/calculators" className="text-slate-400 hover:text-violet-700">Calculators</Link></li>
+            <li><Link href="/calculators" className="text-slate-400 hover:text-blue-700">Calculators</Link></li>
             <li className="text-slate-300">/</li>
-            <li className="text-violet-700 font-semibold">Personal Loan Calculator</li>
+            <li className="text-blue-700 font-semibold">Personal Loan Calculator</li>
           </ol>
         </nav>
 
@@ -211,7 +211,7 @@ export const PersonalLoanCalculator: React.FC = () => {
           <div className="max-w-6xl mx-auto text-center">
             <div className="plc-badge bg-white/10 text-white/90 mb-4 mx-auto w-fit">💳 Indicative rates — verify with lender (Dec 2026) — Latest Personal Loan Rates</div>
             <h1 className="text-3xl md:text-5xl font-black mb-4">Personal Loan EMI Calculator India 2026</h1>
-            <p className="text-lg md:text-xl text-violet-200 max-w-3xl mx-auto leading-relaxed font-medium">
+            <p className="text-lg md:text-xl text-blue-200 max-w-3xl mx-auto leading-relaxed font-medium">
               Calculate EMI for wedding, medical, debt consolidation & emergency loans.
               Income-based eligibility check. SBI, HDFC, ICICI, Bajaj latest rates.
             </p>
@@ -231,7 +231,7 @@ export const PersonalLoanCalculator: React.FC = () => {
             <div className="flex flex-wrap gap-2">
               {PRESETS.map((p, i) => (
                 <button key={i} onClick={() => applyPreset(p, i)}
-                  className={`px-4 py-2.5 rounded-xl border text-sm font-semibold transition-all ${activePreset === i ? 'bg-violet-50 border-violet-500 text-violet-700' : 'bg-white border-slate-200 text-slate-600 hover:border-violet-400'}`}>
+                  className={`px-4 py-2.5 rounded-xl border text-sm font-semibold transition-all ${activePreset === i ? 'bg-blue-50 border-blue-500 text-blue-700' : 'bg-white border-slate-200 text-slate-600 hover:border-blue-400'}`}>
                   <span className="mr-1">{p.icon}</span> {p.name}
                 </button>
               ))}
@@ -246,13 +246,13 @@ export const PersonalLoanCalculator: React.FC = () => {
           <div className="mt-12">
             <div className="plc-glass p-8">
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
-                <h2 className="text-xl font-black text-slate-900 flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-violet-600"></span> Amortization Schedule</h2>
+                <h2 className="text-xl font-black text-slate-900 flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-blue-600"></span> Amortization Schedule</h2>
                 <div className="flex items-center gap-3">
                   <div className="flex bg-slate-100 rounded-lg p-0.5">
-                    <button onClick={() => setAmortView('yearly')} className={`px-4 py-2 rounded-md text-xs font-bold ${amortView === 'yearly' ? 'bg-white text-violet-700 shadow-sm' : 'text-slate-500'}`}>Yearly</button>
-                    <button onClick={() => setAmortView('monthly')} className={`px-4 py-2 rounded-md text-xs font-bold ${amortView === 'monthly' ? 'bg-white text-violet-700 shadow-sm' : 'text-slate-500'}`}>Monthly</button>
+                    <button onClick={() => setAmortView('yearly')} className={`px-4 py-2 rounded-md text-xs font-bold ${amortView === 'yearly' ? 'bg-white text-blue-700 shadow-sm' : 'text-slate-500'}`}>Yearly</button>
+                    <button onClick={() => setAmortView('monthly')} className={`px-4 py-2 rounded-md text-xs font-bold ${amortView === 'monthly' ? 'bg-white text-blue-700 shadow-sm' : 'text-slate-500'}`}>Monthly</button>
                   </div>
-                  <button onClick={() => setShowAmortization(!showAmortization)} className="px-4 py-2 bg-violet-50 text-violet-700 rounded-lg text-xs font-bold hover:bg-violet-100">{showAmortization ? 'Collapse' : 'Expand'}</button>
+                  <button onClick={() => setShowAmortization(!showAmortization)} className="px-4 py-2 bg-blue-50 text-blue-700 rounded-lg text-xs font-bold hover:bg-blue-100">{showAmortization ? 'Collapse' : 'Expand'}</button>
                 </div>
               </div>
               <div className="overflow-x-auto">
@@ -298,7 +298,7 @@ export const PersonalLoanCalculator: React.FC = () => {
                 );
               })()}
 
-              {!showAmortization && <div className="text-center mt-6"><button onClick={() => setShowAmortization(true)} className="text-xs font-black text-violet-600 uppercase hover:text-violet-800">View Full Schedule →</button></div>}
+              {!showAmortization && <div className="text-center mt-6"><button onClick={() => setShowAmortization(true)} className="text-xs font-black text-blue-600 uppercase hover:text-blue-800">View Full Schedule →</button></div>}
             </div>
           </div>
 
@@ -311,7 +311,7 @@ export const PersonalLoanCalculator: React.FC = () => {
                   <thead><tr className="border-b-2 border-slate-100"><th>Lender</th><th>Rate (%)</th><th>Max Amount</th><th>Max Tenure</th><th>Processing</th></tr></thead>
                   <tbody className="divide-y divide-slate-50">
                     {BANK_RATES.map((b, i) => (
-                      <tr key={i}><td className="font-bold text-slate-800 whitespace-nowrap">{b.bank}</td><td className="text-violet-700 font-bold">{b.rate}</td><td className="text-slate-600">{b.maxAmount}</td><td className="text-slate-600">{b.maxTenure}</td><td className="text-slate-600">{b.processing}</td></tr>
+                      <tr key={i}><td className="font-bold text-slate-800 whitespace-nowrap">{b.bank}</td><td className="text-blue-700 font-bold">{b.rate}</td><td className="text-slate-600">{b.maxAmount}</td><td className="text-slate-600">{b.maxTenure}</td><td className="text-slate-600">{b.processing}</td></tr>
                     ))}
                   </tbody>
                 </table>
@@ -321,9 +321,9 @@ export const PersonalLoanCalculator: React.FC = () => {
           </div>
 
           {/* SEO Content & Expert Guide (Massive SEO Value) */}
-          <div className="mt-20 border-t-2 border-violet-100 pt-16">
+          <div className="mt-20 border-t-2 border-blue-100 pt-16">
             <div className="flex items-center gap-3 mb-10">
-              <div className="w-12 h-12 rounded-[20px] bg-violet-600 flex items-center justify-center shadow-lg shadow-violet-200">
+              <div className="w-12 h-12 rounded-[20px] bg-blue-600 flex items-center justify-center shadow-lg shadow-blue-200">
                 <span className="text-2xl">💸</span>
               </div>
               <div>
@@ -355,7 +355,7 @@ export const PersonalLoanCalculator: React.FC = () => {
                           </thead>
                           <tbody className="divide-y divide-slate-50">
                             <tr><td className="px-4 py-4 font-black text-emerald-600">750 - 900</td><td className="px-4 py-4">10.50%</td><td className="px-4 py-4 text-slate-900">₹1,44,817</td></tr>
-                            <tr><td className="px-4 py-4 text-indigo-600">700 - 749</td><td className="px-4 py-4">12.50%</td><td className="px-4 py-4 text-slate-900">₹1,74,842</td></tr>
+                            <tr><td className="px-4 py-4 text-blue-600">700 - 749</td><td className="px-4 py-4">12.50%</td><td className="px-4 py-4 text-slate-900">₹1,74,842</td></tr>
                             <tr><td className="px-4 py-4 text-amber-600">650 - 699</td><td className="px-4 py-4">15.00%</td><td className="px-4 py-4 text-slate-900">₹2,13,698</td></tr>
                             <tr><td className="px-4 py-4 text-rose-500 font-black">Below 650</td><td className="px-4 py-4">20.00%+</td><td className="px-4 py-4 text-slate-900">Rejected / ₹2,94,000+</td></tr>
                           </tbody>
@@ -381,8 +381,8 @@ export const PersonalLoanCalculator: React.FC = () => {
                          <span className="w-6 h-6 rounded-full bg-slate-100 flex items-center justify-center flex-shrink-0 text-xs font-black text-emerald-600">✓</span>
                          <span><strong>Personal Loan (12% p.a.):</strong> Take a 3-year personal loan. Your EMI is fixed at ₹9,964. Total interest paid is just ₹58,715.</span>
                        </li>
-                       <li className="flex gap-4 p-4 bg-violet-50 rounded-2xl border border-violet-100 mt-4">
-                         <span className="text-violet-900 font-black text-sm">Net Savings: ₹3,91,285 in Interest!</span>
+                       <li className="flex gap-4 p-4 bg-blue-50 rounded-2xl border border-blue-100 mt-4">
+                         <span className="text-blue-900 font-black text-sm">Net Savings: ₹3,91,285 in Interest!</span>
                        </li>
                    </ul>
                 </div>
@@ -394,8 +394,8 @@ export const PersonalLoanCalculator: React.FC = () => {
             <h2 className="text-xl font-black text-slate-900 mb-6">Related Calculators</h2>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
               {contentData.relatedCalculators.map((c, i) => (
-                <Link key={i} href={c.url} className="plc-glass p-5 hover:shadow-lg hover:border-violet-200 transition-all group">
-                  <h3 className="font-bold text-slate-900 group-hover:text-violet-700 transition-colors mb-1">{c.name}</h3>
+                <Link key={i} href={c.url} className="plc-glass p-5 hover:shadow-lg hover:border-blue-200 transition-all group">
+                  <h3 className="font-bold text-slate-900 group-hover:text-blue-700 transition-colors mb-1">{c.name}</h3>
                   <p className="text-xs text-slate-500">{c.description}</p>
                 </Link>
               ))}

@@ -182,10 +182,10 @@ export const GSTSlabCalculator: React.FC = () => {
             transition={{ duration: 0.6 }}
             className="flex items-center justify-center mb-6"
           >
-            <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
+            <div className="w-16 h-16 bg-gradient-to-r from-sky-500 to-pink-600 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
               <Layers className="w-8 h-8 text-white" />
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+            <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-sky-600 to-pink-600 bg-clip-text text-transparent">
               GST Slab Calculator
             </h1>
           </motion.div>
@@ -217,7 +217,7 @@ export const GSTSlabCalculator: React.FC = () => {
               className={`p-4 rounded-xl border-2 transition-all ${
                 selectedRate === rate.rate
                   ? getRateColor(rate.rate) + ' shadow-lg scale-105'
-                  : 'bg-white border-gray-200 hover:border-purple-300'
+                  : 'bg-white border-gray-200 hover:border-sky-300'
               }`}
             >
               <div className="text-center">
@@ -245,7 +245,7 @@ export const GSTSlabCalculator: React.FC = () => {
                 placeholder="Search by product name, HSN code, or description..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-12 pr-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-purple-500 focus:border-purple-500 transition-all"
+                className="w-full pl-12 pr-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-sky-500 focus:border-sky-500 transition-all"
               />
             </div>
 
@@ -255,7 +255,7 @@ export const GSTSlabCalculator: React.FC = () => {
               <select
                 value={selectedCategory}
                 onChange={(e) => setSelectedCategory(e.target.value)}
-                className="w-full pl-12 pr-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-purple-500 focus:border-purple-500 transition-all appearance-none"
+                className="w-full pl-12 pr-4 py-4 text-lg border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-sky-500 focus:border-sky-500 transition-all appearance-none"
               >
                 <option value="All">All Categories</option>
                 {categories.map(category => (
@@ -270,7 +270,7 @@ export const GSTSlabCalculator: React.FC = () => {
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <span className="text-sm font-semibold text-gray-600">Active Filters:</span>
               {searchTerm && (
-                <span className="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm flex items-center">
+                <span className="px-3 py-1 bg-sky-100 text-sky-800 rounded-full text-sm flex items-center">
                   Search: "{searchTerm}"
                   <button onClick={() => setSearchTerm('')} className="ml-2">×</button>
                 </span>
@@ -289,7 +289,7 @@ export const GSTSlabCalculator: React.FC = () => {
               )}
               <button
                 onClick={clearFilters}
-                className="text-sm text-purple-600 hover:text-purple-700 font-semibold underline"
+                className="text-sm text-sky-600 hover:text-sky-700 font-semibold underline"
               >
                 Clear All
               </button>
@@ -300,7 +300,7 @@ export const GSTSlabCalculator: React.FC = () => {
         {/* Results */}
         <div className="mb-6 flex items-center justify-between">
           <p className="text-gray-600">
-            Showing <span className="font-bold text-purple-600">{filteredItems.length}</span> of {gstSlabData.length} items
+            Showing <span className="font-bold text-sky-600">{filteredItems.length}</span> of {gstSlabData.length} items
           </p>
         </div>
 
@@ -314,12 +314,12 @@ export const GSTSlabCalculator: React.FC = () => {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ delay: index * 0.05 }}
-                className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 p-6 border-2 border-gray-100 hover:border-purple-300"
+                className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 p-6 border-2 border-gray-100 hover:border-sky-300"
               >
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex items-center">
-                    <Package className="w-6 h-6 text-purple-600 mr-2" />
-                    <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-1 rounded-full">
+                    <Package className="w-6 h-6 text-sky-600 mr-2" />
+                    <span className="text-xs font-semibold text-sky-600 bg-sky-50 px-2 py-1 rounded-full">
                       {item.category}
                     </span>
                   </div>
@@ -362,7 +362,7 @@ export const GSTSlabCalculator: React.FC = () => {
             </p>
             <button
               onClick={clearFilters}
-              className="px-6 py-3 bg-purple-600 text-white rounded-xl hover:bg-purple-700 transition-colors font-semibold"
+              className="px-6 py-3 bg-sky-600 text-white rounded-xl hover:bg-sky-700 transition-colors font-semibold"
             >
               Clear All Filters
             </button>
@@ -377,7 +377,7 @@ export const GSTSlabCalculator: React.FC = () => {
           className="mt-16 bg-white rounded-2xl shadow-xl p-8 border border-gray-100"
         >
           <h2 className="text-2xl font-semibold text-gray-900 flex items-center mb-6">
-            <Info className="w-6 h-6 mr-2 text-purple-600" />
+            <Info className="w-6 h-6 mr-2 text-sky-600" />
             GST Slab Calculator - FAQs
           </h2>
           <div className="space-y-6 text-sm">
@@ -426,21 +426,21 @@ export const GSTSlabCalculator: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <a
               href="https://moneycal.in/tools/gst-amount-calculator"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-sky-300 transition-colors"
             >
               <div className="font-medium text-gray-900">GST Amount Calculator</div>
               <div className="text-sm text-gray-600">Calculate GST on any amount</div>
             </a>
             <a
               href="https://moneycal.in/tools/hsn-sac-finder"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-sky-300 transition-colors"
             >
               <div className="font-medium text-gray-900">HSN/SAC Finder</div>
               <div className="text-sm text-gray-600">Find HSN/SAC codes</div>
             </a>
             <a
               href="https://moneycal.in/tools/gst-liability-calculator"
-              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 transition-colors"
+              className="p-4 bg-white rounded-lg border border-gray-200 hover:border-sky-300 transition-colors"
             >
               <div className="font-medium text-gray-900">GST Liability Calculator</div>
               <div className="text-sm text-gray-600">Calculate net GST liability</div>

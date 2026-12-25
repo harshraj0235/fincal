@@ -13,7 +13,9 @@ const FAQ_DATA = [
   { question: "How much corpus is enough for retirement in India?", answer: "A common rule of thumb is 25x to 30x of your expected annual retirement expenses. However, this depends on inflation and life expectancy. If your annual expense at retirement is ₹12 Lakhs, you need ₹3 Crores to ₹3.6 Crores." },
   { question: "What is the 4% Safe Withdrawal Rule?", answer: "The 4% rule suggests you can safely withdraw 4% of your total retirement corpus in the first year, and adjust that amount for inflation every subsequent year, without running out of money for 30 years. In India, due to higher inflation, some experts suggest a more conservative 3% or 3.5% withdrawal rate." },
   { question: "How does inflation affect my retirement corpus?", answer: "Inflation is the biggest enemy of retirement. If your monthly expenses are ₹50,000 today, at 6% inflation, you will need about ₹1.6 Lakhs per month to maintain the exact same lifestyle 20 years from now. Your corpus must be calculated based on future expenses, not today's expenses." },
-  { question: "What is FIRE?", answer: "FIRE stands for Financial Independence, Retire Early. It is a financial movement where people save and invest very aggressively (up to 50-70% of their income) in their 20s and 30s so they can retire in their 40s instead of the traditional age of 60." }
+  { question: "What is FIRE?", answer: "FIRE stands for Financial Independence, Retire Early. It is a financial movement where people save and invest very aggressively (up to 50-70% of their income) in their 20s and 30s so they can retire in their 40s instead of the traditional age of 60." },
+  { question: "Retirement ke liye kitna paisa chahiye, kaise hisaab lagayein?", answer: "Pehle aaj ka monthly kharcha likhein, use mehengai ke hisab se retirement tak badhayein, phir utne saalo ka kharcha jodein jitne saal retirement chalega. Upar calculator me umar, kharcha aur return daal kar apna number dekhein." },
+  { question: "40 saal ki umar me retirement planning shuru karna late hai kya?", answer: "Late hai lekin namumkin nahi. 40 ke baad bachat ka percent badhana padega aur kharche par control rakhna hoga. Har saal SIP badhane (step-up) se corpus tezi se badhta hai." }
 ];
 
 export const RetirementCalculator: React.FC = () => {
@@ -173,7 +175,7 @@ export const RetirementCalculator: React.FC = () => {
           {/* ===== RESULTS ===== */}
           <div className="w-full md:w-1/2">
             <div className="bg-white border border-gray-200 rounded-lg shadow-md flex flex-col h-full overflow-hidden">
-              <div className="bg-gradient-to-r from-blue-700 to-indigo-800 p-6 text-white text-center">
+              <div className="bg-gradient-to-r from-blue-700 to-blue-800 p-6 text-white text-center">
                 <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-blue-200">Required Retirement Corpus</h2>
                 <div className="text-4xl lg:text-5xl font-black mb-1 text-yellow-400">{formatCr(calculations.requiredCorpus)}</div>
                 <p className="text-blue-100 text-sm mt-2">To sustain you for {calculations.yearsInRetirement} years</p>

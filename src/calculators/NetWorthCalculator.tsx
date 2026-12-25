@@ -118,8 +118,10 @@ export const NetWorthCalculator: React.FC = () => {
       {
         question: 'Is EPF (Provident Fund) considered an asset?',
         answer: 'Absolutely! Your EPF balance is one of your strongest debt assets. You can check your current balance on the EPFO portal and add it to your \"Investments\" column.'
-      }
-    ],
+      },
+  { question: "Net worth negative hai to kya karein?", answer: "Ghabrayein nahi, pehle mehenga karz (credit card, personal loan) khatm karein aur chhota emergency fund banayein. Har 3-6 mahine me net worth dobara check karein, sudhaar dikhna chahiye." },
+  { question: "Ghar aur gaadi net worth me jodein ya nahi?", answer: "Jod sakte hain lekin asal bechne wali keemat par, kharid keemat par nahi. Saath me us par bacha loan bhi ghataein, warna net worth zyada dikhega." }
+],
     relatedCalculators: [
       { name: 'Retirement Calculator', url: '/calculators/retirement-calculator', description: 'See if your net worth is enough to retire' },
       { name: 'Debt Payoff Calculator', url: '/calculators/debt-payoff-calculator', description: 'Strategy to reduce your liabilities' },
@@ -303,21 +305,21 @@ export const NetWorthCalculator: React.FC = () => {
           </div>
 
           <div className="xl:col-span-1 space-y-6">
-            <div className="bg-gradient-to-br from-indigo-50 to-blue-50 rounded-2xl p-6 border-2 border-indigo-100 sticky top-24">
+            <div className="bg-gradient-to-br from-blue-50 to-blue-50 rounded-2xl p-6 border-2 border-blue-100 sticky top-24">
               <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center">
-                <Wallet className="w-5 h-5 mr-2 text-indigo-600" />
+                <Wallet className="w-5 h-5 mr-2 text-blue-600" />
                 Your Net Worth Summary
               </h3>
               
-              <div className="bg-white rounded-xl p-5 shadow-sm mb-4 border border-indigo-50">
+              <div className="bg-white rounded-xl p-5 shadow-sm mb-4 border border-blue-50">
                 <p className="text-sm text-gray-600 mb-1">Total Net Worth</p>
-                <p className={`text-4xl font-bold ${netWorth >= 0 ? 'text-indigo-600' : 'text-red-600'}`}>
+                <p className={`text-4xl font-bold ${netWorth >= 0 ? 'text-blue-600' : 'text-red-600'}`}>
                   {formatCurrency(netWorth)}
                 </p>
                 <p className="text-xs text-gray-500 mt-2">Assets minus Liabilities</p>
               </div>
 
-              <div className="bg-white rounded-xl p-5 shadow-sm border border-indigo-50 mb-4">
+              <div className="bg-white rounded-xl p-5 shadow-sm border border-blue-50 mb-4">
                 <div className="flex justify-between items-end mb-2">
                   <div>
                     <p className="text-sm text-gray-600 mb-1">Debt-to-Asset Ratio</p>

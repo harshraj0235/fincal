@@ -128,8 +128,10 @@ export const BudgetCalculator: React.FC = () => {
       {
         question: 'Should I include tax in my expenses?',
         answer: 'No. The 50/30/20 rule applies to post-tax income. Always enter your net take-home salary after TDS and PF deductions.'
-      }
-    ],
+      },
+  { question: "50000 salary me budget kaise banayein, kitna bachana chahiye?", answer: "50/30/20 rule se shuru karein: lagbhag 25000 zaroorat, 15000 lifestyle aur 10000 bachat/investment. Rent zyada ho to lifestyle wala hissa kam karke bachat bachayein, EMI ko zaroorat me ginein." },
+  { question: "Budget har mahine fail ho jata hai to kya karein?", answer: "Pehle ek mahina bina rok-tok kharcha track karein, phir chhote-chhote kharchon par limit lagayein. Salary aate hi bachat alag account ya SIP me bhej dein, bacha hua paisa kharch karein." }
+],
     relatedCalculators: [
       { name: 'Emergency Fund Calculator', url: '/calculators/emergency-fund-calculator', description: 'Plan safety corpus' },
       { name: 'EMI Calculator', url: '/calculators/emi-calculator', description: 'Calculate loan burden before buying' },
@@ -336,13 +338,13 @@ export const BudgetCalculator: React.FC = () => {
           </div>
 
           <div className="xl:col-span-1 space-y-6">
-            <div className="bg-gradient-to-br from-indigo-50 to-blue-50 rounded-2xl p-6 border-2 border-indigo-100 sticky top-24">
+            <div className="bg-gradient-to-br from-blue-50 to-blue-50 rounded-2xl p-6 border-2 border-blue-100 sticky top-24">
               <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center">
-                <Wallet className="w-5 h-5 mr-2 text-indigo-600" />
+                <Wallet className="w-5 h-5 mr-2 text-blue-600" />
                 Budget Summary
               </h3>
               
-              <div className="bg-white rounded-xl p-5 shadow-sm mb-6 border border-indigo-50">
+              <div className="bg-white rounded-xl p-5 shadow-sm mb-6 border border-blue-50">
                 <p className="text-sm text-gray-600 mb-1">Monthly Surplus (Available to Invest)</p>
                 <p className={`text-4xl font-bold ${surplus >= 0 ? 'text-green-600' : 'text-red-600'}`}>
                   {formatCurrency(surplus)}

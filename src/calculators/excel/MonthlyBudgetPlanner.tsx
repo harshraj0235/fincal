@@ -111,7 +111,7 @@ const MonthlyBudgetPlanner: React.FC = () => {
           
           <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
             <div className="flex items-center">
-              <TrendingUp className="h-8 w-8 text-purple-600 mr-3" />
+              <TrendingUp className="h-8 w-8 text-sky-600 mr-3" />
               <div>
                 <p className="text-sm text-gray-600">Variance</p>
                 <p className={`text-2xl font-bold ${getVariance() >= 0 ? 'text-green-600' : 'text-red-600'}`}>
@@ -220,7 +220,7 @@ const MonthlyBudgetPlanner: React.FC = () => {
             {/* Budget Analysis */}
             <div className="bg-white rounded-xl shadow-lg p-6 border border-gray-200">
               <h3 className="text-xl font-bold text-gray-800 mb-4 flex items-center">
-                <BarChart3 className="h-5 w-5 mr-2 text-purple-600" />
+                <BarChart3 className="h-5 w-5 mr-2 text-sky-600" />
                 Budget Analysis
               </h3>
               
@@ -287,6 +287,8 @@ const MonthlyBudgetPlanner: React.FC = () => {
           </p>
         </div>
       </div>
+
+      <section data-batch3="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">Hindi me aam sawal</h2><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Monthly budget planner se kharcha kaise control karein?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Har kharche ko zaroorat, lifestyle aur bachat me baantein. Mahine ke ant me dekhein kahan zyada gaya, agle mahine wahi category par limit lagayein.</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Salary aate hi pehle kya karna chahiye?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Pehle bachat aur SIP alag karein, phir EMI aur bill bharein, bache paise se kharcha karein. Isse bachat kabhi mahine ke ant par nirbhar nahi rehti.</p></div></div></section>
     </div>
   );
 };

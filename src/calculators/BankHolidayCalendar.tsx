@@ -13,7 +13,9 @@ const FAQ_DATA = [
   { question: "Are bank holidays the same across all states in India?", answer: "No, bank holidays vary across states in India. While national holidays like Republic Day, Independence Day, and Gandhi Jayanti are observed nationwide, many holidays are state-specific based on local festivals and events (e.g., Ganesh Chaturthi in Maharashtra or Durga Puja in West Bengal)." },
   { question: "Are weekends considered bank holidays in India?", answer: "All Sundays are bank holidays. For Saturdays, banks in India are closed on the second and fourth Saturdays of every month. Banks are open on the first, third, and fifth (if applicable) Saturdays of the month." },
   { question: "Will NEFT and RTGS work on bank holidays?", answer: "Yes! NEFT and RTGS are now available 24x7x365. You can transfer money online anytime, even on Sundays, National Holidays, and RBI holidays. UPI and IMPS also work 24/7." },
-  { question: "Do private banks like HDFC, ICICI, and Axis observe the same holidays as SBI?", answer: "Yes, all scheduled commercial banks (including private banks, PSU banks like SBI, and regional rural banks) follow the holiday list mandated by the Reserve Bank of India (RBI) and their respective State Governments." }
+  { question: "Do private banks like HDFC, ICICI, and Axis observe the same holidays as SBI?", answer: "Yes, all scheduled commercial banks (including private banks, PSU banks like SBI, and regional rural banks) follow the holiday list mandated by the Reserve Bank of India (RBI) and their respective State Governments." },
+  { question: "Bank holiday par NEFT aur UPI chalega kya?", answer: "UPI aam taur par holiday par bhi chalta hai. NEFT ab 24x7 available hai, lekin cheque clearing aur branch wale kaam holiday par nahi hote, isliye bade kaam pehle plan karein." },
+  { question: "RBI bank holiday list state ke hisab se alag kyun hoti hai?", answer: "Kuch tyohar sirf kuch states me manaye jate hain, isliye holiday list state-wise alag hoti hai. Apni branch wale state ki list hi dekhein, dusre state ki nahi." }
 ];
 
 interface Holiday {
@@ -107,7 +109,7 @@ export const BankHolidayCalendar: React.FC = () => {
                     <td className="p-4 whitespace-nowrap text-gray-600">{h.day}</td>
                     <td className="p-4 font-bold text-blue-900">{h.name}</td>
                     <td className="p-4">
-                      <span className={`px-2 py-1 text-xs font-bold rounded-full ${h.type === 'National' ? 'bg-green-100 text-green-800' : h.type === 'RBI' ? 'bg-purple-100 text-purple-800' : 'bg-orange-100 text-orange-800'}`}>
+                      <span className={`px-2 py-1 text-xs font-bold rounded-full ${h.type === 'National' ? 'bg-green-100 text-green-800' : h.type === 'RBI' ? 'bg-sky-100 text-sky-800' : 'bg-orange-100 text-orange-800'}`}>
                         {h.type}
                       </span>
                     </td>

@@ -41,7 +41,7 @@ const EducationLoanCalculator: React.FC = () => {
   return (
     <div className="max-w-4xl mx-auto">
       <div className="text-center mb-8">
-        <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-purple-500 to-indigo-600 rounded-2xl mb-4 shadow-lg">
+        <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-sky-500 to-blue-600 rounded-2xl mb-4 shadow-lg">
           <GraduationCap className="w-8 h-8 text-white" />
         </div>
         <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Education Loan EMI Calculator</h2>
@@ -51,51 +51,51 @@ const EducationLoanCalculator: React.FC = () => {
       <div className="grid md:grid-cols-2 gap-6">
         {/* Inputs */}
         <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 space-y-5">
-          <h3 className="font-semibold text-gray-900 flex items-center gap-2"><Calculator className="w-5 h-5 text-purple-500" /> Loan Details</h3>
+          <h3 className="font-semibold text-gray-900 flex items-center gap-2"><Calculator className="w-5 h-5 text-sky-500" /> Loan Details</h3>
 
           <div>
             <label className="flex justify-between text-sm font-medium text-gray-700 mb-1">
-              <span>Loan Amount</span><span className="text-purple-600">{formatCurrency(loanAmount)}</span>
+              <span>Loan Amount</span><span className="text-sky-600">{formatCurrency(loanAmount)}</span>
             </label>
             <input type="range" min={100000} max={5000000} step={50000} value={loanAmount} onChange={e => setLoanAmount(+e.target.value)}
-              className="w-full h-2 bg-purple-100 rounded-lg appearance-none cursor-pointer accent-purple-600" />
+              className="w-full h-2 bg-sky-100 rounded-lg appearance-none cursor-pointer accent-sky-600" />
             <div className="flex justify-between text-xs text-gray-400 mt-1"><span>₹1L</span><span>₹50L</span></div>
           </div>
 
           <div>
             <label className="flex justify-between text-sm font-medium text-gray-700 mb-1">
-              <span>Interest Rate (% p.a.)</span><span className="text-purple-600">{interestRate}%</span>
+              <span>Interest Rate (% p.a.)</span><span className="text-sky-600">{interestRate}%</span>
             </label>
             <input type="range" min={5} max={15} step={0.1} value={interestRate} onChange={e => setInterestRate(+e.target.value)}
-              className="w-full h-2 bg-purple-100 rounded-lg appearance-none cursor-pointer accent-purple-600" />
+              className="w-full h-2 bg-sky-100 rounded-lg appearance-none cursor-pointer accent-sky-600" />
             <div className="flex justify-between text-xs text-gray-400 mt-1"><span>5%</span><span>15%</span></div>
           </div>
 
           <div>
             <label className="flex justify-between text-sm font-medium text-gray-700 mb-1">
-              <span>Repayment Tenure</span><span className="text-purple-600">{tenure} years</span>
+              <span>Repayment Tenure</span><span className="text-sky-600">{tenure} years</span>
             </label>
             <input type="range" min={1} max={15} step={1} value={tenure} onChange={e => setTenure(+e.target.value)}
-              className="w-full h-2 bg-purple-100 rounded-lg appearance-none cursor-pointer accent-purple-600" />
+              className="w-full h-2 bg-sky-100 rounded-lg appearance-none cursor-pointer accent-sky-600" />
             <div className="flex justify-between text-xs text-gray-400 mt-1"><span>1 yr</span><span>15 yrs</span></div>
           </div>
 
           <div>
             <label className="flex justify-between text-sm font-medium text-gray-700 mb-1">
-              <span>Moratorium Period</span><span className="text-purple-600">{moratorium} year{moratorium > 1 ? 's' : ''}</span>
+              <span>Moratorium Period</span><span className="text-sky-600">{moratorium} year{moratorium > 1 ? 's' : ''}</span>
             </label>
             <input type="range" min={0} max={5} step={1} value={moratorium} onChange={e => setMoratorium(+e.target.value)}
-              className="w-full h-2 bg-purple-100 rounded-lg appearance-none cursor-pointer accent-purple-600" />
+              className="w-full h-2 bg-sky-100 rounded-lg appearance-none cursor-pointer accent-sky-600" />
             <div className="flex justify-between text-xs text-gray-400 mt-1"><span>0 yr</span><span>5 yrs</span></div>
           </div>
         </div>
 
         {/* Results */}
         <div className="space-y-4">
-          <div className="bg-gradient-to-br from-purple-600 to-indigo-700 rounded-2xl p-6 text-white shadow-lg">
-            <p className="text-purple-200 text-sm mb-1">Monthly EMI</p>
+          <div className="bg-gradient-to-br from-sky-600 to-blue-700 rounded-2xl p-6 text-white shadow-lg">
+            <p className="text-sky-200 text-sm mb-1">Monthly EMI</p>
             <p className="text-3xl font-bold">{formatCurrency(results.emi)}</p>
-            <p className="text-purple-200 text-xs mt-1">After {moratorium}-year moratorium period</p>
+            <p className="text-sky-200 text-xs mt-1">After {moratorium}-year moratorium period</p>
           </div>
 
           <div className="grid grid-cols-2 gap-3">

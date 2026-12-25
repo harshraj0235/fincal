@@ -255,7 +255,7 @@ export const CapitalGainsTaxCalculator: React.FC = () => {
           {/* ===== RESULTS ===== */}
           <div className="w-full md:w-1/2">
             <div className="bg-white border border-gray-200 rounded-lg shadow-md flex flex-col h-full overflow-hidden">
-              <div className="bg-gradient-to-r from-blue-700 to-indigo-800 p-6 text-white text-center relative">
+              <div className="bg-gradient-to-r from-blue-700 to-blue-800 p-6 text-white text-center relative">
                 <span className="absolute top-4 right-4 bg-white/20 text-xs px-2 py-1 rounded font-bold uppercase">
                   {calculations.isLongTerm ? 'LTCG' : 'STCG'}
                 </span>

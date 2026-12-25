@@ -152,10 +152,10 @@ export const ReverseGSTCalculator: React.FC = () => {
             transition={{ duration: 0.6 }}
             className="flex items-center justify-center mb-6"
           >
-            <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
+            <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
               <RotateCcw className="w-8 h-8 text-white" />
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+            <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 to-blue-600 bg-clip-text text-transparent">
               Reverse GST Calculator
             </h2>
           </motion.div>
@@ -336,7 +336,7 @@ export const ReverseGSTCalculator: React.FC = () => {
             {result && (
               <>
                 {/* Main Result Card */}
-                <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl shadow-xl p-8 border border-blue-200">
+                <div className="bg-gradient-to-br from-blue-50 to-blue-50 rounded-2xl shadow-xl p-8 border border-blue-200">
                   <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center">
                     <BarChart3 className="w-6 h-6 mr-3 text-blue-600" />
                     Calculation Results
@@ -353,7 +353,7 @@ export const ReverseGSTCalculator: React.FC = () => {
                       <span className="text-xl font-bold text-blue-600">{result.gstRate}%</span>
                     </div>
                     
-                    <div className="flex justify-between items-center p-4 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl shadow-lg">
+                    <div className="flex justify-between items-center p-4 bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl shadow-lg">
                       <span className="font-bold text-white text-lg">Base Amount (Before GST):</span>
                       <span className="text-2xl font-bold text-white">{formatCurrency(result.baseAmount)}</span>
                     </div>
@@ -375,9 +375,9 @@ export const ReverseGSTCalculator: React.FC = () => {
                         </div>
                       </>
                     ) : (
-                      <div className="flex justify-between items-center p-4 bg-purple-100 rounded-xl shadow-sm">
-                        <span className="font-semibold text-purple-800">IGST:</span>
-                        <span className="text-xl font-bold text-purple-800">{formatCurrency(result.igst)}</span>
+                      <div className="flex justify-between items-center p-4 bg-sky-100 rounded-xl shadow-sm">
+                        <span className="font-semibold text-sky-800">IGST:</span>
+                        <span className="text-xl font-bold text-sky-800">{formatCurrency(result.igst)}</span>
                       </div>
                     )}
                   </div>
@@ -534,6 +534,8 @@ export const ReverseGSTCalculator: React.FC = () => {
           </div>
         </motion.div>
       </div>
+
+      <section data-batch3="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">Hindi me aam sawal</h2><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">GST samet 11800 me asal keemat aur GST kitna hai?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">18% GST par asal keemat 11800 ko 1.18 se bhaag dene par 10000 hogi aur GST 1800 hoga. Upar total amount aur GST rate daalte hi dono alag-alag dikh jayenge.</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Reverse GST kab use hota hai?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Jab bill me sirf GST samet total diya ho aur aapko base price aur GST alag karna ho, tab reverse GST use hota hai. Ye invoice, ITC aur hisaab milane me kaam aata hai.</p></div></div></section>
     </>
   );
 };
