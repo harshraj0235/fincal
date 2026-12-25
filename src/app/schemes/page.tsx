@@ -130,6 +130,7 @@ export default function SchemesPage() {
         <ul className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {schemes.map((s) => (
             <li key={s.slug} className="group flex flex-col rounded-3xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-lg">
+              <Link href={`/government-schemes/${s.slug}/`} aria-label={s.titleHindi || s.title}><img src={`/images/schemes/${s.slug}.svg`} alt={`${s.titleHindi || s.title} — पात्रता, लाभ, आवेदन`} width={1200} height={675} loading="lazy" className="mb-4 aspect-video w-full rounded-2xl object-cover" /></Link>
               <div className="flex items-center justify-between gap-2">
                 <span className="rounded-full bg-blue-50 px-3 py-1 text-[11px] font-black uppercase tracking-wide text-blue-700">
                   {s.categoryHindi || s.category}

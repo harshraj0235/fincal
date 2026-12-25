@@ -2,57 +2,72 @@ import React from 'react';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import GovernmentSchemePostClient from '../../government-scheme-post/GovernmentSchemePostClient';
-
 import { governmentSchemes } from '@/data/governmentSchemesData';
+import { schemeGuideUpdates } from '@/data/schemeGuideUpdates';
+
+const BASE = 'https://moneycal.in';
+const clean = (s: string) => (s || '').replace(/\s*2025\s*/g, ' ').replace(/\s+/g, ' ').trim();
+
+function getScheme(slug: string) {
+  const base: any = governmentSchemes.find((s: any) => s.slug === slug);
+  if (!base) return null;
+  const upd = schemeGuideUpdates[slug] || {};
+  return { ...base, ...upd, coverImage: `/images/schemes/${slug}.svg` };
+}
 
 export async function generateStaticParams() {
-  return governmentSchemes.map((scheme: any) => ({
-    slug: scheme.slug,
-  }));
+  const seen = new Set<string>();
+  return governmentSchemes
+    .filter((s: any) => (seen.has(s.slug) ? false : (seen.add(s.slug), true)))
+    .map((scheme: any) => ({ slug: scheme.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const resolvedParams = await params;
-  const scheme = governmentSchemes.find((s: any) => s.slug === resolvedParams.slug);
-  
-  if (!scheme) {
-    return { title: 'Scheme Not Found | MoneyCal' };
-  }
-
-  const title = `${scheme.title} | Government Schemes`;
-  const description = (scheme.excerpt || scheme.title || '').substring(0, 160);
-  const url = `https://moneycal.in/government-schemes/${scheme.slug}/`;
-
+  const { slug } = await params;
+  const scheme = getScheme(slug);
+  if (!scheme) return { title: 'Scheme Not Found | MoneyCal' };
+  const title = `${clean(scheme.titleHindi || scheme.title)} — पात्रता, लाभ, आवेदन कैसे करें (Dec 2026 अपडेट)`;
+  const description = `${clean(scheme.excerptHindi || scheme.excerpt || '')} पात्रता, दस्तावेज़, आवेदन प्रक्रिया और official link के साथ पूरी Hindi guide।`.substring(0, 300);
+  const url = `${BASE}/government-schemes/${scheme.slug}/`;
+  const image = `${BASE}/images/schemes/${scheme.slug}.svg`;
   return {
-    title,
-    description,
+    title, description,
+    keywords: [...(scheme.keywords || []), `${clean(scheme.titleHindi || scheme.title)} पात्रता`, 'sarkari yojana hindi', 'government scheme apply online'].slice(0, 15),
     alternates: { canonical: url },
-    openGraph: {
-      title,
-      description,
-      url,
-      siteName: 'MoneyCal India',
-      locale: 'en_IN',
-      type: 'article',
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title,
-      description,
-    }
+    openGraph: { title, description, url, siteName: 'MoneyCal India', locale: 'hi_IN', type: 'article', images: [{ url: image, width: 1200, height: 675, alt: clean(scheme.titleHindi || scheme.title) }] },
+    twitter: { card: 'summary_large_image', title, description, images: [image] },
   };
 }
 
 export default async function GovernmentSchemePostPage({ params }: { params: Promise<{ slug: string }> }) {
-  const resolvedParams = await params;
-  const scheme = governmentSchemes.find((s: any) => s.slug === resolvedParams.slug);
-  
-  if (!scheme) {
-    notFound();
-  }
-
+  const { slug } = await params;
+  const scheme = getScheme(slug);
+  if (!scheme) notFound();
   const related = governmentSchemes
     .filter((s: any) => s.slug !== scheme.slug && s.category === scheme.category)
-    .slice(0, 3);
-  return <GovernmentSchemePostClient initialScheme={scheme} related={related} />;
+    .slice(0, 3)
+    .map((s: any) => ({ ...s, coverImage: `/images/schemes/${s.slug}.svg` }));
+  const url = `${BASE}/government-schemes/${scheme.slug}/`;
+  const faqs = scheme.faqSchema?.length ? scheme.faqSchema : [
+    { question: `${clean(scheme.titleHindi || scheme.title)} का लाभ किसे मिलेगा?`, answer: (scheme.eligibility || []).slice(0, 3).join(' ') || 'पात्रता की पूरी जानकारी ऊपर guide में दी गई है, अंतिम पुष्टि official portal पर करें।' },
+    { question: 'आवेदन कैसे करें?', answer: (scheme.applicationProcess || []).slice(0, 3).join(' ') || 'Official website से आवेदन करें, किसी agent को पैसे न दें।' },
+    { question: 'कौन से दस्तावेज़ लगेंगे?', answer: (scheme.documents || []).slice(0, 5).join(', ') || 'Aadhaar और bank details आमतौर पर ज़रूरी होते हैं।' },
+  ];
+  const jsonLd = [
+    { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clean(scheme.titleHindi || scheme.title), description: clean(scheme.excerptHindi || scheme.excerpt || ''), image: [`${BASE}/images/schemes/${scheme.slug}.svg`], datePublished: scheme.launchDate || scheme.lastUpdated, dateModified: scheme.lastUpdated || '2026-12-25', author: { '@type': 'Person', name: 'Harsh Raj', url: BASE }, publisher: { '@type': 'Organization', name: 'MoneyCal India', url: BASE }, mainEntityOfPage: url, articleSection: scheme.categoryHindi || scheme.category, inLanguage: 'hi-IN' },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f: any) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: BASE + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Sarkari Yojana', item: BASE + '/schemes/' },
+      { '@type': 'ListItem', position: 3, name: clean(scheme.titleHindi || scheme.title), item: url },
+    ] },
+  ];
+  return (
+    <>
+      {jsonLd.map((s, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
+      ))}
+      <GovernmentSchemePostClient initialScheme={{ ...scheme, faqSchema: faqs }} related={related} />
+    </>
+  );
 }

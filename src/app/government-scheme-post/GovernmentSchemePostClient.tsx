@@ -143,7 +143,7 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
     '@type': 'Article',
     headline: scheme.title,
     description: scheme.seoDescription,
-    image: scheme.coverImage,
+    image: scheme.coverImage?.startsWith('/') ? baseUrl + scheme.coverImage : scheme.coverImage,
     datePublished: publishDate,
     dateModified: freshDateISO,
     author: { '@type': 'Person', name: author.name },
@@ -217,6 +217,26 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
               <li className="font-medium text-slate-900 truncate max-w-[150px]">{scheme.titleHindi}</li>
             </ol>
           </nav>
+
+
+          {/* Guide quick-facts box */}
+          <section aria-label="योजना की मुख्य जानकारी" className="mb-10 rounded-3xl border border-blue-100 bg-blue-50/60 p-6 sm:p-8">
+            <h2 className="text-xl font-black text-slate-900 mb-4">एक नज़र में: लाभ, पात्रता और आवेदन</h2>
+            <dl className="grid sm:grid-cols-2 gap-4 text-slate-700">
+              <div><dt className="font-bold text-slate-900">मुख्य लाभ</dt><dd>{scheme.benefits?.[0] || 'पूरी जानकारी नीचे guide में है'}</dd></div>
+              <div><dt className="font-bold text-slate-900">किसे मिलेगा</dt><dd>{scheme.eligibility?.[0] || scheme.targetAudience?.join(', ') || 'पात्रता नीचे देखें'}</dd></div>
+              <div><dt className="font-bold text-slate-900">स्थिति</dt><dd>{scheme.status === 'active' ? 'चालू योजना (Active)' : scheme.status} • अपडेट: {scheme.lastUpdated || 'Dec 2026'}</dd></div>
+              <div><dt className="font-bold text-slate-900">Official website</dt><dd>{scheme.officialWebsite ? <a className="text-blue-700 underline" href={scheme.officialWebsite} target="_blank" rel="noopener noreferrer">{scheme.officialWebsite}</a> : 'सरकारी portal पर पुष्टि करें'}{scheme.helpline ? ` • Helpline: ${scheme.helpline}` : ''}</dd></div>
+            </dl>
+            <nav className="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
+              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/schemes/">सभी सरकारी योजनाएँ</Link>
+              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/calculators/">Finance calculators</Link>
+              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/jobs/">Sarkari Jobs</Link>
+              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/rates/">आज के Rates</Link>
+              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/guides/">ताज़ा Finance ख़बरें</Link>
+            </nav>
+            <p className="mt-4 text-xs text-slate-500">Disclaimer: यह जानकारी समझाने के लिए है, सरकारी सूचना नहीं है। आवेदन से पहले official website पर ताज़ा नियम, तारीख और पात्रता ज़रूर check करें। किसी agent को पैसे न दें।</p>
+          </section>
 
           {(slug === 'calculate-mudra-kishor-loan-repayments-moneycal') && (
             <div className="mb-12 bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-100">

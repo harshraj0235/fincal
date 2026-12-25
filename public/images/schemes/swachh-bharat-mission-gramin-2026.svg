@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="स्वच्छ भारत मिशन ग्रामीण फेज-2 2026">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2a6b"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1120" cy="30" r="230" fill="#ffffff" opacity="0.10"/><circle cx="40" cy="660" r="190" fill="#ffffff" opacity="0.08"/>
+<text x="64" y="82" font-family="sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MoneyCal.in</text>
+<rect x="64" y="112" width="311" height="48" rx="24" fill="#ffffff" opacity="0.20"/>
+<text x="88" y="145" font-family="'Noto Sans Devanagari',sans-serif" font-size="25" font-weight="800" fill="#ffffff">ग्रामीण विकास</text>
+<text x="64" y="285" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="72" font-weight="900" fill="#ffffff">स्वच्छ भारत मिशन</text>
+<text x="64" y="377" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="72" font-weight="900" fill="#ffffff">ग्रामीण फेज-2 2026</text>
+<text x="64" y="484" font-family="'Noto Sans Devanagari',sans-serif" font-size="34" font-weight="600" fill="#e0f2fe">पात्रता • लाभ • आवेदन कैसे करें • Dec 2026 अपडेट</text>
+<rect x="64" y="545" width="280" height="66" rx="33" fill="#ffffff"/>
+<text x="204" y="590" text-anchor="middle" font-family="'Noto Sans Devanagari',sans-serif" font-size="32" font-weight="900" fill="#0b2a6b">₹12,000 </text>
+<circle cx="980" cy="430" r="120" fill="#ffffff" opacity="0.16"/><text x="980" y="478" text-anchor="middle" font-size="110" font-weight="900" fill="#ffffff">₹</text>
+</svg>
