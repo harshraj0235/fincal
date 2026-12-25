@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Metadata } from 'next';
-import buildSitemap from '../sitemap';
+import { getAllSitemapEntries as buildSitemap } from '@/lib/sitemapEntries';
 
 export const metadata: Metadata = {
   title: 'Sitemap: All MoneyCal Calculators, Guides and Articles',
