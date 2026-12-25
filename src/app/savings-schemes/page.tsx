@@ -38,24 +38,24 @@ export default function Page() {
     <main className="max-w-5xl mx-auto px-4 py-8 text-slate-800">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <nav aria-label="Breadcrumb" className="text-sm text-slate-500 mb-4"><Link href="/" className="hover:underline">Home</Link> › <span>Savings schemes</span></nav>
-      <h1 className="text-3xl font-bold mb-4">Small savings schemes: interest rates for {QUARTER}</h1>
+      <h1 className="text-3xl font-black text-slate-950 mb-4 sm:text-4xl">Small savings schemes: interest rates for {QUARTER}</h1>
       <p className="text-lg mb-4">
         The government sets the rates on post office and small savings schemes every quarter. For PPF and Sukanya Samriddhi the new rate applies to your whole balance.
         For SCSS, MIS, NSC, KVP and time deposits, the rate on the day you invest stays fixed for the full term.
       </p>
       <p className="text-sm text-slate-600 mb-8">The next rates apply from 1 January 2027 and are announced near the end of December.</p>
 
-      <h2 className="text-2xl font-semibold mb-3">Current rates</h2>
+      <h2 className="text-2xl font-black text-slate-950 mb-4">Current rates</h2>
       <div className="overflow-x-auto mb-10">
-        <table className="w-full text-sm border border-slate-200">
-          <thead className="bg-slate-100">
+        <table className="w-full overflow-hidden rounded-2xl text-sm shadow-sm ring-1 ring-slate-200">
+          <thead className="bg-blue-700 text-white">
             <tr><th className="text-left p-2">Scheme</th><th className="text-right p-2">Rate</th><th className="text-left p-2">Interest</th><th className="text-left p-2">Term</th><th className="text-left p-2">Tax</th></tr>
           </thead>
           <tbody>
             {SCHEMES.map((s) => (
-              <tr key={s.id} className="border-t">
+              <tr key={s.id} className="border-t border-slate-100 bg-white transition hover:bg-blue-50">
                 <td className="p-2">{s.calculator ? <Link href={s.calculator} className="text-blue-700 hover:underline">{s.name}</Link> : s.name}</td>
-                <td className="text-right p-2 font-semibold">{s.rate.toFixed(1)}%</td>
+                <td className="text-right p-2"><span className="rounded-full bg-blue-50 px-2.5 py-1 font-black text-blue-800">{s.rate.toFixed(1)}%</span></td>
                 <td className="p-2">{s.compounding}</td>
                 <td className="p-2">{s.tenure}</td>
                 <td className="p-2">{[s.tax80c ? '80C (old regime)' : '', s.interestTaxFree ? 'interest tax-free' : 'interest taxable'].filter(Boolean).join('; ')}</td>
@@ -65,7 +65,7 @@ export default function Page() {
         </table>
       </div>
 
-      <h2 className="text-2xl font-semibold mb-3">Worked examples at today&apos;s rates</h2>
+      <h2 className="text-2xl font-black text-slate-950 mb-4">Worked examples at today&apos;s rates</h2>
       <div className="grid md:grid-cols-2 gap-6 mb-10">
         {EXAMPLES.map((e) => (
           <div key={e.title}>
@@ -82,7 +82,7 @@ export default function Page() {
         ))}
       </div>
 
-      <h2 className="text-2xl font-semibold mb-3">Which scheme for what</h2>
+      <h2 className="text-2xl font-black text-slate-950 mb-4">Which scheme for what</h2>
       <ul className="list-disc pl-6 mb-10 space-y-1">
         <li><strong>Long-term, tax-free:</strong> PPF (15 years), or Sukanya Samriddhi for a daughter under 10.</li>
         <li><strong>Regular income in retirement:</strong> SCSS pays every quarter (age 60+, up to ₹30 lakh); Post Office MIS pays every month (up to ₹9 lakh single, ₹15 lakh joint).</li>
@@ -93,7 +93,7 @@ export default function Page() {
         Section 80C deductions only reduce tax under the old regime. Under the new regime, the default, the choice comes down to rate and tax on interest. See <Link href="/income-tax/" className="text-blue-700 underline">income tax slabs and regimes</Link>.
       </p>
 
-      <h2 className="text-2xl font-semibold mb-3">Guides</h2>
+      <h2 className="text-2xl font-black text-slate-950 mb-4">Guides</h2>
       <ul className="list-disc pl-6 mb-10 space-y-1">
         {GUIDES.map((g) => <li key={g.href}><Link href={g.href} className="text-blue-700 hover:underline">{g.name}</Link></li>)}
       </ul>

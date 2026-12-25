@@ -60,18 +60,18 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center pt-20">
-        <div className="w-12 h-12 border-4 border-emerald-500 border-t-transparent rounded-full animate-spin mb-4"></div>
-        <p className="text-gray-600 font-medium">Loading Category...</p>
+      <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center pt-20">
+        <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mb-4"></div>
+        <p className="text-slate-600 font-medium">Loading Category...</p>
       </div>
     );
   }
 
   if (!category) {
     return (
-      <div className="text-center py-20 bg-gray-50 min-h-screen pt-40">
-        <h1 className="text-2xl font-bold text-gray-900 mb-4">Category Not Found</h1>
-        <button onClick={() => navigate.push('/government-schemes')} className="bg-emerald-600 text-white px-6 py-2 rounded-lg hover:bg-emerald-700 transition-colors">
+      <div className="text-center py-20 bg-slate-50 min-h-screen pt-40">
+        <h1 className="text-2xl font-bold text-slate-900 mb-4">Category Not Found</h1>
+        <button onClick={() => navigate.push('/government-schemes')} className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">
           Back to All Schemes
         </button>
       </div>
@@ -86,11 +86,11 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
       <WhatsAppBanner />
       
 
-      <div className="min-h-screen bg-gray-50 pb-20">
+      <div className="min-h-screen bg-slate-50 pb-20">
         {/* Hero Section */}
-        <div className="bg-gradient-to-br from-emerald-800 to-teal-900 text-white pt-24 pb-16">
+        <div className="bg-gradient-to-br from-slate-950 via-blue-950 to-blue-800 text-white pt-24 pb-16">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <Link href="/government-schemes" className="inline-flex items-center text-emerald-100 hover:text-white mb-8 transition-colors">
+            <Link href="/government-schemes" className="inline-flex items-center text-blue-100 hover:text-white mb-8 transition-colors">
               <ArrowLeft className="w-4 h-4 mr-2" /> All Schemes
             </Link>
             
@@ -100,16 +100,16 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
               </div>
               <div className="text-center md:text-left">
                 <h2 className="text-4xl sm:text-5xl font-black mb-4 tracking-tight">
-                  {category.nameHindi} <span className="text-emerald-300">Yojana</span>
+                  {category.nameHindi} <span className="text-blue-300">Yojana</span>
                 </h2>
-                <p className="text-xl text-emerald-100/80 max-w-2xl font-medium">
+                <p className="text-xl text-blue-100/80 max-w-2xl font-medium">
                   Complete list of {category.name} schemes. Detailed guides on eligibility, required documents, and application process.
                 </p>
                 <div className="mt-6 flex flex-wrap justify-center md:justify-start gap-4">
                   <span className="px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-sm font-semibold">
                     {schemes.length} Active Schemes
                   </span>
-                  <span className="px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-sm font-semibold text-emerald-300">
+                  <span className="px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-sm font-semibold text-blue-300">
                     Sarkari Yojana 2025-26
                   </span>
                 </div>
@@ -123,13 +123,13 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
             {/* Sidebar info */}
             <div className="lg:col-span-1 space-y-6">
-              <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100">
-                <h3 className="text-lg font-bold text-gray-900 mb-4 border-b pb-2">Quick Navigation</h3>
+              <div className="bg-white rounded-3xl p-6 shadow-sm border border-slate-100">
+                <h3 className="text-lg font-bold text-slate-900 mb-4 border-b pb-2">Quick Navigation</h3>
                 <ul className="space-y-3">
                   {schemes.slice(0, 8).map(s => (
                     <li key={s.id}>
-                      <a href={`#${s.slug}`} className="text-sm text-gray-600 hover:text-emerald-600 flex items-center gap-2 group">
-                        <ChevronRight className="w-3 h-3 text-emerald-400 group-hover:translate-x-1 transition-transform" />
+                      <a href={`#${s.slug}`} className="text-sm text-slate-600 hover:text-blue-600 flex items-center gap-2 group">
+                        <ChevronRight className="w-3 h-3 text-blue-400 group-hover:translate-x-1 transition-transform" />
                         <span className="truncate">{s.titleHindi}</span>
                       </a>
                     </li>
@@ -145,7 +145,7 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
                   id={scheme.slug}
                   key={scheme.id}
                   href={`/government-schemes/${scheme.slug}`}
-                  className="group block bg-white rounded-3xl border border-gray-200 overflow-hidden hover:shadow-2xl hover:shadow-emerald-500/10 hover:border-emerald-200 transition-all duration-300 hover:-translate-y-1"
+                  className="group block bg-white rounded-3xl border border-slate-200 overflow-hidden hover:shadow-2xl hover:shadow-blue-100 hover:border-blue-300 transition-all duration-300 hover:-translate-y-1"
                 >
                   <div className="flex flex-col md:flex-row h-full">
                     <div className="md:w-56 h-48 md:h-auto overflow-hidden">
@@ -158,27 +158,27 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
                     <div className="flex-1 p-6 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center gap-3 mb-3">
-                          <span className="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider">
+                          <span className="px-2.5 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider">
                             {scheme.status === 'active' ? 'Active' : scheme.status}
                           </span>
-                          <span className="flex items-center gap-1.5 text-gray-500 text-xs font-medium">
+                          <span className="flex items-center gap-1.5 text-slate-500 text-xs font-medium">
                             <Calendar className="w-3.5 h-3.5" />
                             {scheme.lastUpdated || '2025-06-25'}
                           </span>
                         </div>
-                        <h2 className="text-xl sm:text-2xl font-bold text-gray-900 group-hover:text-emerald-600 transition-colors mb-2 leading-tight">
+                        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors mb-2 leading-tight">
                           {scheme.titleHindi}
                         </h2>
-                        <p className="text-gray-600 line-clamp-2 text-sm sm:text-base leading-relaxed mb-4">
+                        <p className="text-slate-600 line-clamp-2 text-sm sm:text-base leading-relaxed mb-4">
                           {scheme.excerptHindi}
                         </p>
                       </div>
-                      <div className="flex items-center justify-between pt-4 border-t border-gray-50">
-                        <span className="text-emerald-600 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                      <div className="flex items-center justify-between pt-4 border-t border-slate-50">
+                        <span className="text-blue-600 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
                           Read Full Guide <ArrowRight className="w-4 h-4" />
                         </span>
                         {scheme.beneficiaries && (
-                          <span className="text-xs text-gray-400 font-medium italic">
+                          <span className="text-xs text-slate-400 font-medium italic">
                             Beneficiaries: {scheme.beneficiaries}
                           </span>
                         )}
@@ -189,9 +189,9 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
               ))}
               
               {schemes.length === 0 && (
-                <div className="text-center py-20 bg-white rounded-3xl border border-dashed border-gray-300">
-                  <Tractor className="w-16 h-16 text-gray-200 mx-auto mb-4" />
-                  <h3 className="text-xl font-bold text-gray-500">No schemes found in this category</h3>
+                <div className="text-center py-20 bg-white rounded-3xl border border-dashed border-slate-300">
+                  <Tractor className="w-16 h-16 text-slate-200 mx-auto mb-4" />
+                  <h3 className="text-xl font-bold text-slate-500">No schemes found in this category</h3>
                 </div>
               )}
             </div>
@@ -200,19 +200,19 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
         
         {/* FAQ Section for Category */}
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
-          <div className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100">
-            <h2 className="text-2xl font-black text-gray-900 mb-8 flex items-center gap-3">
-              <div className="w-2 h-8 bg-emerald-500 rounded-full" />
+          <div className="bg-white rounded-3xl p-8 shadow-sm border border-slate-100">
+            <h2 className="text-2xl font-black text-slate-900 mb-8 flex items-center gap-3">
+              <div className="w-2 h-8 bg-blue-500 rounded-full" />
               Frequently Asked Questions
             </h2>
             <div className="space-y-6">
-              <div className="border-b border-gray-100 pb-6">
-                <h3 className="text-lg font-bold text-emerald-800 mb-2">{category.nameHindi} के लिए कौन पात्र है?</h3>
-                <p className="text-gray-600 leading-relaxed text-sm sm:text-base">इस श्रेणी की अधिकांश योजनाएं विशिष्ट लाभार्थियों जैसे किसानों, महिलाओं या छोटे व्यापारियों तक सीमित हैं। प्रत्येक योजना की अपनी विशिष्ट पात्रता शर्तें हैं जो ऊपर विस्तार से दी गई हैं।</p>
+              <div className="border-b border-slate-100 pb-6">
+                <h3 className="text-lg font-bold text-blue-800 mb-2">{category.nameHindi} के लिए कौन पात्र है?</h3>
+                <p className="text-slate-600 leading-relaxed text-sm sm:text-base">इस श्रेणी की अधिकांश योजनाएं विशिष्ट लाभार्थियों जैसे किसानों, महिलाओं या छोटे व्यापारियों तक सीमित हैं। प्रत्येक योजना की अपनी विशिष्ट पात्रता शर्तें हैं जो ऊपर विस्तार से दी गई हैं।</p>
               </div>
-              <div className="border-b border-gray-100 pb-6">
-                <h3 className="text-lg font-bold text-emerald-800 mb-2">आवेदन कैसे करें?</h3>
-                <p className="text-gray-600 leading-relaxed text-sm sm:text-base">अधिकतर योजनाओं के लिए आवेदन जन सेवा केंद्र (CSC) या आधिकारिक पोर्टल के माध्यम से किया जा सकता है। आवश्यक दस्तावेजों में आधार कार्ड, बैंक पासबुक और संबंधित प्रमाण पत्र शामिल हैं।</p>
+              <div className="border-b border-slate-100 pb-6">
+                <h3 className="text-lg font-bold text-blue-800 mb-2">आवेदन कैसे करें?</h3>
+                <p className="text-slate-600 leading-relaxed text-sm sm:text-base">अधिकतर योजनाओं के लिए आवेदन जन सेवा केंद्र (CSC) या आधिकारिक पोर्टल के माध्यम से किया जा सकता है। आवश्यक दस्तावेजों में आधार कार्ड, बैंक पासबुक और संबंधित प्रमाण पत्र शामिल हैं।</p>
               </div>
             </div>
           </div>
@@ -222,4 +222,4 @@ const GovernmentSchemeCategoryPage: React.FC = () => {
   );
 };
 
-export default GovernmentSchemeCategoryPage;
+export default GovernmentSchemeCategoryPage;

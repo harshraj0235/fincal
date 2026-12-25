@@ -22,21 +22,21 @@ export default function Page() {
   return (
     <>
     <div className="max-w-6xl mx-auto px-4 pt-8">
-      <h1 className="text-3xl font-bold text-gray-900 mb-3">Government schemes in India: eligibility, benefits and how to apply</h1>
-      <p className="text-gray-600 mb-2">{governmentSchemes.length} central and state schemes, each with who can apply, the benefits, the documents and the application steps.</p>
+      <h1 className="text-3xl font-black text-slate-950 mb-2 sm:text-4xl">Government schemes in India: eligibility, benefits and how to apply</h1>
+      <p className="text-slate-600">{governmentSchemes.length} central and state schemes — kaun apply kar sakta hai, kitna fayda milega, documents aur apply process, sab Hindi me samjhaya gaya hai.</p>
     </div>
     <Suspense fallback={<div className="min-h-screen flex items-center justify-center"><div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500"></div></div>}>
       <ClientComponent />
     </Suspense>
     {/* Plain index so every scheme page is linked in the HTML. */}
     <section className="max-w-6xl mx-auto px-4 pb-12">
-      <h2 className="text-2xl font-bold text-gray-900 mb-4">All schemes by category</h2>
+      <h2 className="text-2xl font-black text-slate-950 mb-5">All schemes by category</h2>
       {groups.map(({ c, items }: any) => (
         <div key={c.id} className="mb-6">
-          <h3 className="text-lg font-semibold text-gray-900 mb-2">{c.name}</h3>
+          <h3 className="inline-block rounded-full bg-blue-50 px-4 py-1.5 text-sm font-black uppercase tracking-wide text-blue-800 mb-3">{c.name} · {items.length}</h3>
           <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1 text-sm">
             {items.map((s: any) => (
-              <li key={s.slug}><Link href={`/government-schemes/${s.slug}/`} className="text-blue-700 hover:underline">{s.title}</Link></li>
+              <li key={s.slug}><Link href={`/government-schemes/${s.slug}/`} className="block rounded-xl px-3 py-2 font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700">{s.title}</Link></li>
             ))}
           </ul>
         </div>

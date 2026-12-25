@@ -118,18 +118,18 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center pt-20">
-        <div className="w-12 h-12 border-4 border-emerald-500 border-t-transparent rounded-full animate-spin mb-4"></div>
-        <p className="text-gray-600 font-medium">Loading Scheme Details...</p>
+      <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center pt-20">
+        <div className="w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full animate-spin mb-4"></div>
+        <p className="text-slate-600 font-medium">Loading Scheme Details...</p>
       </div>
     );
   }
 
   if (!scheme) {
     return (
-      <div className="text-center py-20 bg-gray-50 min-h-screen pt-40">
-        <h1 className="text-2xl font-bold text-gray-900 mb-4">Scheme Not Found</h1>
-        <button onClick={() => navigate.push('/government-schemes')} className="bg-emerald-600 text-white px-6 py-2 rounded-lg hover:bg-emerald-700 transition-colors">
+      <div className="text-center py-20 bg-slate-50 min-h-screen pt-40">
+        <h1 className="text-2xl font-bold text-slate-900 mb-4">Scheme Not Found</h1>
+        <button onClick={() => navigate.push('/government-schemes')} className="bg-blue-700 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition-colors">
           Back to Schemes
         </button>
       </div>
@@ -277,10 +277,10 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
           )}
 
           {(slug === 'mahila-samman-savings-benefit-moneycal-planner') && (
-            <div className="mb-12 bg-pink-50/30 p-6 sm:p-8 rounded-3xl border border-pink-100">
+            <div className="mb-12 bg-sky-50/30 p-6 sm:p-8 rounded-3xl border border-sky-100">
               <div className="flex items-center justify-between mb-6">
-                <div className="text-xl font-bold text-pink-900 border-l-4 border-pink-500 pl-4">Mahila Samman Calculator</div>
-                <div className="text-sm text-pink-600">Estimate Maturity</div>
+                <div className="text-xl font-bold text-sky-900 border-l-4 border-sky-500 pl-4">Mahila Samman Calculator</div>
+                <div className="text-sm text-sky-600">Estimate Maturity</div>
               </div>
               <MahilaCalculator />
             </div>
@@ -498,22 +498,22 @@ function KishorEMIPanel({ amount, tenure, rate }: { amount: number; tenure: numb
   return (
     <>
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
-        <div className="p-4 rounded bg-green-50 border">
-          <div className="text-sm text-gray-600">Monthly EMI</div>
-          <div className="text-xl font-bold text-green-800">₹{Math.round(emi).toLocaleString()}</div>
+        <div className="p-4 rounded bg-blue-50 border border-blue-100">
+          <div className="text-sm text-slate-600">Monthly EMI</div>
+          <div className="text-xl font-bold text-blue-800">₹{Math.round(emi).toLocaleString()}</div>
         </div>
-        <div className="p-4 rounded bg-green-50 border">
-          <div className="text-sm text-gray-600">Total Interest</div>
-          <div className="text-xl font-bold text-green-800">₹{Math.round(interest).toLocaleString()}</div>
+        <div className="p-4 rounded bg-blue-50 border border-blue-100">
+          <div className="text-sm text-slate-600">Total Interest</div>
+          <div className="text-xl font-bold text-blue-800">₹{Math.round(interest).toLocaleString()}</div>
         </div>
-        <div className="p-4 rounded bg-green-50 border">
-          <div className="text-sm text-gray-600">Total Payment</div>
-          <div className="text-xl font-bold text-green-800">₹{Math.round(total).toLocaleString()}</div>
+        <div className="p-4 rounded bg-blue-50 border border-blue-100">
+          <div className="text-sm text-slate-600">Total Payment</div>
+          <div className="text-xl font-bold text-blue-800">₹{Math.round(total).toLocaleString()}</div>
         </div>
       </div>
       <div className="mt-4">
         <button
-          className="px-4 py-2 rounded bg-green-600 hover:bg-green-700 text-white text-sm"
+          className="px-4 py-2 rounded bg-blue-700 hover:bg-blue-800 text-white text-sm"
           onClick={async () => {
             const doc = new (await import('jspdf')).default();
             doc.setFontSize(14);
@@ -545,36 +545,36 @@ function MahilaCalculator() {
     <div className="space-y-4">
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div>
-          <label className="text-sm font-medium text-gray-700">Deposit Amount (₹)</label>
+          <label className="text-sm font-medium text-slate-700">Deposit Amount (₹)</label>
           <input type="number" min={1000} max={200000} value={amount} onChange={(e) => setAmount(Number(e.target.value))} className="mt-1 w-full border rounded px-3 py-2" />
         </div>
         <div>
-          <label className="text-sm font-medium text-gray-700">Interest Rate (% p.a.)</label>
+          <label className="text-sm font-medium text-slate-700">Interest Rate (% p.a.)</label>
           <input type="range" min={6} max={9} step={0.1} value={rate} onChange={(e) => setRate(Number(e.target.value))} className="mt-2 w-full" />
-          <div className="text-sm text-gray-600 mt-1">{rate.toFixed(1)}%</div>
+          <div className="text-sm text-slate-600 mt-1">{rate.toFixed(1)}%</div>
         </div>
         <div>
-          <label className="text-sm font-medium text-gray-700">Tenure (years)</label>
+          <label className="text-sm font-medium text-slate-700">Tenure (years)</label>
           <input type="number" min={1} max={3} value={years} onChange={(e) => setYears(Number(e.target.value))} className="mt-1 w-full border rounded px-3 py-2" />
         </div>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div className="p-4 rounded bg-pink-50 border">
-          <div className="text-sm text-gray-600">Total Interest</div>
-          <div className="text-xl font-bold text-pink-800">₹{Math.round(interest).toLocaleString()}</div>
+        <div className="p-4 rounded bg-sky-50 border">
+          <div className="text-sm text-slate-600">Total Interest</div>
+          <div className="text-xl font-bold text-sky-800">₹{Math.round(interest).toLocaleString()}</div>
         </div>
-        <div className="p-4 rounded bg-pink-50 border">
-          <div className="text-sm text-gray-600">Maturity Value</div>
-          <div className="text-xl font-bold text-pink-800">₹{Math.round(maturity).toLocaleString()}</div>
+        <div className="p-4 rounded bg-sky-50 border">
+          <div className="text-sm text-slate-600">Maturity Value</div>
+          <div className="text-xl font-bold text-sky-800">₹{Math.round(maturity).toLocaleString()}</div>
         </div>
-        <div className="p-4 rounded bg-pink-50 border">
-          <div className="text-sm text-gray-600">Effective Annual Return</div>
-          <div className="text-xl font-bold text-pink-800">{rate.toFixed(2)}%</div>
+        <div className="p-4 rounded bg-sky-50 border">
+          <div className="text-sm text-slate-600">Effective Annual Return</div>
+          <div className="text-xl font-bold text-sky-800">{rate.toFixed(2)}%</div>
         </div>
       </div>
       <div>
         <button
-          className="px-4 py-2 rounded bg-pink-600 hover:bg-pink-700 text-white text-sm"
+          className="px-4 py-2 rounded bg-sky-600 hover:bg-sky-700 text-white text-sm"
           onClick={async () => {
             const doc = new (await import('jspdf')).default();
             doc.setFontSize(14);

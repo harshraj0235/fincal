@@ -106,67 +106,67 @@ export const SchemesFinder: React.FC = () => {
     }).catch(()=>setRss([]));
   }, []);
   return (
-    <div className="space-y-6">
+    <div className="mx-auto max-w-6xl space-y-6 px-4 py-8">
       
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-neutral-900 flex items-center gap-2">
-          <Shield className="w-6 h-6 text-[--primary-600]" />
+        <h1 className="text-2xl font-black text-slate-950 flex items-center gap-2">
+          <Shield className="w-6 h-6 text-blue-600" />
           Schemes Finder
         </h1>
-        <Link href="/government-schemes" className="px-4 py-2 rounded bg-[--primary-600] hover:bg-[--primary-700] text-white text-sm">
+        <Link href="/government-schemes" className="px-5 py-2.5 rounded-full bg-blue-700 hover:bg-blue-800 text-white text-sm font-bold shadow">
           Browse Schemes
         </Link>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div className="lg:col-span-2 space-y-4">
-          <div className="p-6 bg-white rounded-lg shadow-sm">
+          <div className="p-6 bg-white rounded-3xl border border-slate-200 shadow-sm">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2 text-sm">
-                <Users className="w-4 h-4 text-neutral-600" />
+                <Users className="w-4 h-4 text-slate-600" />
                 <span>Step {step+1} of 6</span>
               </div>
               <div className="flex items-center gap-2 text-sm">
-                <Flag className="w-4 h-4 text-neutral-600" />
+                <Flag className="w-4 h-4 text-slate-600" />
                 <span>India</span>
               </div>
             </div>
             <div className="mb-6">
-              <div className="h-2 bg-neutral-200 rounded-full overflow-hidden">
-                <div className="h-2 bg-[--primary-600]" style={{ width: `${progress}%` }} />
+              <div className="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div className="h-2 bg-blue-600" style={{ width: `${progress}%` }} />
               </div>
-              <div className="mt-2 flex items-center justify-between text-xs text-neutral-600">
+              <div className="mt-2 flex items-center justify-between text-xs text-slate-600">
                 <span>{progress}%</span>
                 <div className="flex gap-2">
-                  <span className={step>=0?'text-[--primary-700]':'text-neutral-500'}>Profile</span>
-                  <span className={step>=1?'text-[--primary-700]':'text-neutral-500'}>Income & Job</span>
-                  <span className={step>=2?'text-[--primary-700]':'text-neutral-500'}>Family</span>
-                  <span className={step>=3?'text-[--primary-700]':'text-neutral-500'}>State</span>
-                  <span className={step>=4?'text-[--primary-700]':'text-neutral-500'}>Matches</span>
+                  <span className={step>=0?'text-blue-700':'text-slate-500'}>Profile</span>
+                  <span className={step>=1?'text-blue-700':'text-slate-500'}>Income & Job</span>
+                  <span className={step>=2?'text-blue-700':'text-slate-500'}>Family</span>
+                  <span className={step>=3?'text-blue-700':'text-slate-500'}>State</span>
+                  <span className={step>=4?'text-blue-700':'text-slate-500'}>Matches</span>
                 </div>
               </div>
             </div>
             {step === 0 && (
               <div className="space-y-4">
-                <label className="text-sm font-medium text-neutral-700">Age</label>
+                <label className="text-sm font-medium text-slate-700">Age</label>
                 <input aria-label="Age" type="number" min={1} max={100} value={answers.age} onChange={(e)=>setAnswers(a=>({ ...a, age: Number(e.target.value) }))} className="input" />
-                <label className="text-sm font-medium text-neutral-700">Gender</label>
+                <label className="text-sm font-medium text-slate-700">Gender</label>
                 <div className="flex gap-2">
-                  <button className={`px-3 py-2 rounded ${answers.gender==='male'?'bg-[--primary-50] text-[--primary-900] ring-1 ring-[--primary-200]':'bg-neutral-100 text-neutral-700'}`} onClick={()=>setAnswers(a=>({ ...a, gender: 'male' }))}>Male</button>
-                  <button className={`px-3 py-2 rounded ${answers.gender==='female'?'bg-[--primary-50] text-[--primary-900] ring-1 ring-[--primary-200]':'bg-neutral-100 text-neutral-700'}`} onClick={()=>setAnswers(a=>({ ...a, gender: 'female' }))}>Female</button>
-                  <button className={`px-3 py-2 rounded ${answers.gender==='other'?'bg-[--primary-50] text-[--primary-900] ring-1 ring-[--primary-200]':'bg-neutral-100 text-neutral-700'}`} onClick={()=>setAnswers(a=>({ ...a, gender: 'other' }))}>Other</button>
+                  <button className={`px-3 py-2 rounded ${answers.gender==='male'?'bg-blue-50 text-blue-900 ring-1 ring-blue-200':'bg-slate-100 text-slate-700'}`} onClick={()=>setAnswers(a=>({ ...a, gender: 'male' }))}>Male</button>
+                  <button className={`px-3 py-2 rounded ${answers.gender==='female'?'bg-blue-50 text-blue-900 ring-1 ring-blue-200':'bg-slate-100 text-slate-700'}`} onClick={()=>setAnswers(a=>({ ...a, gender: 'female' }))}>Female</button>
+                  <button className={`px-3 py-2 rounded ${answers.gender==='other'?'bg-blue-50 text-blue-900 ring-1 ring-blue-200':'bg-slate-100 text-slate-700'}`} onClick={()=>setAnswers(a=>({ ...a, gender: 'other' }))}>Other</button>
                 </div>
               </div>
             )}
             {step === 1 && (
               <div className="space-y-4">
-                <label className="text-sm font-medium text-neutral-700">Income Range</label>
+                <label className="text-sm font-medium text-slate-700">Income Range</label>
                 <select aria-label="Income range" value={answers.incomeRange} onChange={(e)=>setAnswers(a=>({ ...a, incomeRange: e.target.value as any }))} className="input">
                   <option value="lt2l">Below ₹2L</option>
                   <option value="2to5l">₹2L–₹5L</option>
                   <option value="5to10l">₹5L–₹10L</option>
                   <option value="gt10l">Above ₹10L</option>
                 </select>
-                <label className="text-sm font-medium text-neutral-700">Occupation</label>
+                <label className="text-sm font-medium text-slate-700">Occupation</label>
                 <select aria-label="Occupation" value={answers.occupation} onChange={(e)=>setAnswers(a=>({ ...a, occupation: e.target.value as any }))} className="input">
                   <option value="salaried">Salaried</option>
                   <option value="farmer">Farmer</option>
@@ -178,7 +178,7 @@ export const SchemesFinder: React.FC = () => {
             )}
             {step === 2 && (
               <div className="space-y-4">
-                <label className="text-sm font-medium text-neutral-700">Family Status</label>
+                <label className="text-sm font-medium text-slate-700">Family Status</label>
                 <select aria-label="Family status" value={answers.familyStatus} onChange={(e)=>setAnswers(a=>({ ...a, familyStatus: e.target.value as any }))} className="input">
                   <option value="single">Single</option>
                   <option value="married">Married</option>
@@ -187,13 +187,13 @@ export const SchemesFinder: React.FC = () => {
                 </select>
                 <div className="flex items-center gap-2">
                   <input id="girl-child" type="checkbox" checked={answers.hasGirlChild} onChange={(e)=>setAnswers(a=>({ ...a, hasGirlChild: e.target.checked }))} />
-                  <label htmlFor="girl-child" className="text-sm text-neutral-700">Has girl child</label>
+                  <label htmlFor="girl-child" className="text-sm text-slate-700">Has girl child</label>
                 </div>
               </div>
             )}
             {step === 3 && (
               <div className="space-y-4">
-                <label className="text-sm font-medium text-neutral-700">State</label>
+                <label className="text-sm font-medium text-slate-700">State</label>
                 <select aria-label="State" value={answers.state} onChange={(e)=>setAnswers(a=>({ ...a, state: e.target.value as State }))} className="input">
                   <option value="maharashtra">Maharashtra</option>
                   <option value="karnataka">Karnataka</option>
@@ -209,41 +209,41 @@ export const SchemesFinder: React.FC = () => {
               </div>
             )}
             {step >= 4 && (
-              <div className="space-y-6">
-                <h3 className="text-lg font-semibold text-neutral-900 flex items-center gap-2">
-                  <Percent className="w-5 h-5 text-[--primary-600]" />
+              <div className="mx-auto max-w-6xl space-y-6 px-4 py-8">
+                <h3 className="text-lg font-semibold text-slate-900 flex items-center gap-2">
+                  <Percent className="w-5 h-5 text-blue-600" />
                   Matches
                 </h3>
                 <div className="flex items-center gap-4">
                   <div className="flex-1">
-                    <label className="text-sm font-medium text-neutral-700">Minimum match</label>
+                    <label className="text-sm font-medium text-slate-700">Minimum match</label>
                     <input aria-label="Minimum match" type="range" min={0} max={100} value={minPct} onChange={(e)=>setMinPct(Number(e.target.value))} className="w-full" />
                   </div>
-                  <div className="px-3 py-2 rounded bg-neutral-100 text-neutral-800 text-sm">Showing ≥ {minPct}%</div>
+                  <div className="px-3 py-2 rounded bg-slate-100 text-slate-800 text-sm">Showing ≥ {minPct}%</div>
                 </div>
                 <div className="space-y-4">
                   {results.filter(r=>r.pct>=minPct).map(r => (
-                    <div key={r.scheme.id} className="p-4 bg-neutral-50 rounded border border-neutral-200">
+                    <div key={r.scheme.id} className="p-4 bg-slate-50 rounded border border-slate-200">
                       <div className="flex items-center justify-between">
                         <div>
-                          <div className="text-base font-semibold text-neutral-900">{r.scheme.name}</div>
-                          <div className="text-sm text-neutral-600">{r.scheme.briefBenefit}</div>
+                          <div className="text-base font-semibold text-slate-900">{r.scheme.name}</div>
+                          <div className="text-sm text-slate-600">{r.scheme.briefBenefit}</div>
                         </div>
                         <div className="flex items-center gap-2">
                           {r.pct===topPct && <span className="px-2 py-1 rounded bg-[--success-50] text-[--success-700] text-xs">Best match</span>}
-                          <div className={`text-xl font-bold ${r.pct>=75?'text-[--success-600]':r.pct>=50?'text-[--primary-700]':'text-neutral-600'}`}>{r.pct}%</div>
+                          <div className={`text-xl font-bold ${r.pct>=75?'text-[--success-600]':r.pct>=50?'text-blue-700':'text-slate-600'}`}>{r.pct}%</div>
                         </div>
                       </div>
                       <ul className="mt-3 space-y-1 text-sm">
                         {r.checklist.map((c, i) => (
                           <li key={i} className="flex items-center gap-2">
-                            <CheckCircle className={`w-4 h-4 ${c.ok ? 'text-[--success-600]' : 'text-neutral-400'}`} />
-                            <span className={c.ok ? 'text-neutral-800' : 'text-neutral-500'}>{c.text}</span>
+                            <CheckCircle className={`w-4 h-4 ${c.ok ? 'text-[--success-600]' : 'text-slate-400'}`} />
+                            <span className={c.ok ? 'text-slate-800' : 'text-slate-500'}>{c.text}</span>
                           </li>
                         ))}
                       </ul>
                       <div className="mt-3">
-                        <a href={r.scheme.applyUrl} target="_blank" rel="noreferrer" className="px-3 py-2 rounded bg-[--primary-600] hover:bg-[--primary-700] text-white text-sm inline-flex items-center gap-2">
+                        <a href={r.scheme.applyUrl} target="_blank" rel="noreferrer" className="px-3 py-2 rounded bg-blue-600 hover:bg-blue-700 text-white text-sm inline-flex items-center gap-2">
                           <ArrowRight className="w-4 h-4" /> Apply now
                         </a>
                       </div>
@@ -253,40 +253,40 @@ export const SchemesFinder: React.FC = () => {
               </div>
             )}
             <div className="mt-6 flex justify-between">
-              <button className="px-4 py-2 rounded bg-neutral-100 text-neutral-700" disabled={step===0} onClick={()=>setStep(s=>Math.max(0, s-1))}>Back</button>
-              <button className="px-4 py-2 rounded bg-[--primary-600] text-white" onClick={()=>setStep(s=>Math.min(4, s+1))}>{step<4?'Next':'Refresh'}</button>
+              <button className="px-4 py-2 rounded bg-slate-100 text-slate-700" disabled={step===0} onClick={()=>setStep(s=>Math.max(0, s-1))}>Back</button>
+              <button className="px-4 py-2 rounded bg-blue-600 text-white" onClick={()=>setStep(s=>Math.min(4, s+1))}>{step<4?'Next':'Refresh'}</button>
             </div>
           </div>
         </div>
         <div className="space-y-4">
-          <div className="p-6 bg-[--primary-50] rounded-lg border border-[--primary-100]">
-            <h3 className="text-lg font-semibold text-[--primary-900] mb-2">Tips</h3>
+          <div className="p-6 bg-blue-50 rounded-lg border border-blue-100">
+            <h3 className="text-lg font-semibold text-blue-900 mb-2">Tips</h3>
             <ul className="space-y-2 text-sm">
               <li>Adjust answers to refine matches</li>
               <li>Use official apply links to submit applications</li>
               <li>Explore Government Schemes for detailed guides</li>
             </ul>
           </div>
-          <div className="p-6 bg-white rounded-lg border border-neutral-200">
-            <h4 className="text-sm font-semibold text-neutral-900 mb-3">Summary</h4>
+          <div className="p-6 bg-white rounded-lg border border-slate-200">
+            <h4 className="text-sm font-semibold text-slate-900 mb-3">Summary</h4>
             <div className="flex flex-wrap gap-2 text-xs">
-              <span className="px-2 py-1 rounded bg-neutral-100 text-neutral-800">Age: {answers.age}</span>
-              <span className="px-2 py-1 rounded bg-neutral-100 text-neutral-800">Gender: {answers.gender}</span>
-              <span className="px-2 py-1 rounded bg-neutral-100 text-neutral-800">Income: {answers.incomeRange}</span>
-              <span className="px-2 py-1 rounded bg-neutral-100 text-neutral-800">Occupation: {answers.occupation}</span>
-              <span className="px-2 py-1 rounded bg-neutral-100 text-neutral-800">Family: {answers.familyStatus}</span>
-              <span className="px-2 py-1 rounded bg-neutral-100 text-neutral-800">State: {answers.state}</span>
-              <span className="px-2 py-1 rounded bg-neutral-100 text-neutral-800">Girl child: {answers.hasGirlChild?'Yes':'No'}</span>
+              <span className="px-2 py-1 rounded bg-slate-100 text-slate-800">Age: {answers.age}</span>
+              <span className="px-2 py-1 rounded bg-slate-100 text-slate-800">Gender: {answers.gender}</span>
+              <span className="px-2 py-1 rounded bg-slate-100 text-slate-800">Income: {answers.incomeRange}</span>
+              <span className="px-2 py-1 rounded bg-slate-100 text-slate-800">Occupation: {answers.occupation}</span>
+              <span className="px-2 py-1 rounded bg-slate-100 text-slate-800">Family: {answers.familyStatus}</span>
+              <span className="px-2 py-1 rounded bg-slate-100 text-slate-800">State: {answers.state}</span>
+              <span className="px-2 py-1 rounded bg-slate-100 text-slate-800">Girl child: {answers.hasGirlChild?'Yes':'No'}</span>
             </div>
           </div>
-          <div className="p-6 bg-white rounded-lg border border-neutral-200">
-            <h4 className="text-sm font-semibold text-neutral-900 mb-3">Latest Scheme Updates</h4>
+          <div className="p-6 bg-white rounded-lg border border-slate-200">
+            <h4 className="text-sm font-semibold text-slate-900 mb-3">Latest Scheme Updates</h4>
             <ul className="space-y-2">
-              {rss.length === 0 && <li className="text-xs text-neutral-500">No updates available</li>}
+              {rss.length === 0 && <li className="text-xs text-slate-500">No updates available</li>}
               {rss.map((i, idx)=>(
                 <li key={idx} className="text-sm">
-                  <a href={i.link} target="_blank" rel="noreferrer" className="text-[--primary-700] hover:underline">{i.title}</a>
-                  {i.date && <div className="text-xs text-neutral-500">{new Date(i.date).toLocaleDateString()}</div>}
+                  <a href={i.link} target="_blank" rel="noreferrer" className="text-blue-700 hover:underline">{i.title}</a>
+                  {i.date && <div className="text-xs text-slate-500">{new Date(i.date).toLocaleDateString()}</div>}
                 </li>
               ))}
             </ul>

@@ -87,16 +87,16 @@ const getCategoryIcon = (category: string, size = 'w-5 h-5') => {
 const getCategoryGradient = (category: string): string => {
   const normCat = category.toLowerCase();
   if (normCat.includes('agri') || normCat.includes('farm') || normCat.includes('kisan')) return 'from-emerald-500 to-green-600';
-  if (normCat.includes('edu') || normCat.includes('skill') || normCat.includes('scholar')) return 'from-blue-500 to-indigo-600';
-  if (normCat.includes('health') || normCat.includes('medical')) return 'from-rose-500 to-pink-600';
+  if (normCat.includes('edu') || normCat.includes('skill') || normCat.includes('scholar')) return 'from-blue-500 to-blue-600';
+  if (normCat.includes('health') || normCat.includes('medical')) return 'from-rose-500 to-sky-600';
   if (normCat.includes('employ') || normCat.includes('job')) return 'from-amber-500 to-orange-600';
-  if (normCat.includes('women')) return 'from-purple-500 to-fuchsia-600';
-  if (normCat.includes('youth') || normCat.includes('student')) return 'from-cyan-500 to-teal-600';
-  if (normCat.includes('senior')) return 'from-slate-500 to-gray-600';
+  if (normCat.includes('women')) return 'from-sky-500 to-sky-600';
+  if (normCat.includes('youth') || normCat.includes('student')) return 'from-sky-500 to-sky-600';
+  if (normCat.includes('senior')) return 'from-slate-500 to-slate-600';
   if (normCat.includes('rural')) return 'from-lime-500 to-green-600';
-  if (normCat.includes('urban')) return 'from-violet-500 to-purple-600';
+  if (normCat.includes('urban')) return 'from-sky-500 to-sky-600';
   if (normCat.includes('financial')) return 'from-sky-500 to-blue-600';
-  return 'from-indigo-500 to-blue-600';
+  return 'from-blue-500 to-blue-600';
 };
 
 const getCategoryBg = (category: string): string => {
@@ -105,13 +105,13 @@ const getCategoryBg = (category: string): string => {
   if (normCat.includes('edu') || normCat.includes('skill') || normCat.includes('scholar')) return 'bg-blue-50 text-blue-700 border-blue-200';
   if (normCat.includes('health') || normCat.includes('medical')) return 'bg-rose-50 text-rose-700 border-rose-200';
   if (normCat.includes('employ') || normCat.includes('job')) return 'bg-amber-50 text-amber-700 border-amber-200';
-  if (normCat.includes('women')) return 'bg-purple-50 text-purple-700 border-purple-200';
-  if (normCat.includes('youth') || normCat.includes('student')) return 'bg-cyan-50 text-cyan-700 border-cyan-200';
+  if (normCat.includes('women')) return 'bg-sky-50 text-sky-700 border-sky-200';
+  if (normCat.includes('youth') || normCat.includes('student')) return 'bg-sky-50 text-sky-700 border-sky-200';
   if (normCat.includes('senior')) return 'bg-slate-50 text-slate-700 border-slate-200';
   if (normCat.includes('rural')) return 'bg-lime-50 text-lime-700 border-lime-200';
-  if (normCat.includes('urban')) return 'bg-violet-50 text-violet-700 border-violet-200';
+  if (normCat.includes('urban')) return 'bg-sky-50 text-sky-700 border-sky-200';
   if (normCat.includes('financial')) return 'bg-sky-50 text-sky-700 border-sky-200';
-  return 'bg-indigo-50 text-indigo-700 border-indigo-200';
+  return 'bg-blue-50 text-blue-700 border-blue-200';
 };
 
 const getStatusStyle = (status: string) => {
@@ -121,11 +121,11 @@ const getStatusStyle = (status: string) => {
     case 'upcoming':
       return { dot: 'bg-amber-500', bg: 'bg-amber-50 text-amber-700 border-amber-200', label: 'Upcoming' };
     case 'past':
-      return { dot: 'bg-gray-400', bg: 'bg-gray-50 text-gray-600 border-gray-200', label: 'Past' };
+      return { dot: 'bg-slate-400', bg: 'bg-slate-50 text-slate-600 border-slate-200', label: 'Past' };
     case 'future':
       return { dot: 'bg-blue-500', bg: 'bg-blue-50 text-blue-700 border-blue-200', label: 'Future' };
     default:
-      return { dot: 'bg-gray-400', bg: 'bg-gray-50 text-gray-600 border-gray-200', label: status || 'N/A' };
+      return { dot: 'bg-slate-400', bg: 'bg-slate-50 text-slate-600 border-slate-200', label: status || 'N/A' };
   }
 };
 
@@ -272,23 +272,23 @@ export const GovernmentSchemes: React.FC = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center pt-20">
+      <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center pt-20">
         <div className="relative">
-          <div className="w-16 h-16 border-4 border-indigo-200 rounded-full animate-spin" style={{ borderTopColor: '#6366f1' }}></div>
-          <Landmark className="w-6 h-6 text-indigo-600 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+          <div className="w-16 h-16 border-4 border-blue-200 rounded-full animate-spin" style={{ borderTopColor: '#1d4ed8' }}></div>
+          <Landmark className="w-6 h-6 text-blue-600 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
         </div>
-        <p className="text-gray-600 font-semibold mt-6 text-lg">Loading Government Schemes...</p>
-        <p className="text-gray-400 text-sm mt-1">सरकारी योजनाएं लोड हो रही हैं...</p>
+        <p className="text-slate-600 font-semibold mt-6 text-lg">Loading Government Schemes...</p>
+        <p className="text-slate-400 text-sm mt-1">सरकारी योजनाएं लोड हो रही हैं...</p>
       </div>
     );
   }
 
   if (!schemes.length) {
     return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center pt-20">
+      <div className="min-h-screen bg-slate-50 flex items-center justify-center pt-20">
         <div className="text-center">
-          <h1 className="text-2xl font-bold text-gray-900 mb-4">Error Loading Government Schemes</h1>
-          <p className="text-gray-600">No data available. Please try again later.</p>
+          <h1 className="text-2xl font-bold text-slate-900 mb-4">Error Loading Government Schemes</h1>
+          <p className="text-slate-600">No data available. Please try again later.</p>
         </div>
       </div>
     );
@@ -324,18 +324,18 @@ export const GovernmentSchemes: React.FC = () => {
         }}
       />
 
-      <main className="min-h-screen bg-gradient-to-b from-gray-50 to-white" role="main" id="government-schemes-main">
+      <main className="min-h-screen bg-gradient-to-b from-slate-50 to-white" role="main" id="government-schemes-main">
 
         {/* ═══════════════════════════════════════════════════════════════════
             PREMIUM HERO SECTION
         ═══════════════════════════════════════════════════════════════════ */}
-        <section className="relative overflow-hidden pt-24 pb-20" style={{
-          background: 'linear-gradient(135deg, #1e1b4b 0%, #312e81 30%, #4338ca 60%, #6366f1 100%)'
+        <section className="relative overflow-hidden pt-14 pb-16" style={{
+          background: 'linear-gradient(135deg, #020617 0%, #172554 35%, #1e3a8a 65%, #1d4ed8 100%)'
         }}>
           {/* Decorative elements */}
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
-            <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-indigo-400/10 blur-3xl"></div>
-            <div className="absolute -bottom-20 -left-20 w-80 h-80 rounded-full bg-purple-500/10 blur-3xl"></div>
+            <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-blue-400/10 blur-3xl"></div>
+            <div className="absolute -bottom-20 -left-20 w-80 h-80 rounded-full bg-sky-500/10 blur-3xl"></div>
             <div className="absolute top-20 left-1/4 w-2 h-2 rounded-full bg-white/20"></div>
             <div className="absolute top-40 right-1/3 w-1.5 h-1.5 rounded-full bg-white/15"></div>
             <div className="absolute bottom-20 left-1/3 w-1 h-1 rounded-full bg-white/25"></div>
@@ -359,13 +359,13 @@ export const GovernmentSchemes: React.FC = () => {
             <h2 className="text-center text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tight mb-4">
               Government{' '}
               <span className="relative">
-                <span className="bg-gradient-to-r from-amber-300 to-orange-400 bg-clip-text text-transparent">Schemes</span>
+                <span className="bg-gradient-to-r from-sky-300 to-blue-400 bg-clip-text text-transparent">Schemes</span>
                 <svg className="absolute -bottom-2 left-0 w-full" viewBox="0 0 200 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M2 6C50 2 150 2 198 6" stroke="rgba(251,191,36,0.5)" strokeWidth="3" strokeLinecap="round" />
+                  <path d="M2 6C50 2 150 2 198 6" stroke="rgba(125,211,252,0.6)" strokeWidth="3" strokeLinecap="round" />
                 </svg>
               </span>
             </h2>
-            <p className="text-center text-indigo-200/80 text-lg sm:text-xl max-w-2xl mx-auto mb-8 font-medium">
+            <p className="text-center text-blue-200/80 text-lg sm:text-xl max-w-2xl mx-auto mb-8 font-medium">
               भारत सरकार की {schemes.length}+ योजनाएं — eligibility, benefits, application process
             </p>
 
@@ -378,16 +378,16 @@ export const GovernmentSchemes: React.FC = () => {
               ].map((stat, i) => (
                 <div key={i} className="text-center px-6 py-3">
                   <div className="text-3xl sm:text-4xl font-black text-white mb-1">{stat.num}</div>
-                  <div className="text-xs font-semibold text-indigo-200 uppercase tracking-wider">{stat.label}</div>
-                  <div className="text-[10px] text-indigo-300/60 mt-0.5">{stat.sub}</div>
+                  <div className="text-xs font-semibold text-blue-200 uppercase tracking-wider">{stat.label}</div>
+                  <div className="text-[10px] text-blue-300/60 mt-0.5">{stat.sub}</div>
                 </div>
               ))}
             </div>
 
             {/* Search Bar */}
             <div className="max-w-2xl mx-auto">
-              <div className="relative flex items-center bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl shadow-black/20 transition-all duration-300 focus-within:bg-white focus-within:shadow-2xl focus-within:shadow-indigo-500/20">
-                <div className="pl-5 pr-3 text-gray-400">
+              <div className="relative flex items-center bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl shadow-black/20 transition-all duration-300 focus-within:bg-white focus-within:shadow-2xl focus-within:shadow-blue-500/20">
+                <div className="pl-5 pr-3 text-slate-400">
                   <Search className="w-5 h-5" />
                 </div>
                 <input
@@ -396,20 +396,20 @@ export const GovernmentSchemes: React.FC = () => {
                   placeholder="Search scheme name, category, or keyword..."
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className="w-full bg-transparent border-none text-gray-900 placeholder-gray-400 focus:ring-0 text-base py-4 outline-none font-medium"
+                  className="w-full bg-transparent border-none text-slate-900 placeholder-slate-400 focus:ring-0 text-base py-4 outline-none font-medium"
                   aria-label="Search government schemes"
                   autoComplete="off"
                 />
                 {searchTerm && (
                   <button
                     onClick={() => setSearchTerm('')}
-                    className="pr-2 pl-2 text-gray-400 hover:text-gray-600 transition-colors"
+                    className="pr-2 pl-2 text-slate-400 hover:text-slate-600 transition-colors"
                     aria-label="Clear search"
                   >
                     <X className="w-5 h-5" />
                   </button>
                 )}
-                <button className="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl font-bold transition-all mx-2 hidden sm:flex items-center gap-2 whitespace-nowrap">
+                <button className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-bold transition-all mx-2 hidden sm:flex items-center gap-2 whitespace-nowrap">
                   <Search className="w-4 h-4" />
                   Search
                 </button>
@@ -420,11 +420,11 @@ export const GovernmentSchemes: React.FC = () => {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           {/* Breadcrumb */}
-          <nav aria-label="Breadcrumb" className="mb-6 text-sm text-gray-500 font-medium">
+          <nav aria-label="Breadcrumb" className="mb-6 text-sm text-slate-500 font-medium">
             <ol className="flex flex-wrap items-center gap-2 uppercase tracking-wider text-xs">
-              <li><Link href="/" className="hover:text-indigo-600 transition-colors">Home</Link></li>
+              <li><Link href="/" className="hover:text-blue-600 transition-colors">Home</Link></li>
               <li aria-hidden="true"> / </li>
-              <li className="text-gray-900 font-bold" aria-current="page">Government Schemes</li>
+              <li className="text-slate-900 font-bold" aria-current="page">Government Schemes</li>
             </ol>
           </nav>
 
@@ -433,22 +433,22 @@ export const GovernmentSchemes: React.FC = () => {
           </div>
 
           {/* FEATURED: Schemes Finder */}
-          <div className="mb-10 bg-white rounded-2xl shadow-md border border-indigo-100 overflow-hidden hover:shadow-lg transition-shadow relative">
+          <div className="mb-10 bg-white rounded-2xl shadow-md border border-blue-100 overflow-hidden hover:shadow-lg transition-shadow relative">
             <div className="absolute top-0 right-0 bg-amber-400 text-amber-950 text-xs font-bold px-3 py-1 rounded-bl-lg uppercase tracking-wider z-10">
               Free Tool
             </div>
             <div className="md:flex">
-              <div className="md:w-1/3 bg-gradient-to-br from-indigo-50 to-blue-50 p-6 flex flex-col justify-center items-center text-indigo-600 border-b md:border-b-0 md:border-r border-indigo-100">
+              <div className="md:w-1/3 bg-gradient-to-br from-blue-50 to-blue-50 p-6 flex flex-col justify-center items-center text-blue-600 border-b md:border-b-0 md:border-r border-blue-100">
                 <CheckCircle className="w-16 h-16 mb-3 opacity-80" />
-                <span className="text-sm font-bold uppercase tracking-widest text-indigo-500">Eligibility Checker</span>
+                <span className="text-sm font-bold uppercase tracking-widest text-blue-500">Eligibility Checker</span>
               </div>
               <div className="md:w-2/3 p-6 md:p-8 flex flex-col justify-center">
-                <h2 className="text-2xl font-bold text-gray-900 mb-2">Govt Scheme Eligibility Checker</h2>
-                <p className="text-gray-600 mb-6">
+                <h2 className="text-2xl font-bold text-slate-900 mb-2">Govt Scheme Eligibility Checker</h2>
+                <p className="text-slate-600 mb-6">
                   Not sure which government schemes you qualify for? Answer 5 simple questions about your age, income, and occupation to instantly find out your eligibility and get direct apply links.
                 </p>
                 <div>
-                  <Link href="/schemes-finder" className="inline-flex items-center justify-center px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium transition-colors shadow-sm">
+                  <Link href="/schemes-finder" className="inline-flex items-center justify-center px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors shadow-sm">
                     Check Your Eligibility <ArrowRight className="w-4 h-4 ml-2" />
                   </Link>
                 </div>
@@ -461,14 +461,14 @@ export const GovernmentSchemes: React.FC = () => {
           ═══════════════════════════════════════════════════════════════ */}
           <section className="mb-10" aria-label="Browse by category">
             <div className="flex items-center justify-between mb-5 px-1">
-              <h2 className="text-xl font-bold text-gray-900 flex items-center gap-2">
-                <FolderOpen className="w-5 h-5 text-indigo-600" />
+              <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+                <FolderOpen className="w-5 h-5 text-blue-600" />
                 Browse by Category
               </h2>
               {selectedCategory !== null && (
                 <button
                   onClick={() => setCategory(null)}
-                  className="text-sm font-semibold text-indigo-600 hover:text-indigo-800 transition-colors flex items-center gap-1"
+                  className="text-sm font-semibold text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-1"
                 >
                   <X className="w-3.5 h-3.5" /> Clear Filter
                 </button>
@@ -481,21 +481,21 @@ export const GovernmentSchemes: React.FC = () => {
                 onClick={() => setCategory(null)}
                 className={`group relative flex flex-col items-center justify-center p-4 rounded-2xl border-2 transition-all duration-300 text-center ${
                   selectedCategory === null
-                    ? 'border-indigo-500 bg-indigo-50 shadow-lg shadow-indigo-100'
-                    : 'border-gray-200 bg-white hover:border-gray-300 hover:shadow-md'
+                    ? 'border-blue-500 bg-blue-50 shadow-lg shadow-blue-100'
+                    : 'border-slate-200 bg-white hover:border-slate-300 hover:shadow-md'
                 }`}
               >
                 <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-2 transition-all ${
                   selectedCategory === null
-                    ? 'bg-indigo-600 text-white'
-                    : 'bg-gray-100 text-gray-500 group-hover:bg-gray-200'
+                    ? 'bg-blue-600 text-white'
+                    : 'bg-slate-100 text-slate-500 group-hover:bg-slate-200'
                 }`}>
                   <Grid className="w-5 h-5" />
                 </div>
-                <span className={`font-bold text-sm ${selectedCategory === null ? 'text-indigo-700' : 'text-gray-700'}`}>
+                <span className={`font-bold text-sm ${selectedCategory === null ? 'text-blue-700' : 'text-slate-700'}`}>
                   All Schemes
                 </span>
-                <span className={`text-xs font-semibold mt-0.5 ${selectedCategory === null ? 'text-indigo-500' : 'text-gray-400'}`}>
+                <span className={`text-xs font-semibold mt-0.5 ${selectedCategory === null ? 'text-blue-500' : 'text-slate-400'}`}>
                   {schemes.length}
                 </span>
               </button>
@@ -506,24 +506,24 @@ export const GovernmentSchemes: React.FC = () => {
                   onClick={() => setCategory(cat.name)}
                   className={`group relative flex flex-col items-center justify-center p-4 rounded-2xl border-2 transition-all duration-300 text-center ${
                     selectedCategory === cat.name
-                      ? 'border-indigo-500 bg-indigo-50 shadow-lg shadow-indigo-100'
-                      : 'border-gray-200 bg-white hover:border-gray-300 hover:shadow-md'
+                      ? 'border-blue-500 bg-blue-50 shadow-lg shadow-blue-100'
+                      : 'border-slate-200 bg-white hover:border-slate-300 hover:shadow-md'
                   }`}
                 >
                   <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-2 transition-all ${
                     selectedCategory === cat.name
                       ? `bg-gradient-to-br ${getCategoryGradient(cat.name)} text-white`
-                      : 'bg-gray-100 text-gray-500 group-hover:bg-gray-200'
+                      : 'bg-slate-100 text-slate-500 group-hover:bg-slate-200'
                   }`}>
                     {getCategoryIcon(cat.name)}
                   </div>
-                  <span className={`font-bold text-xs leading-tight ${selectedCategory === cat.name ? 'text-indigo-700' : 'text-gray-700'}`}>
+                  <span className={`font-bold text-xs leading-tight ${selectedCategory === cat.name ? 'text-blue-700' : 'text-slate-700'}`}>
                     {cat.name}
                   </span>
-                  <span className={`text-[10px] text-gray-400 mt-0.5 leading-tight`}>
+                  <span className={`text-[10px] text-slate-400 mt-0.5 leading-tight`}>
                     {cat.nameHindi}
                   </span>
-                  <span className={`text-xs font-bold mt-1 ${selectedCategory === cat.name ? 'text-indigo-500' : 'text-gray-400'}`}>
+                  <span className={`text-xs font-bold mt-1 ${selectedCategory === cat.name ? 'text-blue-500' : 'text-slate-400'}`}>
                     {categoryCounts[cat.id] || 0}
                   </span>
                 </button>
@@ -534,15 +534,15 @@ export const GovernmentSchemes: React.FC = () => {
           {/* ═══════════════════════════════════════════════════════════════
               FILTERS & RESULTS BAR
           ═══════════════════════════════════════════════════════════════ */}
-          <div className="flex flex-wrap items-center justify-between gap-4 mb-6 bg-white rounded-2xl border border-gray-200 p-4 shadow-sm">
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-6 bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div className="flex flex-wrap items-center gap-3">
               {/* Status Filter */}
               <div className="flex items-center gap-2">
-                <Filter className="w-4 h-4 text-gray-400" />
+                <Filter className="w-4 h-4 text-slate-400" />
                 <select
                   value={selectedStatus ?? ''}
                   onChange={(e) => setStatus(e.target.value || null)}
-                  className="px-3 py-2 bg-gray-50 border border-gray-200 rounded-xl text-sm font-medium text-gray-700 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none appearance-none cursor-pointer"
+                  className="px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-700 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none appearance-none cursor-pointer"
                   aria-label="Filter by status"
                 >
                   <option value="">All Status</option>
@@ -556,9 +556,9 @@ export const GovernmentSchemes: React.FC = () => {
               {hasActiveFilters && (
                 <div className="flex flex-wrap items-center gap-2">
                   {selectedCategory && (
-                    <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold">
+                    <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold">
                       {selectedCategory}
-                      <button onClick={() => setCategory(null)} className="hover:text-indigo-900"><X className="w-3 h-3" /></button>
+                      <button onClick={() => setCategory(null)} className="hover:text-blue-900"><X className="w-3 h-3" /></button>
                     </span>
                   )}
                   {selectedStatus && (
@@ -568,9 +568,9 @@ export const GovernmentSchemes: React.FC = () => {
                     </span>
                   )}
                   {searchTerm && (
-                    <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gray-100 border border-gray-200 text-gray-600 text-xs font-semibold">
+                    <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-xs font-semibold">
                       "{searchTerm}"
-                      <button onClick={() => setSearchTerm('')} className="hover:text-gray-900"><X className="w-3 h-3" /></button>
+                      <button onClick={() => setSearchTerm('')} className="hover:text-slate-900"><X className="w-3 h-3" /></button>
                     </span>
                   )}
                   <button
@@ -584,10 +584,10 @@ export const GovernmentSchemes: React.FC = () => {
             </div>
 
             {/* Results Count */}
-            <p className="text-sm text-gray-500 font-medium">
-              Showing <span className="font-bold text-gray-900">{filteredSchemes.length}</span> scheme{filteredSchemes.length !== 1 ? 's' : ''}
+            <p className="text-sm text-slate-500 font-medium">
+              Showing <span className="font-bold text-slate-900">{filteredSchemes.length}</span> scheme{filteredSchemes.length !== 1 ? 's' : ''}
               {!showAll && totalPages > 1 && (
-                <span className="text-gray-400"> · Page {currentPage} of {totalPages}</span>
+                <span className="text-slate-400"> · Page {currentPage} of {totalPages}</span>
               )}
             </p>
           </div>
@@ -601,7 +601,7 @@ export const GovernmentSchemes: React.FC = () => {
               return (
                 <article
                   key={scheme.id}
-                  className="group relative bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-xl hover:border-indigo-200 transition-all duration-500 flex flex-col"
+                  className="group relative bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-xl hover:shadow-blue-100 hover:border-blue-300 hover:-translate-y-1 transition-all duration-300 flex flex-col"
                 >
                   {/* Top accent bar */}
                   <div className={`h-1 bg-gradient-to-r ${getCategoryGradient(scheme.category)}`} />
@@ -620,16 +620,16 @@ export const GovernmentSchemes: React.FC = () => {
                     </div>
 
                     {/* Title */}
-                    <h3 className="text-base font-bold text-gray-900 mb-1 line-clamp-2 leading-snug group-hover:text-indigo-600 transition-colors">
+                    <h3 className="text-base font-bold text-slate-900 mb-1 line-clamp-2 leading-snug group-hover:text-blue-600 transition-colors">
                       <Link href={`/government-schemes/${scheme.slug}`} className="focus:outline-none">
                         <span className="absolute inset-0" aria-hidden="true" />
                         {scheme.title}
                       </Link>
                     </h3>
-                    <p className="text-xs text-gray-400 font-medium mb-3 line-clamp-1">{scheme.titleHindi}</p>
+                    <p className="text-xs text-slate-400 font-medium mb-3 line-clamp-1">{scheme.titleHindi}</p>
 
                     {/* Excerpt */}
-                    <p className="text-gray-500 text-sm line-clamp-2 mb-4 flex-grow leading-relaxed">
+                    <p className="text-slate-500 text-sm line-clamp-2 mb-4 flex-grow leading-relaxed">
                       {scheme.excerpt}
                     </p>
 
@@ -638,30 +638,30 @@ export const GovernmentSchemes: React.FC = () => {
                       {scheme.benefits.slice(0, 3).map((benefit, i) => (
                         <span
                           key={i}
-                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-gray-50 border border-gray-100 text-[10px] font-medium text-gray-500 truncate max-w-[180px]"
+                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-50 border border-slate-100 text-[10px] font-medium text-slate-500 truncate max-w-[180px]"
                         >
                           <CheckCircle className="w-2.5 h-2.5 text-emerald-500 flex-shrink-0" />
                           <span className="truncate">{benefit.length > 35 ? benefit.slice(0, 35) + '…' : benefit}</span>
                         </span>
                       ))}
                       {scheme.benefits.length > 3 && (
-                        <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-gray-50 border border-gray-100 text-[10px] font-medium text-gray-400">
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-slate-50 border border-slate-100 text-[10px] font-medium text-slate-400">
                           +{scheme.benefits.length - 3} more
                         </span>
                       )}
                     </div>
 
                     {/* Footer: Beneficiaries + CTA */}
-                    <div className="flex items-center justify-between pt-3 border-t border-gray-100">
+                    <div className="flex items-center justify-between pt-3 border-t border-slate-100">
                       {scheme.beneficiaries ? (
-                        <span className="text-[10px] font-medium text-gray-400 flex items-center gap-1">
+                        <span className="text-[10px] font-medium text-slate-400 flex items-center gap-1">
                           <Users className="w-3 h-3" />
                           {scheme.beneficiaries}
                         </span>
                       ) : (
                         <span />
                       )}
-                      <span className="relative z-10 inline-flex items-center gap-1 text-xs font-bold text-indigo-600 group-hover:text-indigo-700 transition-colors">
+                      <span className="relative z-10 inline-flex items-center gap-1 text-xs font-bold text-blue-600 group-hover:text-blue-700 transition-colors">
                         Read Article
                         <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                       </span>
@@ -674,16 +674,16 @@ export const GovernmentSchemes: React.FC = () => {
 
           {/* No results */}
           {filteredSchemes.length === 0 && (
-            <div className="text-center py-20 bg-white rounded-2xl border border-gray-200 mt-4">
-              <div className="w-16 h-16 rounded-2xl bg-gray-100 flex items-center justify-center mx-auto mb-4">
-                <Search className="w-7 h-7 text-gray-300" />
+            <div className="text-center py-20 bg-white rounded-2xl border border-slate-200 mt-4">
+              <div className="w-16 h-16 rounded-2xl bg-slate-100 flex items-center justify-center mx-auto mb-4">
+                <Search className="w-7 h-7 text-slate-300" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">No schemes found</h3>
-              <p className="text-gray-500 mb-6 text-sm">Try different keywords or clear your filters</p>
+              <h3 className="text-lg font-bold text-slate-900 mb-2">No schemes found</h3>
+              <p className="text-slate-500 mb-6 text-sm">Try different keywords or clear your filters</p>
               <button
                 type="button"
                 onClick={clearAllFilters}
-                className="px-6 py-3 bg-indigo-600 text-white rounded-xl font-bold hover:bg-indigo-700 transition-all shadow-lg shadow-indigo-200"
+                className="px-6 py-3 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200"
               >
                 Clear all filters
               </button>
@@ -702,9 +702,9 @@ export const GovernmentSchemes: React.FC = () => {
                   setShowAll(!showAll);
                   setCurrentPage(1);
                 }}
-                className="px-6 py-2.5 rounded-xl font-bold bg-white border-2 border-gray-200 text-gray-700 hover:bg-gray-50 hover:border-indigo-300 transition-all shadow-sm flex items-center gap-2"
+                className="px-6 py-2.5 rounded-xl font-bold bg-white border-2 border-slate-200 text-slate-700 hover:bg-slate-50 hover:border-blue-300 transition-all shadow-sm flex items-center gap-2"
               >
-                <Grid className="w-4 h-4 text-indigo-600" />
+                <Grid className="w-4 h-4 text-blue-600" />
                 {showAll ? 'Show Paginated' : `Show All ${filteredSchemes.length} Schemes`}
               </button>
 
@@ -716,8 +716,8 @@ export const GovernmentSchemes: React.FC = () => {
                     disabled={currentPage === 1}
                     className={`w-10 h-10 rounded-xl border flex items-center justify-center transition-all ${
                       currentPage === 1
-                        ? 'bg-gray-50 border-gray-100 text-gray-300 cursor-not-allowed'
-                        : 'bg-white border-gray-200 text-gray-600 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-600'
+                        ? 'bg-slate-50 border-slate-100 text-slate-300 cursor-not-allowed'
+                        : 'bg-white border-slate-200 text-slate-600 hover:bg-blue-50 hover:border-blue-300 hover:text-blue-600'
                     }`}
                     aria-label="Previous page"
                   >
@@ -726,7 +726,7 @@ export const GovernmentSchemes: React.FC = () => {
 
                   {getPageNumbers().map((page, idx) =>
                     page === '...' ? (
-                      <span key={`ellipsis-${idx}`} className="w-10 h-10 flex items-center justify-center text-gray-400">
+                      <span key={`ellipsis-${idx}`} className="w-10 h-10 flex items-center justify-center text-slate-400">
                         <MoreHorizontal className="w-4 h-4" />
                       </span>
                     ) : (
@@ -735,8 +735,8 @@ export const GovernmentSchemes: React.FC = () => {
                         onClick={() => goToPage(page)}
                         className={`w-10 h-10 rounded-xl border text-sm font-bold transition-all ${
                           currentPage === page
-                            ? 'bg-indigo-600 border-indigo-600 text-white shadow-lg shadow-indigo-200'
-                            : 'bg-white border-gray-200 text-gray-600 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-600'
+                            ? 'bg-blue-600 border-blue-600 text-white shadow-lg shadow-blue-200'
+                            : 'bg-white border-slate-200 text-slate-600 hover:bg-blue-50 hover:border-blue-300 hover:text-blue-600'
                         }`}
                         aria-label={`Page ${page}`}
                         aria-current={currentPage === page ? 'page' : undefined}
@@ -751,8 +751,8 @@ export const GovernmentSchemes: React.FC = () => {
                     disabled={currentPage === totalPages}
                     className={`w-10 h-10 rounded-xl border flex items-center justify-center transition-all ${
                       currentPage === totalPages
-                        ? 'bg-gray-50 border-gray-100 text-gray-300 cursor-not-allowed'
-                        : 'bg-white border-gray-200 text-gray-600 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-600'
+                        ? 'bg-slate-50 border-slate-100 text-slate-300 cursor-not-allowed'
+                        : 'bg-white border-slate-200 text-slate-600 hover:bg-blue-50 hover:border-blue-300 hover:text-blue-600'
                     }`}
                     aria-label="Next page"
                   >
@@ -766,27 +766,27 @@ export const GovernmentSchemes: React.FC = () => {
           {/* ═══════════════════════════════════════════════════════════════
               EDITORIAL DESK
           ═══════════════════════════════════════════════════════════════ */}
-          <div className="bg-white border border-gray-200 rounded-2xl shadow-sm p-6 mt-8">
+          <div className="bg-white border border-slate-200 rounded-2xl shadow-sm p-6 mt-8">
             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
               <div>
-                <h2 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
-                  <BookOpen className="w-5 h-5 text-indigo-600" />
+                <h2 className="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
+                  <BookOpen className="w-5 h-5 text-blue-600" />
                   Editorial Desk
                 </h2>
-                <p className="text-sm text-gray-600">
+                <p className="text-sm text-slate-600">
                   Scheme coverage reviewed by the MoneyCal editorial team. Last reviewed: {reviewedDate}.
                 </p>
                 <div className="mt-3 flex flex-wrap gap-3 text-sm">
-                  <Link href="/editorial-policy" className="text-indigo-600 hover:text-indigo-800 font-medium transition-colors">Editorial policy</Link>
-                  <Link href="/about-us" className="text-indigo-600 hover:text-indigo-800 font-medium transition-colors">About MoneyCal</Link>
-                  <Link href="/contact-us" className="text-indigo-600 hover:text-indigo-800 font-medium transition-colors">Contact</Link>
+                  <Link href="/editorial-policy" className="text-blue-600 hover:text-blue-800 font-medium transition-colors">Editorial policy</Link>
+                  <Link href="/about-us" className="text-blue-600 hover:text-blue-800 font-medium transition-colors">About MoneyCal</Link>
+                  <Link href="/contact-us" className="text-blue-600 hover:text-blue-800 font-medium transition-colors">Contact</Link>
                 </div>
               </div>
               <div className="flex flex-wrap gap-3">
                 {editorialTeam.map((member) => (
-                  <div key={member.id} className="bg-gray-50 border border-gray-200 rounded-xl px-4 py-3">
-                    <p className="text-sm font-semibold text-gray-900">{member.name}</p>
-                    <p className="text-xs text-gray-500">{member.role}</p>
+                  <div key={member.id} className="bg-slate-50 border border-slate-200 rounded-xl px-4 py-3">
+                    <p className="text-sm font-semibold text-slate-900">{member.name}</p>
+                    <p className="text-xs text-slate-500">{member.role}</p>
                   </div>
                 ))}
               </div>

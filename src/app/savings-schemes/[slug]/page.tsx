@@ -30,8 +30,8 @@ type View = {
 
 const Table = ({ head, rows }: { head: string[]; rows: (string | number)[][] }) => (
   <div className="overflow-x-auto mb-8">
-    <table className="w-full text-sm border border-slate-200">
-      <thead className="bg-slate-100"><tr>{head.map((h, i) => <th key={h} className={`p-2 ${i ? 'text-right' : 'text-left'}`}>{h}</th>)}</tr></thead>
+    <table className="w-full overflow-hidden rounded-2xl text-sm shadow-sm ring-1 ring-slate-200">
+      <thead className="bg-blue-700 text-white"><tr>{head.map((h, i) => <th key={h} className={`p-2 ${i ? 'text-right' : 'text-left'}`}>{h}</th>)}</tr></thead>
       <tbody>{rows.map((r, i) => <tr key={i} className="border-t">{r.map((c, j) => <td key={j} className={`p-2 ${j ? 'text-right' : ''}`}>{c}</td>)}</tr>)}</tbody>
     </table>
   </div>
@@ -54,12 +54,12 @@ function view(kind: SavingsKind, lakh: number): View {
       calculator: { href: '/calculators/ppf-calculator/', name: 'PPF calculator' },
       body: (
         <>
-          <h2 className="text-2xl font-semibold mb-3">Year by year at {s.rate}%</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">Year by year at {s.rate}%</h2>
           <Table head={['Year', 'Paid in', 'Interest', 'Balance']} rows={s.rows.map((r) => [r.year, inr(r.deposit), inr(r.interest), inr(r.balance)])} />
-          <h2 className="text-2xl font-semibold mb-3">If you extend the account</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">If you extend the account</h2>
           <p className="mb-3">After 15 years you can extend PPF in blocks of 5 years, with or without new deposits. With {amt} a year continuing:</p>
           <Table head={['Years', 'Paid in', 'Value']} rows={[[15, inr(s.invested), inr(s.maturity)], ...s.extensions.map((e) => [e.years, inr(e.invested), inr(e.value)])]} />
-          <h2 className="text-2xl font-semibold mb-3">If the rate changes</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">If the rate changes</h2>
           <p className="mb-3">The PPF rate is reset every quarter and applies to the whole balance. Value after 15 years at:</p>
           <Table head={['Rate', 'Value after 15 years']} rows={s.byRate.map((b) => [`${b.rate}%`, inr(b.value)])} />
         </>
@@ -82,10 +82,10 @@ function view(kind: SavingsKind, lakh: number): View {
       calculator: { href: '/calculators/sukanya-samriddhi-calculator/', name: 'Sukanya Samriddhi calculator' },
       body: (
         <>
-          <h2 className="text-2xl font-semibold mb-3">Year by year at {s.rate}%</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">Year by year at {s.rate}%</h2>
           <p className="mb-3">Deposits stop after year 15. The balance keeps earning interest until year 21.</p>
           <Table head={['Year', 'Paid in', 'Interest', 'Balance']} rows={s.rows.map((r) => [r.year, inr(r.deposit), inr(r.interest), inr(r.balance)])} />
-          <h2 className="text-2xl font-semibold mb-3">If the rate changes</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">If the rate changes</h2>
           <p className="mb-3">The rate is reset every quarter and applies to the whole balance. Maturity value at:</p>
           <Table head={['Rate', 'Value at 21 years']} rows={s.byRate.map((b) => [`${b.rate}%`, inr(b.value)])} />
         </>
@@ -108,12 +108,12 @@ function view(kind: SavingsKind, lakh: number): View {
       calculator: { href: '/calculators/scss-calculator/', name: 'SCSS calculator' },
       body: (
         <>
-          <h2 className="text-2xl font-semibold mb-3">Payout</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">Payout</h2>
           <Table head={['Period', 'Interest']} rows={[['Every quarter', inr(s.quarterly)], ['Every year', inr(s.annual)], ['Over 5 years', inr(s.total)]]} />
-          <h2 className="text-2xl font-semibold mb-3">Yearly interest after tax</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">Yearly interest after tax</h2>
           <p className="mb-3">SCSS interest is taxed at your slab rate (plus 4% cess). Banks and post offices deduct TDS when a senior citizen&apos;s interest from them goes above ₹1 lakh in a financial year, unless you submit Form 15H.</p>
           <TaxTable interest={s.annual} label="Yearly interest" />
-          <h2 className="text-2xl font-semibold mb-3">Other amounts</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">Other amounts</h2>
           <Table head={['Deposit', 'Every quarter']} rows={AMOUNTS.scss.map((l) => [lakhText(l), inr(buildScss(l).quarterly)])} />
         </>
       ),
@@ -135,9 +135,9 @@ function view(kind: SavingsKind, lakh: number): View {
       calculator: { href: '/calculators/post-office-mis-calculator/', name: 'Post Office MIS calculator' },
       body: (
         <>
-          <h2 className="text-2xl font-semibold mb-3">Payout</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">Payout</h2>
           <Table head={['Period', 'Interest']} rows={[['Every month', inr(s.monthly)], ['Every year', inr(s.annual)], ['Over 5 years', inr(s.total)]]} />
-          <h2 className="text-2xl font-semibold mb-3">Yearly income after tax</h2>
+          <h2 className="text-2xl font-black text-slate-950 mb-4">Yearly income after tax</h2>
           <p className="mb-3">MIS interest is taxed at your slab rate (plus 4% cess). It does not qualify for section 80C.</p>
           <TaxTable interest={s.annual} label="Yearly interest" />
         </>
@@ -158,10 +158,10 @@ function view(kind: SavingsKind, lakh: number): View {
     calculator: { href: '/calculators/nsc-calculator/', name: 'NSC calculator' },
     body: (
       <>
-        <h2 className="text-2xl font-semibold mb-3">Year-wise interest</h2>
+        <h2 className="text-2xl font-black text-slate-950 mb-4">Year-wise interest</h2>
         <p className="mb-3">Each year&apos;s interest is treated as reinvested. Under the old tax regime it counts towards section 80C for the first 4 years, and all of it is taxable income at your slab.</p>
         <Table head={['Year', 'Interest', 'Value']} rows={s.rows.map((r) => [r.year, inr(r.interest), inr(r.balance)])} />
-        <h2 className="text-2xl font-semibold mb-3">Total interest after tax</h2>
+        <h2 className="text-2xl font-black text-slate-950 mb-4">Total interest after tax</h2>
         <TaxTable interest={s.interest} label="5-year interest" />
       </>
     ),
@@ -206,7 +206,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <nav aria-label="Breadcrumb" className="text-sm text-slate-500 mb-4">
         <Link href="/" className="hover:underline">Home</Link> › <Link href="/savings-schemes/" className="hover:underline">Savings schemes</Link> › <span>{v.crumb}</span>
       </nav>
-      <h1 className="text-3xl font-bold mb-4">{v.h1}</h1>
+      <h1 className="text-3xl font-black text-slate-950 mb-4 sm:text-4xl">{v.h1}</h1>
       <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-5 mb-8">
         <p className="text-lg">{v.answer}</p>
         <p className="text-sm text-slate-600 mt-2">Rates for {QUARTER}.</p>
@@ -225,7 +225,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </ul>
         </>
       )}
-      <h2 className="text-2xl font-semibold mb-3">Questions</h2>
+      <h2 className="text-2xl font-black text-slate-950 mb-4">Questions</h2>
       <dl className="mb-8 space-y-4">
         {v.faqs.map((f) => (<div key={f.q}><dt className="font-semibold">{f.q}</dt><dd>{f.a}</dd></div>))}
       </dl>
