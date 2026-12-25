@@ -15,10 +15,13 @@ import { OmniWidget } from '../engine/components/OmniWidget';
    ═══════════════════════════════════════════════════════════════ */
 
 const FAQ_DATA = [
-    { question: "How to calculate PPF interest for 2026-2027?", answer: "PPF interest is calculated monthly on the minimum balance between the 5th and last day of each month, compounded annually. Current rate is 7.1% p.a. (updated quarterly by the Government). Use our calculator for instant results with year-wise breakup." },
+    { question: "How to calculate PPF interest for 2026-2027?", answer: "PPF interest is calculated monthly on the minimum balance between the 5th and last day of each month and credited annually. The notified rate is 7.1% p.a. for October-December 2026; the Government resets small-savings rates every quarter, so future years may earn a different rate." },
     { question: "What is the minimum and maximum PPF investment per year?", answer: "Minimum: ₹500 per financial year (April to March). Maximum: ₹1,50,000 per year. You can invest in a lump sum or up to 12 installments. Investing ₹1.5 lakh maximizes your Section 80C tax deduction." },
     { question: "When is the best time to invest in PPF for maximum returns?", answer: "Invest between 1st-5th of every month to maximize interest calculation. Interest is calculated on the minimum balance from 5th to month-end. Early deposits ensure your entire amount earns interest for that month. For lump sum investors, deposit before April 5th." },
-    { question: "How much tax can I save with PPF investment?", answer: "PPF offers EEE (Exempt-Exempt-Exempt) tax benefits: 1) Investment up to ₹1.5 lakh qualifies for Section 80C deduction, 2) Interest earned is completely tax-free, 3) Maturity amount is tax-free. In 30% tax bracket, you save ₹45,000 annually on ₹1.5L investment." },
+    { question: "How much tax can I save with PPF investment?", answer: "PPF offers EEE (Exempt-Exempt-Exempt) tax benefits: 1) Investment up to ₹1.5 lakh qualifies for Section 80C deduction, 2) Interest earned is completely tax-free, 3) Maturity amount is tax-free. Under the old tax regime, a ₹1.5L deduction can save up to about ₹46,800 including 4% cess if your marginal rate is 30% (before surcharge); under the new regime, Section 80C deduction is generally not available, though PPF interest and maturity remain tax-free." },
+    { question: "PPF me 1.5 lakh har saal dalne se 15 saal me kitna milega?", answer: "7.1% rate pure 15 saal same rahe to: har mahine ₹12,500 (saal ke ₹1.5 lakh) dalne par lagbhag ₹39.45 lakh, aur har saal April ki 5 tarikh se pehle ek saath ₹1.5 lakh dalne par lagbhag ₹40.68 lakh. Total jama ₹22.5 lakh hoga. Rate har quarter badal sakta hai, isliye ye estimate hai, guarantee nahi." },
+    { question: "PPF me paisa kab dalna chahiye - mahine ki 5 tarikh se pehle kyu?", answer: "PPF interest har mahine 5 tarikh se mahine ke aakhir tak ke sabse kam balance par banta hai. Isliye 1-5 tarikh ke beech paisa dalne se us mahine ka pura interest milta hai; 6 tarikh ko dalne par us mahine ka interest us rakam par nahi milega." },
+    { question: "PPF vs FD - kaun sa better hai?", answer: "PPF ka Oct-Dec 2026 rate 7.1% hai aur interest-maturity tax-free hai, lekin lock-in 15 saal ka hai. FD rate bank aur tenure par depend karta hai, interest slab ke hisab se taxable hai, lekin paisa jaldi mil sakta hai (penalty ke saath). Lambe goal aur tax saving ke liye PPF, chhote goal ke liye FD zyada upyogi ho sakta hai." },
     { question: "What happens to PPF after 15 years? Extension rules", answer: "After 15 years, you have 3 options: 1) Withdraw entire amount, 2) Extend without contributions (earn interest only), 3) Extend with contributions in 5-year blocks. Extensions are unlimited. Interest continues at prevailing rates. Extended accounts maintain all tax benefits." }
 ];
 
@@ -50,7 +53,8 @@ export const PpfCalculator: React.FC = () => {
 
         <div className="mb-6">
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">Public Provident Fund (PPF) Calculator</h1>
-          <p className="text-gray-600">Calculate the exact maturity value of your PPF investment. Uses official compounding rules to show your tax-free wealth creation over 15 to 50 years.</p>
+          <p className="text-gray-600">Estimate the maturity value of your PPF investment over 15 to 50 years. PPF rate: <strong>7.1% p.a. for October–December 2026</strong> (reset quarterly by the Government).</p>
+          <p className="text-xs text-gray-500 mt-2">Updated 25 December 2026 · Calculator assumes your yearly amount is deposited in equal monthly instalments before the 5th; a single April deposit earns a little more (see example below).</p>
         </div>
 
         <div className="mt-8 mb-12">
@@ -77,15 +81,16 @@ export const PpfCalculator: React.FC = () => {
           </p>
           <p>The standard compound interest formula used for PPF is:</p>
           <div className="bg-gray-100 p-4 rounded-lg my-4 font-mono text-center text-lg border-l-4 border-red-600">
-            <strong>F = P × [ ( (1 + i)<sup>n</sup> - 1 ) / i ]</strong>
+            <strong>April lump sum: F = P × [ ( (1 + i)<sup>n</sup> - 1 ) / i ] × (1 + i)</strong>
           </div>
+          <p>This closed-form formula assumes one deposit at the start of each year (before 5 April). This calculator instead spreads your yearly amount into 12 monthly deposits before the 5th of each month and applies interest month by month, credited yearly - so its result is slightly lower than the April lump-sum figure. Both are shown in the example below.</p>
           <ul>
             <li><strong>F</strong> = Maturity value of the PPF</li>
             <li><strong>P</strong> = Annual installments</li>
             <li><strong>n</strong> = Number of years (Tenure)</li>
             <li><strong>i</strong> = Interest rate (e.g., 7.1% = 0.071)</li>
           </ul>
-          <p>Our calculator assumes you deposit the money optimally (before the 5th of April for yearly lump sums, or before the 5th of every month for monthly deposits) to calculate the maximum possible interest.</p>
+          <p>Worked example at 7.1% for 15 years on ₹1,50,000 a year (₹22,50,000 deposited): monthly deposits of ₹12,500 before the 5th give about <strong>₹39,44,599</strong> in this calculator; one ₹1,50,000 deposit before 5 April every year gives about <strong>₹40,68,209</strong>. The difference is only deposit timing.</p>
 
           <h3>PPF Investment Limits (2026-2027)</h3>
           <ul>
@@ -117,7 +122,7 @@ export const PpfCalculator: React.FC = () => {
           
           <h4>3. Extension With Contributions (Highly Recommended)</h4>
           <p>To do this, you must submit <strong>Form H</strong> to your bank/post office within one year of maturity. You can continue depositing up to ₹1.5L every year. This extends the account in blocks of 5 years (20, 25, 30 years...). </p>
-          <p><strong>Example:</strong> If you invest ₹1.5 Lakh yearly for 15 years, you get ₹40.6 Lakhs. If you extend it by just one block (20 years total), the corpus jumps to ₹66 Lakhs! If you extend it to 25 years, it crosses ₹1 Crore (₹1.03 Cr to be exact). Use our calculator's "Time Period" dropdown to visualize this exponential growth.</p>
+          <p><strong>Example (7.1% assumed throughout, monthly deposits as in this calculator):</strong> ₹1.5 lakh a year for 15 years gives about ₹39.45 lakh; extending to 20 years gives about ₹64.56 lakh, and 25 years about ₹99.95 lakh - close to ₹1 crore. With a single April deposit each year the same periods give about ₹40.68 lakh, ₹66.58 lakh and ₹1.03 crore. Future PPF rates will change, so treat these as illustrations.</p>
 
           <h3>Premature Withdrawal and Loan Against PPF</h3>
           <p>Because PPF is a long-term retirement tool, liquidity is restricted, but not entirely blocked.</p>
@@ -154,14 +159,21 @@ export const PpfCalculator: React.FC = () => {
           <ul>
             <li><strong>Safety:</strong> PPF is guaranteed by the government (Zero Risk). ELSS is linked to the stock market (High Risk).</li>
             <li><strong>Lock-in:</strong> PPF has a 15-year lock-in. ELSS has a 3-year lock-in (the shortest among 80C options).</li>
-            <li><strong>Returns:</strong> PPF offers fixed returns (currently ~7.1%). ELSS has historically offered 12-15% over the long term.</li>
+            <li><strong>Returns:</strong> PPF pays the notified rate (7.1% for Oct-Dec 2026), reset quarterly. ELSS is market-linked - long-term returns have often been higher, but are not guaranteed and can be negative over short periods.</li>
             <li><strong>Taxation:</strong> PPF maturity is tax-free. ELSS gains above ₹1.25 Lakh per year are taxed at 12.5% (LTCG).</li>
           </ul>
           <p><strong>Verdict:</strong> A balanced portfolio should have both. Use PPF for the debt/safe portion of your portfolio, and ELSS for wealth acceleration.</p>
 
+          <h3>PPF Calculator Hindi Guide: PPF me kitna jama karein?</h3>
+          <p>
+            <strong>"PPF me 10000 mahina dalne se kitna milega"</strong> - ₹10,000/month matlab saal ke ₹1,20,000; 7.1% rate 15 saal same rahe to maturity lagbhag ₹31.56 lakh hogi (jama ₹18 lakh).
+            Pura ₹1.5 lakh saal ka dalne par upar wala example dekhein. Bachchi ke liye <Link href="/calculators/sukanya-samriddhi-calculator" className="underline">Sukanya Samriddhi calculator</Link>,
+            retirement ke liye <Link href="/calculators/nps-calculator" className="underline">NPS calculator</Link>, aur market return se compare karne ke liye <Link href="/calculators/sip-calculator" className="underline">SIP calculator</Link> aur <Link href="/calculators/fd-calculator" className="underline">FD calculator</Link> use karein.
+            Tax ka asar <Link href="/calculators/income-tax-calculator" className="underline">income tax calculator</Link> par check karein.
+          </p>
           <div className="bg-gray-100 p-4 rounded-lg my-4 text-sm border-l-4 border-gray-400 not-prose">
-            <p className="font-semibold mb-1">Disclaimer</p>
-            <p>This PPF Calculator assumes that the interest rate remains constant throughout the tenure. In reality, the Ministry of Finance revises the PPF interest rate every quarter. Therefore, your actual maturity amount will vary slightly depending on historical and future rate changes. MoneyCal calculations are meant for planning and educational purposes only.</p>
+            <p className="font-semibold mb-1">Disclaimer &amp; source note (25 December 2026)</p>
+            <p>PPF rate noted as 7.1% p.a. for October-December 2026. This calculator holds the rate you enter constant for the whole tenure; in reality the Ministry of Finance revises small-savings rates every quarter, so actual maturity will differ. MoneyCal calculations are for planning and education only, not financial advice.</p>
           </div>
         </div>
 

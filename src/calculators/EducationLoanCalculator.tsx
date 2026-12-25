@@ -15,11 +15,11 @@ const EducationLoanCalculator: React.FC = () => {
     const repaymentMonths = tenure * 12;
 
     // Interest during moratorium
-    const moratoriumInterest = principal * monthlyRate * moratoriumMonths;
+    const moratoriumInterest = principal * (Math.pow(1 + monthlyRate, moratoriumMonths) - 1); // unpaid moratorium interest capitalises (compounded monthly)
     const totalPrincipalAfterMoratorium = principal + moratoriumInterest;
 
     // EMI calculation
-    const emi = totalPrincipalAfterMoratorium * monthlyRate * Math.pow(1 + monthlyRate, repaymentMonths) /
+    const emi = monthlyRate === 0 ? totalPrincipalAfterMoratorium / repaymentMonths : totalPrincipalAfterMoratorium * monthlyRate * Math.pow(1 + monthlyRate, repaymentMonths) /
       (Math.pow(1 + monthlyRate, repaymentMonths) - 1);
 
     const totalPayment = emi * repaymentMonths;
@@ -128,6 +128,8 @@ const EducationLoanCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): RBI ने 4 दिसंबर 2026 को repo rate 50 bps बढ़ाकर 6.00% किया (SDF 5.75%, MSF/Bank Rate 6.25%)। Floating-rate loan की EMI या tenure reset date पर बदल सकती है; fixed rate पर तुरंत असर नहीं पड़ता। पेज पर दी rate table indicative है — sanction letter की rate ही final मानें। EMI formula: EMI = P × R × (1+R)^N ÷ ((1+R)^N − 1), जहाँ R = सालाना ब्याज दर ÷ 1200 और N = महीनों की संख्या। Education loan में moratorium (course + grace period) के दौरान ब्याज जुड़ता रहता है; अगर आप उस दौरान ब्याज नहीं भरते तो वह principal में जुड़कर (capitalise होकर) EMI बढ़ा देता है। Section 80E की छूट सिर्फ ब्याज पर, old regime में, अधिकतम 8 साल तक मिलती है — calculator में दिखी tax saving केवल अनुमान है।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Moratorium period में ब्याज भरना चाहिए या नहीं?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">अगर संभव हो तो भरें — moratorium का ब्याज principal में जुड़ने से बाद की EMI और कुल ब्याज दोनों बढ़ते हैं। कई bank simple interest पर moratorium ब्याज भरने पर छूट भी देते हैं।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Education loan पर 80E tax benefit कितना मिलेगा?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Section 80E में ब्याज की पूरी रकम (बिना ऊपरी सीमा) old regime में deduction मिलती है, लेकिन सिर्फ 8 साल तक और सिर्फ ब्याज हिस्से पर, principal पर नहीं। असली बचत आपके tax slab पर निर्भर करेगी।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/calculators/emi-calculator">EMI Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/loan-eligibility-calculator">Loan Eligibility</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/income-tax-calculator">Income Tax Calculator</a></li></ul></div></section>
+
     </div>
   );
 };

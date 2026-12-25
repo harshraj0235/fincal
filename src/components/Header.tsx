@@ -173,7 +173,6 @@ export const Header: React.FC<HeaderProps> = () => {
       name: 'More', href: '/government-schemes', color: 'text-sky-600', hoverBg: 'hover:bg-sky-50', submenu: [
         { name: t('nav.schemes', 'Govt Schemes'), href: '/government-schemes' },
         { name: 'Discover', href: '/discover' },
-        { name: 'Games', href: '/games' }
       ]
     }
   ];

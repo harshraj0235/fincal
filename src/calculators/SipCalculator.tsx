@@ -24,11 +24,14 @@ const FUND_PRESETS = [
 
 const FAQ_DATA = [
   { question: "What is SIP and how does it work for wealth creation?", answer: "SIP (Systematic Investment Plan) is a method of investing a fixed amount regularly (monthly/quarterly) in mutual funds. It provides rupee cost averaging - you buy more units when markets are low and fewer when high. Combined with the power of compounding, even small amounts like ₹5,000 can become ₹50-90 lakhs over 20-25 years at 12% returns!" },
-  { question: "How much should I invest in SIP based on my salary?", answer: "Financial planners recommend investing 15-20% of monthly income in SIPs. If you earn ₹50,000, start with ₹7,500-10,000. Beginners can start smaller (₹1,000-2,000) and increase gradually (Step-up SIP). A ₹2,000 SIP for 25 years (₹6L invested) grows to ₹37.97L at 12% - that's 6.3x return!" },
+  { question: "How much should I invest in SIP based on my salary?", answer: "Financial planners recommend investing 15-20% of monthly income in SIPs. If you earn ₹50,000, start with ₹7,500-10,000. Beginners can start smaller (₹1,000-2,000) and increase gradually (Step-up SIP). A ₹2,000 SIP for 25 years (₹6L invested) grows to about ₹37.95L at an assumed 12% - roughly 6.3x the amount invested. Returns are not guaranteed." },
   { question: "Which is better - SIP or lump sum investment?", answer: "SIP is better for most retail investors because: 1) No need to time the market, 2) Suits salaried income flow, 3) Rupee cost averaging reduces risk. Lumpsum works if you have a large amount and the market is in deep correction. SIP is psychologically easier and builds discipline." },
   { question: "What return rate should I expect from SIP in equity mutual funds?", answer: "Realistic expectations for India: Large-cap: 11-13% CAGR; Mid-cap: 13-16% CAGR; Small-cap: 14-18% CAGR (higher volatility); Balanced/Hybrid: 9-12% CAGR; Debt funds: 6-8% CAGR. Use 12% for conservative planning, 14% for moderate, 16% for aggressive." },
-  { question: "Can I pause or stop my SIP? What happens if I miss payments?", answer: "Yes, you can pause/stop SIP anytime without penalty in India. However, missing payments reduces final corpus significantly. Example: ₹10K SIP for 20 years at 12% = ₹99.91L. Missing 24 months drops it to ₹86.34L - loss of ₹13.57L! If facing cash crunch, reduce the amount instead of stopping." },
-  { question: "Should I invest in direct plan or regular plan of mutual funds?", answer: "ALWAYS choose direct plans! Direct plans have no distributor commission, giving 0.5-1.5% higher annual returns. Over 20 years, ₹10K SIP at 12% (direct) = ₹99.91L vs 10.5% (regular) = ₹86.45L - difference of ₹13.46L saved just by using direct plans." }
+  { question: "Can I pause or stop my SIP? What happens if I miss payments?", answer: "Yes, you can pause/stop SIP anytime without penalty in India. However, missing payments reduces final corpus significantly. Example: ₹10,000/month for 20 years at an assumed 12% = ₹99.91L. If you start 2 years late and invest for only 18 years, it is about ₹76.54L - roughly ₹23.37L less, which shows why starting early matters. If facing cash crunch, reduce the amount instead of stopping." },
+  { question: "Should I invest in direct plan or regular plan of mutual funds?", answer: "ALWAYS choose direct plans! Direct plans have no distributor commission, giving 0.5-1.5% higher annual returns. Over 20 years, ₹10,000/month at an assumed 12% = ₹99.91L vs 10.5% = ₹81.76L - a difference of about ₹18.16L from a 1.5% yearly cost gap." },
+  { question: "SIP calculator me return kitna dalu - 10%, 12% ya 15%?", answer: "Planning ke liye conservative number use karein: equity SIP ke liye 10-12% assumed return ek common planning range hai, 15% optimistic hai. Calculator ka result guarantee nahi hai - market return har saal badalta hai, isliye 10% aur 12% dono par check karke goal plan karein." },
+  { question: "₹5,000 ki SIP 20 saal me kitni banegi?", answer: "Assumed 12% annual return par ₹5,000/month ki SIP 20 saal me lagbhag ₹49.96 lakh ban sakti hai, jisme total investment ₹12 lakh hoga. 10% return par ye lagbhag ₹38.28 lakh hogi - isliye return assumption result ko bahut badal deta hai." },
+  { question: "SIP band karne se paisa doob jayega kya?", answer: "SIP band karna aur paisa nikalna alag hai. SIP rokne par pehle se kharidi units invested rehti hain aur market ke hisab se badhti-ghatti rehti hain. Open-ended funds me aam taur par kabhi bhi redeem kar sakte hain, lekin exit load aur tax lag sakta hai; ELSS me 3 saal ka lock-in hota hai." }
 ];
 
 export interface SipSEOProps {
@@ -108,7 +111,7 @@ export const SipCalculator: React.FC<SipSEOProps> = ({
             A <strong>SIP Calculator</strong> (Systematic Investment Plan Calculator) is a financial tool that helps you estimate the future value of your mutual fund investments. By investing a fixed amount every month at a specific expected rate of return over a certain period, you can accumulate significant wealth through the power of compounding. 
           </p>
           <p>
-            As of 2026, over 8.5 crore SIP accounts are active in India, contributing over ₹20,000 crores monthly to mutual funds. SIPs have become the preferred route for Indian retail investors to participate in the equity market's growth without the need to time the market.
+            SIPs have become the preferred route for Indian retail investors to participate in the equity market's growth without the need to time the market.
           </p>
 
           <h3>How Does the SIP Calculator Work? The Mathematics of Compounding</h3>
@@ -163,13 +166,13 @@ export const SipCalculator: React.FC<SipSEOProps> = ({
               <tr className="bg-green-50">
                 <td className="border border-gray-300 p-2 font-bold text-green-800">Step-Up SIP (10% yearly increase)</td>
                 <td className="border border-gray-300 p-2 text-right">₹68.73 Lakhs</td>
-                <td className="border border-gray-300 p-2 text-right font-bold text-green-700">₹1.54 Crores</td>
-                <td className="border border-gray-300 p-2 text-right font-bold text-green-700">+₹54 Lakhs Extra!</td>
+                <td className="border border-gray-300 p-2 text-right font-bold text-green-700">₹1.99 Crores</td>
+                <td className="border border-gray-300 p-2 text-right font-bold text-green-700">+₹98.98 Lakhs Extra</td>
               </tr>
             </tbody>
           </table>
           <p>
-            By just increasing your SIP by 10% every year, you reach ₹1.54 Crores instead of ₹99 Lakhs. This is the fastest way to achieve financial independence and early retirement (FIRE). Our SIP return calculator includes a built-in step-up feature for this exact reason.
+            By increasing your SIP by 10% every year, this illustration reaches about ₹1.99 crore instead of ₹99.91 lakh - note you also invest much more in total (₹68.73 lakh vs ₹24 lakh), so compare both the invested amount and the final value. Try it on the <Link href="/calculators/step-up-sip-calculator" className="underline">Step-Up SIP Calculator</Link>. This is the fastest way to achieve financial independence and early retirement (FIRE). Our SIP return calculator includes a built-in step-up feature for this exact reason.
           </p>
 
           <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-6 my-8 not-prose">
@@ -279,9 +282,19 @@ export const SipCalculator: React.FC<SipSEOProps> = ({
             Absolute return simply measures how much your money grew (e.g., ₹100 became ₹150, so 50% return). CAGR (Compound Annual Growth Rate) measures the yearly growth rate over a period. If that ₹100 became ₹150 over 5 years, the CAGR is about 8.4%. Our SIP return calculator uses CAGR for all projections as it is the most accurate way to measure mutual fund performance.
           </p>
 
+          <h3>SIP Calculator Hindi Guide: SIP me kitna paisa lagega, kitna banega?</h3>
+          <p>
+            Agar aap search kar rahe hain <strong>"5000 ki SIP 10 saal me kitni hogi"</strong> ya <strong>"1 crore ke liye kitni SIP karni padegi"</strong>, to sirf ek number par bharosa na karein.
+            Pehle goal ki date fix karein, phir 10% aur 12% dono assumed return par calculator chalayein. Jo SIP amount conservative (10%) wale result par bhi goal pura kare, wahi zyada surakshit planning hai.
+            Salary badhne par <Link href="/calculators/step-up-sip-calculator" className="underline">step-up SIP</Link> karein, aur mehngai ka asar dekhne ke liye <Link href="/calculators/inflation-adjusted-sip-calculator" className="underline">inflation-adjusted SIP calculator</Link> use karein.
+          </p>
+          <p>
+            Safe option se compare karna hai to <Link href="/calculators/ppf-calculator" className="underline">PPF calculator</Link> (Oct-Dec 2026 me 7.1% notified rate) aur <Link href="/calculators/fd-calculator" className="underline">FD calculator</Link> dekhein -
+            PPF/FD me return pehle se tay hota hai, SIP me nahi. Retirement goal ke liye <Link href="/calculators/retirement-calculator" className="underline">retirement calculator</Link> aur guide ke liye <Link href="/learn/investing/sipmastery" className="underline">SIP mastery guide</Link> padhein.
+          </p>
           <div className="bg-gray-100 p-4 rounded-lg my-4 text-sm border-l-4 border-gray-400 not-prose">
-            <p className="font-semibold mb-1">Disclaimer</p>
-            <p>Mutual fund investments are subject to market risks. Please read the scheme information and other related documents carefully before investing. The SIP calculator calculations use the standard compound interest formula and assume a constant rate of return over the entire investment duration. Real-world returns will fluctuate daily. MoneyCal is an educational platform, not a registered investment advisor. Last updated: July 2026.</p>
+            <p className="font-semibold mb-1">Disclaimer &amp; source note (25 December 2026)</p>
+            <p>Mutual fund investments are subject to market risks. Please read the scheme information and other related documents carefully before investing. This calculator uses the standard future-value-of-annuity formula (monthly SIP assumed at the start of each month) and a constant assumed return; real returns fluctuate. Worked example checked: ₹10,000/month, 12%, 20 years = ₹99,91,479 on ₹24,00,000 invested. MoneyCal is an educational platform, not a registered investment advisor.</p>
           </div>
 
         </div>

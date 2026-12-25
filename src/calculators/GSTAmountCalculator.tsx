@@ -1,4 +1,5 @@
 "use client";
+import Link from 'next/link';
 import React, { useState, useEffect } from 'react';
 import { IndianRupee, TrendingUp, Info, CheckCircle, ArrowRight, Zap, Target, BarChart3 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -78,9 +79,8 @@ export const GSTAmountCalculator: React.FC = () => {
     { rate: 0.25, label: '0.25%' },
     { rate: 3, label: '3%' },
     { rate: 5, label: '5%' },
-    { rate: 12, label: '12%' },
     { rate: 18, label: '18%' },
-    { rate: 28, label: '28%' }
+    { rate: 40, label: '40% (luxury/sin)' }
   ];
 
   return (
@@ -100,7 +100,7 @@ export const GSTAmountCalculator: React.FC = () => {
             className="flex flex-col items-center justify-center gap-4"
           >
             <div className="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
-              Updated 2026 GST slabs
+              GST 2.0 slabs (5/18/40) since 22 Sep 2025 · Updated 25 Dec 2026
             </div>
             <div className="flex items-center gap-3">
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-emerald-200 bg-white shadow-sm">
@@ -479,16 +479,12 @@ export const GSTAmountCalculator: React.FC = () => {
               <span>Basic consumer items</span>
             </div>
             <div className="flex items-center justify-between rounded-lg border border-neutral-200 bg-white px-3 py-2">
-              <span className="font-semibold">12%</span>
-              <span>Standard goods and services</span>
-            </div>
-            <div className="flex items-center justify-between rounded-lg border border-neutral-200 bg-white px-3 py-2">
               <span className="font-semibold">18%</span>
               <span>Most services and manufactured goods</span>
             </div>
             <div className="flex items-center justify-between rounded-lg border border-neutral-200 bg-white px-3 py-2">
-              <span className="font-semibold">28%</span>
-              <span>Luxury goods and sin products</span>
+              <span className="font-semibold">40%</span>
+              <span>Specified luxury / sin goods (since 22 Sep 2025)</span>
             </div>
             <div className="flex items-center justify-between rounded-lg border border-neutral-200 bg-white px-3 py-2">
               <span className="font-semibold">Special</span>
@@ -506,7 +502,7 @@ export const GSTAmountCalculator: React.FC = () => {
 
           <h3 className="mt-8 text-xl font-semibold text-neutral-900">CGST, SGST, IGST Explained</h3>
           <p className="mt-3 text-sm text-neutral-600 leading-relaxed">
-            GST is split based on the location of the supplier and the place of supply. For intra-state transactions, GST is divided into CGST and SGST. For example, if GST on ₹50,000 at 12% is ₹6,000, CGST is ₹3,000 and SGST is ₹3,000. For inter-state transactions, GST is charged as IGST and the entire ₹6,000 is paid as IGST. The calculator automatically splits GST when you select intra-state and assigns IGST when you select inter-state.
+            GST is split based on the location of the supplier and the place of supply. For intra-state transactions, GST is divided into CGST and SGST. For example, if GST on ₹50,000 at 18% is ₹9,000, CGST is ₹4,500 and SGST is ₹4,500. For inter-state transactions, GST is charged as IGST and the entire ₹9,000 is paid as IGST. The calculator automatically splits GST when you select intra-state and assigns IGST when you select inter-state.
           </p>
           <p className="mt-4 text-sm text-neutral-600 leading-relaxed">
             Understanding the split is essential for invoice accuracy and compliance. Buyers can claim input tax credit (ITC) based on the correct tax type, and wrong tax classification can trigger mismatches in GST returns. If you are unsure, consider the place of supply rules for your industry and confirm the buyer’s state registration. For most services, the place of supply is the location of the recipient, while for goods it is generally the place where the goods are delivered.
@@ -527,7 +523,7 @@ export const GSTAmountCalculator: React.FC = () => {
 
           <h3 className="mt-8 text-xl font-semibold text-neutral-900">Examples for Businesses and Professionals</h3>
           <p className="mt-3 text-sm text-neutral-600 leading-relaxed">
-            Example 1: A designer bills ₹25,000 for a logo design service with 18% GST. GST amount is ₹4,500 and total invoice value is ₹29,500. Example 2: A trader sells goods worth ₹1,20,000 at 12% GST within the same state. GST amount is ₹14,400, with CGST ₹7,200 and SGST ₹7,200. Example 3: A manufacturer sells to another state at 5% GST on a ₹2,50,000 base. IGST is ₹12,500 and the total is ₹2,62,500. The calculator replicates these calculations instantly and presents the breakup clearly.
+            Example 1: A designer bills ₹25,000 for a logo design service with 18% GST. GST amount is ₹4,500 and total invoice value is ₹29,500. Example 2: A trader sells goods worth ₹1,20,000 at 5% GST within the same state. GST amount is ₹6,000, with CGST ₹3,000 and SGST ₹3,000. Example 3: A manufacturer sells to another state at 5% GST on a ₹2,50,000 base. IGST is ₹12,500 and the total is ₹2,62,500. The calculator replicates these calculations instantly and presents the breakup clearly.
           </p>
           <p className="mt-4 text-sm text-neutral-600 leading-relaxed">
             Example 4: A retailer offers a ₹1,000 flat discount on a ₹15,000 item at 18% GST. The taxable value becomes ₹14,000 and GST is ₹2,520. Example 5: A restaurant charges a GST inclusive price of ₹1,180 at 18% GST. Removing GST yields a base of ₹1,000 and GST of ₹180. These real-world cases make it easy to check your numbers before you send a quote or invoice.
@@ -535,7 +531,7 @@ export const GSTAmountCalculator: React.FC = () => {
 
           <h3 className="mt-8 text-xl font-semibold text-neutral-900">GST for Services vs Goods</h3>
           <p className="mt-3 text-sm text-neutral-600 leading-relaxed">
-            Most services in India attract 18% GST, although some services are taxed at 5% or 12%. Goods have a wider slab distribution depending on classification. The calculator lets you pick a slab quickly so you can test what happens if your classification changes or if you supply a mixed basket of items. For businesses that provide both goods and services, separating line items by GST rate helps in accurate tax reporting and ITC claims.
+            Most services in India attract 18% GST, although some services are taxed at 5% (the old 12% and 28% slabs were removed on 22 September 2025). Goods have a wider slab distribution depending on classification. The calculator lets you pick a slab quickly so you can test what happens if your classification changes or if you supply a mixed basket of items. For businesses that provide both goods and services, separating line items by GST rate helps in accurate tax reporting and ITC claims.
           </p>
           <p className="mt-4 text-sm text-neutral-600 leading-relaxed">
             It is good practice to map your product catalog to HSN codes and your services to SAC codes. This simplifies rate determination and makes returns smoother. Even if you are not fully certain about the classification, use the calculator to understand the impact of each slab and check the final payable values.
@@ -710,6 +706,19 @@ export const GSTAmountCalculator: React.FC = () => {
           </div>
         </motion.div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">MRP में से GST कैसे निकालें (inclusive price से)?</h3><p className="text-gray-700 mt-1">Base amount = MRP ÷ (1 + दर/100)। जैसे ₹1,180 की MRP पर 18% GST हो तो base ₹1,000 और GST ₹180। ऊपर Remove GST mode चुनें।</p></div>
+          <div><h3 className="font-semibold text-gray-900">CGST+SGST और IGST में क्या अंतर है?</h3><p className="text-gray-700 mt-1">अपने राज्य के अंदर बिक्री पर CGST+SGST (आधा-आधा), दूसरे राज्य में बिक्री पर पूरा IGST लगता है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">क्या अब भी 12% और 28% GST लगता है?</h3><p className="text-gray-700 mt-1">नहीं। 22 सितंबर 2025 से मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/tools/gst-slab-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Slab Calculator</Link> <Link href="/tools/hsn-sac-finder" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">HSN/SAC Finder</Link> <Link href="/tools/gst-liability-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Liability Calculator</Link> <Link href="/calculators/gst-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Calculator</Link></div>
+          </div>
+        </section>
+
     </>
   );
 };

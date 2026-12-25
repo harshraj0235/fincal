@@ -37,7 +37,7 @@ const PRESETS = [
 ];
 
 const FAQ_DATA = [
-  { question: 'What is the maximum personal loan I can get based on my salary in 2025?', answer: 'Most banks offer personal loans between 15-25x monthly salary for salaried individuals. For ₹50,000 salary, expect ₹7.5-12.5 lakh eligibility. Actual amount depends on: existing EMIs (reduce eligibility), CIBIL score (750+ gets higher amounts), employment stability (2+ years), company category (MNCs/PSUs get higher limits). Formula: Max EMI = (Monthly Income × 50-60%) - Existing EMIs. Some NBFCs offer up to 30x salary for select profiles.' },
+  { question: 'What is the maximum personal loan I can get based on my salary in 2026?', answer: 'Most banks offer personal loans between 15-25x monthly salary for salaried individuals. For ₹50,000 salary, expect ₹7.5-12.5 lakh eligibility. Actual amount depends on: existing EMIs (reduce eligibility), CIBIL score (750+ gets higher amounts), employment stability (2+ years), company category (MNCs/PSUs get higher limits). Formula: Max EMI = (Monthly Income × 50-60%) - Existing EMIs. Some NBFCs offer up to 30x salary for select profiles.' },
   { question: 'How can I get the lowest interest rate on personal loan?', answer: 'Strategies for best rates: 1) Improve CIBIL score to 750+ (saves 2-4% on rate). 2) Apply to your salary account bank (0.5-1.5% lower). 3) Opt for higher loan amount if eligible (₹5L+ gets better rates). 4) Show stable employment (3+ years same employer). 5) Compare PSU banks vs private banks vs NBFCs. Rate difference matters: ₹5L loan — 12% vs 15% over 3 years = ₹22,800 savings!' },
   { question: 'Should I take personal loan for wedding or postpone?', answer: 'Honest advice: Postpone if possible! Personal loan interest (12-18%) is expensive for a 1-day event. ₹5L wedding loan at 14% for 3 years costs ₹1.08L in interest — enough for a Europe honeymoon! Better: postpone 6-12 months, save aggressively, reduce budget. If loan unavoidable, keep tenure short (2 years max) and prepay aggressively with bonuses.' },
   { question: 'Can I prepay personal loan early to save interest?', answer: 'Yes! Most banks allow prepayment after 6-12 months. Banks typically charge 2-4% prepayment penalty for first 1-2 years. After that, usually no penalty. Example: ₹5L loan at 14% for 3 years — if you prepay ₹2L in month 12, save ₹36-40K in interest despite 3% penalty (₹6K). Strategy: Use bonuses, tax refunds for aggressive prepayment. Clear expensive debt first before investing.' },
@@ -147,15 +147,15 @@ export const PersonalLoanCalculator: React.FC = () => {
       { name: 'Credit Card EMI Calculator', url: '/calculators/credit-card-emi-calculator', description: 'Compare credit card vs personal loan' },
       { name: 'Gold Loan EMI Calculator', url: '/calculators/gold-loan-emi-calculator', description: 'Compare with gold loan (lower rate)' }
     ],
-    lastUpdated: '2025-03-23'
+    lastUpdated: '2026-12-25'
   };
 
   return (
     <>
       <SEOHelmet
-        title="Personal Loan EMI Calculator India 2025 — Free Online Calculator with Eligibility Check"
-        description="Free Personal Loan EMI Calculator 2025. Calculate EMI for ₹25K-₹50L. HDFC, SBI, ICICI, Bajaj rates 10-24%. Income-based eligibility, processing fee, EMI per lakh. No signup."
-        keywords="personal loan emi calculator, personal loan calculator india, personal loan interest calculator 2025, personal loan eligibility calculator, personal loan emi calculator hdfc, sbi personal loan calculator, icici personal loan emi, personal loan emi per lakh, unsecured loan calculator, instant personal loan calculator"
+        title="Personal Loan EMI Calculator India 2026 — Free Online Calculator with Eligibility Check"
+        description="Free Personal Loan EMI Calculator 2026. Calculate EMI for ₹25K-₹50L. HDFC, SBI, ICICI, Bajaj rates 10-24%. Income-based eligibility, processing fee, EMI per lakh. No signup."
+        keywords="personal loan emi calculator, personal loan calculator india, personal loan interest calculator 2026, personal loan eligibility calculator, personal loan emi calculator hdfc, sbi personal loan calculator, icici personal loan emi, personal loan emi per lakh, unsecured loan calculator, instant personal loan calculator"
         url="/calculators/personal-loan-calculator"
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -164,7 +164,7 @@ export const PersonalLoanCalculator: React.FC = () => {
         ]}
         faqData={FAQ_DATA}
         calculatorData={{
-          name: 'Personal Loan EMI Calculator India 2025',
+          name: 'Personal Loan EMI Calculator India 2026',
           description: 'Calculate personal loan EMI with income-based eligibility, processing fee, EMI per lakh. Latest 2025 rates from SBI, HDFC, ICICI, Bajaj.',
           category: 'Loan Calculators',
           features: ['Income-based eligibility check', 'EMI per lakh comparison', 'Processing fee estimation', 'Affordability ratio calculator', 'Year-wise amortization', 'Bank rate comparison', 'Scenario presets', 'Free, no signup'],
@@ -209,8 +209,8 @@ export const PersonalLoanCalculator: React.FC = () => {
         {/* Hero */}
         <header className="plc-hero text-white py-12 px-4 rounded-b-[40px] mb-10" style={{ marginTop: '-1px' }}>
           <div className="max-w-6xl mx-auto text-center">
-            <div className="plc-badge bg-white/10 text-white/90 mb-4 mx-auto w-fit">💳 Updated March 2025 — Latest Personal Loan Rates</div>
-            <h1 className="text-3xl md:text-5xl font-black mb-4">Personal Loan EMI Calculator India 2025</h1>
+            <div className="plc-badge bg-white/10 text-white/90 mb-4 mx-auto w-fit">💳 Indicative rates — verify with lender (Dec 2026) — Latest Personal Loan Rates</div>
+            <h1 className="text-3xl md:text-5xl font-black mb-4">Personal Loan EMI Calculator India 2026</h1>
             <p className="text-lg md:text-xl text-violet-200 max-w-3xl mx-auto leading-relaxed font-medium">
               Calculate EMI for wedding, medical, debt consolidation & emergency loans.
               Income-based eligibility check. SBI, HDFC, ICICI, Bajaj latest rates.
@@ -316,7 +316,7 @@ export const PersonalLoanCalculator: React.FC = () => {
                   </tbody>
                 </table>
               </div>
-              <p className="text-[11px] text-slate-400 mt-4">* Rates as of March 2025. Actual rate depends on CIBIL score, income, and lender policies.</p>
+              <p className="text-[11px] text-slate-400 mt-4">* Indicative rates. RBI repo rate is 6.00% since 4 Dec 2026, so floating rates may reset — verify with your lender. Actual rate depends on CIBIL score, income, and lender policies.</p>
             </div>
           </div>
 
@@ -406,11 +406,13 @@ export const PersonalLoanCalculator: React.FC = () => {
         <footer className="max-w-6xl mx-auto px-4 pb-12">
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-6">
             <p className="text-xs text-slate-500 leading-relaxed">
-              <strong>Disclaimer:</strong> This Personal Loan EMI Calculator provides estimates for informational purposes. Actual EMI and eligibility may vary based on bank-specific criteria, processing fees, and credit assessment. Personal loans are unsecured and carry higher interest rates. Borrow responsibly. © 2025 MoneyCal India.
+              <strong>Disclaimer:</strong> This Personal Loan EMI Calculator provides estimates for informational purposes. Actual EMI and eligibility may vary based on bank-specific criteria, processing fees, and credit assessment. Personal loans are unsecured and carry higher interest rates. Borrow responsibly. © 2026 MoneyCal India.
             </p>
           </div>
         </footer>
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): RBI ने 4 दिसंबर 2026 को repo rate 50 bps बढ़ाकर 6.00% किया (SDF 5.75%, MSF/Bank Rate 6.25%)। Floating-rate loan की EMI या tenure reset date पर बदल सकती है; fixed rate पर तुरंत असर नहीं पड़ता। पेज पर दी rate table indicative है — sanction letter की rate ही final मानें। EMI formula: EMI = P × R × (1+R)^N ÷ ((1+R)^N − 1), जहाँ R = सालाना ब्याज दर ÷ 1200 और N = महीनों की संख्या।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">₹5 लाख personal loan 12% पर 5 साल में EMI कितनी होगी?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Formula से EMI लगभग ₹11,122 महीना बनती है। Rate credit score और employer profile पर निर्भर करता है, इसलिए pre-approved offer की rate sanction से पहले confirm करें।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Personal loan prepay करने पर charge लगता है क्या?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Floating-rate personal loan पर individuals के लिए foreclosure charge पर RBI के प्रतिबंध हैं, लेकिन fixed rate पर bank charge ले सकता है। Agreement की prepayment clause ज़रूर पढ़ें।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/calculators/credit-card-emi-calculator">Credit Card EMI</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/loan-comparison-calculator">Loan Comparison</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/loan-eligibility-calculator">Loan Eligibility</a></li></ul></div></section>
+
     </>
   );
 };

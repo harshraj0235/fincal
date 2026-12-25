@@ -31,7 +31,8 @@ export const InflationAdjustedSipCalculator: React.FC = () => {
     
     // Calculate required corpus at retirement
     // Using the formula for present value of an annuity
-    const monthlyReturnRate = (expectedReturn - inflationRate) / 100 / 12; // Real return rate adjusted for inflation
+    // Real (inflation-adjusted) monthly rate via Fisher: (1+return)/(1+inflation)-1, annualised then monthly
+    const monthlyReturnRate = Math.pow((1 + expectedReturn / 100) / (1 + inflationRate / 100), 1 / 12) - 1;
     const totalMonths = retirementDuration * 12;
     
     let corpus = 0;
@@ -47,52 +48,38 @@ export const InflationAdjustedSipCalculator: React.FC = () => {
     const futureValueOfExistingCorpus = existingCorpus * Math.pow(1 + expectedReturn / 100, yearsToRetirement);
     const additionalCorpusNeeded = Math.max(0, corpus - futureValueOfExistingCorpus);
     
-    const monthlyRate = expectedReturn / 12 / 100;
+    // Expected return is an effective annual rate (CAGR-style), so convert geometrically - consistent with the Fisher real rate above
+    const monthlyRate = Math.pow(1 + expectedReturn / 100, 1 / 12) - 1;
     const investmentMonths = yearsToRetirement * 12;
     
     let monthlyInvestmentAmount = 0;
-    if (investmentMonths > 0) {
-      monthlyInvestmentAmount = additionalCorpusNeeded * monthlyRate / (Math.pow(1 + monthlyRate, investmentMonths) - 1);
+    if (investmentMonths > 0 && monthlyRate > 0) {
+      // Annuity-due: SIP paid at the start of each month, matching the SIP calculator
+      monthlyInvestmentAmount = additionalCorpusNeeded * monthlyRate / ((Math.pow(1 + monthlyRate, investmentMonths) - 1) * (1 + monthlyRate));
+    } else if (investmentMonths > 0) {
+      monthlyInvestmentAmount = additionalCorpusNeeded / investmentMonths;
     }
     
     setMonthlyInvestment(monthlyInvestmentAmount);
     
-    // Generate yearly breakup
+    // Generate yearly breakup with a month-by-month simulation, so the
+    // table matches the corpus/SIP maths above (accumulation, then withdrawals).
     const breakup: Array<{year: number; age: number; corpus: number; expense: number}> = [];
     let currentCorpus = existingCorpus;
     let currentExpense = currentMonthlyExpense;
-    
-    for (let year = 1; year <= Math.max(yearsToRetirement, retirementDuration); year++) {
+    const totalYears = Math.max(0, yearsToRetirement) + Math.max(0, retirementDuration);
+
+    for (let year = 1; year <= totalYears; year++) {
       const age = currentAge + year;
-      
-      // Before retirement: accumulation phase
-      if (age <= retirementAge) {
-        // Add yearly investment
-        const yearlyInvestment = monthlyInvestmentAmount * 12;
-        // Calculate returns
-        const yearlyReturn = (currentCorpus + yearlyInvestment / 2) * (expectedReturn / 100);
-        // Update corpus
-        currentCorpus = currentCorpus + yearlyInvestment + yearlyReturn;
-      } 
-      // After retirement: withdrawal phase
-      else {
-        // Calculate yearly expense with inflation
-        const yearlyExpense = currentExpense * 12;
-        // Calculate returns
-        const yearlyReturn = (currentCorpus - yearlyExpense / 2) * (expectedReturn / 100);
-        // Update corpus
-        currentCorpus = currentCorpus - yearlyExpense + yearlyReturn;
+      for (let month = 1; month <= 12; month++) {
+        if (age <= retirementAge) {
+          currentCorpus = (currentCorpus + monthlyInvestmentAmount) * (1 + monthlyRate);
+        } else {
+          currentCorpus = Math.max(0, currentCorpus * (1 + monthlyRate) - currentExpense);
+        }
       }
-      
-      // Update expense with inflation
       currentExpense = currentExpense * (1 + inflationRate / 100);
-      
-      breakup.push({
-        year,
-        age,
-        corpus: currentCorpus,
-        expense: currentExpense
-      });
+      breakup.push({ year, age, corpus: currentCorpus, expense: currentExpense });
     }
     
     setYearlyBreakup(breakup);
@@ -312,7 +299,7 @@ export const InflationAdjustedSipCalculator: React.FC = () => {
             <ResultChart 
               data={[
                 { name: 'Required Investment', value: monthlyInvestment * 12 * (retirementAge - currentAge), color: '#3b82f6' },
-                { name: 'Expected Growth', value: requiredCorpus - (monthlyInvestment * 12 * (retirementAge - currentAge)) - existingCorpus, color: '#22c55e' },
+                { name: 'Expected Growth', value: Math.max(0, requiredCorpus - (monthlyInvestment * 12 * (retirementAge - currentAge)) - existingCorpus), color: '#22c55e' },
                 { name: 'Existing Corpus', value: existingCorpus, color: '#f59e0b' }
               ]}
               centerText={`${formatCurrency(requiredCorpus)}\nRequired Corpus`}
@@ -378,7 +365,7 @@ export const InflationAdjustedSipCalculator: React.FC = () => {
               <h3 className="text-lg font-medium text-[--accent-900] mb-2">Key Insights</h3>
               <ul className="list-disc list-inside space-y-2 text-sm text-[--accent-700]">
                 <li>Your expenses at retirement will be approximately {(Math.pow(1 + inflationRate / 100, retirementAge - currentAge) * 100).toFixed(0)}% of your current expenses due to inflation</li>
-                <li>The real rate of return (after adjusting for inflation) is approximately {(expectedReturn - inflationRate).toFixed(1)}%</li>
+                <li>The real rate of return (after adjusting for inflation, Fisher formula) is approximately {(((1 + expectedReturn / 100) / (1 + inflationRate / 100) - 1) * 100).toFixed(1)}%</li>
                 <li>Increasing your monthly investment by just 10% can significantly reduce your retirement age</li>
                 <li>A 1% increase in your investment returns can reduce your required monthly investment by approximately 10-15%</li>
               </ul>
@@ -399,6 +386,20 @@ export const InflationAdjustedSipCalculator: React.FC = () => {
           Long-tail users often search for <strong>retirement SIP calculator with inflation in India</strong> and
           <strong> monthly SIP needed for retirement corpus</strong>. The best way to use this page is to run three scenarios: conservative (higher inflation,
           lower returns), realistic, and optimistic. Then choose a SIP value that survives the conservative case. This protects your plan from future volatility.
+        </p>
+        <h3 className="text-xl font-bold text-neutral-900 mt-6 mb-2">Inflation-Adjusted SIP Hindi Guide: mehngai ke hisab se retirement planning</h3>
+        <p className="text-neutral-700 mb-3">
+          <strong>&quot;Retirement ke liye kitni SIP karni padegi&quot;</strong> - sirf aaj ke kharche se hisab lagana galat hoga. Example: aaj ₹50,000/month kharcha, 6% mehngai par 30 saal baad lagbhag ₹2,87,175/month ho jayega.
+          Is calculator ke default par (age 30 se 60, 12% assumed return, 6% inflation, ₹5 lakh maujuda corpus, 85 saal tak jeevan) required corpus lagbhag ₹4.67 crore aur SIP lagbhag ₹10,289/month aati hai.
+          Return kam ya mehngai zyada maan kar bhi check karein - jo plan buri sthiti me bhi chale, wahi mazboot hai.
+        </p>
+        <p className="text-neutral-700 mb-3">
+          Salary ke saath SIP badhane ke liye <Link href="/calculators/step-up-sip-calculator" className="underline">step-up SIP calculator</Link>, tax-free debt hisse ke liye <Link href="/calculators/ppf-calculator" className="underline">PPF calculator</Link> (Oct-Dec 2026: 7.1%),
+          aur pension option ke liye <Link href="/calculators/nps-calculator" className="underline">NPS calculator</Link> dekhein.
+        </p>
+        <p className="text-xs text-neutral-500 mb-3">
+          Source note (25 December 2026): expenses inflated yearly; required corpus is the present value of inflation-rising monthly expenses using the Fisher real return ((1+return)/(1+inflation)−1);
+          required SIP assumes payment at the start of each month and treats the expected return as an effective annual rate (monthly rate = (1+return)^(1/12)−1). Assumed returns are not guaranteed; this is education, not personalised advice.
         </p>
         <p className="text-neutral-700">
           To improve plan quality, connect this output with the{' '}

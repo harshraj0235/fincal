@@ -82,7 +82,7 @@ export interface CalculatorCategory {
   calculators: Calculator[];
 }
 
-export const calculatorCategories: CalculatorCategory[] = [
+const rawCalculatorCategories: CalculatorCategory[] = [
   // Loan Calculators
   {
     id: 'loan-calculators',
@@ -1079,3 +1079,9 @@ export const calculatorCategories: CalculatorCategory[] = [
   }
 ];
 
+
+// Dedupe by calculator id (first/best entry wins) so listings and sitemap never repeat a tool.
+const seenCalcIds = new Set<string>();
+export const calculatorCategories: CalculatorCategory[] = rawCalculatorCategories
+  .map((cat) => ({ ...cat, calculators: cat.calculators.filter((c) => !seenCalcIds.has(c.id) && seenCalcIds.add(c.id)) }))
+  .filter((cat) => cat.calculators.length > 0);

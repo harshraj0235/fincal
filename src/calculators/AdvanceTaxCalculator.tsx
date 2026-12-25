@@ -161,7 +161,7 @@ export const AdvanceTaxCalculator: React.FC = () => {
                 {netTax > 0 && (
                   <div className="pt-4 flex items-start gap-3 opacity-80">
                     <span className="material-symbols-outlined text-amber-500 text-sm mt-0.5">warning</span>
-                    <p className="text-[10px] leading-relaxed text-[#acaab1]">Missing any deadline listed above attracts penal interest of 1% per month under Section 234C of the Income Tax Act.</p>
+                    <p className="text-[10px] leading-relaxed text-[#acaab1]">Advance tax is payable only if your total tax liability after TDS/TCS is ₹10,000 or more. Missing an instalment attracts interest of 1% per month under Section 234C (and Section 234B if total paid by 31 March is under 90% of assessed tax). Presumptive taxpayers under Section 44AD/44ADA pay in one instalment by 15 March; resident senior citizens without business income are exempt.</p>
                   </div>
                 )}
                 {netTax === 0 && (
@@ -193,6 +193,19 @@ export const AdvanceTaxCalculator: React.FC = () => {
         </div>
 
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">Advance tax किसे भरना पड़ता है और कितनी income पर?</h3><p className="text-gray-700 mt-1">अगर TDS/TCS के बाद आपकी कुल टैक्स देनदारी ₹10,000 या उससे ज़्यादा है तो advance tax भरना होता है — freelancer, business और capital gains वालों पर यह खास तौर पर लागू होता है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">FY 2026-27 में advance tax की आखिरी तारीखें क्या हैं?</h3><p className="text-gray-700 mt-1">15 जून तक 15%, 15 सितंबर तक 45%, 15 दिसंबर तक 75% और 15 मार्च तक 100% (कुल देनदारी का cumulative प्रतिशत)।</p></div>
+          <div><h3 className="font-semibold text-gray-900">Advance tax देर से भरने पर कितना ब्याज लगता है?</h3><p className="text-gray-700 mt-1">धारा 234C के तहत हर महीने 1% ब्याज लगता है; 31 मार्च तक 90% से कम भुगतान पर धारा 234B का ब्याज भी लग सकता है।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। FY 2026-27 की किस्तें 15 जून/15 सितंबर/15 दिसंबर/15 मार्च हैं। नई व्यवस्था के स्लैब और ₹60,000 की 87A छूट के लिए Income Tax Calculator देखें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/calculators/income-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Income Tax Calculator</Link> <Link href="/calculators/income-tax-regime-comparison-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Old vs New Regime</Link> <Link href="/calculators/capital-gains-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Capital Gains Tax Calculator</Link> <Link href="/calculators/tds-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">TDS Calculator</Link></div>
+          </div>
+        </section>
+
     </>
   );
 };

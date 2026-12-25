@@ -466,7 +466,7 @@ export const IncomeTaxRegimeComparisonCalculator: React.FC = () => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-neutral-600">Standard Deduction</span>
-                  <span className="font-medium text-[--success-600]">- {formatCurrency(50000)}</span>
+                  <span className="font-medium text-[--success-600]">- {formatCurrency(STANDARD_DEDUCTION.new)}</span>
                 </div>
                 <div className="flex justify-between pt-2 border-t border-neutral-200">
                   <span className="font-medium text-neutral-700">Taxable Income</span>
@@ -513,7 +513,7 @@ export const IncomeTaxRegimeComparisonCalculator: React.FC = () => {
                   <li>Lower tax rates but most deductions and exemptions are not available</li>
                   <li>Beneficial for those with minimal investments or deductions</li>
                   <li>Simpler tax structure with more slabs</li>
-                  <li>Standard deduction of ₹75,000; no tax up to ₹12 lakh taxable income (87A rebate)</li>
+                  <li>FY 2026-27 slabs: nil up to ₹4 lakh, then 5/10/15/20/25/30%; standard deduction of ₹75,000; no tax up to ₹12 lakh taxable income (₹60,000 Section 87A rebate, with marginal relief just above ₹12 lakh)</li>
                   <li>No deductions for HRA, home loan interest, or investments</li>
                 </ul>
               </div>
@@ -536,7 +536,7 @@ export const IncomeTaxRegimeComparisonCalculator: React.FC = () => {
                     <ul className="list-disc list-inside text-[--accent-700] space-y-1">
                       <li>Individuals with few investments</li>
                       <li>Self-employed with limited deductions</li>
-                      <li>Those with income below ₹7.5 lakhs</li>
+                      <li>Salaried taxpayers up to ₹12.75 lakh gross salary (₹12 lakh taxable after ₹75,000 standard deduction, fully covered by the ₹60,000 Section 87A rebate)</li>
                       <li>People who prefer simplicity</li>
                       <li>New entrants to the workforce</li>
                     </ul>
@@ -572,6 +572,19 @@ export const IncomeTaxRegimeComparisonCalculator: React.FC = () => {
         </p>
       </div>
     </section>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">HRA और 80C के साथ पुरानी व्यवस्था कब फायदेमंद है?</h3><p className="text-gray-700 mt-1">जब HRA, 80C (₹1.5 लाख), 80D, NPS और home-loan interest जैसी कुल कटौती इतनी हो कि पुरानी व्यवस्था का टैक्स नई व्यवस्था से कम आए — ऊपर दोनों breakdown में अपना आंकड़ा डालकर देखें।</p></div>
+          <div><h3 className="font-semibold text-gray-900">क्या नई व्यवस्था में HRA और 80C मिलता है?</h3><p className="text-gray-700 mt-1">नहीं। नई व्यवस्था में HRA, 80C/80D जैसी कटौतियाँ नहीं मिलतीं; सिर्फ़ ₹75,000 standard deduction मिलता है, बदले में स्लैब दरें कम हैं।</p></div>
+          <div><h3 className="font-semibold text-gray-900">12 लाख से ऊपर marginal relief कैसे काम करता है?</h3><p className="text-gray-700 mt-1">Taxable income ₹12 लाख से थोड़ी ऊपर हो तो टैक्स उस अतिरिक्त रकम से ज़्यादा नहीं होगा, ताकि ₹1 की अतिरिक्त income पर हज़ारों का टैक्स न लगे।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। FY 2026-27 नई व्यवस्था: ₹4 लाख तक nil, फिर 5/10/15/20/25/30% स्लैब, ₹75,000 standard deduction और ₹12 लाख तक की taxable income पर ₹60,000 तक की धारा 87A छूट (marginal relief सहित)।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/calculators/income-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Income Tax Calculator FY 2026-27</Link> <Link href="/calculators/hra-exemption-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">HRA Exemption Calculator</Link> <Link href="/calculators/salary-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Salary Calculator</Link> <Link href="/calculators/advance-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Advance Tax Calculator</Link></div>
+          </div>
+        </section>
+
     </>
   );
 };

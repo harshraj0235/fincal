@@ -32,7 +32,10 @@ const FAQ_DATA = [
   { question: "How does compounding affect my FD?", answer: "Quarterly compounding yields higher returns than annual compounding because interest is reinvested 4 times a year, increasing your Effective Annual Rate (EAR). In India, most banks compound FD interest quarterly." },
   { question: "What is the Senior Citizen FD Rate?", answer: "Banks in India offer a premium interest rate to Senior Citizens (individuals aged 60 and above). This is usually 0.50% to 0.75% higher than the regular FD rates. Super Senior Citizens (80+) sometimes get an even higher rate." },
   { question: "Is FD interest taxable?", answer: "Yes, the interest earned on Fixed Deposits is fully taxable as 'Income from Other Sources' according to your income tax slab. Banks deduct TDS at 10% if the interest exceeds ₹50,000 (₹1,00,000 for senior citizens) in a financial year (thresholds from 1 April 2025), unless Form 15G/15H is submitted." },
-  { question: "Can I withdraw my FD before maturity?", answer: "Yes, premature withdrawal of FD is allowed, but banks usually charge a penalty of 0.5% to 1% on the interest rate. The interest paid will be for the period the deposit was held, minus the penalty." }
+  { question: "Can I withdraw my FD before maturity?", answer: "Yes, premature withdrawal of FD is allowed, but banks usually charge a penalty of 0.5% to 1% on the interest rate. The interest paid will be for the period the deposit was held, minus the penalty." },
+  { question: "1 lakh ki FD par 5 saal me kitna interest milega?", answer: "Example: ₹1,00,000 ki FD 7% par 5 saal, quarterly compounding ke saath maturity lagbhag ₹1,41,478 hogi - matlab ₹41,478 interest (tax se pehle). Asli FD rate bank, tenure aur booking date par depend karta hai, isliye apne bank ka current rate daal kar calculate karein." },
+  { question: "FD interest rate sab bank me ek jaisa hota hai kya?", answer: "Nahi. FD rates bank, tenure, amount aur senior-citizen status ke hisab se alag hote hain aur samay ke saath badalte rehte hain. December 2026 me RBI repo rate 6.00% hai, lekin har bank apna FD rate khud tay karta hai - booking se pehle bank ki official rate sheet check karein." },
+  { question: "Senior citizen ko FD par kitna extra interest milta hai?", answer: "Aam taur par 60 saal se upar ke senior citizens ko regular rate se lagbhag 0.50% zyada milta hai, kuch bank khaas tenure par isse zyada bhi dete hain. Calculator me apne bank ka senior-citizen rate seedha interest-rate box me daalein." }
 ];
 
 export const FdCalculator: React.FC<FdSEOProps> = ({
@@ -71,9 +74,12 @@ export const FdCalculator: React.FC<FdSEOProps> = ({
         </nav>
 
         <div className="mb-6">
+          <h1 className="text-3xl font-bold text-gray-900 mb-2">{h1 || 'FD Calculator — Fixed Deposit Maturity Calculator India'}</h1>
+          <p className="text-gray-600 mb-2">{subtitle || 'Calculate FD maturity amount, interest earned and effective annual rate. FD rates vary by bank, tenure and booking date - enter the exact rate your bank offers.'}</p>
+          <p className="text-xs text-gray-500 mb-4">Updated 25 December 2026 · RBI repo rate 6.00%; that does not fix your FD rate - check your bank&apos;s current rate sheet before booking.</p>
           <OmniWidget config={fdConfig} engine={engine} />
           <div className="p-4 bg-gray-50 border-t border-gray-200 text-xs text-gray-500 rounded-b-xl">
-            <strong>Note:</strong> FD Interest is taxable based on your income tax slab. Banks deduct 10% TDS if interest exceeds ₹40k (₹50k for Seniors) in a year.
+            <strong>Note:</strong> FD interest is taxable at your income-tax slab. Banks deduct 10% TDS if interest exceeds ₹50,000 in a financial year (₹1,00,000 for senior citizens; thresholds from 1 April 2025), unless Form 15G/15H applies.
           </div>
         </div>
 
@@ -107,6 +113,12 @@ export const FdCalculator: React.FC<FdSEOProps> = ({
             <li><strong>t</strong> = Tenure (in years)</li>
           </ul>
 
+          <h4>Worked Example</h4>
+          <p>
+            ₹1,00,000 at 7% for 5 years with quarterly compounding: A = 1,00,000 × (1 + 0.07/4)<sup>20</sup> = <strong>₹1,41,478</strong> (interest ₹41,478, before tax).
+            The effective annual rate is about 7.19%. With annual compounding the same FD gives ₹1,40,255 - quarterly compounding adds about ₹1,223 here.
+          </p>
+
           <h4>Why Quarterly Compounding Matters</h4>
           <p>
             You might wonder why we have a "Compounding Frequency" dropdown. In India, <strong>almost all major banks compound FD interest on a quarterly basis (every 3 months)</strong>. This means 'n' in the formula above is 4. 
@@ -125,7 +137,7 @@ export const FdCalculator: React.FC<FdSEOProps> = ({
             <li><strong>Super Senior Citizens:</strong> Individuals above 80 years of age often receive specialized rates depending on the bank.</li>
           </ul>
           <p>
-            Using our calculator, you can simply click the "Senior Citizen (60+)" button, and it will automatically boost your entered rate by 0.50%, instantly recalculating the maturity profile.
+            In this calculator, enter the senior-citizen rate your bank quotes (for example, regular rate + 0.50%) directly in the interest-rate field to see the higher maturity amount.
           </p>
 
           <h3>Tax-Saving Fixed Deposits (Section 80C)</h3>
@@ -216,9 +228,16 @@ export const FdCalculator: React.FC<FdSEOProps> = ({
           <h4>Is there any penalty for breaking an FD early?</h4>
           <p>Yes, banks typically charge a penalty of 0.5% to 1% for premature withdrawal. Furthermore, the interest paid will be calculated at the rate applicable for the period the deposit actually remained with the bank, minus the penalty.</p>
 
+          <h3>FD Calculator Hindi Guide: FD me paisa lagana sahi hai kya?</h3>
+          <p>
+            <strong>"FD me 5 lakh lagane par kitna milega"</strong> - jawab rate par hai: example ke taur par ₹5,00,000, 7.5%, 3 saal, quarterly compounding par maturity lagbhag ₹6,24,858 hogi (tax se pehle).
+            Apne bank ka rate daal kar hi final number dekhein, kyunki FD rates bank aur date ke hisab se badalte hain. Har mahine paisa jama karna hai to <Link href="/calculators/rd-calculator" className="underline">RD calculator</Link>,
+            tax-free lambe goal ke liye <Link href="/calculators/ppf-calculator" className="underline">PPF calculator</Link> (Oct-Dec 2026: 7.1%), aur market-linked option ke liye <Link href="/calculators/sip-calculator" className="underline">SIP calculator</Link> se compare karein.
+            Compounding samajhne ke liye <Link href="/calculators/compound-interest-calculator" className="underline">compound interest calculator</Link> bhi dekhein.
+          </p>
           <div className="bg-gray-100 p-4 rounded-lg my-4 text-sm border-l-4 border-gray-400 not-prose">
-            <p className="font-semibold mb-1">Disclaimer</p>
-            <p>This Fixed Deposit Calculator is provided for estimation purposes only. The exact maturity amount may differ slightly based on the bank's specific day-count conventions (365 vs 366 days in leap years) and fractional rounding policies. MoneyCal does not guarantee specific returns. Please check with your respective bank for exact quotes before booking a deposit.</p>
+            <p className="font-semibold mb-1">Disclaimer &amp; source note (25 December 2026)</p>
+            <p>This Fixed Deposit Calculator is for estimation only, using A = P×(1+r/n)^(n×t). FD rates vary by bank, tenure, amount and booking date; the RBI repo rate (6.00% in December 2026) does not guarantee any bank&apos;s FD rate. Exact maturity may differ due to day-count and rounding. Check your bank&apos;s official rate sheet before booking. MoneyCal does not guarantee returns.</p>
           </div>
         </div>
 

@@ -15,7 +15,7 @@ const HomeLoanEmiCalculator: React.FC = () => {
     const months = tenureType === 'years' ? loanTenure * 12 : loanTenure;
 
     // EMI Calculation
-    const emi = principal * monthlyRate * Math.pow(1 + monthlyRate, months) / (Math.pow(1 + monthlyRate, months) - 1);
+    const emi = monthlyRate === 0 ? principal / months : principal * monthlyRate * Math.pow(1 + monthlyRate, months) / (Math.pow(1 + monthlyRate, months) - 1); // EMI = P*R*(1+R)^N/((1+R)^N-1)
     const totalAmount = emi * months;
     const totalInterest = totalAmount - principal;
 
@@ -96,9 +96,9 @@ Date: ${new Date().toLocaleDateString('en-IN')}
   return (
     <>
       <SEOHelmet
-        title="Home Loan EMI Calculator 2025 India - Calculate Housing Loan EMI, Interest | MoneyCal"
-        description="Calculate home loan EMI with our advanced calculator. Get instant results for housing loan monthly payment, total interest, amortization schedule. Compare SBI, HDFC, ICICI home loan rates 2025. Tax benefits Calculator included."
-        keywords="home loan EMI Calculator, housing loan Calculator India, home loan interest Calculator, EMI Calculator 2025, SBI home loan, HDFC housing loan, home loan tax benefit, property loan EMI, house loan calculator"
+        title="Home Loan EMI Calculator 2026 India - Calculate Housing Loan EMI, Interest | MoneyCal"
+        description="Calculate home loan EMI with our advanced calculator. Get instant results for housing loan monthly payment, total interest, amortization schedule. Compare SBI, HDFC, ICICI home loan rates 2026. Tax benefits Calculator included."
+        keywords="home loan EMI Calculator, housing loan Calculator India, home loan interest Calculator, EMI Calculator 2026, SBI home loan, HDFC housing loan, home loan tax benefit, property loan EMI, house loan calculator"
         canonicalUrl="https://moneycal.in/calculators/home-loan-emi-calculator"
         structuredData={{
           '@context': 'https://schema.org',
@@ -435,7 +435,7 @@ Date: ${new Date().toLocaleDateString('en-IN')}
                   a: 'EMI is calculated using the formula: EMI = [P × R × (1+R)^N] / [(1+R)^N-1], where P = Principal, R = Monthly interest rate, N = Number of months. This ensures equal monthly payments throughout the loan tenure.'
                 },
                 {
-                  q: 'What is the current home loan interest rate in India 2025?',
+                  q: 'What is the current home loan interest rate in India 2026?',
                   a: 'Home loan interest rates in India range from 8.0% to 11.5% per annum. SBI offers rates starting at 8.50%, HDFC at 8.60%, ICICI at 8.75%, and Axis Bank at 8.80%. Rates vary based on credit score, loan amount, and tenure.'
                 },
                 {
@@ -513,6 +513,8 @@ Date: ${new Date().toLocaleDateString('en-IN')}
           </div>
         </div>
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): RBI ने 4 दिसंबर 2026 को repo rate 50 bps बढ़ाकर 6.00% किया (SDF 5.75%, MSF/Bank Rate 6.25%)। Floating-rate loan की EMI या tenure reset date पर बदल सकती है; fixed rate पर तुरंत असर नहीं पड़ता। पेज पर दी rate table indicative है — sanction letter की rate ही final मानें। EMI formula: EMI = P × R × (1+R)^N ÷ ((1+R)^N − 1), जहाँ R = सालाना ब्याज दर ÷ 1200 और N = महीनों की संख्या।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Home loan EMI में principal और ब्याज का हिस्सा कैसे बदलता है?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">शुरुआती सालों में EMI का बड़ा हिस्सा ब्याज होता है क्योंकि balance ज़्यादा होता है; समय के साथ principal का हिस्सा बढ़ता जाता है। इसीलिए शुरुआती सालों की prepayment सबसे ज़्यादा ब्याज बचाती है।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Floating home loan की EMI repo rate बढ़ने पर कब बढ़ेगी?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Bank के reset period (आम तौर पर 3 महीने) पर नया rate लागू होता है। Bank EMI बढ़ा सकता है या tenure बढ़ा सकता है — RBI नियमों के तहत आपको विकल्प और जानकारी मिलनी चाहिए।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/calculators/home-loan-calculator">Home Loan Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/loan-prepayment-calculator">Loan Prepayment</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/loan-affordability-calculator">Loan Affordability</a></li></ul></div></section>
+
     </>
   );
 };

@@ -11,7 +11,7 @@ const PersonalLoanEmiCalculator: React.FC = () => {
   const calculations = useMemo(() => {
     const monthlyRate = interestRate / 12 / 100;
     const months = loanTenure * 12;
-    const emi = loanAmount * monthlyRate * Math.pow(1 + monthlyRate, months) / (Math.pow(1 + monthlyRate, months) - 1);
+    const emi = monthlyRate === 0 ? loanAmount / months : loanAmount * monthlyRate * Math.pow(1 + monthlyRate, months) / (Math.pow(1 + monthlyRate, months) - 1); // EMI = P*R*(1+R)^N/((1+R)^N-1)
     const totalAmount = emi * months;
     const totalInterest = totalAmount - loanAmount;
 
@@ -30,9 +30,9 @@ const PersonalLoanEmiCalculator: React.FC = () => {
   return (
     <>
       <SEOHelmet
-        title="Personal Loan EMI Calculator 2025 India - Instant Personal Loan Calculator | MoneyCal"
-        description="Calculate personal loan EMI instantly. Compare interest rates from all banks. Plan medical, wedding, travel expenses. Get instant approval estimate. Free personal loan Calculator 2025."
-        keywords="personal loan EMI Calculator, personal loan Calculator India, instant personal loan, personal loan interest rate 2025, wedding loan Calculator, medical loan EMI"
+        title="Personal Loan EMI Calculator 2026 India - Instant Personal Loan Calculator | MoneyCal"
+        description="Calculate personal loan EMI instantly. Compare interest rates from all banks. Plan medical, wedding, travel expenses. Get instant approval estimate. Free personal loan Calculator 2026."
+        keywords="personal loan EMI Calculator, personal loan Calculator India, instant personal loan, personal loan interest rate 2026, wedding loan Calculator, medical loan EMI"
         canonicalUrl="https://moneycal.in/calculators/personal-loan-emi-calculator"
       />
 
@@ -97,6 +97,8 @@ const PersonalLoanEmiCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): RBI ने 4 दिसंबर 2026 को repo rate 50 bps बढ़ाकर 6.00% किया (SDF 5.75%, MSF/Bank Rate 6.25%)। Floating-rate loan की EMI या tenure reset date पर बदल सकती है; fixed rate पर तुरंत असर नहीं पड़ता। पेज पर दी rate table indicative है — sanction letter की rate ही final मानें। EMI formula: EMI = P × R × (1+R)^N ÷ ((1+R)^N − 1), जहाँ R = सालाना ब्याज दर ÷ 1200 और N = महीनों की संख्या।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Personal loan की EMI salary के कितने प्रतिशत से ज़्यादा नहीं होनी चाहिए?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">कुल EMI net salary के 40% के अंदर रखना सुरक्षित माना जाता है। Bank FOIR के हिसाब से इससे ज़्यादा भी दे सकता है, लेकिन बचत और आपातकालीन खर्च के लिए जगह छोड़ें।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Personal loan tenure 3 साल रखें या 5 साल?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">5 साल में EMI कम होगी लेकिन कुल ब्याज काफ़ी बढ़ेगा। अगर 3 साल की EMI budget में आती है तो वही कुल लागत में सस्ता पड़ता है।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/calculators/personal-loan-calculator">Personal Loan Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/loan-affordability-calculator">Loan Affordability</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/emi-calculator">EMI Calculator</a></li></ul></div></section>
+
     </>
   );
 };

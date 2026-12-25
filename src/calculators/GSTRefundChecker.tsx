@@ -51,7 +51,7 @@ export const GSTRefundChecker: React.FC = () => {
         results.push({
           category: 'Accumulated ITC',
           isEligible: true,
-          message: '✅ ITC accumulated exceeds output tax - eligible for refund'
+          message: '⚠️ Excess ITC alone is not refundable — refund needs a ground like export, inverted duty or excess cash payment; otherwise ITC carries forward'
         });
         setEstimatedRefund(itcAccumulated - taxPaid);
       } else {
@@ -497,6 +497,19 @@ export const GSTRefundChecker: React.FC = () => {
           </div>
         </motion.div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">GST refund कब और कैसे मिलता है (RFD-01)?</h3><p className="text-gray-700 mt-1">Export (zero-rated), inverted duty structure या excess cash payment जैसी स्थितियों में GST पोर्टल पर RFD-01 से claim होता है; सभी returns filed होना ज़रूरी है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">सिर्फ़ ITC जमा हो गया है, क्या refund मिलेगा?</h3><p className="text-gray-700 mt-1">नहीं। बिना किसी refund ground के excess ITC सिर्फ़ आगे carry forward होता है, refund नहीं बनता।</p></div>
+          <div><h3 className="font-semibold text-gray-900">GST refund claim की समय-सीमा क्या है?</h3><p className="text-gray-700 mt-1">आमतौर पर relevant date से 2 साल के अंदर claim करना होता है; देर होने पर claim reject हो सकता है।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><a href="/tools/itc-eligibility-checker" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">ITC Eligibility Checker</a> <a href="/tools/gst-liability-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Liability Calculator</a> <a href="/tools/gstr-3b-deadline-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GSTR-3B Deadline</a> <a href="/tools/gst-amount-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Amount Calculator</a></div>
+          </div>
+        </section>
+
     </>
   );
 };

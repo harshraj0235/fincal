@@ -224,7 +224,7 @@ export const GstSellerCalculator: React.FC = () => {
               GST Rate (%)
             </label>
             <div className="grid grid-cols-4 gap-2">
-              {[5, 12, 18, 28].map(rate => (
+              {[0, 5, 18, 40].map(rate => (
                 <button
                   key={rate}
                   onClick={() => setGstRate(rate)}
@@ -398,9 +398,9 @@ export const GstSellerCalculator: React.FC = () => {
             <div className="p-4 bg-[--accent-50] rounded-lg">
               <h3 className="text-lg font-medium text-[--accent-900] mb-2">Important Notes</h3>
               <ul className="list-disc list-inside space-y-2 text-sm text-[--accent-700]">
-                <li>E-invoicing is mandatory for businesses with turnover above ₹10 crore</li>
-                <li>Composition scheme available for small businesses with turnover up to ₹1.5 crore</li>
-                <li>Different GST rates apply to different goods and services</li>
+                <li>E-invoicing is mandatory for businesses with turnover above ₹5 crore in any financial year since 2017-18</li>
+                <li>Composition scheme: turnover up to ₹1.5 crore for goods (₹50 lakh for service providers under Section 10(2A))</li>
+                <li>Since 22 September 2025 the main GST rates are 5% and 18%, with 40% for specified luxury/sin goods (old 12%/28% slabs removed)</li>
                 <li>Reverse charge mechanism applies in specific cases</li>
                 <li>Late filing fees and interest apply for delayed returns</li>
               </ul>
@@ -459,6 +459,19 @@ export const GstSellerCalculator: React.FC = () => {
         </p>
       </div>
     </section>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">Seller invoice में CGST/SGST लगाएँ या IGST?</h3><p className="text-gray-700 mt-1">Buyer आपके राज्य में हो तो CGST+SGST, दूसरे राज्य में हो तो IGST — place of supply देखकर चुनें।</p></div>
+          <div><h3 className="font-semibold text-gray-900">Inclusive price से GST अलग करके invoice कैसे बनाएँ?</h3><p className="text-gray-700 mt-1">ऊपर inclusive mode चुनें: base = कुल कीमत ÷ (1 + दर/100), बाकी GST होगा।</p></div>
+          <div><h3 className="font-semibold text-gray-900">E-invoicing किसके लिए ज़रूरी है?</h3><p className="text-gray-700 mt-1">जिनका turnover 2017-18 के बाद किसी साल ₹5 करोड़ से ऊपर रहा हो, उनके B2B invoice के लिए e-invoice ज़रूरी है।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/tools/gst-amount-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Amount Calculator</Link> <Link href="/tools/gst-slab-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Slab Calculator</Link> <Link href="/tools/hsn-sac-finder" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">HSN/SAC Finder</Link> <Link href="/tools/gstr-1-deadline-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GSTR-1 Deadline</Link></div>
+          </div>
+        </section>
+
     </>
   );
 };

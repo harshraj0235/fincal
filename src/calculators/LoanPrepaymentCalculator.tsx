@@ -113,8 +113,7 @@ export const LoanPrepaymentCalculator: React.FC = () => {
     const totalMonths = remainingTenure * 12;
 
     // Standard EMI
-    const emi = (loanBalance * monthlyRate * Math.pow(1 + monthlyRate, totalMonths)) / 
-                (Math.pow(1 + monthlyRate, totalMonths) - 1);
+    const emi = monthlyRate === 0 ? loanBalance / totalMonths : (loanBalance * monthlyRate * Math.pow(1 + monthlyRate, totalMonths)) / (Math.pow(1 + monthlyRate, totalMonths) - 1);
 
     // Scenario A: Prepayment Logic
     let balancePrepay = loanBalance;
@@ -137,7 +136,7 @@ export const LoanPrepaymentCalculator: React.FC = () => {
     // We calculate the Future Value of 'extraFunds' over the REMAINING TENURE of the original loan
     // because that's the opportunity window.
     const projectedCorpus = extraFunds * 
-                           ((Math.pow(1 + investmentMonthlyRate, totalMonths) - 1) / investmentMonthlyRate) * 
+                           (investmentMonthlyRate === 0 ? totalMonths : ((Math.pow(1 + investmentMonthlyRate, totalMonths) - 1) / investmentMonthlyRate)) * 
                            (1 + investmentMonthlyRate);
     
     // Wealth Delta = (Corpus Generated) - (Interest Saved by Prepaying)
@@ -412,6 +411,8 @@ export const LoanPrepaymentCalculator: React.FC = () => {
         </div>
 
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): RBI ने 4 दिसंबर 2026 को repo rate 50 bps बढ़ाकर 6.00% किया (SDF 5.75%, MSF/Bank Rate 6.25%)। Floating-rate loan की EMI या tenure reset date पर बदल सकती है; fixed rate पर तुरंत असर नहीं पड़ता। पेज पर दी rate table indicative है — sanction letter की rate ही final मानें। EMI formula: EMI = P × R × (1+R)^N ÷ ((1+R)^N − 1), जहाँ R = सालाना ब्याज दर ÷ 1200 और N = महीनों की संख्या।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Home loan prepayment साल की शुरुआत में करना बेहतर है क्या?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">हाँ, क्योंकि ब्याज रोज़/मासिक घटते balance पर लगता है — जितनी जल्दी principal घटेगा, उतने ज़्यादा महीनों का ब्याज बचेगा। Bonus मिलते ही prepayment करना आम तौर पर फायदेमंद रहता है।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Prepayment करें या वही पैसा SIP में लगाएं?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Loan का rate आपकी अपेक्षित investment return से ज़्यादा हो तो prepayment का फायदा निश्चित होता है। कम rate वाले home loan पर tax benefit और liquidity देखकर फैसला लें; ऊंचे rate वाले personal/card loan पहले बंद करें।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/calculators/home-loan-calculator">Home Loan</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/sip-calculator">SIP Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/emi-calculator">EMI Calculator</a></li></ul></div></section>
+
     </>
   );
 };

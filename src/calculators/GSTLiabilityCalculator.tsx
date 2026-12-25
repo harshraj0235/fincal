@@ -22,7 +22,8 @@ export const GSTLiabilityCalculator: React.FC = () => {
     
     // Calculate ITC utilization
     const itcAvailable = inputTax;
-    const itcUsed = Math.min(itcAvailable, totalOutputTax);
+    // ITC offsets output tax only; reverse-charge tax must be paid in cash (no ITC set-off)
+    const itcUsed = Math.min(itcAvailable, outputTax);
     
     // Net liability before adjustments
     let liability = totalOutputTax - itcUsed;
@@ -240,7 +241,7 @@ export const GSTLiabilityCalculator: React.FC = () => {
                     <div className="flex justify-between items-center p-5 bg-gradient-to-r from-green-500 to-emerald-600 rounded-xl shadow-lg">
                       <span className="font-bold text-white text-lg flex items-center">
                         <CheckCircle className="w-5 h-5 mr-2" />
-                        Refund Due:
+                        Excess ITC / balance to carry forward:
                       </span>
                       <span className="text-2xl font-bold text-white">{formatCurrency(refundAmount)}</span>
                     </div>
@@ -300,7 +301,7 @@ export const GSTLiabilityCalculator: React.FC = () => {
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="w-4 h-4 mr-2 mt-0.5" />
-                  <span>Reverse charge tax increases your total liability</span>
+                  <span>Reverse charge tax must be paid in cash — ITC cannot be used against it (the ITC you earn on it can be claimed later)</span>
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="w-4 h-4 mr-2 mt-0.5" />
@@ -330,7 +331,7 @@ export const GSTLiabilityCalculator: React.FC = () => {
             <div>
               <h3 className="font-semibold text-gray-800 mb-2">How to calculate net GST liability?</h3>
               <p className="text-gray-600">
-                Net GST Liability = (Output Tax + Reverse Charge Tax) - ITC Utilized - TDS - TCS - Advance Tax Paid
+                Net GST Liability = (Output Tax - ITC Utilized) + Reverse Charge Tax (cash only) - TDS - TCS - Advance Tax Paid. Excess ITC normally carries forward in the electronic credit ledger; it is not automatically refunded.
               </p>
             </div>
             
@@ -384,6 +385,19 @@ export const GSTLiabilityCalculator: React.FC = () => {
           </div>
         </motion.div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">GST liability ITC से कैसे घटती है?</h3><p className="text-gray-700 mt-1">Output tax में से eligible ITC घटाकर बची रकम cash में भरनी होती है। Reverse charge (RCM) का टैक्स ITC से नहीं कटता, वह cash में ही देना होता है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">ITC ज़्यादा हो जाए तो refund मिलेगा क्या?</h3><p className="text-gray-700 mt-1">आमतौर पर नहीं — excess ITC electronic credit ledger में आगे carry forward होता है। Refund सिर्फ़ export, inverted duty जैसी खास स्थितियों में मिलता है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">GSTR-3B में liability कब भरनी होती है?</h3><p className="text-gray-700 mt-1">Monthly filer के लिए अगले महीने की 20 तारीख तक; QRMP वालों के लिए quarter के बाद 22/24 तारीख (राज्य के अनुसार)।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><a href="/tools/itc-eligibility-checker" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">ITC Eligibility Checker</a> <a href="/tools/gstr-3b-deadline-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GSTR-3B Deadline</a> <a href="/tools/gst-amount-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Amount Calculator</a> <a href="/tools/gst-slab-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Slab Calculator</a></div>
+          </div>
+        </section>
+
     </>
   );
 };

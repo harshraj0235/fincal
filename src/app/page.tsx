@@ -72,7 +72,6 @@ const TOOL_HUBS = [
   { name: 'Gold Tools', path: '/gold-tools', count: '5+', icon: Gem, desc: 'Gold rate, purity checker, investment calc', color: 'from-yellow-500/10 to-amber-500/10', border: 'border-yellow-200', iconColor: 'text-yellow-600' },
   { name: 'Invoicing Tools', path: '/invoice-generator-business', count: '12+', icon: Briefcase, desc: 'Invoice generator, receivables tracker', color: 'from-indigo-500/10 to-purple-500/10', border: 'border-indigo-200', iconColor: 'text-indigo-600' },
   { name: 'Corporate Tools', path: '/corporate-finance', count: '20+', icon: Building2, desc: 'Business finance, valuation, analysis', color: 'from-slate-500/10 to-gray-500/10', border: 'border-slate-200', iconColor: 'text-slate-600' },
-  { name: 'Festival Tools', path: '/festival-tools', count: '25+', icon: Star, desc: 'Panchang, muhurat, festival calendar', color: 'from-pink-500/10 to-rose-500/10', border: 'border-pink-200', iconColor: 'text-pink-600' },
   { name: 'All Tools', path: '/tools', count: '200+', icon: Zap, desc: 'Browse every tool on MoneyCal', color: 'from-violet-500/10 to-fuchsia-500/10', border: 'border-violet-200', iconColor: 'text-violet-600' },
 ];
 
@@ -745,8 +744,6 @@ export default function Home() {
                     { name: 'Stock Market', path: '/stock-market' },
                     { name: 'Crypto Market', path: '/crypto' },
                     { name: 'Govt Schemes', path: '/government-schemes' },
-                    { name: 'Astro Finance', path: '/astro-finance' },
-                    { name: 'Festival Tools', path: '/festival-tools' },
                     { name: 'Market Rates', path: '/market' },
                   ].map(l => (
                     <li key={l.path}><Link href={l.path} className="text-xs text-gray-600 hover:text-blue-600 transition-colors">{l.name}</Link></li>

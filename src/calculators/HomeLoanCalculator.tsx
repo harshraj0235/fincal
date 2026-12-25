@@ -39,10 +39,10 @@ const PRESETS = [
 ];
 
 const FAQ_DATA = [
-  { question: 'What is the current home loan interest rate in India 2025?', answer: 'As of March 2025, home loan interest rates in India range from 8.40% to 10.65% p.a. depending on the lender. SBI offers rates starting at 8.50%, HDFC Bank from 8.75%, ICICI Bank from 8.75%, and Bank of Baroda from 8.40%. Your actual rate depends on CIBIL score (750+ gets best rates), loan amount, property type, and employment status. Salaried borrowers typically get 0.10-0.25% lower rates than self-employed.' },
+  { question: 'What is the current home loan interest rate in India 2026?', answer: 'As of March 2025, home loan interest rates in India range from 8.40% to 10.65% p.a. depending on the lender. SBI offers rates starting at 8.50%, HDFC Bank from 8.75%, ICICI Bank from 8.75%, and Bank of Baroda from 8.40%. Your actual rate depends on CIBIL score (750+ gets best rates), loan amount, property type, and employment status. Salaried borrowers typically get 0.10-0.25% lower rates than self-employed.' },
   { question: 'How much home loan can I get on my salary?', answer: 'Banks typically approve home loans of 60x-72x your monthly net salary. For ₹50,000 salary: ₹30-36 lakhs; ₹1 lakh salary: ₹60-72 lakhs; ₹2 lakh salary: ₹1.2-1.44 crore. This assumes no existing EMI obligations. Banks use FOIR (Fixed Obligations to Income Ratio) of 50-60%, meaning your total EMIs should not exceed 50-60% of net income. Higher CIBIL score (800+) can increase eligibility by 10-15%.' },
   { question: 'What is LTV ratio in home loan and why does it matter?', answer: 'LTV (Loan-to-Value) ratio is the percentage of property value that a bank finances. RBI guidelines: Up to 80% LTV for loans above ₹75 lakhs, up to 85% for ₹30-75 lakhs, and up to 90% for loans up to ₹30 lakhs. Example: For a ₹60 lakh flat, maximum loan is ₹48 lakhs (80% LTV), so you need ₹12 lakh down payment. Lower LTV = lower risk = better interest rates.' },
-  { question: 'What tax benefits are available on home loan in 2025?', answer: 'Home loan tax benefits under Income Tax Act: 1) Section 24(b): Deduction of up to ₹2 lakh per year on home loan interest for self-occupied property. 2) Section 80C: Deduction of up to ₹1.5 lakh per year on principal repayment. 3) Section 80EEA: Additional ₹1.5 lakh deduction for first-time buyers (property stamp value up to ₹45 lakh). 4) Joint loan: Both co-borrowers can claim deductions separately, effectively doubling the benefit. Total annual tax saving can be ₹1.05-1.55 lakh at 30% slab.' },
+  { question: 'What tax benefits are available on home loan in 2026?', answer: 'Home loan tax benefits under Income Tax Act: 1) Section 24(b): Deduction of up to ₹2 lakh per year on home loan interest for self-occupied property. 2) Section 80C: Deduction of up to ₹1.5 lakh per year on principal repayment. 3) Section 80EEA: Additional ₹1.5 lakh deduction for first-time buyers (property stamp value up to ₹45 lakh). 4) Joint loan: Both co-borrowers can claim deductions separately, effectively doubling the benefit. Total annual tax saving can be ₹1.05-1.55 lakh at 30% slab.' },
   { question: 'Should I prepay my home loan or invest the money?', answer: 'Rule of thumb: Prepay if loan rate > post-tax investment returns. Home loan at 8.75%: Post-tax cost is ~6.13% (at 30% slab, after ₹2L interest deduction). If investments earn >6.13% post-tax, invest instead. FD gives ~5% post-tax, so prepay. Equity mutual funds average 12-15% long-term, so invest. Best strategy: Maintain 6-month EMI emergency fund, maximize 80C via principal repayment, invest balance in equity SIPs for long-term wealth.' },
   { question: 'Fixed vs floating home loan interest rate — which is better?', answer: 'Floating rate is better for most borrowers. Reasons: 1) Floating rates are 1-2% lower than fixed initially. 2) No prepayment penalty on floating rate loans (RBI mandate). 3) When RBI cuts rates, your EMI reduces. 4) Fixed rates are actually "fixed" only for 3-5 years in most banks, then convert to floating. Risk: If rates rise significantly, EMI increases. Mitigation: Keep 15-20% buffer in your EMI budget for potential rate hikes.' },
   { question: 'What documents are needed for home loan in India?', answer: 'Essential documents: 1) KYC: Aadhaar, PAN, passport-size photos. 2) Income Proof (Salaried): Last 6 months salary slips, 2 years Form 16, bank statements. 3) Income Proof (Self-employed): 3 years ITR, profit & loss statements, business proof. 4) Property Documents: Sale agreement, approved building plan, title deed, encumbrance certificate, builder NOC. 5) Others: Processing fee cheque, existing loan statements (if any). Tip: Keep ITR filed with higher income for better eligibility.' },
@@ -135,9 +135,9 @@ export const HomeLoanCalculator: React.FC = () => {
   return (
     <>
       <SEOHelmet
-        title="Home Loan EMI Calculator India 2025 — Free Housing Loan Calculator"
-        description="Free Home Loan EMI Calculator 2025. Calculate housing loan EMI, LTV ratio, prepayment savings, Section 24(b) tax benefits. Includes SBI, HDFC, ICICI rates."
-        keywords="home loan emi calculator, home loan calculator india, housing loan calculator, home loan interest calculator 2025, property loan calculator, home loan tax benefit calculator, ltv calculator"
+        title="Home Loan EMI Calculator India 2026 — Free Housing Loan Calculator"
+        description="Free Home Loan EMI Calculator 2026. Calculate housing loan EMI, LTV ratio, prepayment savings, Section 24(b) tax benefits. Includes SBI, HDFC, ICICI rates."
+        keywords="home loan emi calculator, home loan calculator india, housing loan calculator, home loan interest calculator 2026, property loan calculator, home loan tax benefit calculator, ltv calculator"
         url="/calculators/home-loan-calculator"
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -146,7 +146,7 @@ export const HomeLoanCalculator: React.FC = () => {
         ]}
         faqData={FAQ_DATA}
         calculatorData={{
-          name: 'Home Loan EMI Calculator India 2025',
+          name: 'Home Loan EMI Calculator India 2026',
           description: 'Calculate home loan EMI with property value, LTV ratio, prepayment analysis, tax savings.',
           category: 'Loan Calculators',
           features: ['Property value to EMI calculation', 'Down payment percentage', 'Prepayment impact', 'Tax savings under Section 24(b) and 80C'],
@@ -484,6 +484,8 @@ export const HomeLoanCalculator: React.FC = () => {
         category="FinanceApplication"
         faqData={FAQ_DATA}
       />
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): RBI ने 4 दिसंबर 2026 को repo rate 50 bps बढ़ाकर 6.00% किया (SDF 5.75%, MSF/Bank Rate 6.25%)। Floating-rate loan की EMI या tenure reset date पर बदल सकती है; fixed rate पर तुरंत असर नहीं पड़ता। पेज पर दी rate table indicative है — sanction letter की rate ही final मानें। EMI formula: EMI = P × R × (1+R)^N ÷ ((1+R)^N − 1), जहाँ R = सालाना ब्याज दर ÷ 1200 और N = महीनों की संख्या।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">₹50 लाख home loan की EMI 8.5% पर 20 साल में कितनी होगी?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Formula से EMI लगभग ₹43,391 महीना बनती है और कुल ब्याज लगभग ₹54 लाख के आसपास जाता है। Rate 0.5% भी बढ़े तो EMI या tenure पर साफ असर पड़ता है — repo rate बढ़ने के बाद floating rate reset ज़रूर check करें।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Home loan prepayment से EMI घटाएं या tenure?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Tenure घटाने से कुल ब्याज सबसे ज़्यादा बचता है क्योंकि ब्याज घटते balance पर लगता है। अगर monthly budget tight है तो EMI घटाना cash-flow के लिए बेहतर हो सकता है।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/calculators/loan-prepayment-calculator">Loan Prepayment</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/loan-eligibility-calculator">Loan Eligibility</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/emi-calculator">EMI Calculator</a></li></ul></div></section>
+
     </>
   );
 };

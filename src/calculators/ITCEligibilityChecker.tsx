@@ -145,7 +145,7 @@ export const ITCEligibilityChecker: React.FC = () => {
       results.push({
         category: 'Payment',
         isEligible: false,
-        reason: '❌ Payment not made within 180 days - ITC will be reversed'
+        reason: '⚠️ Payment after 180 days: ITC must be reversed with interest, but can be re-claimed once you pay the supplier'
       });
       eligible = false;
     } else if (paymentStatus === 'not-paid') {
@@ -412,7 +412,7 @@ export const ITCEligibilityChecker: React.FC = () => {
               <h3 className="font-semibold text-gray-800 mb-2">What are the conditions for claiming ITC?</h3>
               <p className="text-gray-600">
                 You must: (1) Have a valid tax invoice, (2) Have received goods/services, 
-                (3) Pay supplier within 180 days, (4) File GST returns, (5) Use for business purposes.
+                (3) Pay supplier within 180 days, (4) the invoice must appear in your GSTR-2B, (5) claim by 30 November following the financial year (or filing of annual return, whichever is earlier), (6) use for business purposes.
               </p>
             </div>
             
@@ -466,6 +466,19 @@ export const ITCEligibilityChecker: React.FC = () => {
           </div>
         </motion.div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">ITC claim करने की आखिरी तारीख क्या है?</h3><p className="text-gray-700 mt-1">जिस financial year का invoice है, उसके अगले 30 नवंबर तक या annual return filing तक — जो पहले हो। GSTR-2B में invoice दिखना भी ज़रूरी है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">Supplier को 180 दिन में payment न हो तो ITC का क्या होगा?</h3><p className="text-gray-700 mt-1">ITC ब्याज सहित reverse करना होगा, लेकिन payment करते ही उसे फिर से claim कर सकते हैं।</p></div>
+          <div><h3 className="font-semibold text-gray-900">किन चीज़ों पर ITC नहीं मिलता (blocked credit)?</h3><p className="text-gray-700 mt-1">धारा 17(5) के तहत personal use की गाड़ी, खाना-पीना (resale छोड़कर), club membership जैसी चीज़ों पर ITC blocked है। Composition dealer से खरीद पर भी ITC नहीं मिलता।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><a href="/tools/gst-liability-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Liability Calculator</a> <a href="/tools/gstr-3b-deadline-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GSTR-3B Deadline</a> <a href="/tools/gst-amount-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Amount Calculator</a> <a href="/tools/hsn-sac-finder" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">HSN/SAC Finder</a></div>
+          </div>
+        </section>
+
     </>
   );
 };

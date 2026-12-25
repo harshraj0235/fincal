@@ -37,7 +37,7 @@ const PRESETS = [
 ];
 
 const FAQ_DATA = [
-  { question: 'What is the current car loan interest rate in India 2025?', answer: 'Car loan rates for new cars range from 8.50-10% p.a. (SBI 8.70%, HDFC 8.75%, ICICI 8.90%). Used car rates are 1-2% higher at 10-13%. Electric vehicles may get 0.25-0.5% discount. Actual rate depends on CIBIL score (750+ gets best), car brand, loan amount, and down payment. Apply to 3-4 banks to get the best deal.' },
+  { question: 'What is the current car loan interest rate in India 2026?', answer: 'Car loan rates for new cars range from 8.50-10% p.a. (SBI 8.70%, HDFC 8.75%, ICICI 8.90%). Used car rates are 1-2% higher at 10-13%. Electric vehicles may get 0.25-0.5% discount. Actual rate depends on CIBIL score (750+ gets best), car brand, loan amount, and down payment. Apply to 3-4 banks to get the best deal.' },
   { question: 'What is the minimum down payment for car loan?', answer: 'New cars: 10-20% down payment (most banks finance 80-90%). Used cars: 20-30% (higher risk). Example: ₹10L car, credit score 780 = 10% down (₹1L). Credit score 680 = 25% down (₹2.5L). Pro tip: Pay 20% even if 90% financing approved — reduces EMI by ₹2-3K and saves ₹40-80K interest over tenure.' },
   { question: 'Should I take car loan or pay cash?', answer: 'Take loan if: you have emergency fund in place, rate is <10%, investments earn more than loan cost (mutual funds 12-15% vs car loan 9%). Pay cash if: rate >12%, no emergency fund, luxury purchase, near retirement. Financial math: ₹8L at 9.5% for 5 years = ₹2L interest. ₹8L invested at 12% grows to ₹14.1L. If you can earn 2-3% more than loan rate, taking loan makes sense.' },
   { question: 'Can I prepay car loan without penalty?', answer: 'Most banks allow prepayment without penalty. Check your agreement — some old loans charge 2-4%. Example: ₹8L loan at 9.5% for 5 years. Prepay ₹1L after year 1: save ₹28K interest, close 10 months early. Use annual bonuses for prepayment — ₹50K extra annually saves ₹60-80K total interest and closes loan 1.5-2 years early.' },
@@ -111,19 +111,19 @@ export const CarLoanCalculator: React.FC = () => {
       { name: 'Bike Loan Calculator', url: '/calculators/bike-loan-calculator', description: 'Two-wheeler loan EMI' },
       { name: 'Loan Prepayment Calculator', url: '/calculators/loan-prepayment-calculator', description: 'Prepayment savings analysis' }
     ],
-    lastUpdated: '2025-03-23'
+    lastUpdated: '2026-12-25'
   };
 
   return (
     <>
       <SEOHelmet
-        title="Car Loan EMI Calculator India 2025 — Free Auto Loan Calculator with Down Payment"
-        description="Free Car Loan EMI Calculator 2025. Calculate car loan EMI for new & used cars. SBI (8.70%), HDFC (8.75%), ICICI rates. Down payment planning, depreciation awareness. No signup."
-        keywords="car loan emi calculator, car loan calculator india, auto loan calculator, vehicle loan calculator 2025, car loan interest calculator, used car loan calculator, car loan emi calculator sbi, hdfc car loan calculator, car loan down payment calculator, car finance calculator india"
+        title="Car Loan EMI Calculator India 2026 — Free Auto Loan Calculator with Down Payment"
+        description="Free Car Loan EMI Calculator 2026. Calculate car loan EMI for new & used cars. SBI (8.70%), HDFC (8.75%), ICICI rates. Down payment planning, depreciation awareness. No signup."
+        keywords="car loan emi calculator, car loan calculator india, auto loan calculator, vehicle loan calculator 2026, car loan interest calculator, used car loan calculator, car loan emi calculator sbi, hdfc car loan calculator, car loan down payment calculator, car finance calculator india"
         url="/calculators/car-loan-calculator"
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Calculators', url: '/calculators' }, { name: 'Car Loan Calculator', url: '/calculators/car-loan-calculator' }]}
         faqData={FAQ_DATA}
-        calculatorData={{ name: 'Car Loan EMI Calculator India 2025', description: 'Calculate car loan EMI with on-road price, down payment, LTV ratio. Latest 2025 bank rates for new and used cars.', category: 'Loan Calculators', features: ['New & used car EMI', 'Down payment planning', 'Bank rate comparison', 'Amortization schedule', 'Depreciation awareness', 'Free, no signup'], ratingValue: 4.8, reviewCount: 18430, authorName: 'MoneyCal Editorial Team' }}
+        calculatorData={{ name: 'Car Loan EMI Calculator India 2026', description: 'Calculate car loan EMI with on-road price, down payment, LTV ratio. Latest 2025 bank rates for new and used cars.', category: 'Loan Calculators', features: ['New & used car EMI', 'Down payment planning', 'Bank rate comparison', 'Amortization schedule', 'Depreciation awareness', 'Free, no signup'], ratingValue: 4.8, reviewCount: 18430, authorName: 'MoneyCal Editorial Team' }}
       />
 
       <style>{`
@@ -159,7 +159,7 @@ export const CarLoanCalculator: React.FC = () => {
 
         <header className="clc-hero text-white py-12 px-4 rounded-b-[40px] mb-10" style={{ marginTop: '-1px' }}>
           <div className="max-w-6xl mx-auto text-center">
-            <div className="clc-badge bg-white/10 text-white/90 mb-4 mx-auto w-fit">🚗 Updated March 2025 — Latest Car Loan Rates</div>
+            <div className="clc-badge bg-white/10 text-white/90 mb-4 mx-auto w-fit">🚗 Indicative rates — verify with lender (Dec 2026) — Latest Car Loan Rates</div>
             <h1 className="text-3xl md:text-5xl font-black mb-4">Car Loan EMI Calculator India</h1>
             <p className="text-lg md:text-xl text-blue-200 max-w-3xl mx-auto leading-relaxed font-medium">
               Calculate car loan EMI for new, used, electric & luxury vehicles. On-road price to EMI with down payment planning.
@@ -248,7 +248,7 @@ export const CarLoanCalculator: React.FC = () => {
             <div className="overflow-x-auto"><table className="w-full clc-table text-left"><thead><tr className="border-b-2 border-slate-100"><th>Bank</th><th>New Car Rate</th><th>Used Car Rate</th><th>Max Tenure</th><th>Processing</th></tr></thead><tbody className="divide-y divide-slate-50">
               {BANK_RATES.map((b, i) => (<tr key={i}><td className="font-bold text-slate-800 whitespace-nowrap">{b.bank}</td><td className="text-blue-700 font-bold">{b.newRate}%</td><td className="text-amber-600 font-bold">{b.usedRate}%</td><td className="text-slate-600">{b.maxTenure}</td><td className="text-slate-600">{b.processing}</td></tr>))}
             </tbody></table></div>
-            <p className="text-[11px] text-slate-400 mt-4">* Rates as of March 2025. Subject to change based on RBI repo rate and individual bank policies.</p>
+            <p className="text-[11px] text-slate-400 mt-4">* Indicative rates. RBI repo rate is 6.00% since 4 Dec 2026, so floating rates may reset — verify with your lender. Subject to change based on RBI repo rate and individual bank policies.</p>
           </div></div>
 
           <div className="mt-12"><CalculatorContentWrapper {...contentData} /></div>
@@ -266,8 +266,10 @@ export const CarLoanCalculator: React.FC = () => {
           </div>
         </div>
 
-        <footer className="max-w-6xl mx-auto px-4 pb-12"><div className="bg-slate-50 border border-slate-200 rounded-xl p-6"><p className="text-xs text-slate-500 leading-relaxed"><strong>Disclaimer:</strong> This Car Loan EMI Calculator provides estimates. Actual EMI may vary based on bank-specific calculations, processing fees, insurance, and other charges. Always compare multiple lender offers before finalizing. © 2025 MoneyCal India.</p></div></footer>
+        <footer className="max-w-6xl mx-auto px-4 pb-12"><div className="bg-slate-50 border border-slate-200 rounded-xl p-6"><p className="text-xs text-slate-500 leading-relaxed"><strong>Disclaimer:</strong> This Car Loan EMI Calculator provides estimates. Actual EMI may vary based on bank-specific calculations, processing fees, insurance, and other charges. Always compare multiple lender offers before finalizing. © 2026 MoneyCal India.</p></div></footer>
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): RBI ने 4 दिसंबर 2026 को repo rate 50 bps बढ़ाकर 6.00% किया (SDF 5.75%, MSF/Bank Rate 6.25%)। Floating-rate loan की EMI या tenure reset date पर बदल सकती है; fixed rate पर तुरंत असर नहीं पड़ता। पेज पर दी rate table indicative है — sanction letter की rate ही final मानें। EMI formula: EMI = P × R × (1+R)^N ÷ ((1+R)^N − 1), जहाँ R = सालाना ब्याज दर ÷ 1200 और N = महीनों की संख्या।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">₹10 लाख की car पर ₹2 लाख down payment के बाद EMI कैसे निकालें?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Loan amount ₹8,00,000 पर rate और tenure डालें। उदाहरण: 9.5% पर 5 साल में EMI लगभग ₹16,800 बनती है। On-road price में insurance और registration शामिल है या नहीं, यह loan amount बदल देता है।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Car loan 7 साल का लें या 5 साल का — कौन सस्ता पड़ता है?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">7 साल में EMI कम होती है लेकिन कुल ब्याज काफ़ी ज़्यादा जाता है और car की resale value loan balance से नीचे जा सकती है। Budget allow करे तो छोटा tenure कुल लागत में सस्ता पड़ता है।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/calculators/loan-affordability-calculator">Loan Affordability</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/emi-calculator">EMI Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/loan-prepayment-calculator">Loan Prepayment</a></li></ul></div></section>
+
     </>
   );
 };

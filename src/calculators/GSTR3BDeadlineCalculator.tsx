@@ -22,7 +22,7 @@ const injectSchema = () => {
         "name": "What is the penalty for late filing of GSTR-3B?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Late filing attracts penalty of ₹50 per day (₹25 CGST + ₹25 SGST) with maximum of ₹5,000. Interest at 18% per annum on tax liability also applies."
+          "text": "Late fee is ₹50 per day (₹25 CGST + ₹25 SGST), ₹20 per day for nil returns, capped by turnover (₹2,000/₹5,000/₹10,000). Interest at 18% per annum applies on the net cash tax liability paid late."
         }
       },
       {
@@ -96,7 +96,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
       
       if (isLastMonthOfQuarter) {
         // Last month of quarter: 22nd or 24th
-        dueDate = new Date(periodDate.getFullYear(), periodDate.getMonth() + 1, turnover <= 150000000 ? 24 : 22);
+        dueDate = new Date(periodDate.getFullYear(), periodDate.getMonth() + 1, 22); // QRMP: 22nd for Category X states, 24th for Category Y states — verify your state group
         filingTypeText = 'QRMP - Quarterly Return';
       } else {
         // First two months: PMT-06 challan by 25th
@@ -530,7 +530,7 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
               <h3 className="font-semibold text-gray-800 mb-2">What is the penalty for late filing of GSTR-3B?</h3>
               <p className="text-gray-600">
                 Late filing attracts penalty of ₹50 per day (₹25 CGST + ₹25 SGST) with maximum of ₹5,000. 
-                Interest at 18% per annum on tax liability also applies.
+                Interest at 18% per annum applies on the net cash liability paid late; late fee is ₹50/day (₹20/day for nil returns), capped by turnover.
               </p>
             </div>
             
@@ -585,6 +585,19 @@ export const GSTR3BDeadlineCalculator: React.FC = () => {
           </div>
         </motion.div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">GSTR-3B भरने की आखिरी तारीख क्या है?</h3><p className="text-gray-700 mt-1">Monthly filer के लिए अगले महीने की 20 तारीख। QRMP (₹5 करोड़ तक turnover) वालों के लिए quarter खत्म होने के बाद 22 या 24 तारीख, राज्य की category के अनुसार; बीच के महीनों में PMT-06 से 25 तारीख तक भुगतान होता है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">GSTR-3B देर से भरने पर कितनी late fee लगती है?</h3><p className="text-gray-700 mt-1">₹50 प्रति दिन (nil return पर ₹20 प्रति दिन), turnover के अनुसार अधिकतम सीमा के साथ। देर से भरे cash tax पर 18% सालाना ब्याज भी लगता है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">GSTR-1 और GSTR-3B में क्या अंतर है?</h3><p className="text-gray-700 mt-1">GSTR-1 में outward supplies (बिक्री) की जानकारी जाती है, GSTR-3B में सारांश के साथ टैक्स का भुगतान होता है।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। तारीखें सामान्य नियम हैं; सरकार किसी महीने के लिए तारीख बढ़ाए तो GST पोर्टल की सूचना देखें। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><a href="/tools/gstr-1-deadline-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GSTR-1 Deadline Calculator</a> <a href="/tools/gst-liability-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Liability Calculator</a> <a href="/tools/itc-eligibility-checker" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">ITC Eligibility Checker</a> <a href="/tools/gst-amount-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Amount Calculator</a></div>
+          </div>
+        </section>
+
     </>
   );
 };

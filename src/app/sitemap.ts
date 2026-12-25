@@ -96,7 +96,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Blog (finance posts; astrology posts are left out of the sitemap)
   const posts = await loadAllBlogData();
   posts.forEach((p: { slug?: string; date?: string; updatedAt?: string }) => {
-    if (p?.slug) add(`/blog/${p.slug}`, toDate(p.updatedAt || p.date), 'monthly', 0.5);
+    if (p?.slug && !/astro|horoscope|zodiac|rashifal|lucky-days/.test(p.slug)) add(`/blog/${p.slug}`, toDate(p.updatedAt || p.date), 'monthly', 0.5);
   });
 
   return [...entries.values()];

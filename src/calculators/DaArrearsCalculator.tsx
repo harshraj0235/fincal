@@ -4,9 +4,9 @@ import SEOHelmet from '@/components/SEOHelmet';
 
 export const DaArrearsCalculator: React.FC = () => {
   const [basicPay, setBasicPay] = useState<number>(35400); // Level 6 default
-  const [oldDaPercent, setOldDaPercent] = useState<number>(46);
-  const [newDaPercent, setNewDaPercent] = useState<number>(50);
-  const [months, setMonths] = useState<number>(3); // January to March usually
+  const [oldDaPercent, setOldDaPercent] = useState<number>(60) // DA from 1 Jan 2026;
+  const [newDaPercent, setNewDaPercent] = useState<number>(63) // DA from 1 Jul 2026 (DoE order 29 Oct 2026);
+  const [months, setMonths] = useState<number>(4); // Jul-Oct 2026 arrears for the 1 Jul 2026 hike
 
   const calculations = useMemo(() => {
     const oldDaAmount = (basicPay * oldDaPercent) / 100;
@@ -174,6 +174,8 @@ export const DaArrearsCalculator: React.FC = () => {
         <h3>Who is eligible for DA Arrears?</h3>
         <p>All Central Government employees, state government employees (depending on state adoption), and pensioners who are receiving a basic pay or basic pension are eligible for DA arrears when a retrospective hike is announced.</p>
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): केंद्र सरकार का DA 1 जुलाई 2026 से 60% से बढ़कर 63% हुआ (Cabinet मंज़ूरी 28 अक्टूबर 2026, DoE order 29 अक्टूबर 2026)। Default में यही 60% → 63% और जुलाई–अक्टूबर के 4 महीने रखे गए हैं; आपकी pay slip में arrears किस महीने तक मिला, उसी हिसाब से महीने बदलें। Formula: मासिक arrears = basic pay × (नया DA% − पुराना DA%) ÷ 100।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">DA arrears कितने महीने का मिलता है?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">DA बढ़ोतरी retrospective होती है — जैसे 1 जुलाई 2026 से लागू बढ़ोतरी का order अक्टूबर में आया, तो जुलाई से order तक के महीनों का अंतर arrears के रूप में मिलता है। महीनों की संख्या आपके विभाग के payment पर निर्भर करती है।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">DA arrears पर tax लगता है क्या?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">हाँ, DA और उसका arrears salary income में जुड़ता है और उसी साल tax लगता है जिसमें मिला। अगर arrears पिछले सालों का हो तो Section 89 relief के लिए Form 10E भरने पर विचार करें।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/tools/8th-pay-commission-calculator">8th Pay Commission</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/gratuity-calculator">Gratuity Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/income-tax-calculator">Income Tax Calculator</a></li></ul></div></section>
+
     </div>
   );
 };

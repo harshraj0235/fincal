@@ -28,7 +28,9 @@ const FAQ_DATA = [
   { question: 'Is it true that income up to ₹12.75 Lakh is tax-free in 2026-2027?', answer: 'Yes! For salaried individuals opting for the New Tax Regime in FY 2026-27, the effective tax-free income is ₹12.75 Lakh. This is calculated as: ₹12 Lakh (Upper limit for Section 87A rebate) + ₹75,000 (Standard Deduction). Note that the full rebate of ₹60,000 applies only if taxable income (after standard deduction) does not exceed ₹12 Lakh.' },
   { question: 'What is the standard deduction for FY 2026-27?', answer: 'The standard deduction for salaried individuals and pensioners has been increased to ₹75,000 in the New Regime for FY 2026-27. In the Old Regime, it remains at ₹50,000. For pensioners, this applies even to family pension (up to ₹25,000 in New vs ₹15,000 in Old).' },
   { question: 'Old vs New Regime: Which is better for me in 2026-2027?', answer: 'Generally, the New Regime is superior if your total deductions (80C, 80D, HRA, Home Loan) are less than ₹3.75 - 4.5 Lakh (depending on income level). For high earners (above ₹15L), the new regime\'s lower 15-20% rates often beat the old regime\'s 30% slab, even with max deductions. Use our side-by-side comparison to see the exact break-even point.' },
-  { question: 'Can I switch from New Regime to Old Regime every year?', answer: 'Salaried individuals with no business income can switch between Old and New regimes every year at the time of filing ITR. However, those with business or professional income (ITR-3/ITR-4) have only one lifetime opportunity to switch back to the Old regime once they have opted for the New regime.' }
+  { question: 'Can I switch from New Regime to Old Regime every year?', answer: 'Salaried individuals with no business income can switch between Old and New regimes every year at the time of filing ITR. However, those with business or professional income (ITR-3/ITR-4) have only one lifetime opportunity to switch back to the Old regime once they have opted for the New regime.' },
+  { question: 'FY 2026-27 में 12.75 लाख तक की सैलरी पर टैक्स क्यों नहीं लगता?', answer: 'नई व्यवस्था में ₹75,000 standard deduction के बाद taxable income ₹12 लाख रहती है, जिस पर धारा 87A के तहत ₹60,000 तक की छूट मिलती है। इसलिए ₹12.75 लाख तक की gross salary पर टैक्स शून्य होता है।' },
+  { question: '12 लाख से थोड़ी ज़्यादा income हो तो क्या पूरा टैक्स लगेगा?', answer: 'नहीं। Marginal relief के कारण ₹12 लाख से ऊपर की income पर टैक्स उस अतिरिक्त income से ज़्यादा नहीं होगा।' },
 ];
 
 export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
@@ -99,7 +101,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
             <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 font-bold">MC</div>
             <div>
               <p className="text-sm font-bold text-gray-900">Maintained by the MoneyCal editorial team</p>
-              <p className="text-xs text-gray-500">Slabs, rebate and surcharge per the Finance Act 2025 (unchanged for FY 2026-27), checked by automated tests | Updated: December 2026</p>
+              <p className="text-xs text-gray-500">Slabs, rebate and surcharge per the Finance Act 2025 (unchanged for FY 2026-27), checked by automated tests | Updated: 25 December 2026</p>
             </div>
           </div>
         </div>
@@ -402,7 +404,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
             Section 87A is a tax rebate provision that helps taxpayers in the lower income brackets pay zero tax. 
           </p>
           <ul>
-            <li><strong>In New Regime (FY 26-27):</strong> If taxable income (after ₹75k standard deduction) is ≤ ₹12,00,000, you get a rebate of the entire tax amount (up to ₹60,000). So, ₹0 tax. However, if your taxable income crosses ₹12L even by ₹100, you lose the entire rebate, and tax is calculated normally! <em>(Note: Marginal relief applies to prevent tax exceeding the income above 12L).</em></li>
+            <li><strong>In New Regime (FY 26-27):</strong> If taxable income (after ₹75k standard deduction) is ≤ ₹12,00,000, you get a rebate of the entire tax amount (up to ₹60,000). So, ₹0 tax. Just above ₹12L, <strong>marginal relief</strong> caps your tax at the income above ₹12,00,000, so earning ₹100 extra never creates a tax bill bigger than that ₹100 (before cess). The rebate does not apply to special-rate income such as STCG on listed shares.</li>
             <li><strong>In Old Regime:</strong> If taxable income (after all 80C/80D/HRA deductions) is ≤ ₹5,00,000, you get a rebate of up to ₹12,500. So, ₹0 tax.</li>
           </ul>
 
@@ -434,10 +436,22 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
 
           <div className="bg-gray-100 p-4 rounded-lg my-4 text-sm border-l-4 border-gray-400 not-prose">
             <p className="font-semibold mb-1">Disclaimer</p>
-            <p>This Income Tax Calculator is provided for general estimation and educational purposes. The calculations are based on the Finance Bill and New Income Tax Act 2025 proposals. Tax laws are subject to change and individual circumstances may require specific adjustments (like marginal relief on surcharge, agricultural income, or capital gains). Please consult a practicing Chartered Accountant (CA) or tax professional before filing your Income Tax Return (ITR). MoneyCal is not a registered tax advisor.</p>
+            <p>This Income Tax Calculator is provided for general estimation and educational purposes. Slabs, the ₹60,000 Section 87A rebate (taxable income up to ₹12 lakh), ₹75,000 standard deduction and marginal relief are as per the Finance Act 2025, applicable for FY 2026-27; last checked 25 December 2026. Tax laws are subject to change and individual circumstances may require specific adjustments (like marginal relief on surcharge, agricultural income, or capital gains). Please consult a practicing Chartered Accountant (CA) or tax professional before filing your Income Tax Return (ITR). MoneyCal is not a registered tax advisor.</p>
           </div>
         </div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">FY 2026-27 में नई टैक्स व्यवस्था के स्लैब क्या हैं?</h3><p className="text-gray-700 mt-1">₹4 लाख तक nil, ₹4–8 लाख पर 5%, ₹8–12 लाख पर 10%, ₹12–16 लाख पर 15%, ₹16–20 लाख पर 20%, ₹20–24 लाख पर 25% और ₹24 लाख से ऊपर 30%, साथ में 4% cess।</p></div>
+          <div><h3 className="font-semibold text-gray-900">क्या 12.75 लाख की सैलरी सच में टैक्स-फ्री है?</h3><p className="text-gray-700 mt-1">हाँ, नौकरीपेशा के लिए: ₹75,000 standard deduction घटाकर taxable income ₹12 लाख होती है और धारा 87A से ₹60,000 तक की छूट मिलती है। यह छूट STCG जैसी special-rate income पर नहीं मिलती।</p></div>
+          <div><h3 className="font-semibold text-gray-900">पुरानी या नई व्यवस्था — मेरे लिए कौन-सी बेहतर है?</h3><p className="text-gray-700 mt-1">अगर 80C, 80D, HRA और home-loan interest मिलाकर कटौती करीब ₹4 लाख से कम है तो आमतौर पर नई व्यवस्था सस्ती पड़ती है; ऊपर calculator में दोनों का अंतर देखें।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। FY 2026-27 नई व्यवस्था: ₹4 लाख तक nil, फिर 5/10/15/20/25/30% स्लैब, ₹75,000 standard deduction और ₹12 लाख तक की taxable income पर ₹60,000 तक की धारा 87A छूट (marginal relief सहित)।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/calculators/income-tax-regime-comparison-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Old vs New Regime तुलना</Link> <Link href="/calculators/hra-exemption-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">HRA Exemption Calculator</Link> <Link href="/calculators/advance-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Advance Tax Calculator</Link> <Link href="/calculators/capital-gains-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Capital Gains Tax Calculator</Link></div>
+          </div>
+        </section>
       <CalculatorSchema 
         name={title || "Income Tax Calculator"}
         description={description || "Compare old vs new tax regime and calculate income tax liability for FY 2026-27."}

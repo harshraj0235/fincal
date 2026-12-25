@@ -23,6 +23,7 @@ export const calculateEMI = (
   }
 
   const monthlyRate = interestRate / 12 / 100;
+  if (monthlyRate === 0) return tenureInMonths > 0 ? principal / tenureInMonths : 0;
   const result = (
     (principal * monthlyRate * Math.pow(1 + monthlyRate, tenureInMonths)) /
     (Math.pow(1 + monthlyRate, tenureInMonths) - 1)

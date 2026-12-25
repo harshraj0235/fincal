@@ -131,7 +131,7 @@ export const GstCalculator: React.FC = () => {
                     </td>
                     <td className="py-3">
                       <div className="flex flex-wrap gap-2 mb-2">
-                        {[5, 12, 18, 28].map(rate => (
+                        {[0, 5, 18, 40].map(rate => (
                           <button key={rate} onClick={() => setGstRate(rate)} className={`px-2 py-1 text-xs font-bold rounded border ${gstRate === rate ? 'bg-blue-600 text-white border-blue-700' : 'bg-white text-gray-600 border-gray-300 hover:bg-gray-100'}`}>
                             {rate}%
                           </button>
@@ -296,9 +296,8 @@ export const GstCalculator: React.FC = () => {
           <ul>
             <li><strong>0% (Exempted):</strong> Unpacked food grains, fresh vegetables, unbranded flour, salt, educational services, healthcare services.</li>
             <li><strong>5%:</strong> Sugar, spices, tea, edible oil, life-saving drugs, economy class flights, train tickets, smaller restaurants.</li>
-            <li><strong>12%:</strong> Computers, processed food, butter, cheese, business class flights, non-AC restaurants.</li>
-            <li><strong>18%:</strong> Most services (IT, freelancing, consulting), hair oil, toothpaste, soaps, capital goods, electronics, standard hotel rooms.</li>
-            <li><strong>28%:</strong> Luxury cars, aerated drinks, tobacco products, ACs, refrigerators, 5-star hotels.</li>
+                        <li><strong>18%:</strong> Most services (IT, freelancing, consulting), AC, TV, cement, electronics, capital goods, electronics, standard hotel rooms.</li>
+            <li><strong>40%:</strong> Luxury cars, aerated drinks, tobacco/pan masala, high-end bikes (GST 2.0, 22 Sep 2025 se; purane 12%/28% slab khatm).</li>
           </ul>
 
           <div className="bg-gray-100 p-4 rounded-lg my-4 text-sm border-l-4 border-gray-600 not-prose">

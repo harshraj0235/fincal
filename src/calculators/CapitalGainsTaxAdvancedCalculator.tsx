@@ -14,7 +14,7 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
   const [purchasePrice, setPurchasePrice] = useState<number>(100000);
   const [salePrice, setSalePrice] = useState<number>(150000);
   const [purchaseDate, setPurchaseDate] = useState<string>('2023-01-01');
-  const [saleDate, setSaleDate] = useState<string>('2025-01-01');
+  const [saleDate, setSaleDate] = useState<string>('2026-01-01');
   const [holdingPeriod, setHoldingPeriod] = useState<HoldingPeriod>('longTerm');
   const [indexationBenefit, setIndexationBenefit] = useState<boolean>(true);
   const [taxBracket, setTaxBracket] = useState<number>(30);
@@ -32,8 +32,9 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
     '2021': 317,
     '2022': 331,
     '2023': 348,
-    '2024': 365,
-    '2025': 383
+    '2024': 363,
+    '2025': 376,
+    '2026': 390 // assumed for FY 2026-27 until CBDT notifies CII
   };
   
   useEffect(() => {
@@ -49,13 +50,10 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
         isLongTerm = holdingPeriodInMonths >= 12;
         break;
       case 'debt':
-        isLongTerm = holdingPeriodInMonths >= 36;
-        break;
       case 'property':
-        isLongTerm = holdingPeriodInMonths >= 24;
-        break;
       case 'gold':
-        isLongTerm = holdingPeriodInMonths >= 36;
+        // Post 23 July 2024: only two holding periods — 12 months (listed securities) and 24 months (others)
+        isLongTerm = holdingPeriodInMonths >= 24;
         break;
       case 'crypto':
         isLongTerm = false; // Always short-term as per current laws
@@ -73,7 +71,7 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
     const saleYear = sale.getFullYear().toString();
     
     const purchaseYearIndex = costInflationIndices[purchaseYear] || 301;
-    const saleYearIndex = costInflationIndices[saleYear] || 383;
+    const saleYearIndex = costInflationIndices[saleYear] || 390;
     
     const indexedCostOfAcquisition = purchasePrice * (saleYearIndex / purchaseYearIndex);
     setIndexedCost(indexedCostOfAcquisition);
@@ -89,20 +87,25 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
       if (isLongTerm) {
         switch (assetType) {
           case 'equity':
-            // 10% above 1L for long-term equity gains
-            tax = Math.max(0, gain - 100000) * 0.1;
+            // 12.5% above ₹1.25 lakh for long-term listed equity gains (from 23 July 2024)
+            tax = Math.max(0, gain - 125000) * 0.125;
             break;
           case 'debt':
           case 'gold':
-            // 20% with indexation for long-term debt and gold
-            tax = indexationBenefit ? Math.max(0, indexedGainAmount) * 0.2 : gain * 0.2;
-            taxWithoutIndexation = gain * 0.2;
+            // 12.5% without indexation for long-term gains (debt funds bought on/after 1 Apr 2023 are always slab-taxed — see note below)
+            tax = gain * 0.125;
+            taxWithoutIndexation = gain * 0.125;
             break;
-          case 'property':
-            // 20% with indexation for long-term property
-            tax = indexationBenefit ? Math.max(0, indexedGainAmount) * 0.2 : gain * 0.2;
-            taxWithoutIndexation = gain * 0.2;
+          case 'property': {
+            // 12.5% without indexation; resident individuals/HUFs who bought before 23 July 2024
+            // may pay 20% with indexation instead if that is lower (grandfathering)
+            const boughtBeforeCutoff = purchase < new Date('2024-07-23');
+            const taxNew = gain * 0.125;
+            const taxOld = Math.max(0, indexedGainAmount) * 0.2;
+            tax = boughtBeforeCutoff && indexationBenefit ? Math.min(taxNew, taxOld) : taxNew;
+            taxWithoutIndexation = taxNew;
             break;
+          }
           case 'crypto':
             // 30% flat for crypto (no long-term benefit)
             tax = gain * 0.3;
@@ -112,8 +115,8 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
         // Short-term capital gains
         switch (assetType) {
           case 'equity':
-            // 15% for short-term equity gains
-            tax = gain * 0.15;
+            // 20% for short-term listed equity gains (from 23 July 2024)
+            tax = gain * 0.20;
             break;
           case 'debt':
           case 'gold':
@@ -133,7 +136,7 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
     setEffectiveTaxRate(gain > 0 ? (tax / gain) * 100 : 0);
     
     // Calculate tax savings from indexation
-    if (isLongTerm && (assetType === 'debt' || assetType === 'gold' || assetType === 'property') && indexationBenefit) {
+    if (isLongTerm && assetType === 'property' && indexationBenefit) {
       setTaxSavingsFromIndexation(Math.max(0, taxWithoutIndexation - tax));
     } else {
       setTaxSavingsFromIndexation(0);
@@ -145,7 +148,7 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
     <>
     <SEOHelmet
       title="Capital Gains Tax Advanced Calculator India 2026 - LTCG/STCG with Indexation | MoneyCal"
-      description="Calculate capital gains tax in India for equity, debt, property, gold, and crypto with holding period rules, indexation, and effective tax rate."
+      description="Calculate capital gains tax in India for FY 2026-27: equity LTCG 12.5% above ₹1.25 lakh, STCG 20%, property/gold LTCG 12.5% without indexation, crypto 30%."
       keywords="capital gains tax calculator india, ltcg stcg calculator with indexation, property capital gains tax calculator, gold capital gains tax calculator"
       url="/calculators/capital-gains-tax-advanced-calculator"
     />
@@ -297,7 +300,7 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
                 className="rounded border-neutral-300 text-[--primary-600] focus:ring-[--primary-500]"
               />
               <label htmlFor="indexation" className="text-sm font-medium text-neutral-700">
-                Apply Indexation Benefit
+                Compare 20% with indexation (only if bought before 23 July 2024)
               </label>
             </div>
           )}
@@ -406,8 +409,8 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
                 ...(indexationBenefit && holdingPeriod === 'longTerm' && 
                   (assetType === 'debt' || assetType === 'property' || assetType === 'gold') ? 
                   [{ 
-                    label: 'Tax Without Indexation', 
-                    value: gainAmount * 0.2,
+                    label: 'Tax @12.5% (no indexation)', 
+                    value: gainAmount * 0.125,
                     color: '#f59e0b'
                   }] : [])
               ]}
@@ -439,8 +442,8 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
                 )}
                 {(assetType === 'debt' || assetType === 'gold') && (
                   <>
-                    <p><span className="font-medium">Short Term:</span> Less than 36 months</p>
-                    <p><span className="font-medium">Long Term:</span> 36 months or more</p>
+                    <p><span className="font-medium">Short Term:</span> Less than 24 months</p>
+                    <p><span className="font-medium">Long Term:</span> 24 months or more</p>
                   </>
                 )}
                 {assetType === 'property' && (
@@ -462,20 +465,20 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
               <div className="space-y-2 text-sm text-neutral-600">
                 {assetType === 'equity' && (
                   <>
-                    <p><span className="font-medium">Short Term:</span> 15% of gains</p>
-                    <p><span className="font-medium">Long Term:</span> 10% of gains exceeding ₹1 lakh (without indexation)</p>
+                    <p><span className="font-medium">Short Term:</span> 20% of gains (listed equity, from 23 July 2024)</p>
+                    <p><span className="font-medium">Long Term:</span> 12.5% of gains exceeding ₹1.25 lakh a year (without indexation)</p>
                   </>
                 )}
                 {(assetType === 'debt' || assetType === 'gold') && (
                   <>
                     <p><span className="font-medium">Short Term:</span> Taxed as per income tax slab rate</p>
-                    <p><span className="font-medium">Long Term:</span> 20% with indexation benefit</p>
+                    <p><span className="font-medium">Long Term:</span> 12.5% without indexation (property bought before 23 July 2024 by resident individuals/HUFs: 20% with indexation if lower). Debt mutual funds bought on/after 1 April 2023 are always taxed at slab rate.</p>
                   </>
                 )}
                 {assetType === 'property' && (
                   <>
                     <p><span className="font-medium">Short Term:</span> Taxed as per income tax slab rate</p>
-                    <p><span className="font-medium">Long Term:</span> 20% with indexation benefit</p>
+                    <p><span className="font-medium">Long Term:</span> 12.5% without indexation (property bought before 23 July 2024 by resident individuals/HUFs: 20% with indexation if lower). Debt mutual funds bought on/after 1 April 2023 are always taxed at slab rate.</p>
                     <p><span className="font-medium">Section 54/54F:</span> Exemption available if reinvested in residential property</p>
                   </>
                 )}
@@ -507,14 +510,14 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
                   <>
                     <li>Consider harvesting losses to offset gains</li>
                     <li>Time your sales to spread gains across financial years</li>
-                    <li>Utilize the ₹1 lakh exemption for long-term gains efficiently</li>
+                    <li>Utilize the ₹1.25 lakh annual exemption for long-term equity gains efficiently</li>
                     <li>Consider ELSS funds for tax-saving along with capital gains</li>
                   </>
                 )}
                 {(assetType === 'debt' || assetType === 'gold') && (
                   <>
-                    <li>Hold investments for at least 36 months to qualify for long-term gains</li>
-                    <li>Utilize indexation benefit to reduce tax liability</li>
+                    <li>Hold for at least 24 months to qualify for long-term gains (12 months for listed equity)</li>
+                    <li>Indexation now survives only for pre-23 July 2024 property (20% option if lower)</li>
                     <li>Consider debt mutual funds for more tax-efficient returns</li>
                     <li>For gold, consider Sovereign Gold Bonds for additional interest income</li>
                   </>
@@ -565,6 +568,19 @@ export const CapitalGainsTaxAdvancedCalculator: React.FC = () => {
         </p>
       </div>
     </section>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">सोना बेचने पर कितना टैक्स लगेगा?</h3><p className="text-gray-700 mt-1">24 महीने से ज़्यादा रखने पर LTCG 12.5% (बिना indexation), उससे कम पर slab दर। ऊपर 4% cess जुड़ेगा।</p></div>
+          <div><h3 className="font-semibold text-gray-900">Crypto पर टैक्स और TDS कितना है?</h3><p className="text-gray-700 mt-1">Crypto/VDA के gain पर flat 30% टैक्स, loss का set-off नहीं, और transfer पर 1% TDS लगता है — holding period से कोई फर्क नहीं पड़ता।</p></div>
+          <div><h3 className="font-semibold text-gray-900">क्या capital gains पर 87A की ₹60,000 छूट मिलती है?</h3><p className="text-gray-700 mt-1">नहीं, धारा 87A छूट STCG/LTCG जैसी special-rate income पर लागू नहीं होती।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। दरें 23 जुलाई 2024 के बाद के नियमों के अनुसार FY 2026-27 के लिए हैं; CII FY 2026-27 का अनुमानित है।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/calculators/capital-gains-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Capital Gains Tax Calculator</Link> <Link href="/calculators/income-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Income Tax Calculator</Link> <Link href="/calculators/advance-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Advance Tax Calculator</Link> <Link href="/calculators/gold-etf-vs-physical-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Gold ETF vs Physical Gold</Link></div>
+          </div>
+        </section>
+
     </>
   );
 };

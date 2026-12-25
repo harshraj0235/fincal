@@ -13,7 +13,9 @@ const FAQ_DATA = [
   { question: "What is HRA and how is the exemption calculated?", answer: "HRA stands for House Rent Allowance. The exemption under Section 10(13A) is the MINIMUM of three amounts: 1) Actual HRA received, 2) Rent paid minus 10% of Basic Salary, or 3) 50% of Basic for Metro cities (40% for Non-Metros)." },
   { question: "Can I claim HRA if I pay rent to my parents?", answer: "Yes, you can legally claim HRA by paying rent to your parents. However, they must own the property, you must actually transfer the rent to their bank account, and they must declare this rental income in their Income Tax Return (ITR)." },
   { question: "Can I claim both HRA and Home Loan Interest?", answer: "Yes, but usually only if the properties are in different cities. If you own a house and are claiming home loan interest, but you work and live in a rented house in another city, you can claim both HRA and Section 24 home loan interest." },
-  { question: "What if my rent is less than 10% of my basic salary?", answer: "If your rent paid is less than 10% of your basic salary, then 'Rent paid minus 10% of basic' becomes negative. This means your HRA exemption will be ZERO, and your entire HRA will be taxable." }
+  { question: "What if my rent is less than 10% of my basic salary?", answer: "If your rent paid is less than 10% of your basic salary, then 'Rent paid minus 10% of basic' becomes negative. This means your HRA exemption will be ZERO, and your entire HRA will be taxable." },
+  { question: "नई टैक्स व्यवस्था में HRA exemption मिलता है क्या?", answer: "नहीं। HRA exemption (धारा 10(13A)) सिर्फ़ पुरानी व्यवस्था में मिलता है। नई व्यवस्था में पूरा HRA taxable होता है, बदले में ₹75,000 standard deduction और कम स्लैब मिलते हैं।" },
+  { question: "बेंगलुरु, हैदराबाद या पुणे में HRA 50% मिलेगा या 40%?", answer: "सिर्फ़ दिल्ली, मुंबई, कोलकाता और चेन्नई metro माने जाते हैं (50%)। बेंगलुरु, हैदराबाद, पुणे, नोएडा समेत बाकी शहरों में सीमा basic salary की 40% है।" },
 ];
 
 export const HraExemptionCalculator: React.FC = () => {
@@ -221,6 +223,18 @@ export const HraExemptionCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">माता-पिता को किराया देकर HRA claim कर सकते हैं क्या?</h3><p className="text-gray-700 mt-1">हाँ, अगर घर उनके नाम हो, किराया bank transfer से जाए और वे अपनी ITR में rental income दिखाएँ। सालाना किराया ₹1 लाख से ज़्यादा हो तो landlord का PAN देना ज़रूरी है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">HRA नहीं मिलता, फिर भी किराए पर छूट कैसे मिलेगी?</h3><p className="text-gray-700 mt-1">Salary में HRA component न हो तो धारा 80GG के तहत सालाना ₹60,000 तक की कटौती मिल सकती है (शर्तों के साथ), सिर्फ़ पुरानी व्यवस्था में।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। HRA exemption सिर्फ़ पुरानी व्यवस्था में है; FY 2026-27 में नई व्यवस्था चुनने से पहले दोनों का टैक्स compare करें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/calculators/income-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Income Tax Calculator</Link> <Link href="/calculators/income-tax-regime-comparison-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Old vs New Regime तुलना</Link> <Link href="/calculators/salary-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Salary Calculator</Link> <Link href="/calculators/rent-vs-buy-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Rent vs Buy Calculator</Link></div>
+          </div>
+        </section>
+
     </>
   );
 };

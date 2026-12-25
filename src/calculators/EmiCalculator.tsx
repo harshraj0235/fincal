@@ -18,7 +18,7 @@ import { OmniWidget } from '../engine/components/OmniWidget';
    emi calculator with amortization schedule
    ═══════════════════════════════════════════════════════════════ */
 
-// Bank interest rates data (2026-27)
+// Indicative bank rate ranges only - NOT live quotes; verify with the lender (checked 25 Dec 2026)
 const BANK_RATES = [
   { bank: 'State Bank of India (SBI)', home: '8.50 – 9.85', personal: '11.15 – 14.30', car: '8.70 – 9.80', education: '8.15 – 10.65' },
   { bank: 'HDFC Bank', home: '8.75 – 9.90', personal: '10.75 – 21.30', car: '8.50 – 9.50', education: '9.55 – 13.25' },
@@ -42,13 +42,13 @@ const LOAN_PRESETS = [
 // EMI per lakh reference table
 const EMI_PER_LAKH_DATA = [
   { rate: 7.0, y5: 1980, y10: 1161, y15: 899, y20: 775, y25: 707, y30: 665 },
-  { rate: 7.5, y5: 2003, y10: 1187, y15: 927, y20: 805, y25: 740, y30: 699 },
+  { rate: 7.5, y5: 2004, y10: 1187, y15: 927, y20: 806, y25: 739, y30: 699 },
   { rate: 8.0, y5: 2028, y10: 1213, y15: 956, y20: 836, y25: 772, y30: 734 },
-  { rate: 8.5, y5: 2052, y10: 1240, y15: 985, y20: 868, y25: 806, y30: 769 },
-  { rate: 9.0, y5: 2076, y10: 1267, y15: 1014, y20: 900, y25: 840, y30: 805 },
+  { rate: 8.5, y5: 2052, y10: 1240, y15: 985, y20: 868, y25: 805, y30: 769 },
+  { rate: 9.0, y5: 2076, y10: 1267, y15: 1014, y20: 900, y25: 839, y30: 805 },
   { rate: 9.5, y5: 2100, y10: 1294, y15: 1044, y20: 932, y25: 874, y30: 841 },
   { rate: 10.0, y5: 2125, y10: 1322, y15: 1075, y20: 965, y25: 909, y30: 878 },
-  { rate: 10.5, y5: 2149, y10: 1350, y15: 1105, y20: 998, y25: 944, y30: 914 },
+  { rate: 10.5, y5: 2149, y10: 1349, y15: 1105, y20: 998, y25: 944, y30: 915 },
   { rate: 11.0, y5: 2174, y10: 1378, y15: 1137, y20: 1032, y25: 980, y30: 952 },
   { rate: 12.0, y5: 2224, y10: 1435, y15: 1200, y20: 1101, y25: 1053, y30: 1029 },
 ];
@@ -57,14 +57,17 @@ const EMI_PER_LAKH_DATA = [
 const FAQ_DATA = [
   { question: 'What is EMI and how is EMI calculated in India?', answer: 'EMI (Equated Monthly Installment) is a fixed monthly payment made to repay a loan. It is calculated using the reducing balance formula: EMI = [P × R × (1+R)^N] / [(1+R)^N – 1], where P is the principal loan amount, R is the monthly interest rate (annual rate ÷ 12 ÷ 100), and N is the loan tenure in months. Each EMI consists of principal repayment and interest payment. Initially, 60-80% of EMI goes towards interest, but over time the principal component increases as the outstanding balance reduces.' },
   { question: 'How much EMI can I afford based on my salary in 2026-2027?', answer: 'Financial experts recommend that your total EMI obligations (all loans combined) should not exceed 40-50% of your monthly net take-home salary. For example, if you earn ₹80,000 per month after deductions, your total EMIs should stay below ₹32,000-40,000. Banks use FOIR (Fixed Obligations to Income Ratio) of 50-60% for eligibility, but keeping it at 40% ensures financial comfort.' },
-  { question: 'Is shorter loan tenure better than longer tenure?', answer: 'Yes, shorter tenure is almost always better if you can afford the higher EMI. Example on ₹20 lakh home loan at 8.5%: 10-year tenure = ₹24,769 EMI with ₹9.72L total interest; 20-year tenure = ₹17,356 EMI with ₹21.65L total interest; 30-year tenure = ₹15,373 EMI with ₹35.34L total interest. Choosing 10 years over 30 years saves ₹25.62 lakhs in interest!' },
+  { question: 'Is shorter loan tenure better than longer tenure?', answer: 'Yes, shorter tenure is almost always better if you can afford the higher EMI. Example on ₹20 lakh home loan at 8.5%: 10-year tenure = ₹24,797 EMI with ₹9.76L total interest; 20-year tenure = ₹17,356 EMI with ₹21.66L total interest; 30-year tenure = ₹15,378 EMI with ₹35.36L total interest. Choosing 10 years over 30 years saves about ₹25.61 lakhs in interest!' },
   { question: 'Can I prepay my loan to reduce EMI or tenure?', answer: 'Yes. For home loans, RBI mandates that banks cannot charge prepayment penalties on floating-rate loans. When you prepay, you can either reduce your EMI (keeping tenure same) or reduce your tenure (keeping EMI same). Reducing tenure saves significantly more interest. For example, on a ₹30L loan at 8.5%, a ₹3L prepayment in year 2 can reduce tenure by 4-5 years and save ₹8-12L in interest.' },
   { question: 'What is the difference between flat rate and reducing balance EMI?', answer: 'In flat rate method, interest is calculated on the original principal throughout the entire tenure, making effective interest nearly double the stated rate. In reducing balance method (standard for home loans, mandated by RBI), interest is calculated only on outstanding principal, which decreases with each EMI payment. Example on ₹10L loan at 10% for 5 years: Flat rate interest = ₹5L (50%); Reducing balance interest = ₹2.75L (27.5%). Always insist on reducing balance method.' },
-  { question: 'How does RBI repo rate affect my loan EMI?', answer: 'For floating-rate loans linked to EBLR (External Benchmark Lending Rate), when RBI changes the repo rate, your loan interest rate adjusts within 3 months. A 0.25% repo rate hike on a ₹50L home loan for 20 years increases EMI by approximately ₹750/month (₹9,000/year). Conversely, repo rate cuts reduce your EMI. Fixed-rate loans are not affected by repo rate changes.' },
-  { question: 'Which bank offers the lowest EMI for home loan in India 2026?', answer: 'As of 2026-2027, State Bank of India (SBI) and Bank of Baroda offer among the lowest home loan rates starting from 8.40-8.50% p.a. for eligible borrowers. HDFC Bank, ICICI Bank, and Kotak Mahindra Bank offer rates from 8.75% onwards. The actual rate depends on your CIBIL score (750+ gets best rates), loan amount, employment type, and property location.' },
+  { question: 'How does RBI repo rate affect my loan EMI?', answer: 'For floating-rate loans linked to EBLR (External Benchmark Lending Rate), when RBI changes the repo rate, your loan interest rate adjusts within 3 months. A 0.25% rate hike on a ₹50L home loan for 20 years (e.g. 8.25% to 8.50%) increases EMI by approximately ₹788/month (about ₹9,456/year), if the bank passes the full change to your loan rate. Conversely, repo rate cuts reduce your EMI. Fixed-rate loans are not affected by repo rate changes.' },
+  { question: 'Which bank offers the lowest EMI for home loan in India 2026?', answer: 'There is no single lowest rate for everyone. With the RBI repo rate at 6.00% (December 2026), floating home-loan rates are linked to each bank\'s spread over the benchmark, and the rate you are offered depends on your CIBIL score, loan amount, employment type and property. Compare the sanctioned rate, processing fee and reset terms from 3-4 lenders on the same day before deciding - indicative ranges on this page are not live quotes.' },
   { question: 'What tax benefits can I get on my loan EMI in India?', answer: 'Home loan: Up to ₹2L deduction on interest under Section 24(b) and up to ₹1.5L on principal under Section 80C annually. Education loan: Entire interest paid is deductible under Section 80E for 8 years. Personal loans and car loans do not offer direct tax benefits. For home loans, first-time buyers can get additional ₹1.5L deduction under Section 80EEA (for properties up to ₹45L).' },
   { question: 'How to reduce EMI on my existing loan?', answer: 'Five ways to reduce your EMI: 1) Negotiate a lower interest rate with your current lender (especially if CIBIL is 750+). 2) Transfer your loan to a bank offering lower rates (balance transfer). 3) Make lump-sum prepayments to reduce principal. 4) Extend loan tenure (increases total interest but lowers monthly burden). 5) Switch from fixed to floating rate if interest rates are expected to fall.' },
-  { question: 'Is this EMI Calculator accurate and free to use?', answer: 'Yes, this EMI Calculator is 100% free, accurate, and uses the standard reducing balance formula mandated by RBI for all loan types in India including home loans, car loans, personal loans, education loans, gold loans, and business loans. Results are calculated instantly in your browser without any data being sent to servers. No signup or registration required.' },
+  { question: 'Is this EMI Calculator accurate and free to use?', answer: 'Yes, this EMI Calculator is free and uses the standard reducing balance formula used by banks in India for home, car, personal, education, gold and business loans. Your bank\'s exact EMI can differ slightly due to disbursement date, fees and rounding. No signup or registration required.' },
+  { question: '50 lakh home loan ki EMI kitni hogi?', answer: 'Example: ₹50 lakh, 8.75% interest, 20 saal (240 months) par EMI lagbhag ₹44,186/month hogi aur total interest lagbhag ₹56.05 lakh. Rate ya tenure badalne se EMI badal jayegi - upar calculator me apna amount, rate aur saal daal kar check karein.' },
+  { question: 'EMI kam karne ka sabse achha tarika kya hai?', answer: 'Teen tarike sabse zyada asar karte hain: (1) zyada down payment karke loan amount kam karein, (2) CIBIL score 750+ rakh kar kam interest rate negotiate karein ya balance transfer karein, (3) part-prepayment karke tenure kam karein. Tenure badha kar EMI kam karna total interest bahut badha deta hai.' },
+  { question: 'Repo rate 6.00% hai to kya meri EMI apne aap kam hogi?', answer: 'Sirf tab, jab aapka loan floating rate par external benchmark (repo/EBLR) se linked ho aur bank rate reset kare. Fixed-rate loan par repo change ka asar nahi padta. December 2026 me repo rate 6.00% hai; apne loan statement me apna current rate aur reset date check karein.' },
 ];
 
 export interface ProgrammaticSEOProps {
@@ -254,8 +257,8 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
 
         {/* ===== BANK RATES TABLE ===== */}
         <div className="mt-10">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Latest Bank Loan Interest Rates in India (2026-2027)</h2>
-          <p className="text-gray-600 mb-4 text-sm">Compare the latest interest rates offered by top Indian banks for home loans, personal loans, car loans, and education loans. Rates are updated as of July 2026. Your actual rate depends on your CIBIL score, employment type, and loan amount.</p>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Indicative Bank Loan Interest Rate Ranges in India</h2>
+          <p className="text-gray-600 mb-4 text-sm">These are indicative ranges to help you compare, not live December 2026 quotes. With the RBI repo rate at 6.00%, floating rates move with each bank's spread and reset cycle. Your actual rate depends on your CIBIL score, employment type, and loan amount - always verify the sanctioned rate with the lender before applying.</p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse border border-gray-300 text-sm text-left">
               <thead>
@@ -351,9 +354,9 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
             <li><strong>R</strong> = 8.75 ÷ 12 ÷ 100 = 0.007292</li>
             <li><strong>N</strong> = 20 × 12 = 240 months</li>
             <li>EMI = [50,00,000 × 0.007292 × (1.007292)<sup>240</sup>] / [(1.007292)<sup>240</sup> – 1]</li>
-            <li><strong>EMI = ₹44,286 per month</strong></li>
+            <li><strong>EMI = ₹44,186 per month</strong></li>
           </ol>
-          <p>Over 20 years, you will pay a total of ₹1,06,28,640. Out of this, ₹50,00,000 is principal repayment and <strong>₹56,28,640 is interest</strong> — that is 112.6% of the original loan amount paid as interest!</p>
+          <p>Over 20 years, you will pay a total of about ₹1,06,04,529. Out of this, ₹50,00,000 is principal repayment and <strong>about ₹56,04,529 is interest</strong> — that is about 112% of the original loan amount paid as interest!</p>
 
           <h3>Understanding the Three Pillars of EMI: Amount, Rate, and Tenure</h3>
 
@@ -379,14 +382,14 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
               </tr>
             </thead>
             <tbody>
-              <tr><td className="border border-gray-300 p-2">8.0%</td><td className="border border-gray-300 p-2 text-right">₹41,822</td><td className="border border-gray-300 p-2 text-right">₹50.37L</td><td className="border border-gray-300 p-2 text-right text-green-600 font-bold">₹15.28L saved</td></tr>
-              <tr><td className="border border-gray-300 p-2">8.5%</td><td className="border border-gray-300 p-2 text-right">₹43,391</td><td className="border border-gray-300 p-2 text-right">₹54.14L</td><td className="border border-gray-300 p-2 text-right text-green-600 font-bold">₹11.51L saved</td></tr>
-              <tr><td className="border border-gray-300 p-2">9.0%</td><td className="border border-gray-300 p-2 text-right">₹44,986</td><td className="border border-gray-300 p-2 text-right">₹57.97L</td><td className="border border-gray-300 p-2 text-right text-green-600 font-bold">₹7.68L saved</td></tr>
-              <tr className="bg-red-50"><td className="border border-gray-300 p-2 font-bold">9.5%</td><td className="border border-gray-300 p-2 text-right font-bold">₹46,607</td><td className="border border-gray-300 p-2 text-right font-bold text-red-600">₹65.65L</td><td className="border border-gray-300 p-2 text-right">—</td></tr>
+              <tr><td className="border border-gray-300 p-2">8.0%</td><td className="border border-gray-300 p-2 text-right">₹41,822</td><td className="border border-gray-300 p-2 text-right">₹50.37L</td><td className="border border-gray-300 p-2 text-right text-green-600 font-bold">₹11.49L saved</td></tr>
+              <tr><td className="border border-gray-300 p-2">8.5%</td><td className="border border-gray-300 p-2 text-right">₹43,391</td><td className="border border-gray-300 p-2 text-right">₹54.14L</td><td className="border border-gray-300 p-2 text-right text-green-600 font-bold">₹7.72L saved</td></tr>
+              <tr><td className="border border-gray-300 p-2">9.0%</td><td className="border border-gray-300 p-2 text-right">₹44,986</td><td className="border border-gray-300 p-2 text-right">₹57.97L</td><td className="border border-gray-300 p-2 text-right text-green-600 font-bold">₹3.89L saved</td></tr>
+              <tr className="bg-red-50"><td className="border border-gray-300 p-2 font-bold">9.5%</td><td className="border border-gray-300 p-2 text-right font-bold">₹46,607</td><td className="border border-gray-300 p-2 text-right font-bold text-red-600">₹61.86L</td><td className="border border-gray-300 p-2 text-right">—</td></tr>
             </tbody>
           </table>
           <p>
-            As you can see, getting a rate of 8.0% instead of 9.5% saves you <strong>₹15.28 lakhs</strong> in interest. This is why maintaining a <strong>CIBIL score above 750</strong> is crucial — it can get you 0.5% to 1.5% lower interest rates.
+            As you can see, getting a rate of 8.0% instead of 9.5% saves you <strong>about ₹11.49 lakhs</strong> in interest. This is why maintaining a <strong>CIBIL score above 750</strong> is crucial — it can get you 0.5% to 1.5% lower interest rates.
           </p>
 
           <h4>3. Loan Tenure — The Time Factor</h4>
@@ -403,14 +406,14 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
               </tr>
             </thead>
             <tbody>
-              <tr className="bg-green-50"><td className="border border-gray-300 p-2 font-bold">10 Years</td><td className="border border-gray-300 p-2 text-right">₹37,199</td><td className="border border-gray-300 p-2 text-right text-green-700 font-bold">₹14.64L</td><td className="border border-gray-300 p-2 text-right">48.8%</td></tr>
-              <tr><td className="border border-gray-300 p-2">15 Years</td><td className="border border-gray-300 p-2 text-right">₹29,544</td><td className="border border-gray-300 p-2 text-right">₹23.18L</td><td className="border border-gray-300 p-2 text-right">77.3%</td></tr>
+              <tr className="bg-green-50"><td className="border border-gray-300 p-2 font-bold">10 Years</td><td className="border border-gray-300 p-2 text-right">₹37,196</td><td className="border border-gray-300 p-2 text-right text-green-700 font-bold">₹14.63L</td><td className="border border-gray-300 p-2 text-right">48.8%</td></tr>
+              <tr><td className="border border-gray-300 p-2">15 Years</td><td className="border border-gray-300 p-2 text-right">₹29,542</td><td className="border border-gray-300 p-2 text-right">₹23.18L</td><td className="border border-gray-300 p-2 text-right">77.3%</td></tr>
               <tr><td className="border border-gray-300 p-2">20 Years</td><td className="border border-gray-300 p-2 text-right">₹26,035</td><td className="border border-gray-300 p-2 text-right">₹32.48L</td><td className="border border-gray-300 p-2 text-right">108.3%</td></tr>
-              <tr className="bg-red-50"><td className="border border-gray-300 p-2 font-bold">30 Years</td><td className="border border-gray-300 p-2 text-right">₹23,068</td><td className="border border-gray-300 p-2 text-right text-red-600 font-bold">₹53.04L</td><td className="border border-gray-300 p-2 text-right text-red-600 font-bold">176.8%</td></tr>
+              <tr className="bg-red-50"><td className="border border-gray-300 p-2 font-bold">30 Years</td><td className="border border-gray-300 p-2 text-right">₹23,067</td><td className="border border-gray-300 p-2 text-right text-red-600 font-bold">₹53.04L</td><td className="border border-gray-300 p-2 text-right text-red-600 font-bold">176.8%</td></tr>
             </tbody>
           </table>
           <p>
-            <strong>Choosing 10 years instead of 30 years saves ₹38.40 lakhs in interest!</strong> The EMI is higher (₹37,199 vs ₹23,068), but if you can afford it, the savings are enormous. A 30-year tenure means you pay <strong>176.8% of the original loan as interest</strong> — almost triple the borrowed amount.
+            <strong>Choosing 10 years instead of 30 years saves ₹38.40 lakhs in interest!</strong> The EMI is higher (₹37,196 vs ₹23,067), but if you can afford it, the savings are enormous. A 30-year tenure means you pay <strong>176.8% of the original loan as interest</strong> — almost triple the borrowed amount.
           </p>
 
           <h3>Types of Loans and Their Typical EMI Structure in India</h3>
@@ -421,7 +424,7 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
           </p>
           <ul>
             <li><strong>Typical amount:</strong> ₹20 lakh to ₹2 crore</li>
-            <li><strong>Interest rate range:</strong> 8.40% to 10.50% (as of July 2026)</li>
+            <li><strong>Interest rate range:</strong> varies by bank, spread over benchmark and credit profile - compare live offers (repo rate 6.00%, December 2026)</li>
             <li><strong>Maximum tenure:</strong> 30 years</li>
             <li><strong>Tax benefits:</strong> Up to ₹2 lakh deduction on interest (Section 24b) and ₹1.5 lakh on principal (Section 80C) per financial year</li>
             <li><strong>Prepayment:</strong> No penalty on floating-rate home loans (RBI mandate)</li>
@@ -488,12 +491,12 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
             <li><strong>Interest component:</strong> The cost of borrowing, paid to the bank as profit</li>
           </ul>
           <p>
-            In the early years of a home loan, <strong>70-80% of your EMI goes towards interest</strong> and only 20-30% reduces your actual loan. This ratio gradually reverses over time. For example, on a ₹50 lakh home loan at 8.75% for 20 years (EMI ₹44,286):
+            In the early years of a home loan, <strong>70-80% of your EMI goes towards interest</strong> and only 20-30% reduces your actual loan. This ratio gradually reverses over time. For example, on a ₹50 lakh home loan at 8.75% for 20 years (EMI ₹44,186):
           </p>
           <ul>
-            <li><strong>Year 1:</strong> ₹4,30,728 goes to interest (81%) and ₹1,00,704 to principal (19%)</li>
-            <li><strong>Year 10:</strong> ₹3,11,616 goes to interest (59%) and ₹2,19,816 to principal (41%)</li>
-            <li><strong>Year 20:</strong> ₹45,252 goes to interest (8.5%) and ₹4,86,180 to principal (91.5%)</li>
+            <li><strong>Year 1:</strong> about ₹4,33,689 goes to interest (82%) and ₹96,537 to principal (18%)</li>
+            <li><strong>Year 10:</strong> about ₹3,18,654 goes to interest (60%) and ₹2,11,573 to principal (40%)</li>
+            <li><strong>Year 20:</strong> about ₹24,298 goes to interest (5%) and ₹5,05,928 to principal (95%)</li>
           </ul>
           <p>
             This is exactly why <strong>prepayments made in the early years save the most interest</strong>. A ₹5 lakh prepayment in Year 2 saves far more interest than the same ₹5 lakh prepayment in Year 15.
@@ -526,17 +529,17 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
               <tr><td className="border border-gray-300 p-2 font-semibold">Starting Rate</td><td className="border border-gray-300 p-2">1-2% higher than floating</td><td className="border border-gray-300 p-2">Lower starting rate</td></tr>
               <tr><td className="border border-gray-300 p-2 font-semibold">Prepayment Penalty</td><td className="border border-gray-300 p-2">May charge 2-3% penalty</td><td className="border border-gray-300 p-2">No penalty (RBI mandate)</td></tr>
               <tr><td className="border border-gray-300 p-2 font-semibold">Best When</td><td className="border border-gray-300 p-2">Rates expected to rise</td><td className="border border-gray-300 p-2">Rates expected to fall or stable</td></tr>
-              <tr className="bg-green-50"><td className="border border-gray-300 p-2 font-bold">Verdict for 2026</td><td className="border border-gray-300 p-2" colSpan={2}><strong>Floating rate is recommended</strong> — RBI is in a rate-cutting cycle, and most experts expect 0.50-0.75% rate cuts by March 2027.</td></tr>
+              <tr className="bg-green-50"><td className="border border-gray-300 p-2 font-bold">Verdict for 2026</td><td className="border border-gray-300 p-2" colSpan={2}><strong>Compare both on total cost</strong> — floating rates move with the repo rate (6.00% in December 2026) and usually have no prepayment penalty; fixed rates give payment certainty but often start higher. Do not choose based on a rate forecast alone.</td></tr>
             </tbody>
           </table>
 
           <h3>How RBI Repo Rate Affects Your EMI</h3>
           <p>
-            Since October 2019, all new retail loans in India are mandatorily linked to an external benchmark — most commonly the <strong>RBI Repo Rate</strong> (currently 6.00% as of July 2026). When RBI changes the repo rate:
+            Since October 2019, all new retail loans in India are mandatorily linked to an external benchmark — most commonly the <strong>RBI Repo Rate</strong> (6.00% as of December 2026). When RBI changes the repo rate:
           </p>
           <ul>
             <li>Your bank must pass on the change within <strong>3 months</strong> (for EBLR-linked loans)</li>
-            <li>A <strong>0.25% rate cut</strong> on a ₹50 lakh home loan for 20 years reduces EMI by approximately ₹750/month (₹9,000/year)</li>
+            <li>A <strong>0.25% rate cut</strong> on a ₹50 lakh home loan for 20 years reduces EMI by approximately ₹788/month (about ₹9,456/year), if fully passed on</li>
             <li>Over the remaining tenure, this translates to savings of ₹1.5-2 lakhs</li>
           </ul>
 
@@ -603,15 +606,22 @@ export const EmiCalculator: React.FC<ProgrammaticSEOProps> = ({
             <li><a href="/calculators/home-loan-calculator">Home Loan EMI Calculator</a> — Calculate EMI specifically for home loans with down payment and LTV ratio</li>
             <li><a href="/calculators/car-loan-calculator">Car Loan EMI Calculator</a> — Calculate car loan EMI with on-road price and down payment</li>
             <li><a href="/calculators/personal-loan-calculator">Personal Loan EMI Calculator</a> — Plan personal loan with latest rates from all banks</li>
-            <li><a href="/calculators/prepayment-calculator">Loan Prepayment Calculator</a> — See how prepayments reduce your tenure and save interest</li>
+            <li><a href="/calculators/loan-prepayment-calculator">Loan Prepayment Calculator</a> — See how prepayments reduce your tenure and save interest</li>
             <li><a href="/calculators/loan-comparison-calculator">Loan Comparison Calculator</a> — Compare multiple loan offers side by side</li>
             <li><a href="/calculators/sip-calculator">SIP Calculator</a> — Calculate mutual fund SIP returns for wealth creation</li>
             <li><a href="/calculators/income-tax-calculator">Income Tax Calculator</a> — Calculate your income tax and understand loan tax benefits</li>
           </ul>
 
+          <h3>EMI Calculator Hindi Guide: EMI kaise calculate karein?</h3>
+          <p>
+            <strong>"Home loan EMI kitni hogi"</strong> ya <strong>"1 lakh par EMI kitna hoga"</strong> - iska jawab teen cheezon par hai: loan amount, interest rate aur tenure (saal).
+            Upar wali EMI-per-lakh table se quick estimate lein, phir calculator me exact amount daalein. EMI salary ke 40% se zyada ho to loan amount kam karein ya down payment badhayein;
+            sirf tenure badha kar EMI kam karne se total interest bahut badh jata hai. Part-payment ka fayda <Link href="/calculators/loan-prepayment-calculator" className="underline">prepayment calculator</Link> par,
+            aur do bank offers ka fark <Link href="/calculators/loan-comparison-calculator" className="underline">loan comparison calculator</Link> par check karein. Basics ke liye <Link href="/learn/loans/what-is-emi" className="underline">EMI kya hai</Link> aur <Link href="/learn/loans/fixed-vs-floating-rates" className="underline">fixed vs floating rate</Link> guides padhein.
+          </p>
           <div className="bg-gray-100 p-4 rounded-lg my-4 text-sm border-l-4 border-gray-400 not-prose">
-            <p className="font-semibold mb-1">Disclaimer</p>
-            <p>This EMI Calculator is provided for general estimation and educational purposes. Actual loan terms, processing fees, and interest rates vary by bank based on your credit score, employment profile, and loan policy. Always verify latest official rates and terms from the respective lender before making financial decisions. MoneyCal is not a financial advisory service. Last updated: July 2026.</p>
+            <p className="font-semibold mb-1">Disclaimer &amp; source note (25 December 2026)</p>
+            <p>This EMI Calculator is for general estimation and education. It uses the reducing-balance formula EMI = P×R×(1+R)^N/((1+R)^N−1); worked example checked: ₹50,00,000 at 8.75% for 240 months = ₹44,186/month. RBI repo rate noted as 6.00% (December 2026); bank rate ranges on this page are indicative, not live quotes. Actual terms, fees and rates vary by lender and credit profile - verify with the lender. MoneyCal is not a financial advisory service.</p>
           </div>
 
         </div>

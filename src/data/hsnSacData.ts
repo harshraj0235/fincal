@@ -1,4 +1,6 @@
-// Comprehensive HSN/SAC Code Database for GST
+// HSN/SAC GST rates updated to GST 2.0 slabs (0/5/18/40%, from 22 Sep 2025), checked 25 Dec 2026.
+// Indicative only: apparel 5% up to Rs2,500 (18% above), cars/bikes 40% above size/engine thresholds,
+// cinema/entertainment varies. Verify the exact notification for your item before filing.
 export interface HSNSACItem {
   code: string;
   description: string;
@@ -21,8 +23,8 @@ export const hsnSacDatabase: HSNSACItem[] = [
   { code: '0402', description: 'Milk and cream, concentrated or with sugar', type: 'HSN', gstRate: 5, category: 'Dairy Products', examples: ['Milk powder', 'Condensed milk'] },
   { code: '0403', description: 'Buttermilk, curd, yogurt, kephir', type: 'HSN', gstRate: 5, category: 'Dairy Products', examples: ['Curd', 'Lassi', 'Yogurt'] },
   { code: '0404', description: 'Whey and products of milk', type: 'HSN', gstRate: 5, category: 'Dairy Products' },
-  { code: '0405', description: 'Butter and dairy spreads', type: 'HSN', gstRate: 12, category: 'Dairy Products', examples: ['Butter', 'Ghee'] },
-  { code: '0406', description: 'Cheese and curd', type: 'HSN', gstRate: 12, category: 'Dairy Products', examples: ['Paneer', 'Cheese'] },
+  { code: '0405', description: 'Butter and dairy spreads', type: 'HSN', gstRate: 5, category: 'Dairy Products', examples: ['Butter', 'Ghee'] },
+  { code: '0406', description: 'Cheese and curd', type: 'HSN', gstRate: 5, category: 'Dairy Products', examples: ['Paneer', 'Cheese'] },
   { code: '0407', description: 'Birds eggs, in shell', type: 'HSN', gstRate: 0, category: 'Eggs' },
   { code: '0408', description: 'Birds eggs, not in shell', type: 'HSN', gstRate: 5, category: 'Eggs' },
   
@@ -68,44 +70,44 @@ export const hsnSacDatabase: HSNSACItem[] = [
   { code: '1905', description: 'Bread, pastry, cakes, biscuits', type: 'HSN', gstRate: 18, category: 'Prepared Foods', examples: ['Biscuits', 'Cakes', 'Pastries'] },
   
   // Chapter 20-22: Beverages
-  { code: '2009', description: 'Fruit juices and vegetable juices', type: 'HSN', gstRate: 12, category: 'Beverages', examples: ['Orange juice', 'Mango juice'] },
+  { code: '2009', description: 'Fruit juices and vegetable juices', type: 'HSN', gstRate: 5, category: 'Beverages', examples: ['Orange juice', 'Mango juice'] },
   { code: '2105', description: 'Ice cream and edible ice', type: 'HSN', gstRate: 18, category: 'Prepared Foods', examples: ['Ice cream', 'Frozen desserts'] },
   { code: '2106', description: 'Food preparations not elsewhere specified', type: 'HSN', gstRate: 18, category: 'Prepared Foods', examples: ['Namkeen', 'Ready to eat'] },
-  { code: '2202', description: 'Waters, including mineral and aerated', type: 'HSN', gstRate: 28, category: 'Beverages', examples: ['Soft drinks', 'Aerated water'] },
+  { code: '2202', description: 'Waters, including mineral and aerated', type: 'HSN', gstRate: 40, category: 'Beverages', examples: ['Soft drinks', 'Aerated water'] },
   
   // Chapter 25-27: Minerals, Fuels
-  { code: '2523', description: 'Portland cement, aluminous cement', type: 'HSN', gstRate: 28, category: 'Construction', examples: ['Cement'] },
+  { code: '2523', description: 'Portland cement, aluminous cement', type: 'HSN', gstRate: 18, category: 'Construction', examples: ['Cement'] },
   { code: '2701', description: 'Coal, briquettes, ovoids', type: 'HSN', gstRate: 5, category: 'Fuels' },
   { code: '2709', description: 'Petroleum oils, crude', type: 'HSN', gstRate: 5, category: 'Fuels' },
   { code: '2710', description: 'Petroleum oils, other than crude', type: 'HSN', gstRate: 18, category: 'Fuels', examples: ['Petrol', 'Diesel'] },
   
   // Chapter 30-33: Pharmaceuticals, Cosmetics
-  { code: '3003', description: 'Medicaments (not in dosage)', type: 'HSN', gstRate: 12, category: 'Pharmaceuticals', examples: ['Bulk medicines', 'Ayurvedic'] },
-  { code: '3004', description: 'Medicaments (in dosage)', type: 'HSN', gstRate: 12, category: 'Pharmaceuticals', examples: ['Tablets', 'Capsules'] },
-  { code: '3303', description: 'Perfumes and toilet waters', type: 'HSN', gstRate: 28, category: 'Cosmetics', examples: ['Perfumes', 'Eau de toilette'] },
-  { code: '3304', description: 'Beauty or makeup preparations', type: 'HSN', gstRate: 28, category: 'Cosmetics', examples: ['Lipstick', 'Foundation', 'Cream'] },
-  { code: '3305', description: 'Preparations for hair', type: 'HSN', gstRate: 28, category: 'Cosmetics', examples: ['Shampoo', 'Hair oil', 'Hair gel'] },
+  { code: '3003', description: 'Medicaments (not in dosage)', type: 'HSN', gstRate: 5, category: 'Pharmaceuticals', examples: ['Bulk medicines', 'Ayurvedic'] },
+  { code: '3004', description: 'Medicaments (in dosage)', type: 'HSN', gstRate: 5, category: 'Pharmaceuticals', examples: ['Tablets', 'Capsules'] },
+  { code: '3303', description: 'Perfumes and toilet waters', type: 'HSN', gstRate: 18, category: 'Cosmetics', examples: ['Perfumes', 'Eau de toilette'] },
+  { code: '3304', description: 'Beauty or makeup preparations', type: 'HSN', gstRate: 18, category: 'Cosmetics', examples: ['Lipstick', 'Foundation', 'Cream'] },
+  { code: '3305', description: 'Preparations for hair', type: 'HSN', gstRate: 5, category: 'Cosmetics', examples: ['Shampoo', 'Hair oil', 'Hair gel'] },
   { code: '3306', description: 'Preparations for oral or dental hygiene', type: 'HSN', gstRate: 18, category: 'Healthcare', examples: ['Toothpaste', 'Mouthwash'] },
-  { code: '3307', description: 'Shaving preparations, deodorants', type: 'HSN', gstRate: 28, category: 'Cosmetics', examples: ['Deodorant', 'Shaving cream'] },
+  { code: '3307', description: 'Shaving preparations, deodorants', type: 'HSN', gstRate: 18, category: 'Cosmetics', examples: ['Deodorant', 'Shaving cream'] },
   
   // Chapter 39-40: Plastics, Rubber
   { code: '3923', description: 'Articles for conveyance of goods, of plastics', type: 'HSN', gstRate: 18, category: 'Plastics' },
-  { code: '4011', description: 'New pneumatic tyres, of rubber', type: 'HSN', gstRate: 28, category: 'Rubber Products', examples: ['Car tyres', 'Bike tyres'] },
+  { code: '4011', description: 'New pneumatic tyres, of rubber', type: 'HSN', gstRate: 18, category: 'Rubber Products', examples: ['Car tyres', 'Bike tyres'] },
   
   // Chapter 48-49: Paper, Printed Books
-  { code: '4820', description: 'Exercise books', type: 'HSN', gstRate: 12, category: 'Stationery', examples: ['Notebooks', 'School copies'] },
+  { code: '4820', description: 'Exercise books', type: 'HSN', gstRate: 0, category: 'Stationery', examples: ['Notebooks', 'School copies'] },
   { code: '4901', description: 'Printed books, brochures', type: 'HSN', gstRate: 0, category: 'Books' },
   { code: '4902', description: 'Newspapers, journals, periodicals', type: 'HSN', gstRate: 0, category: 'Publications' },
   
   // Chapter 61-64: Apparel & Textiles
-  { code: '6101', description: 'Mens overcoats, cloaks, anoraks', type: 'HSN', gstRate: 12, category: 'Apparel', examples: ['Jackets', 'Coats'] },
-  { code: '6102', description: 'Womens overcoats, cloaks, anoraks', type: 'HSN', gstRate: 12, category: 'Apparel' },
-  { code: '6103', description: 'Mens suits, ensembles, jackets', type: 'HSN', gstRate: 12, category: 'Apparel' },
-  { code: '6104', description: 'Womens suits, ensembles, jackets', type: 'HSN', gstRate: 12, category: 'Apparel' },
-  { code: '6105', description: 'Mens shirts', type: 'HSN', gstRate: 12, category: 'Apparel', examples: ['T-shirts', 'Formal shirts'] },
-  { code: '6106', description: 'Womens blouses and shirts', type: 'HSN', gstRate: 12, category: 'Apparel' },
-  { code: '6203', description: 'Mens suits, jackets, trousers (woven)', type: 'HSN', gstRate: 12, category: 'Apparel', examples: ['Pants', 'Trousers'] },
-  { code: '6204', description: 'Womens suits, jackets, dresses (woven)', type: 'HSN', gstRate: 12, category: 'Apparel', examples: ['Sarees', 'Dresses'] },
+  { code: '6101', description: 'Mens overcoats, cloaks, anoraks', type: 'HSN', gstRate: 5, category: 'Apparel', examples: ['Jackets', 'Coats'] },
+  { code: '6102', description: 'Womens overcoats, cloaks, anoraks', type: 'HSN', gstRate: 5, category: 'Apparel' },
+  { code: '6103', description: 'Mens suits, ensembles, jackets', type: 'HSN', gstRate: 5, category: 'Apparel' },
+  { code: '6104', description: 'Womens suits, ensembles, jackets', type: 'HSN', gstRate: 5, category: 'Apparel' },
+  { code: '6105', description: 'Mens shirts', type: 'HSN', gstRate: 5, category: 'Apparel', examples: ['T-shirts', 'Formal shirts'] },
+  { code: '6106', description: 'Womens blouses and shirts', type: 'HSN', gstRate: 5, category: 'Apparel' },
+  { code: '6203', description: 'Mens suits, jackets, trousers (woven)', type: 'HSN', gstRate: 5, category: 'Apparel', examples: ['Pants', 'Trousers'] },
+  { code: '6204', description: 'Womens suits, jackets, dresses (woven)', type: 'HSN', gstRate: 5, category: 'Apparel', examples: ['Sarees', 'Dresses'] },
   
   // Chapter 64: Footwear
   { code: '6401', description: 'Waterproof footwear', type: 'HSN', gstRate: 18, category: 'Footwear', examples: ['Rain boots'] },
@@ -115,30 +117,30 @@ export const hsnSacDatabase: HSNSACItem[] = [
   { code: '6405', description: 'Other footwear', type: 'HSN', gstRate: 18, category: 'Footwear' },
   
   // Chapter 84-85: Machinery, Electrical Equipment
-  { code: '8415', description: 'Air conditioning machines', type: 'HSN', gstRate: 28, category: 'Electrical', examples: ['AC units', 'Split AC'] },
+  { code: '8415', description: 'Air conditioning machines', type: 'HSN', gstRate: 18, category: 'Electrical', examples: ['AC units', 'Split AC'] },
   { code: '8418', description: 'Refrigerators, freezers', type: 'HSN', gstRate: 18, category: 'Electrical', examples: ['Fridge', 'Freezer'] },
-  { code: '8422', description: 'Dish washing machines', type: 'HSN', gstRate: 28, category: 'Electrical', examples: ['Dishwasher'] },
+  { code: '8422', description: 'Dish washing machines', type: 'HSN', gstRate: 18, category: 'Electrical', examples: ['Dishwasher'] },
   { code: '8443', description: 'Printing machinery', type: 'HSN', gstRate: 18, category: 'Electronics', examples: ['Printers', 'Scanners'] },
-  { code: '8450', description: 'Household washing machines', type: 'HSN', gstRate: 28, category: 'Electrical', examples: ['Washing machine'] },
+  { code: '8450', description: 'Household washing machines', type: 'HSN', gstRate: 18, category: 'Electrical', examples: ['Washing machine'] },
   { code: '8471', description: 'Automatic data processing machines', type: 'HSN', gstRate: 18, category: 'IT Equipment', examples: ['Computers', 'Laptops'] },
-  { code: '8508', description: 'Vacuum cleaners', type: 'HSN', gstRate: 28, category: 'Electrical', examples: ['Vacuum cleaner'] },
+  { code: '8508', description: 'Vacuum cleaners', type: 'HSN', gstRate: 18, category: 'Electrical', examples: ['Vacuum cleaner'] },
   { code: '8516', description: 'Electric instantaneous water heaters', type: 'HSN', gstRate: 18, category: 'Electrical', examples: ['Geysers', 'Water heaters'] },
-  { code: '8517', description: 'Telephone sets, smartphones', type: 'HSN', gstRate: 12, category: 'Electronics', examples: ['Mobile phones', 'Smartphones'] },
+  { code: '8517', description: 'Telephone sets, smartphones', type: 'HSN', gstRate: 18, category: 'Electronics', examples: ['Mobile phones', 'Smartphones'] },
   { code: '8518', description: 'Microphones, loudspeakers, headphones', type: 'HSN', gstRate: 18, category: 'Electronics', examples: ['Speakers', 'Headphones'] },
   { code: '8525', description: 'Transmission apparatus', type: 'HSN', gstRate: 18, category: 'Electronics', examples: ['Cameras', 'Broadcasting equipment'] },
-  { code: '8528', description: 'Monitors, projectors, televisions', type: 'HSN', gstRate: 28, category: 'Electronics', examples: ['TV', 'LED TV', 'Smart TV'] },
+  { code: '8528', description: 'Monitors, projectors, televisions', type: 'HSN', gstRate: 18, category: 'Electronics', examples: ['TV', 'LED TV', 'Smart TV'] },
   
   // Chapter 87: Vehicles
-  { code: '8701', description: 'Tractors', type: 'HSN', gstRate: 12, category: 'Vehicles' },
-  { code: '8702', description: 'Motor vehicles for transport of 10+ persons', type: 'HSN', gstRate: 28, category: 'Vehicles', examples: ['Buses'] },
-  { code: '8703', description: 'Motor cars and vehicles for persons', type: 'HSN', gstRate: 28, category: 'Vehicles', examples: ['Cars', 'SUVs'] },
-  { code: '8704', description: 'Motor vehicles for transport of goods', type: 'HSN', gstRate: 28, category: 'Vehicles', examples: ['Trucks', 'Commercial vehicles'] },
-  { code: '8711', description: 'Motorcycles and cycles with motor', type: 'HSN', gstRate: 28, category: 'Vehicles', examples: ['Motorcycles', 'Scooters'] },
-  { code: '8712', description: 'Bicycles', type: 'HSN', gstRate: 12, category: 'Vehicles' },
+  { code: '8701', description: 'Tractors', type: 'HSN', gstRate: 5, category: 'Vehicles' },
+  { code: '8702', description: 'Motor vehicles for transport of 10+ persons', type: 'HSN', gstRate: 18, category: 'Vehicles', examples: ['Buses'] },
+  { code: '8703', description: 'Motor cars and vehicles for persons', type: 'HSN', gstRate: 18, category: 'Vehicles', examples: ['Cars', 'SUVs'] },
+  { code: '8704', description: 'Motor vehicles for transport of goods', type: 'HSN', gstRate: 18, category: 'Vehicles', examples: ['Trucks', 'Commercial vehicles'] },
+  { code: '8711', description: 'Motorcycles and cycles with motor', type: 'HSN', gstRate: 18, category: 'Vehicles', examples: ['Motorcycles', 'Scooters'] },
+  { code: '8712', description: 'Bicycles', type: 'HSN', gstRate: 5, category: 'Vehicles' },
   
   // Chapter 90-94: Optical, Medical, Furniture
-  { code: '9004', description: 'Spectacles, goggles', type: 'HSN', gstRate: 12, category: 'Optical', examples: ['Eyeglasses', 'Sunglasses'] },
-  { code: '9018', description: 'Medical instruments and appliances', type: 'HSN', gstRate: 12, category: 'Medical Equipment' },
+  { code: '9004', description: 'Spectacles, goggles', type: 'HSN', gstRate: 5, category: 'Optical', examples: ['Eyeglasses', 'Sunglasses'] },
+  { code: '9018', description: 'Medical instruments and appliances', type: 'HSN', gstRate: 5, category: 'Medical Equipment' },
   { code: '9401', description: 'Seats', type: 'HSN', gstRate: 18, category: 'Furniture', examples: ['Chairs', 'Sofas'] },
   { code: '9403', description: 'Other furniture', type: 'HSN', gstRate: 18, category: 'Furniture', examples: ['Tables', 'Cabinets'] },
   
@@ -156,7 +158,7 @@ export const hsnSacDatabase: HSNSACItem[] = [
   { code: '9973', description: 'Air transport services of passengers', type: 'SAC', gstRate: 5, category: 'Transport', examples: ['Flights'] },
   { code: '9992', description: 'Educational services', type: 'SAC', gstRate: 0, category: 'Education', examples: ['School', 'College'] },
   { code: '9993', description: 'Healthcare services', type: 'SAC', gstRate: 0, category: 'Healthcare', examples: ['Doctor', 'Hospital'] },
-  { code: '9996', description: 'Entertainment services', type: 'SAC', gstRate: 28, category: 'Entertainment', examples: ['Cinema', 'Amusement parks'] },
+  { code: '9996', description: 'Entertainment services', type: 'SAC', gstRate: 18, category: 'Entertainment', examples: ['Cinema', 'Amusement parks'] },
   { code: '9997', description: 'Other services', type: 'SAC', gstRate: 18, category: 'Miscellaneous' },
 ];
 

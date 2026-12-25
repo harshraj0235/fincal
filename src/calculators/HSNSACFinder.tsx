@@ -55,18 +55,16 @@ export const HSNSACFinder: React.FC = () => {
   const getRateColor = (rate: number) => {
     if (rate === 0) return 'bg-green-100 text-green-800';
     if (rate === 5) return 'bg-blue-100 text-blue-800';
-    if (rate === 12) return 'bg-yellow-100 text-yellow-800';
+    if (rate === 40) return 'bg-red-100 text-red-800';
     if (rate === 18) return 'bg-orange-100 text-orange-800';
-    if (rate === 28) return 'bg-red-100 text-red-800';
     return 'bg-purple-100 text-purple-800';
   };
 
   const getRateBorderColor = (rate: number) => {
     if (rate === 0) return 'border-green-300';
     if (rate === 5) return 'border-blue-300';
-    if (rate === 12) return 'border-yellow-300';
+    if (rate === 40) return 'border-red-300';
     if (rate === 18) return 'border-orange-300';
-    if (rate === 28) return 'border-red-300';
     return 'border-purple-300';
   };
 
@@ -116,7 +114,7 @@ export const HSNSACFinder: React.FC = () => {
     {
       question: "Is HSN/SAC code mandatory on GST invoice in 2025? Latest Rules",
       answer: `<strong>Yes!</strong> HSN/SAC codes are mandatory based on your turnover:<br/><br/>
-      <strong>Turnover-wise Requirements (FY 2024-25):</strong><br/>
+      <strong>Turnover-wise Requirements (FY 2026-27):</strong><br/>
       • <strong>Above ₹5 Crore:</strong> 6-digit HSN/SAC mandatory<br/>
       • <strong>₹1.5 to ₹5 Crore:</strong> 4-digit HSN/SAC mandatory<br/>
       • <strong>Below ₹1.5 Crore:</strong> Optional (but recommended)<br/>
@@ -130,7 +128,7 @@ export const HSNSACFinder: React.FC = () => {
     },
     {
       question: "What are the GST rates for different HSN/SAC codes?",
-      answer: `GST in India has <strong>5 tax slabs</strong> based on HSN/SAC classification:<br/><br/>
+      answer: `Since 22 September 2025 (GST 2.0) India has <strong>two main slabs — 5% and 18%</strong> — plus 40% for specified luxury/sin goods, 0% exempt, 3% gold/silver and 0.25% rough precious stones. The old 12% and 28% slabs were removed:<br/><br/>
       <strong>0% GST (Nil Rate):</strong><br/>
       • Essential goods: Fresh vegetables, fruits, milk, grains<br/>
       • Educational services, healthcare<br/>
@@ -139,20 +137,18 @@ export const HSNSACFinder: React.FC = () => {
       • Processed foods, tea, coffee, medicines<br/>
       • Transport services, small restaurants<br/>
       • Example HSN: 0402 (Milk powder), 0901 (Coffee)<br/><br/>
-      <strong>12% GST (Standard Rate 1):</strong><br/>
-      • Butter, ghee, mobile phones (below ₹25,000)<br/>
-      • Business class air tickets<br/>
-      • Example HSN: 0405 (Butter), 8517 (Phones)<br/><br/>
+      <strong>5% GST (former 12% essentials):</strong><br/>
+      • Butter, ghee, cheese, namkeen, toothpaste, soap, shampoo<br/>
+      • Example HSN: 0405 (Butter/ghee)<br/><br/>
       <strong>18% GST (Standard Rate 2):</strong><br/>
       • Most goods & services (default rate)<br/>
       • IT services, hair oil, soaps<br/>
       • Example HSN: 8471 (Computers), SAC: 998314 (IT services)<br/><br/>
-      <strong>28% GST (Highest Rate):</strong><br/>
-      • Luxury items: Cars, tobacco, aerated drinks<br/>
-      • Pan masala, luxury hotels<br/>
-      • Example HSN: 8703 (Cars), 2106 (Soft drinks)<br/><br/>
+      <strong>40% GST (specified luxury/sin goods):</strong><br/>
+      • Pan masala, tobacco, aerated drinks, large/luxury cars, motorcycles above 350cc<br/>
+      • ACs, large TVs, cement and small cars moved from 28% to 18%<br/><br/>
       Use our <a href="https://moneycal.in/tools/gst-slab-calculator" class="text-blue-600 underline">GST Slab Calculator</a> for detailed breakup.`,
-      keywords: "GST rate slab, HSN wise GST rate, 0% 5% 12% 18% 28% GST items, GST rate list 2025"
+      keywords: "GST rate slab, HSN wise GST rate, 5% 18% 40% GST items, GST 2.0 rate list 2026"
     },
     {
       question: "How to use HSN code for GST return filing? Step-by-step guide",
@@ -215,7 +211,7 @@ export const HSNSACFinder: React.FC = () => {
       answer: `<strong>Complete Electronics HSN Codes List:</strong><br/><br/>
       <strong>Mobile Phones & Smartphones:</strong><br/>
       • HSN: <strong>8517</strong> (Telephonic apparatus)<br/>
-      • GST Rate: 12% (below ₹25,000) or 18% (above ₹25,000)<br/>
+      • GST Rate: 18% (no price-based split)<br/>
       • Includes: Feature phones, smartphones, satellite phones<br/><br/>
       <strong>Laptops & Computers:</strong><br/>
       • HSN: <strong>8471</strong> (Automatic data processing machines)<br/>
@@ -227,13 +223,13 @@ export const HSNSACFinder: React.FC = () => {
       • Printer: 8443 - 18% GST<br/>
       • Webcam: 8525 - 18% GST<br/><br/>
       <strong>TV & Audio:</strong><br/>
-      • LED TV: 8528 - 28% GST<br/>
+      • LED TV: 8528 - 18% GST<br/>
       • Headphones: 8518 - 18% GST<br/>
       • Speakers: 8518 - 18% GST<br/><br/>
       <strong>Home Appliances:</strong><br/>
-      • Refrigerator: 8418 - 28% GST<br/>
-      • Air Conditioner: 8415 - 28% GST<br/>
-      • Washing Machine: 8450 - 28% GST<br/>
+      • Refrigerator: 8418 - 18% GST<br/>
+      • Air Conditioner: 8415 - 18% GST<br/>
+      • Washing Machine: 8450 - 18% GST<br/>
       • Microwave: 8516 - 18% GST<br/><br/>
       Search any electronic item in our tool above for instant HSN code!`,
       keywords: "mobile phone HSN code, laptop HSN code 8471, electronics HSN codes, TV HSN code, computer HSN"
@@ -382,7 +378,7 @@ export const HSNSACFinder: React.FC = () => {
     {
       title: "GST Rate Slabs Explained - Which Products Fall Where?",
       icon: BarChart3,
-      content: `India's GST system has 5 main rate slabs. Understanding which products fall under which slab is crucial for compliance.
+      content: `Since 22 September 2025 (GST 2.0) India has two main GST slabs — 5% and 18% — plus 40% for specified luxury/sin goods. The old 12% and 28% slabs no longer exist.
 
       <strong>0% GST (Nil-Rated Goods):</strong>
       • Essential food items: Vegetables, fruits, milk, bread
@@ -399,12 +395,9 @@ export const HSNSACFinder: React.FC = () => {
       • Small restaurants (turnover < ₹1.5 crore)
       • Rationale: Semi-essential items
 
-      <strong>12% GST (Standard Rate 1):</strong>
-      • Butter, ghee, dry fruits
-      • Mobile phones (below ₹25,000)
-      • Business class air tickets
-      • Computers and laptops (proposed reduction)
-      • Rationale: Moderately necessary items
+      <strong>Former 12% items:</strong>
+      • Butter, ghee, cheese, namkeen, toothpaste → now 5%
+      • Mobile phones, computers, laptops → 18%
 
       <strong>18% GST (Standard Rate 2):</strong>
       • Most manufactured goods (default rate)
@@ -414,21 +407,11 @@ export const HSNSACFinder: React.FC = () => {
       • Restaurants (AC with alcohol license)
       • Rationale: Standard taxation for most goods/services
 
-      <strong>28% GST (Luxury & Sin Goods):</strong>
-      • Luxury cars (above ₹10 lakh)
-      • Tobacco products, cigarettes
-      • Aerated drinks, energy drinks
-      • Pan masala, gutka
-      • High-end cosmetics
-      • Premium hotels (room tariff > ₹7,500)
-      • Rationale: Discourage consumption + revenue from luxury
-
-      <strong>Cess (Additional Tax):</strong>
-      On top of 28% GST, additional cess applies on:
-      • Luxury cars: 1-22% cess
-      • Tobacco: 5-290% cess
-      • Coal: ₹400 per ton cess
-      • Aerated drinks: 12% cess
+      <strong>40% GST (specified luxury & sin goods):</strong>
+      • Pan masala, tobacco, aerated drinks
+      • Large/luxury cars, motorcycles above 350cc
+      • ACs, large TVs, dishwashers, cement, small cars → now 18%
+      • Compensation cess has largely been subsumed in the 40% rate; verify any cess still notified for your HSN
 
       Use our HSN finder above to check GST rate for any specific product!`
     },
@@ -505,7 +488,7 @@ export const HSNSACFinder: React.FC = () => {
       • Tempered glass: HSN 7007 (Safety glass) - 18% GST
       • Chargers: HSN 8504 (Electrical transformers) - 18% GST
       • Earphones: HSN 8518 (Audio equipment) - 18% GST
-      • Mobile phones: HSN 8517 - 12%/18% GST based on price
+      • Mobile phones: HSN 8517 - 18% GST
 
       Solution: Maintain HSN master list in inventory system. Auto-populate on invoices.
 
@@ -596,7 +579,7 @@ export const HSNSACFinder: React.FC = () => {
           </motion.div>
           
           <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-            GST HSN & SAC Code Finder 2025-2026<br/>
+            GST HSN & SAC Code Finder 2026-27<br/>
             <span className="text-yellow-300">Free Online Search Tool with 1000+ Codes</span>
           </h1>
           
@@ -953,7 +936,7 @@ export const HSNSACFinder: React.FC = () => {
                       <li><strong>Purpose:</strong> Uniform classification of goods globally</li>
                       <li><strong>Usage:</strong> Mandatory on GST invoices (based on turnover)</li>
                       <li><strong>Structure:</strong> 2 digits (chapter) + 2 (heading) + 2 (sub-heading)</li>
-                      <li><strong>GST Rates:</strong> Each HSN has specific GST rate (0%, 5%, 12%, 18%, 28%)</li>
+                      <li><strong>GST Rates:</strong> Each HSN has a specific GST rate — mainly 0%, 5%, 18% or 40% since 22 Sep 2025</li>
                       <li><strong>Benefits:</strong> Simplifies tax filing, reduces errors, enables automation</li>
                     </ul>
                     <div className="mt-4 p-4 bg-cyan-50 rounded-xl border border-cyan-200">
@@ -977,7 +960,7 @@ export const HSNSACFinder: React.FC = () => {
                       <li><strong>Purpose:</strong> Classify services for GST taxation</li>
                       <li><strong>Usage:</strong> Required on all service invoices</li>
                       <li><strong>Structure:</strong> 6-digit code (e.g., 998314 for website design)</li>
-                      <li><strong>GST Rates:</strong> Mostly 5%, 12%, 18% (few at 28%)</li>
+                      <li><strong>GST Rates:</strong> Mostly 5% or 18% (40% only for specified goods)</li>
                       <li><strong>Scope:</strong> Covers IT, consulting, transport, hospitality, education, healthcare</li>
                     </ul>
                     <div className="mt-4 p-4 bg-purple-50 rounded-xl border border-purple-200">
@@ -989,7 +972,7 @@ export const HSNSACFinder: React.FC = () => {
                 </div>
 
                 <div className="mt-8 p-6 bg-gradient-to-r from-cyan-50 to-blue-50 rounded-xl border border-cyan-200">
-                  <h4 className="font-bold text-lg text-cyan-900 mb-3">📋 Turnover-based HSN/SAC Requirements (FY 2024-25):</h4>
+                  <h4 className="font-bold text-lg text-cyan-900 mb-3">📋 Turnover-based HSN/SAC Requirements (FY 2026-27):</h4>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                     <div className="bg-white p-4 rounded-lg">
                       <div className="flex items-start">
@@ -1296,6 +1279,19 @@ export const HSNSACFinder: React.FC = () => {
         </motion.div>
         </div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">मोबाइल फोन का HSN code और GST दर क्या है?</h3><p className="text-gray-700 mt-1">HSN 8517, GST 18% — कीमत के हिसाब से अलग दर नहीं है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">Invoice पर कितने digit का HSN/SAC लिखना ज़रूरी है?</h3><p className="text-gray-700 mt-1">Turnover ₹5 करोड़ से ऊपर हो तो 6 digit, ₹1.5–5 करोड़ हो तो 4 digit; उससे कम पर optional है लेकिन लिखना बेहतर है। Export पर 8 digit ज़रूरी है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">गलत HSN code लिखने से क्या होगा?</h3><p className="text-gray-700 mt-1">दर गलत लगी तो differential tax + 18% ब्याज और penalty लग सकती है, और buyer का ITC भी अटक सकता है।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें। नोट: इस पेज के search database की कुछ दरें पुरानी हो सकती हैं — invoice से पहले CBIC notification से दर मिलाएँ।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><a href="/tools/gst-slab-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Slab Calculator</a> <a href="/tools/gst-amount-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Amount Calculator</a> <a href="/tools/gstr-1-deadline-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GSTR-1 Deadline</a> <a href="/tools/itc-eligibility-checker" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">ITC Eligibility Checker</a></div>
+          </div>
+        </section>
+
     </div>
   );
 };

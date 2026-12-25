@@ -15,7 +15,9 @@ const FAQ_DATA = [
   { question: "What is the difference between LTCG and STCG?", answer: "LTCG (Long-Term Capital Gains) applies when you hold an asset for a longer duration (e.g., more than 2 years for property, 1 year for equity). STCG (Short-Term Capital Gains) applies for shorter durations. LTCG generally has lower tax rates compared to STCG." },
   { question: "What were the major changes in the 2024-2025 Budget?", answer: "The 2024 Budget removed the indexation benefit for real estate sold after July 23, 2024, but reduced the LTCG rate from 20% to 12.5%. However, taxpayers can choose between 20% with indexation or 12.5% without indexation for properties bought before July 23, 2024." },
   { question: "What is Indexation Benefit?", answer: "Indexation allows you to adjust the purchase price of your asset for inflation using the Cost Inflation Index (CII) published by the government. This artificially inflates your purchase cost, thereby reducing your taxable profit." },
-  { question: "Are mutual funds taxed differently?", answer: "Yes. Equity-oriented mutual funds have a holding period of 1 year for LTCG, taxed at 12.5% (above ₹1.25 Lakh exemption). Debt mutual funds bought after April 1, 2023, are always taxed as STCG at your income tax slab rate." }
+  { question: "Are mutual funds taxed differently?", answer: "Yes. Equity-oriented mutual funds have a holding period of 1 year for LTCG, taxed at 12.5% (above ₹1.25 Lakh exemption). Debt mutual funds bought after April 1, 2023, are always taxed as STCG at your income tax slab rate." },
+  { question: "शेयर बेचने पर LTCG और STCG टैक्स कितना लगता है?", answer: "Listed equity/equity mutual fund 1 साल से ज़्यादा रखने पर LTCG 12.5% लगता है, सालाना ₹1.25 लाख तक का gain टैक्स-फ्री है। 1 साल से कम पर STCG 20% है। ऊपर 4% cess अलग से जुड़ता है।" },
+  { question: "पुरानी property बेचने पर indexation मिलेगा क्या?", answer: "23 जुलाई 2024 से पहले खरीदी property पर resident individual/HUF 12.5% बिना indexation या 20% indexation के साथ — जो कम हो — चुन सकते हैं। उसके बाद खरीदी property पर सिर्फ़ 12.5% बिना indexation लागू है।" },
 ];
 
 export const CapitalGainsTaxCalculator: React.FC = () => {
@@ -34,7 +36,7 @@ export const CapitalGainsTaxCalculator: React.FC = () => {
     '2006': 122, '2007': 129, '2008': 137, '2009': 148, '2010': 167,
     '2011': 184, '2012': 200, '2013': 220, '2014': 240, '2015': 254,
     '2016': 264, '2017': 272, '2018': 280, '2019': 289, '2020': 301,
-    '2021': 317, '2022': 331, '2023': 348, '2024': 363, '2025': 377, '2026': 390,
+    '2021': 317, '2022': 331, '2023': 348, '2024': 363, '2025': 376, '2026': 390, // 2026 = assumed CII for FY 2026-27 until CBDT notifies it
   };
 
   const years = Object.keys(ciiData).sort((a, b) => Number(b) - Number(a));
@@ -456,7 +458,7 @@ export const CapitalGainsTaxCalculator: React.FC = () => {
 
           <div className="bg-blue-50 p-4 rounded-lg my-4 text-sm border-l-4 border-blue-600 not-prose">
             <p className="font-semibold mb-1">Disclaimer</p>
-            <p>This Capital Gains Tax Calculator is based on the tax proposals presented in the Union Budget 2024-25. It provides an estimate for financial planning purposes. Tax laws are highly complex and individual circumstances (like carry-forward of previous losses or surcharge applicability) can alter final liabilities. Always consult a certified Chartered Accountant (CA) before filing your ITR.</p>
+            <p>This Capital Gains Tax Calculator is based on the Finance (No. 2) Act 2024 rates applicable in FY 2026-27 (equity LTCG 12.5% above ₹1.25 lakh, equity STCG 20%, property LTCG 12.5% without indexation; pre-23 July 2024 property of resident individuals/HUFs may use 20% with indexation if lower). Last checked 25 December 2026; CII for FY 2026-27 is assumed until notified. It provides an estimate for financial planning purposes. Tax laws are highly complex and individual circumstances (like carry-forward of previous losses or surcharge applicability) can alter final liabilities. Always consult a certified Chartered Accountant (CA) before filing your ITR.</p>
           </div>
         </div>
 
@@ -472,6 +474,18 @@ export const CapitalGainsTaxCalculator: React.FC = () => {
         </div>
 
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">मकान बेचने पर capital gains tax कैसे घटाएँ?</h3><p className="text-gray-700 mt-1">धारा 54/54F में दूसरी residential property में निवेश या 54EC bonds (6 महीने के अंदर, ₹50 लाख तक) से छूट मिल सकती है — शर्तें ज़रूर जाँचें।</p></div>
+          <div><h3 className="font-semibold text-gray-900">Debt mutual fund पर टैक्स कैसे लगता है?</h3><p className="text-gray-700 mt-1">1 अप्रैल 2023 के बाद खरीदे debt fund का gain holding period चाहे जो हो, आपकी slab दर से taxable होता है।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। दरें FY 2026-27 के लिए हैं; 87A छूट special-rate capital gains पर लागू नहीं होती।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/calculators/capital-gains-tax-advanced-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Capital Gains Advanced Calculator</Link> <Link href="/calculators/income-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Income Tax Calculator</Link> <Link href="/calculators/advance-tax-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Advance Tax Calculator</Link> <Link href="/calculators/mutual-fund-returns-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">Mutual Fund Returns</Link></div>
+          </div>
+        </section>
+
     </>
   );
 };

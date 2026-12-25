@@ -30,6 +30,8 @@ export const StepUpSipCalculator: React.FC = () => {
     const monthlyRate = returnRate / 12 / 100;
     let totalWealthStepUp = 0;
     let totalInvestedStepUp = 0;
+    let totalWealthRegularRunning = 0;
+    const regularYearly: number[] = [];
     let currentSip = monthlySip;
     const yearlyBreakup: Array<{year: number; investment: number; value: number; monthly: number}> = [];
 
@@ -39,7 +41,9 @@ export const StepUpSipCalculator: React.FC = () => {
         totalInvestedStepUp += currentSip;
         yearlyInvestment += currentSip;
         totalWealthStepUp = (totalWealthStepUp + currentSip) * (1 + monthlyRate);
+        totalWealthRegularRunning = (totalWealthRegularRunning + monthlySip) * (1 + monthlyRate);
       }
+      regularYearly.push(totalWealthRegularRunning);
       
       yearlyBreakup.push({
           year,
@@ -62,6 +66,7 @@ export const StepUpSipCalculator: React.FC = () => {
       regularValue: Math.round(totalWealthRegular),
       diff: Math.round(totalWealthStepUp - totalWealthRegular),
       totalInvested: Math.round(totalInvestedStepUp),
+      regularYearly,
       yearlyBreakup
     };
   }, [monthlySip, stepUpPercent, returnRate, tenure]);
@@ -92,11 +97,15 @@ export const StepUpSipCalculator: React.FC = () => {
     faqs: [
         { question: "Why is a Step-up SIP better than a Regular SIP?", answer: "A Step-up SIP increases the principal amount every year. Since compounding works on the principal, increasing it annually leads to exponential growth in the final years." },
         { question: "What is a realistic Step-up percentage?", answer: "Most salaried professionals in India set a step-up of 5% to 10%, coinciding with their annual appraisal cycles." },
-        { question: "Is there an upper limit to the Step-up?", answer: "Practically, your investment should not exceed your surplus income. Most calculators cap the visualization at 25% for stability." }
+        { question: "Is there an upper limit to the Step-up?", answer: "Practically, your investment should not exceed your surplus income. This calculator allows up to 25% a year; most salaried investors use 5-10%." },
+        { question: "Step-up SIP matlab kya hota hai?", answer: "Step-up SIP me har saal SIP amount ek fixed % se badh jata hai - jaise ₹10,000 se shuru karke har saal 10% badhana. Salary hike ke saath SIP badhane se goal jaldi pura hota hai, lekin total jama bhi zyada hota hai, isliye sirf final corpus nahi, total invested bhi dekhein." },
+        { question: "10000 ki step-up SIP 20 saal me kitni banegi?", answer: "Assumed 12% return aur har saal 10% step-up par ₹10,000/month se shuru SIP 20 saal me lagbhag ₹1.99 crore ban sakti hai, jisme total jama lagbhag ₹68.73 lakh hoga. Bina step-up wahi SIP lagbhag ₹99.91 lakh hogi (jama ₹24 lakh). Return guarantee nahi hai." }
     ],
     relatedCalculators: [
         { name: "Retirement Planner", url: "/calculators/retirement-calculator", description: "Design your exit" },
-        { name: "Lumpsum Calculator", url: "/calculators/lumpsum-calculator", description: "One-time wealth injection" },
+        { name: "SIP Calculator", url: "/calculators/sip-calculator", description: "Flat monthly SIP" },
+        { name: "Inflation-Adjusted SIP", url: "/calculators/inflation-adjusted-sip-calculator", description: "Real, inflation-aware goal" },
+        { name: "PPF Calculator", url: "/calculators/ppf-calculator", description: "Tax-free debt comparison (7.1%, Oct-Dec 2026)" },
         { name: "XIRR Tracker", url: "/calculators/xirr-tracker", description: "Audit your real growth" }
     ],
     examples: [
@@ -105,20 +114,22 @@ export const StepUpSipCalculator: React.FC = () => {
           inputs: [
             { label: "Monthly SIP", value: "₹10,000" },
             { label: "Annual Step-up", value: "10%" },
-            { label: "Tenure", value: "20 Years" }
+            { label: "Tenure", value: "20 Years" },
+            { label: "Expected Return", value: "12% p.a. (assumed)" }
           ],
-          result: "Step-up Value: ₹1.56 Crores",
-          explanation: "By increasing your SIP by just ₹1,000 every year, you end up with ₹60 Lakhs more than a flat SIP." 
+          result: "Step-up Value: ₹1.99 Crores",
+          explanation: "Total invested is ₹68.73 lakh vs ₹24 lakh for a flat SIP (₹99.91 lakh) - the extra corpus comes from investing more each year, not from a higher return." 
         },
         { 
           scenario: "Aggressive Wealth Building", 
           inputs: [
             { label: "Monthly SIP", value: "₹25,000" },
             { label: "Annual Step-up", value: "15%" },
-            { label: "Tenure", value: "15 Years" }
+            { label: "Tenure", value: "15 Years" },
+            { label: "Expected Return", value: "12% p.a. (assumed)" }
           ],
-          result: "Step-up Value: ₹2.1 Crores",
-          explanation: "The 15% step-up mirrors a fast-track career, more than doubling the regular SIP corpus." 
+          result: "Step-up Value: ₹2.96 Crores",
+          explanation: "Total invested is about ₹1.43 crore vs ₹45 lakh for a flat ₹25,000 SIP (about ₹1.26 crore). A 15% yearly step-up needs income to keep pace." 
         }
     ],
     tips: [
@@ -227,7 +238,7 @@ export const StepUpSipCalculator: React.FC = () => {
                          <div className="h-40 relative flex items-end gap-1 mb-8 overflow-hidden pt-10">
                              {results.yearlyBreakup.filter((_, i) => i % 2 === 0).map((year, i) => {
                                  const height = (year.value / results.stepUpValue) * 100;
-                                 const regValue = (monthlySip * 12 * year.year); // Approximate regular value logic
+                                 const regValue = results.regularYearly[year.year - 1] || 0; // Flat-SIP value at same return
                                  const regHeight = (regValue / results.stepUpValue) * 100;
                                  return (
                                      <div key={i} className="flex-1 flex flex-col justify-end gap-1 relative group">
@@ -320,7 +331,7 @@ export const StepUpSipCalculator: React.FC = () => {
                          <div className="space-y-2 relative z-10 text-center md:text-left">
                              <h4 className="text-2xl font-black text-white">Compounding Momentum</h4>
                              <p className="text-slate-500 font-medium leading-relaxed max-w-md">
-                                In your setup, <span className="text-[#10b981] font-bold">~68% of your total wealth</span> will be generated in the final 25% of the tenure. Patience is the ultimate multiplier.
+                                With compounding, a large share of the final corpus is typically built in the later years. Patience - and keeping the step-up going - is the multiplier. Returns are assumed, not guaranteed.
                              </p>
                          </div>
                     </div>
@@ -382,6 +393,16 @@ export const StepUpSipCalculator: React.FC = () => {
                                <h3 className="text-xl font-black flex items-center gap-2"><Target className="text-[#10b981]" /> Ideal Benchmarks</h3>
                                <p className="text-slate-500 leading-relaxed font-medium">For salaried professionals, a step-up rate equal to your average increment (8-12%) is optimal. This ensures your lifestyle and investment growth remain in perfect equilibrium.</p>
                            </div>
+                      </div>
+
+                      <div className="space-y-4">
+                           <h3 className="text-xl font-black">Step-Up SIP Hindi Guide: salary badhe to SIP bhi badhao</h3>
+                           <p className="text-slate-500 leading-relaxed font-medium">
+                             Agar aap search kar rahe hain <strong>&quot;step up SIP calculator India&quot;</strong> ya <strong>&quot;har saal SIP kitna badhau&quot;</strong>, to apni expected salary hike ke barabar step-up rakhein - aam taur par 5-10%.
+                             Pehle <Link href="/calculators/sip-calculator" className="underline">flat SIP calculator</Link> par bina step-up wala number dekhein, phir yahan step-up wala; dono me total invested compare karein.
+                             Goal mehngai ke hisab se sahi hai ya nahi, ye <Link href="/calculators/inflation-adjusted-sip-calculator" className="underline">inflation-adjusted SIP calculator</Link> par check karein.
+                           </p>
+                           <p className="text-xs text-slate-400">Source note (25 December 2026): month-by-month simulation, SIP at the start of each month, amount rising once a year by the step-up %. Worked example checked: ₹10,000/month, 10% step-up, assumed 12%, 20 years = about ₹1.99 crore on ₹68.73 lakh invested. Mutual fund returns are market-linked and not guaranteed; this is education, not advice.</p>
                       </div>
 
                       <div className="pt-12 border-t border-slate-100 pb-12">

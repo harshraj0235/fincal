@@ -40,7 +40,7 @@ export const EpfCalculator: React.FC = () => {
 
     for (let year = 1; year <= yearsToRetirement; year++) {
       const monthlyEmployee = salary * (employeeContributionPct / 100);
-      const monthlyEmployerEpf = salary * 0.0367;
+      const monthlyEmployerEpf = salary * 0.12 - Math.min(salary, 15000) * 0.0833; // employer 12% minus EPS (8.33% capped at Rs 15,000 wage ceiling = Rs 1,250)
 
       const yearlyEmployee = monthlyEmployee * 12;
       const yearlyEmployerEpf = monthlyEmployerEpf * 12;
@@ -275,6 +275,8 @@ export const EpfCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): EPF ब्याज दर FY 2025-26 के लिए 8.25% तय हुई (EPFO CBT की 2 मार्च 2026 की बैठक; बाद में वित्त मंत्रालय की सहमति)। यह दर हर साल घोषित होती है, इसलिए आगे के सालों का projection इसी दर को मानकर किया गया अनुमान है। Employer के 12% में से EPS हिस्सा wage ceiling ₹15,000 पर 8.33% (अधिकतम ₹1,250/महीना) तक सीमित है; बाकी employer हिस्सा EPF में जाता है — calculator अब यही split इस्तेमाल करता है।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">Basic salary ₹45,000 हो तो employer का कितना पैसा PF में जाता है?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">Employer कुल 12% यानी ₹5,400 देता है। इसमें EPS में अधिकतम ₹1,250 (₹15,000 ceiling का 8.33%) जाता है और बाकी लगभग ₹4,150 आपके EPF account में जुड़ता है। सिर्फ 3.67% मानना ceiling से ऊपर की salary पर गलत होगा।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">EPF ब्याज हर महीने credit होता है क्या?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">ब्याज की गणना मासिक running balance पर होती है लेकिन credit साल के अंत में एक साथ होता है। इसलिए साल के बीच में निकासी करने पर उस साल का ब्याज निकासी तक के balance पर मिलता है।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/calculators/ppf-calculator">PPF Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/gratuity-calculator">Gratuity Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/retirement-calculator">Retirement Calculator</a></li></ul></div></section>
+
     </>
   );
 };

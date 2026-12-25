@@ -29,7 +29,7 @@ const injectSchema = () => {
         "name": "What happens if I miss GSTR-1 deadline?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Late filing attracts penalty of ₹200 per day (₹100 CGST + ₹100 SGST) with maximum of ₹5,000. Interest at 18% per annum on tax liability."
+          "text": "Late fee is ₹50 per day (₹25 CGST + ₹25 SGST), ₹20 per day for nil returns, capped by turnover (₹2,000/₹5,000/₹10,000). GSTR-1 itself carries no tax payment, so interest does not apply to it."
         }
       },
       {
@@ -45,7 +45,7 @@ const injectSchema = () => {
         "name": "What are the GSTR-1 filing requirements for different turnover slabs?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Above ₹5 crore: Monthly filing. ₹1.5-5 crore: Monthly or quarterly (with conditions). Below ₹1.5 crore: Quarterly filing allowed."
+          "text": "Turnover above ₹5 crore: monthly GSTR-1. Up to ₹5 crore: QRMP quarterly GSTR-1 (with monthly IFF option) or monthly filing."
         }
       }
     ]
@@ -109,8 +109,8 @@ export const Gstr1DeadlineCalculator: React.FC = () => {
 
     if (isOverdue) {
       const daysLate = Math.abs(daysRemaining);
-      penaltyAmount = Math.min(daysLate * 200, 5000); // ₹200 per day, max ₹5000
-      interestAmount = (taxLiability * 18 * daysLate) / (100 * 365); // 18% per annum
+      penaltyAmount = Math.min(daysLate * 50, 5000); // late fee ₹50/day (₹20/day nil), turnover-based cap
+      interestAmount = 0; // GSTR-1 is an information return — no interest; interest applies to late tax payment via GSTR-3B
       status = 'overdue';
       message = `Overdue by ${daysLate} days. File immediately to avoid further penalties.`;
     } else if (daysRemaining <= 3) {
@@ -186,7 +186,7 @@ export const Gstr1DeadlineCalculator: React.FC = () => {
         <h1 className="sr-only" itemProp="name">
           GSTR-1 Deadline Calculator India 2025 - GST Return Filing Date, Penalty, Interest Calculator
         </h1>
-        <meta itemProp="description" content="Free GSTR-1 deadline Calculator for GST return filing. Calculate due dates, penalties, interest charges for late filing. Monthly & quarterly filers. Updated for 2025." />
+        <meta itemProp="description" content="Free GSTR-1 deadline Calculator for GST return filing. Calculate due dates, penalties, interest charges for late filing. Monthly & quarterly filers. Updated 25 December 2026." />
         
         {/* Header Section */}
         <div className="text-center mb-8">
@@ -317,13 +317,13 @@ export const Gstr1DeadlineCalculator: React.FC = () => {
                 <div className="flex items-start">
                   <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                   <div>
-                    <strong>₹1.5-5 crore turnover:</strong> Monthly or quarterly (with conditions)
+                    <strong>Up to ₹5 crore turnover:</strong> QRMP quarterly GSTR-1 (IFF monthly option) or monthly
                   </div>
                 </div>
                 <div className="flex items-start">
                   <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                   <div>
-                    <strong>Below ₹1.5 crore turnover:</strong> Quarterly filing allowed
+                    <strong>Above ₹5 crore turnover:</strong> Monthly filing mandatory
                   </div>
                 </div>
                 <div className="flex items-start">
@@ -457,7 +457,7 @@ export const Gstr1DeadlineCalculator: React.FC = () => {
                     <ul className="list-disc list-inside text-neutral-600 space-y-1">
                       <li>₹200 per day (₹100 CGST + ₹100 SGST)</li>
                       <li>Maximum penalty: ₹5,000</li>
-                      <li>Interest at 18% per annum on tax liability</li>
+                      <li>No interest on GSTR-1 itself; 18% interest applies to late tax payment in GSTR-3B</li>
                       <li>Input tax credit may be restricted</li>
                     </ul>
                   </div>
@@ -494,7 +494,7 @@ export const Gstr1DeadlineCalculator: React.FC = () => {
               <h3 className="font-semibold text-neutral-800 mb-2">What happens if I miss GSTR-1 deadline?</h3>
               <p className="text-neutral-600">
                 Late filing attracts penalty of ₹200 per day (₹100 CGST + ₹100 SGST) with maximum of ₹5,000. 
-                Interest at 18% per annum on tax liability. File immediately to minimize charges.
+                Late fee ₹50/day (₹20/day for nil returns), capped by turnover. File immediately to minimize charges and protect buyers' ITC.
               </p>
             </div>
             
@@ -559,6 +559,19 @@ export const Gstr1DeadlineCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">GSTR-1 भरने की आखिरी तारीख क्या है?</h3><p className="text-gray-700 mt-1">Monthly filer के लिए अगले महीने की 11 तारीख; QRMP quarterly filer के लिए quarter के बाद 13 तारीख।</p></div>
+          <div><h3 className="font-semibold text-gray-900">GSTR-1 देर से भरने पर कितनी late fee है?</h3><p className="text-gray-700 mt-1">₹50 प्रति दिन (nil return पर ₹20 प्रति दिन), turnover के अनुसार अधिकतम सीमा के साथ। GSTR-1 पर ब्याज नहीं लगता।</p></div>
+          <div><h3 className="font-semibold text-gray-900">GSTR-1 देर होने से buyer को क्या नुकसान है?</h3><p className="text-gray-700 mt-1">Buyer का ITC GSTR-2B में देर से दिखेगा, इसलिए समय पर filing आपके ग्राहकों के लिए भी ज़रूरी है।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। तारीखें सामान्य नियम हैं; किसी महीने की extension GST पोर्टल पर देखें। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><a href="/tools/gstr-3b-deadline-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GSTR-3B Deadline Calculator</a> <a href="/tools/gst-liability-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Liability Calculator</a> <a href="/tools/itc-eligibility-checker" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">ITC Eligibility Checker</a> <a href="/tools/hsn-sac-finder" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">HSN/SAC Finder</a></div>
+          </div>
+        </section>
+
     </>
   );
 };

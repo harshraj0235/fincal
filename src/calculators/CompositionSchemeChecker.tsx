@@ -32,25 +32,29 @@ export const CompositionSchemeChecker: React.FC = () => {
     let taxRate = 0;
 
     // Check turnover limit
-    if (annualTurnover > 15000000) {
+    const turnoverLimit = businessType === 'service' ? 5000000 : 15000000; // ₹50 lakh for service providers u/s 10(2A); ₹1.5 crore for goods
+    if (annualTurnover > turnoverLimit) {
       isEligible = false;
-      eligibilityReasons.push('❌ Turnover exceeds ₹1.5 crore limit');
+      eligibilityReasons.push(businessType === 'service'
+        ? '❌ Turnover exceeds ₹50 lakh limit for service providers (Section 10(2A))'
+        : '❌ Turnover exceeds ₹1.5 crore limit');
     } else if (annualTurnover > 0) {
-      eligibilityReasons.push('✅ Turnover within ₹1.5 crore limit');
+      eligibilityReasons.push(businessType === 'service'
+        ? '✅ Turnover within ₹50 lakh service-provider limit'
+        : '✅ Turnover within ₹1.5 crore limit');
     }
 
     // Check interstate supply
     if (hasInterstate) {
       isEligible = false;
-      eligibilityReasons.push('❌ Cannot make inter-state supplies under composition scheme');
+      eligibilityReasons.push('❌ Cannot make inter-state outward supplies under composition scheme');
     } else {
       eligibilityReasons.push('✅ Only intra-state supplies');
     }
 
     // Check e-commerce
     if (isEcommerce) {
-      isEligible = false;
-      eligibilityReasons.push('❌ Cannot supply through e-commerce platforms');
+      eligibilityReasons.push('✅ E-commerce sales are allowed for intra-state supplies (TCS under Section 52 still applies)');
     } else {
       eligibilityReasons.push('✅ Not selling through e-commerce');
     }
@@ -82,7 +86,7 @@ export const CompositionSchemeChecker: React.FC = () => {
     // Benefits
     if (isEligible) {
       benefits.push('Lower tax rate (' + taxRate + '% vs 18% regular)');
-      benefits.push('Simple quarterly return filing (GSTR-4)');
+      benefits.push('Quarterly tax payment (CMP-08) and annual GSTR-4 return');
       benefits.push('No need to maintain detailed records');
       benefits.push('Reduced compliance burden');
       benefits.push('No requirement of tax invoice');
@@ -92,7 +96,7 @@ export const CompositionSchemeChecker: React.FC = () => {
     // Limitations
     limitations.push('Cannot claim Input Tax Credit (ITC)');
     limitations.push('Cannot make inter-state supplies');
-    limitations.push('Cannot supply through e-commerce');
+    limitations.push('E-commerce only for intra-state supplies');
     limitations.push('Cannot issue tax invoices');
     limitations.push('Must mention "composition taxable person" on invoices');
 
@@ -406,7 +410,7 @@ export const CompositionSchemeChecker: React.FC = () => {
             <div>
               <h3 className="font-semibold text-gray-800 mb-2">What is GST Composition Scheme?</h3>
               <p className="text-gray-600">
-                Composition Scheme is a simplified GST payment option for small businesses with turnover up to ₹1.5 crore. 
+                Composition Scheme is a simplified GST payment option for small businesses: turnover up to ₹1.5 crore for goods (₹75 lakh in specified special-category states) and ₹50 lakh for service providers under Section 10(2A). 
                 It offers lower tax rates and reduced compliance.
               </p>
             </div>
@@ -428,8 +432,7 @@ export const CompositionSchemeChecker: React.FC = () => {
             <div>
               <h3 className="font-semibold text-gray-800 mb-2">Who cannot opt for Composition Scheme?</h3>
               <p className="text-gray-600">
-                Businesses making inter-state supplies, e-commerce sellers, manufacturers of ice cream/pan masala, 
-                and businesses with turnover above ₹1.5 crore cannot opt for this scheme.
+                Businesses making inter-state outward supplies, manufacturers of ice cream/pan masala/tobacco, and businesses above the turnover limit (₹1.5 crore goods / ₹50 lakh services) cannot opt for this scheme. Intra-state e-commerce sales are allowed.
               </p>
             </div>
           </div>
@@ -468,6 +471,19 @@ export const CompositionSchemeChecker: React.FC = () => {
           </div>
         </motion.div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">Composition scheme में turnover की सीमा कितनी है?</h3><p className="text-gray-700 mt-1">सामान (goods) के लिए ₹1.5 करोड़ तक, service provider के लिए ₹50 लाख तक। कुछ special-category राज्यों में goods की सीमा ₹75 लाख है।</p></div>
+          <div><h3 className="font-semibold text-gray-900">Composition में टैक्स दर कितनी है?</h3><p className="text-gray-700 mt-1">Trader/manufacturer 1%, restaurant 5%, service provider 6% — turnover पर, और ITC नहीं मिलता, ग्राहक से GST अलग से नहीं ले सकते।</p></div>
+          <div><h3 className="font-semibold text-gray-900">क्या composition dealer online (e-commerce) बेच सकता है?</h3><p className="text-gray-700 mt-1">हाँ, अपने राज्य के अंदर (intra-state) e-commerce बिक्री allowed है; दूसरे राज्य में बिक्री नहीं कर सकते।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। Composition दरें GST 2.0 (22 सितंबर 2025) के बाद भी 1%/5%/6% ही हैं; सामान्य दरें अब 5%/18%/40% हैं।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><a href="/tools/gst-liability-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Liability Calculator</a> <a href="/tools/gst-amount-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Amount Calculator</a> <a href="/tools/gstr-3b-deadline-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GSTR-3B Deadline</a> <a href="/tools/gst-slab-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Slab Calculator</a></div>
+          </div>
+        </section>
+
     </>
   );
 };

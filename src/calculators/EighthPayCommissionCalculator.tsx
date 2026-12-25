@@ -4,7 +4,7 @@ import SEOHelmet from '@/components/SEOHelmet';
 
 export const EighthPayCommissionCalculator: React.FC = () => {
   const [basicPay, setBasicPay] = useState<number>(35400); // Default level 6 basic pay
-  const [daPercent, setDaPercent] = useState<number>(50); // Current DA
+  const [daPercent, setDaPercent] = useState<number>(63); // DA from 1 Jul 2026
   const [fitmentFactor, setFitmentFactor] = useState<number>(2.86); // Expected/Demanded
 
   const calculations = useMemo(() => {
@@ -213,6 +213,8 @@ export const EighthPayCommissionCalculator: React.FC = () => {
           Historically, Central Pay Commissions are formed every 10 years. Since the 7th CPC was implemented on January 1, 2016, the 8th CPC is due for implementation on <strong>January 1, 2026</strong>. The government usually forms the commission 18 months prior, which means announcements regarding its constitution are expected soon.
         </p>
       </div>
+      <section data-batch4="hindi-faq" className="mx-auto w-full max-w-5xl px-4 py-8"><div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"><h2 className="text-xl font-bold text-slate-900">हिंदी में आम सवाल</h2><p className="mt-2 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-900 leading-relaxed">अपडेट नोट (25 दिसंबर 2026): 8th Pay Commission 3 नवंबर 2025 को गठित हुआ और report लगभग मई 2027 तक आनी है। अभी तक कोई fitment factor, pay matrix या लागू तारीख आधिकारिक रूप से घोषित नहीं हुई है — 2.86 जैसे आंकड़े मांग/अनुमान हैं, फैसला नहीं। फिलहाल DA 1 जुलाई 2026 से 63% है। यह calculator सिर्फ आपके चुने fitment factor पर arithmetic दिखाता है।</p><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">8th Pay Commission में fitment factor 2.86 तय हो गया है क्या?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">नहीं। 25 दिसंबर 2026 तक कोई fitment factor घोषित नहीं हुआ है। अलग-अलग संगठन 3.0 से 4.0 तक की मांग कर रहे हैं और कुछ estimates 1.83 के आसपास हैं — ये सब अनुमान हैं, सरकारी फैसला नहीं।</p></div><div className="border-b border-slate-100 py-3"><h3 className="font-semibold text-slate-800">8th CPC लागू होने पर DA zero से शुरू होगा क्या?</h3><p className="text-sm text-slate-600 mt-1 leading-relaxed">पिछले pay commissions में DA को basic में merge करके नया DA zero से शुरू किया गया था, लेकिन 8th CPC का तरीका report और सरकारी मंज़ूरी के बाद ही तय होगा। तब तक वेतन 7th CPC matrix + 63% DA पर ही मिलेगा।</p></div><h3 className="mt-4 font-semibold text-slate-800">संबंधित calculators</h3><ul className="mt-1 list-disc pl-5 text-sm space-y-1"><li><a className="text-blue-700 hover:underline" href="/tools/da-arrears-calculator">DA Arrears Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/gratuity-calculator">Gratuity Calculator</a></li><li><a className="text-blue-700 hover:underline" href="/calculators/salary-calculator">Salary Calculator</a></li></ul></div></section>
+
     </div>
   );
 };

@@ -1,4 +1,5 @@
 "use client";
+import Link from 'next/link';
 import React, { useState, useEffect } from 'react';
 import { Search, Layers, TrendingUp, Info, ExternalLink, CheckCircle, AlertCircle, Filter, Tag, Package } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -30,37 +31,37 @@ const gstSlabData = [
   { category: 'Healthcare', item: 'Medical Equipment', rate: 5, hsn: '9018-9022', description: 'Basic medical devices' },
   { category: 'Transport', item: 'Economy Class Air Ticket', rate: 5, hsn: '9973', description: 'Domestic flights' },
   { category: 'Transport', item: 'Transport Services', rate: 5, hsn: '9965', description: 'Passenger transport' },
-  { category: 'Apparel', item: 'Clothes (Below ₹1000)', rate: 5, hsn: '6101-6217', description: 'Affordable clothing' },
-  { category: 'Footwear', item: 'Footwear (Below ₹500)', rate: 5, hsn: '6401-6405', description: 'Basic footwear' },
+  { category: 'Apparel', item: 'Clothes (up to ₹2,500)', rate: 5, hsn: '6101-6217', description: 'Affordable clothing' },
+  { category: 'Footwear', item: 'Footwear (up to ₹2,500)', rate: 5, hsn: '6401-6405', description: 'Basic footwear' },
   { category: 'Other', item: 'Coal', rate: 5, hsn: '2701', description: 'Coal and briquettes' },
   { category: 'Food', item: 'Milk Powder', rate: 5, hsn: '0402', description: 'Powdered milk' },
   { category: 'Food', item: 'Rusk', rate: 5, hsn: '1905', description: 'Bread rusk' },
   
-  // 12% GST Items
-  { category: 'Food', item: 'Butter', rate: 12, hsn: '0405', description: 'Dairy butter' },
-  { category: 'Food', item: 'Ghee', rate: 12, hsn: '0405', description: 'Clarified butter' },
-  { category: 'Food', item: 'Cheese', rate: 12, hsn: '0406', description: 'Processed cheese' },
-  { category: 'Food', item: 'Fruit Juices', rate: 12, hsn: '2009', description: 'Packaged fruit juice' },
-  { category: 'Food', item: 'Namkeen', rate: 12, hsn: '2105', description: 'Savory snacks' },
-  { category: 'Food', item: 'Dry Fruits', rate: 12, hsn: '0801-0814', description: 'Dried fruits' },
-  { category: 'Food', item: 'Ayurvedic Medicines', rate: 12, hsn: '3003', description: 'Ayurvedic preparations' },
-  { category: 'IT', item: 'Mobile Phones', rate: 12, hsn: '8517', description: 'Smartphones' },
-  { category: 'Electronics', item: 'Spectacles', rate: 12, hsn: '9004', description: 'Eyeglasses' },
-  { category: 'Stationery', item: 'Exercise Books', rate: 12, hsn: '4820', description: 'Student notebooks' },
-  { category: 'Apparel', item: 'Clothes (₹1000-2500)', rate: 12, hsn: '6101-6217', description: 'Mid-range clothing' },
-  { category: 'Footwear', item: 'Footwear (₹500-1000)', rate: 12, hsn: '6401-6405', description: 'Mid-range footwear' },
-  { category: 'Other', item: 'Toothpaste', rate: 12, hsn: '3306', description: 'Dental care' },
-  { category: 'Other', item: 'Umbrella', rate: 12, hsn: '6601', description: 'Umbrellas' },
-  { category: 'Food', item: 'Processed Food', rate: 12, hsn: '1901-2106', description: 'Packaged food items' },
+  // Former 12% items — now mostly 5% (GST 2.0, 22 Sep 2025)
+  { category: 'Food', item: 'Butter', rate: 5, hsn: '0405', description: 'Dairy butter' },
+  { category: 'Food', item: 'Ghee', rate: 5, hsn: '0405', description: 'Clarified butter' },
+  { category: 'Food', item: 'Cheese', rate: 5, hsn: '0406', description: 'Processed cheese' },
+  { category: 'Food', item: 'Fruit Juices', rate: 5, hsn: '2009', description: 'Packaged fruit juice' },
+  { category: 'Food', item: 'Namkeen', rate: 5, hsn: '2105', description: 'Savory snacks' },
+  { category: 'Food', item: 'Dry Fruits', rate: 5, hsn: '0801-0814', description: 'Dried fruits' },
+  { category: 'Food', item: 'Ayurvedic Medicines', rate: 5, hsn: '3003', description: 'Ayurvedic preparations' },
+  { category: 'IT', item: 'Mobile Phones', rate: 18, hsn: '8517', description: 'Smartphones' },
+  { category: 'Electronics', item: 'Spectacles', rate: 5, hsn: '9004', description: 'Eyeglasses' },
+  { category: 'Stationery', item: 'Exercise Books', rate: 0, hsn: '4820', description: 'Student notebooks' },
+  { category: 'Apparel', item: 'Clothes (up to ₹2,500, former 12%)', rate: 5, hsn: '6101-6217', description: 'Mid-range clothing' },
+  { category: 'Footwear', item: 'Footwear (up to ₹2,500, former 12%)', rate: 5, hsn: '6401-6405', description: 'Mid-range footwear' },
+  { category: 'Other', item: 'Toothpaste', rate: 5, hsn: '3306', description: 'Dental care' },
+  { category: 'Other', item: 'Umbrella', rate: 5, hsn: '6601', description: 'Umbrellas' },
+  { category: 'Food', item: 'Processed Food', rate: 5, hsn: '1901-2106', description: 'Packaged food items' },
   
   // 18% GST Items
-  { category: 'Food', item: 'Ice Cream', rate: 18, hsn: '2105', description: 'Frozen desserts' },
-  { category: 'Food', item: 'Pasta', rate: 18, hsn: '1902', description: 'Pasta and noodles' },
-  { category: 'Food', item: 'Biscuits', rate: 18, hsn: '1905', description: 'Branded biscuits' },
-  { category: 'Food', item: 'Cakes & Pastries', rate: 18, hsn: '1905', description: 'Bakery items' },
-  { category: 'Food', item: 'Chocolates', rate: 18, hsn: '1806', description: 'All chocolates' },
-  { category: 'Food', item: 'Cornflakes', rate: 18, hsn: '1904', description: 'Breakfast cereals' },
-  { category: 'Food', item: 'Instant Food Mixes', rate: 18, hsn: '2106', description: 'Ready-to-eat foods' },
+  { category: 'Food', item: 'Ice Cream', rate: 5, hsn: '2105', description: 'Frozen desserts' },
+  { category: 'Food', item: 'Pasta', rate: 5, hsn: '1902', description: 'Pasta and noodles' },
+  { category: 'Food', item: 'Biscuits', rate: 5, hsn: '1905', description: 'Branded biscuits' },
+  { category: 'Food', item: 'Cakes & Pastries', rate: 5, hsn: '1905', description: 'Bakery items' },
+  { category: 'Food', item: 'Chocolates', rate: 5, hsn: '1806', description: 'All chocolates' },
+  { category: 'Food', item: 'Cornflakes', rate: 5, hsn: '1904', description: 'Breakfast cereals' },
+  { category: 'Food', item: 'Instant Food Mixes', rate: 5, hsn: '2106', description: 'Ready-to-eat foods' },
   { category: 'IT', item: 'Computers', rate: 18, hsn: '8471', description: 'Desktop & laptops' },
   { category: 'IT', item: 'Printers', rate: 18, hsn: '8443', description: 'All printers' },
   { category: 'Electronics', item: 'Cameras', rate: 18, hsn: '8525', description: 'Digital cameras' },
@@ -69,12 +70,12 @@ const gstSlabData = [
   { category: 'Electronics', item: 'Washing Machine', rate: 18, hsn: '8450', description: 'Washing appliances' },
   { category: 'Electronics', item: 'Television', rate: 18, hsn: '8528', description: 'TV sets' },
   { category: 'Electronics', item: 'Microwave Oven', rate: 18, hsn: '8516', description: 'Microwave' },
-  { category: 'Cosmetics', item: 'Hair Oil', rate: 18, hsn: '3305', description: 'Hair care products' },
+  { category: 'Cosmetics', item: 'Hair Oil', rate: 5, hsn: '3305', description: 'Hair care products' },
   { category: 'Cosmetics', item: 'Face Cream', rate: 18, hsn: '3304', description: 'Skin care' },
   { category: 'Cosmetics', item: 'Lipstick', rate: 18, hsn: '3304', description: 'Beauty products' },
   { category: 'Apparel', item: 'Branded Clothing', rate: 18, hsn: '6101-6217', description: 'Premium clothing' },
   { category: 'Footwear', item: 'Branded Shoes', rate: 18, hsn: '6401-6405', description: 'Premium footwear' },
-  { category: 'Services', item: 'Restaurant Services (AC)', rate: 18, hsn: '9963', description: 'AC restaurants' },
+  { category: 'Services', item: 'Restaurant Services (AC)', rate: 5, hsn: '9963', description: 'Restaurants (non-specified premises; 5% without ITC)' },
   { category: 'Services', item: 'Hotel Services', rate: 18, hsn: '9963', description: 'Hotel accommodation' },
   { category: 'Services', item: 'IT Services', rate: 18, hsn: '998314', description: 'Software services' },
   { category: 'Services', item: 'Telecom Services', rate: 18, hsn: '9997', description: 'Phone/internet' },
@@ -83,25 +84,25 @@ const gstSlabData = [
   { category: 'Furniture', item: 'Furniture', rate: 18, hsn: '9401-9404', description: 'Home furniture' },
   { category: 'Other', item: 'Cement', rate: 18, hsn: '2523', description: 'Building cement' },
   { category: 'Other', item: 'Paints', rate: 18, hsn: '3208-3210', description: 'All paints' },
-  { category: 'Other', item: 'Soap', rate: 18, hsn: '3401', description: 'Bathing soap' },
+  { category: 'Other', item: 'Soap', rate: 5, hsn: '3401', description: 'Bathing soap' },
   
-  // 28% GST Items
-  { category: 'Luxury', item: 'Pan Masala', rate: 28, hsn: '2106', description: 'Tobacco products' },
-  { category: 'Luxury', item: 'Aerated Drinks', rate: 28, hsn: '2202', description: 'Soft drinks' },
-  { category: 'Luxury', item: 'Luxury Cars', rate: 28, hsn: '8703', description: 'Premium vehicles' },
-  { category: 'Luxury', item: 'Motorcycles (Above 350cc)', rate: 28, hsn: '8711', description: 'High-end bikes' },
-  { category: 'Luxury', item: 'Air Conditioner', rate: 28, hsn: '8415', description: 'Cooling units' },
-  { category: 'Luxury', item: 'Dishwasher', rate: 28, hsn: '8422', description: 'Dishwashing machine' },
-  { category: 'Luxury', item: 'Cinema Tickets', rate: 28, hsn: '9996', description: 'Movie tickets' },
-  { category: 'Luxury', item: 'Amusement Park', rate: 28, hsn: '9996', description: 'Entertainment' },
-  { category: 'Luxury', item: 'Chewing Gum', rate: 28, hsn: '1704', description: 'Chewing gum' },
-  { category: 'Luxury', item: 'Vacuum Cleaner', rate: 28, hsn: '8508', description: 'Cleaning appliances' },
-  { category: 'Luxury', item: 'Perfumes', rate: 28, hsn: '3303', description: 'Fragrances' },
-  { category: 'Luxury', item: 'Deodorants', rate: 28, hsn: '3307', description: 'Body sprays' },
-  { category: 'Luxury', item: 'Shampoo (Premium)', rate: 28, hsn: '3305', description: 'Hair wash' },
-  { category: 'Luxury', item: 'Cement Bricks', rate: 28, hsn: '6810', description: 'Construction' },
-  { category: 'Luxury', item: 'Wallpaper', rate: 28, hsn: '4814', description: 'Wall covering' },
-  { category: 'Luxury', item: 'Sports Equipment', rate: 28, hsn: '9506', description: 'Sports goods' },
+  // Former 28% items — now 18%, or 40% for specified luxury/sin goods
+  { category: 'Luxury', item: 'Pan Masala', rate: 40, hsn: '2106', description: 'Tobacco products' },
+  { category: 'Luxury', item: 'Aerated Drinks', rate: 40, hsn: '2202', description: 'Soft drinks' },
+  { category: 'Luxury', item: 'Luxury Cars', rate: 40, hsn: '8703', description: 'Premium vehicles' },
+  { category: 'Luxury', item: 'Motorcycles (Above 350cc)', rate: 40, hsn: '8711', description: 'High-end bikes' },
+  { category: 'Luxury', item: 'Air Conditioner', rate: 18, hsn: '8415', description: 'Cooling units' },
+  { category: 'Luxury', item: 'Dishwasher', rate: 18, hsn: '8422', description: 'Dishwashing machine' },
+  { category: 'Luxury', item: 'Cinema Tickets', rate: 18, hsn: '9996', description: 'Movie tickets' },
+  { category: 'Luxury', item: 'Amusement Park', rate: 18, hsn: '9996', description: 'Entertainment' },
+  { category: 'Luxury', item: 'Chewing Gum', rate: 18, hsn: '1704', description: 'Chewing gum' },
+  { category: 'Luxury', item: 'Vacuum Cleaner', rate: 18, hsn: '8508', description: 'Cleaning appliances' },
+  { category: 'Luxury', item: 'Perfumes', rate: 18, hsn: '3303', description: 'Fragrances' },
+  { category: 'Luxury', item: 'Deodorants', rate: 18, hsn: '3307', description: 'Body sprays' },
+  { category: 'Luxury', item: 'Shampoo (Premium)', rate: 5, hsn: '3305', description: 'Hair wash' },
+  { category: 'Luxury', item: 'Cement Bricks', rate: 18, hsn: '6810', description: 'Construction' },
+  { category: 'Luxury', item: 'Wallpaper', rate: 18, hsn: '4814', description: 'Wall covering' },
+  { category: 'Luxury', item: 'Sports Equipment', rate: 18, hsn: '9506', description: 'Sports goods' },
 ];
 
 const categories = [...new Set(gstSlabData.map(item => item.category))].sort();
@@ -141,9 +142,8 @@ export const GSTSlabCalculator: React.FC = () => {
     switch (rate) {
       case 0: return 'bg-green-100 text-green-800 border-green-300';
       case 5: return 'bg-blue-100 text-blue-800 border-blue-300';
-      case 12: return 'bg-yellow-100 text-yellow-800 border-yellow-300';
       case 18: return 'bg-orange-100 text-orange-800 border-orange-300';
-      case 28: return 'bg-red-100 text-red-800 border-red-300';
+      case 40: return 'bg-red-100 text-red-800 border-red-300';
       default: return 'bg-gray-100 text-gray-800 border-gray-300';
     }
   };
@@ -152,9 +152,8 @@ export const GSTSlabCalculator: React.FC = () => {
     switch (rate) {
       case 0: return 'bg-green-500';
       case 5: return 'bg-blue-500';
-      case 12: return 'bg-yellow-500';
       case 18: return 'bg-orange-500';
-      case 28: return 'bg-red-500';
+      case 40: return 'bg-red-500';
       default: return 'bg-gray-500';
     }
   };
@@ -162,9 +161,8 @@ export const GSTSlabCalculator: React.FC = () => {
   const gstRates = [
     { rate: 0, label: '0% (Exempt)', count: gstSlabData.filter(i => i.rate === 0).length },
     { rate: 5, label: '5%', count: gstSlabData.filter(i => i.rate === 5).length },
-    { rate: 12, label: '12%', count: gstSlabData.filter(i => i.rate === 12).length },
     { rate: 18, label: '18%', count: gstSlabData.filter(i => i.rate === 18).length },
-    { rate: 28, label: '28%', count: gstSlabData.filter(i => i.rate === 28).length },
+    { rate: 40, label: '40%', count: gstSlabData.filter(i => i.rate === 40).length },
   ];
 
   const clearFilters = () => {
@@ -198,7 +196,7 @@ export const GSTSlabCalculator: React.FC = () => {
             className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed"
           >
             Find the applicable GST rate for any product or service in India. 
-            Search by item name, category, or HSN code. Updated for 2025.
+            Search by item name, category, or HSN code. GST 2.0 rates (5/18/40) since 22 September 2025; updated 25 December 2026. Rates are indicative — the HSN notification prevails.
           </motion.p>
         </div>
 
@@ -387,7 +385,7 @@ export const GSTSlabCalculator: React.FC = () => {
               <h3 className="font-semibold text-gray-800 mb-2">What are the different GST slabs in India?</h3>
               <p className="text-gray-600">
                 India has GST 2.0 slabs since 22 September 2025: 0% (exempt items), 5%, 18% and 40%. Essential items like food grains are exempt, 
-                while luxury items attract 28% GST.
+                while specified luxury/sin goods attract 40% GST. The old 12% and 28% slabs no longer exist.
               </p>
             </div>
             
@@ -450,6 +448,19 @@ export const GSTSlabCalculator: React.FC = () => {
           </div>
         </motion.div>
       </div>
+
+        {/* Hindi long-tail FAQ + dated note (Batch 3, 25 December 2026) */}
+        <section lang="hi" className="mx-auto max-w-5xl px-4 mt-10 mb-10">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 space-y-4">
+            <h2 className="text-2xl font-bold text-gray-900">हिंदी में अक्सर पूछे जाने वाले सवाल</h2>
+          <div><h3 className="font-semibold text-gray-900">अब GST की दरें कौन-कौन सी हैं?</h3><p className="text-gray-700 mt-1">22 सितंबर 2025 से मुख्य दरें 5% और 18% हैं; पान मसाला, aerated drinks, बड़ी गाड़ियाँ जैसी चुनिंदा वस्तुओं पर 40%; सोने-चाँदी पर 3% और exempt वस्तुओं पर 0%।</p></div>
+          <div><h3 className="font-semibold text-gray-900">AC, TV और cement पर अब कितना GST है?</h3><p className="text-gray-700 mt-1">ये पुरानी 28% दर से घटकर 18% पर आ गए हैं।</p></div>
+          <div><h3 className="font-semibold text-gray-900">मोबाइल फोन पर GST कितना है?</h3><p className="text-gray-700 mt-1">मोबाइल फोन पर 18% GST है; कीमत के हिसाब से अलग दर नहीं है।</p></div>
+            <p className="text-sm text-gray-500">अंतिम अपडेट: 25 दिसंबर 2026। 22 सितंबर 2025 से GST की मुख्य दरें 5% और 18% हैं, चुनिंदा लग्ज़री/सिन वस्तुओं पर 40%; पुरानी 12% और 28% दरें अब लागू नहीं हैं। अंतिम दर अपने HSN/SAC के लिए CBIC/GST पोर्टल पर जाँचें।</p>
+            <div className="flex flex-wrap gap-2 text-sm"><Link href="/tools/hsn-sac-finder" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">HSN/SAC Finder</Link> <Link href="/tools/gst-amount-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Amount Calculator</Link> <Link href="/tools/gst-liability-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Liability Calculator</Link> <Link href="/calculators/gst-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-700">GST Calculator</Link></div>
+          </div>
+        </section>
+
     </>
   );
 };
