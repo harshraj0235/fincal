@@ -12,3 +12,11 @@
 | 2026-12-24T19:28:00.048Z | /guides/ppf-elss-nps-tax-saving-new-regime-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-24T19:28:00.048Z | /guides/sebi-sme-ipo-1-lakh-naye-niyam-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-24T19:28:00.048Z | /guides/sip-stoppage-ratio-102-percent-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T03:49:22.220Z | /guides/credit-card-changes-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T03:49:22.220Z | /guides/gold-rate-25-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T03:49:22.220Z | /guides/gst-amendment-bill-arrest-power-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T03:49:22.220Z | /guides/gstr-9-9c-31-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T03:49:22.220Z | /guides/psu-bank-fdi-49-percent-bill-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T03:49:22.220Z | /guides/rbi-fraud-compensation-25000-otp-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T03:49:22.220Z | /guides/small-savings-rates-january-2027-ppf-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T03:49:22.220Z | /guides/upi-sms-alert-500-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
