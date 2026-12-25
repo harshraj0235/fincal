@@ -31,7 +31,9 @@ const FAQ_DATA = [
   { question: "Should I invest in direct plan or regular plan of mutual funds?", answer: "ALWAYS choose direct plans! Direct plans have no distributor commission, giving 0.5-1.5% higher annual returns. Over 20 years, ₹10,000/month at an assumed 12% = ₹99.91L vs 10.5% = ₹81.76L - a difference of about ₹18.16L from a 1.5% yearly cost gap." },
   { question: "SIP calculator me return kitna dalu - 10%, 12% ya 15%?", answer: "Planning ke liye conservative number use karein: equity SIP ke liye 10-12% assumed return ek common planning range hai, 15% optimistic hai. Calculator ka result guarantee nahi hai - market return har saal badalta hai, isliye 10% aur 12% dono par check karke goal plan karein." },
   { question: "₹5,000 ki SIP 20 saal me kitni banegi?", answer: "Assumed 12% annual return par ₹5,000/month ki SIP 20 saal me lagbhag ₹49.96 lakh ban sakti hai, jisme total investment ₹12 lakh hoga. 10% return par ye lagbhag ₹38.28 lakh hogi - isliye return assumption result ko bahut badal deta hai." },
-  { question: "SIP band karne se paisa doob jayega kya?", answer: "SIP band karna aur paisa nikalna alag hai. SIP rokne par pehle se kharidi units invested rehti hain aur market ke hisab se badhti-ghatti rehti hain. Open-ended funds me aam taur par kabhi bhi redeem kar sakte hain, lekin exit load aur tax lag sakta hai; ELSS me 3 saal ka lock-in hota hai." }
+  { question: "SIP band karne se paisa doob jayega kya?", answer: "SIP band karna aur paisa nikalna alag hai. SIP rokne par pehle se kharidi units invested rehti hain aur market ke hisab se badhti-ghatti rehti hain. Open-ended funds me aam taur par kabhi bhi redeem kar sakte hain, lekin exit load aur tax lag sakta hai; ELSS me 3 saal ka lock-in hota hai." },
+  { question: "SIP me har mahine 5000 rupaye lagane se 10 saal me kitna banega?", answer: "Ye return par nirbhar karta hai. Agar saalana lagbhag 12% return mile to 5000 ki monthly SIP 10 saal me takreeban 11.6 lakh ban sakti hai, jisme aapka jama 6 lakh hoga. Upar calculator me amount, saal aur expected return badal kar apna hisaab turant dekhein. Mutual fund return guaranteed nahi hota." },
+  { question: "SIP kab shuru karni chahiye, salary aate hi ya mahine ke ant me?", answer: "Salary aate hi SIP date rakhna behtar hota hai, taaki paisa kharch hone se pehle invest ho jaye. Zyadaatar log salary ke 2-5 din baad ki date chunte hain." }
 ];
 
 export interface SipSEOProps {
@@ -160,7 +162,7 @@ export const SipCalculator: React.FC<SipSEOProps> = ({
               <tr>
                 <td className="border border-gray-300 p-2">Normal SIP (₹10,000 constant)</td>
                 <td className="border border-gray-300 p-2 text-right">₹24.00 Lakhs</td>
-                <td className="border border-gray-300 p-2 text-right font-bold text-indigo-700">₹99.91 Lakhs</td>
+                <td className="border border-gray-300 p-2 text-right font-bold text-blue-700">₹99.91 Lakhs</td>
                 <td className="border border-gray-300 p-2 text-right">—</td>
               </tr>
               <tr className="bg-green-50">
