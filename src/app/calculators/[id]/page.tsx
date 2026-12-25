@@ -180,8 +180,23 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       {howToSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />}
       
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-3">
+        <ul className="flex flex-wrap gap-2 text-xs font-medium text-blue-900">
+          {['✓ Bilkul free', '✓ Login nahi chahiye', '✓ Turant result', '✓ Latest rates/rules update'].map((t) => (
+            <li key={t} className="px-3 py-1 rounded-full bg-blue-50 border border-blue-200">{t}</li>
+          ))}
+        </ul>
+        <nav aria-label="Is page par" className="flex flex-wrap gap-2 mt-3 text-sm">
+          <a href="#calculator" className="px-3 py-1.5 rounded-full bg-blue-700 text-white font-semibold">Calculator use karein ↓</a>
+          <a href="#related-calculators" className="px-3 py-1.5 rounded-full border border-blue-300 text-blue-800 font-medium">Related calculators</a>
+          <Link href="/guides/" className="px-3 py-1.5 rounded-full border border-blue-300 text-blue-800 font-medium">Finance khabar padhein</Link>
+          <Link href="/jobs/" className="px-3 py-1.5 rounded-full border border-blue-300 text-blue-800 font-medium">Sarkari naukri dekhein</Link>
+        </nav>
+      </div>
       {/* Client Component mounting the actual React tool */}
-      <ClientCalculatorDispatcher calculatorId={resolvedParams.id} />
+      <div id="calculator" className="scroll-mt-24">
+        <ClientCalculatorDispatcher calculatorId={resolvedParams.id} />
+      </div>
       {CLUSTER[calculator.id] && (
         <section aria-labelledby="worked-examples" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
           <h2 id="worked-examples" className="text-xl font-bold text-gray-900 mb-2">Worked examples</h2>

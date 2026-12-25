@@ -69,16 +69,16 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
   }, []);
 
   return (
-    <div className="calculator-content-wrapper bg-white rounded-xl shadow-sm">
+    <div className="calculator-content-wrapper bg-white rounded-2xl border border-blue-100 shadow-sm">
       {/* Introduction Section */}
-      <section className="mb-12 p-8 bg-gradient-to-r from-blue-50 to-purple-50 rounded-t-xl">
+      <section className="mb-12 p-8 bg-gradient-to-r from-blue-50 to-sky-50 rounded-t-xl">
         <div className="flex items-center gap-3 mb-4">
           <IndianRupee className="w-8 h-8 text-blue-600" />
-          <h2 className="text-3xl font-bold text-gray-900">What is {title}?</h2>
+          <h2 className="text-3xl font-bold text-gray-900">{title} kya hai?</h2>
         </div>
         <p className="text-lg text-gray-700 leading-relaxed">{description}</p>
         <div className="mt-4 text-sm text-gray-600">
-          <span className="font-semibold">Last Updated:</span> {lastUpdated}
+          <span className="font-semibold">Aakhri update:</span> {lastUpdated}
         </div>
       </section>
 
@@ -86,7 +86,7 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
       <section className="mb-12 px-8">
         <div className="flex items-center gap-3 mb-6">
           <TrendingUp className="w-7 h-7 text-green-600" />
-          <h2 className="text-2xl font-bold text-gray-900">Why Use This Calculator?</h2>
+          <h2 className="text-2xl font-bold text-gray-900">Ye calculator kyun use karein?</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {benefits?.map((benefit, idx) => (
@@ -109,7 +109,7 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
 
       {/* How to Use Section */}
       <section className="mb-12 px-8">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6">How to Use {title}</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">{title} kaise use karein — step by step</h2>
         <div className="space-y-6">
           {howToSteps?.map((item, idx) => (
             <div key={idx} className="flex items-start gap-4">
@@ -125,12 +125,12 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
         </div>
       </section>
 
-      {/* Real-World Examples Section */}
+      {/* Asli example se samjhein Section */}
       <section className="mb-12 px-8">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6">Real-World Examples</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">Asli example se samjhein</h2>
         <div className="space-y-6">
           {examples?.map((example, idx) => (
-            <div key={idx} className="bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-xl border-2 border-blue-200">
+            <div key={idx} className="bg-gradient-to-br from-blue-50 to-sky-50 p-6 rounded-xl border-2 border-blue-200">
               <h3 className="text-xl font-semibold text-gray-900 mb-4">
                 Example {idx + 1}: {example.scenario}
               </h3>
@@ -165,7 +165,7 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
       <section className="mb-12 px-8">
         <div className="flex items-center gap-3 mb-6">
           <Lightbulb className="w-7 h-7 text-yellow-600" />
-          <h2 className="text-2xl font-bold text-gray-900">Pro Tips for Best Results</h2>
+          <h2 className="text-2xl font-bold text-gray-900">Best result ke liye pro tips</h2>
         </div>
         <div className="bg-yellow-50 border-2 border-yellow-200 rounded-xl p-6">
           <ul className="space-y-3">
@@ -185,7 +185,7 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
       <section className="mb-12 px-8">
         <div className="flex items-center gap-3 mb-6">
           <AlertTriangle className="w-7 h-7 text-red-600" />
-          <h2 className="text-2xl font-bold text-gray-900">Common Mistakes to Avoid</h2>
+          <h2 className="text-2xl font-bold text-gray-900">Ye galtiyan mat karna</h2>
         </div>
         <div className="bg-red-50 border-2 border-red-200 rounded-xl p-6">
           <ul className="space-y-3">
@@ -211,13 +211,13 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
       {/* FAQs Section */}
       <section className="mb-12 px-8">
         <div className="flex items-center gap-3 mb-6">
-          <HelpCircle className="w-7 h-7 text-purple-600" />
+          <HelpCircle className="w-7 h-7 text-blue-600" />
           <h2 className="text-2xl font-bold text-gray-900">Frequently Asked Questions</h2>
         </div>
         <div className="space-y-4">
           {faqs?.map((faq, idx) => (
-            <div key={idx} className="bg-purple-50 border-l-4 border-purple-600 p-6 rounded-r-xl">
-              <h3 className="text-lg font-semibold text-purple-900 mb-3">
+            <div key={idx} className="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-xl">
+              <h3 className="text-lg font-semibold text-blue-900 mb-3">
                 Q{idx + 1}: {faq.question}
               </h3>
               <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
@@ -234,7 +234,7 @@ export const CalculatorContentWrapper: React.FC<CalculatorContentProps> = ({
             <Link
               key={idx}
               href={calc.url}
-              className="block p-5 bg-gradient-to-br from-blue-50 to-purple-50 rounded-xl border-2 border-transparent hover:border-blue-400 transition-all duration-200 hover:shadow-lg group"
+              className="block p-5 bg-gradient-to-br from-blue-50 to-sky-50 rounded-xl border-2 border-transparent hover:border-blue-400 transition-all duration-200 hover:shadow-lg group"
             >
               <div className="flex items-center justify-between mb-2">
                 <IndianRupee className="w-6 h-6 text-blue-600" />
