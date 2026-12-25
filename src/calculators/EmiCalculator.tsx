@@ -68,6 +68,8 @@ const FAQ_DATA = [
   { question: '50 lakh home loan ki EMI kitni hogi?', answer: 'Example: ₹50 lakh, 8.75% interest, 20 saal (240 months) par EMI lagbhag ₹44,186/month hogi aur total interest lagbhag ₹56.05 lakh. Rate ya tenure badalne se EMI badal jayegi - upar calculator me apna amount, rate aur saal daal kar check karein.' },
   { question: 'EMI kam karne ka sabse achha tarika kya hai?', answer: 'Teen tarike sabse zyada asar karte hain: (1) zyada down payment karke loan amount kam karein, (2) CIBIL score 750+ rakh kar kam interest rate negotiate karein ya balance transfer karein, (3) part-prepayment karke tenure kam karein. Tenure badha kar EMI kam karna total interest bahut badha deta hai.' },
   { question: 'Repo rate 6.00% hai to kya meri EMI apne aap kam hogi?', answer: 'Sirf tab, jab aapka loan floating rate par external benchmark (repo/EBLR) se linked ho aur bank rate reset kare. Fixed-rate loan par repo change ka asar nahi padta. December 2026 me repo rate 6.00% hai; apne loan statement me apna current rate aur reset date check karein.' },
+  { question: "Loan ki EMI kam kaise karein?", answer: "EMI kam karne ke teen tareeke hain: tenure badhayein (lekin total byaj badhega), kuch hissa prepay karein, ya kam interest rate par balance transfer karein. Upar calculator me teeno scenario ka hisaab laga kar compare karein." },
+  { question: "EMI salary ka kitna hissa honi chahiye?", answer: "Aam taur par saari EMI milakar monthly salary ke 40% se zyada nahi honi chahiye, taaki ghar kharch aur bachat ke liye paisa bache. Bank bhi loan dete samay yahi ratio dekhte hain." }
 ];
 
 export interface ProgrammaticSEOProps {
