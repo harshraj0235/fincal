@@ -103,5 +103,26 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (p?.slug && !/astro|horoscope|zodiac|rashifal|lucky-days/.test(p.slug)) add(`/blog/${p.slug}`, toDate(p.updatedAt || p.date), 'monthly', 0.5);
   });
 
+  // Real tool/learn pages that exist as routes but were missing from the sitemap
+  // (Search Console coverage 2026-12-25: 1,383 discovered-not-indexed). Scan the
+  // app router so new tools are included automatically; pruned/thin sections
+  // (festival, astro, crypto, games) stay out.
+  try {
+    const fs = await import('fs');
+    const path = await import('path');
+    const sections = ['learn', 'finance-tools', 'tax-tools', 'tools', 'gst-tools', 'loan-tools', 'insurance-tools', 'gold-tools', 'bank-tools', 'corporate-finance', 'invoicing-tools', 'invoice-generator-business'];
+    const walk = (dir: string, prefix: string) => {
+      for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (e.isDirectory()) {
+          if (/^\[|^\(|placeholder|programmatic|dispatcher/.test(e.name)) continue;
+          walk(path.join(dir, e.name), `${prefix}/${e.name}`);
+        } else if (e.name === 'page.tsx' && prefix.split('/').length > 2) {
+          add(prefix, SITE_REVIEWED, 'monthly', 0.6);
+        }
+      }
+    };
+    for (const s of sections) walk(path.join(process.cwd(), 'src/app', s), `/${s}`);
+  } catch { /* sitemap still returns the curated entries above */ }
+
   return [...entries.values()];
 }

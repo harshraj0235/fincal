@@ -186,7 +186,7 @@ export function buildRedirects({ raw = false } = {}) {
       'insurance-niche': '/insurance-tools/', 'land-records': '/government-schemes/', 'macro-trends': '/news/',
       'msme-subsidies': '/government-schemes/', 'scam-diagnostics': '/news/', scholarships: '/government-schemes/',
       'taxation-2026': '/tax-tools/', 'trading-terminals': '/stock-market/', 'youth-banking': '/bank-tools/',
-      'religious-tools': '/festival-tools/', series: '/learn/',
+      'religious-tools': '/festival-finance-money/', series: '/learn/',
     };
     if (topicHubs[top] && served(topicHubs[top])) return topicHubs[top];
     return null;
