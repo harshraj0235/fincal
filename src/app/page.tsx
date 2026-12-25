@@ -10,6 +10,7 @@ import {
   LineChart, Home as HomeIcon, Car, Coins
 } from 'lucide-react';
 import { Metadata } from 'next';
+import { guides } from '@/data/guides';
 
 // ───────────────────────────────────────────────────────────────────────
 // SEO Data
@@ -18,9 +19,6 @@ const PAGE_TITLE = 'MoneyCal — Free SIP Calculator, EMI Calculator, Income Tax
 const PAGE_DESCRIPTION = 'Free financial calculators for India: SIP calculator, EMI calculator, income tax calculator (FY 2026-27), gold rate today, IPO GMP, mutual fund returns, PPF, NPS, FD calculator & 200+ tools. Free forever, no login required.';
 const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2026-27, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2026, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2026, financial literacy India, AI financial assistant, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
 
-import { discoverMetadata } from '@/data/discover/metadata';
-import { guides } from '@/data/guides';
-const trendingArticles = discoverMetadata.slice(0, 3);
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -61,20 +59,6 @@ const POPULAR_CALCULATORS = [
 ];
 
 // ── Tool Hub Categories ──
-const TOOL_HUBS = [
-  { name: 'Finance Tools', path: '/finance-tools', count: '25+', icon: LineChart, desc: 'SIP analysis, portfolio tools, XIRR calculator', color: 'from-blue-500/10 to-indigo-500/10', border: 'border-blue-200', iconColor: 'text-blue-600' },
-  { name: 'Tax Tools', path: '/tax-tools', count: '40+', icon: Landmark, desc: 'Income tax, TDS, HRA, 80C deductions', color: 'from-red-500/10 to-rose-500/10', border: 'border-red-200', iconColor: 'text-red-600' },
-  { name: 'GST Tools', path: '/gst-tools', count: '20+', icon: Receipt, desc: 'GST calculator, GSTR filing, HSN lookup', color: 'from-purple-500/10 to-violet-500/10', border: 'border-purple-200', iconColor: 'text-purple-600' },
-  { name: 'Excel Tools', path: '/excel-tools-page', count: '50+', icon: FileSpreadsheet, desc: 'Financial templates, reports & trackers', color: 'from-green-500/10 to-emerald-500/10', border: 'border-green-200', iconColor: 'text-green-600' },
-  { name: 'Loan Tools', path: '/loan-tools', count: '15+', icon: CreditCard, desc: 'EMI planner, prepayment, comparison tools', color: 'from-amber-500/10 to-orange-500/10', border: 'border-amber-200', iconColor: 'text-amber-600' },
-  { name: 'Insurance Tools', path: '/insurance-tools', count: '8+', icon: Shield, desc: 'Term, health & vehicle insurance tools', color: 'from-teal-500/10 to-cyan-500/10', border: 'border-teal-200', iconColor: 'text-teal-600' },
-  { name: 'Bank Tools', path: '/bank-tools', count: '10+', icon: Building2, desc: 'Missed call banking, IFSC, account tools', color: 'from-sky-500/10 to-blue-500/10', border: 'border-sky-200', iconColor: 'text-sky-600' },
-  { name: 'Gold Tools', path: '/gold-tools', count: '5+', icon: Gem, desc: 'Gold rate, purity checker, investment calc', color: 'from-yellow-500/10 to-amber-500/10', border: 'border-yellow-200', iconColor: 'text-yellow-600' },
-  { name: 'Invoicing Tools', path: '/invoice-generator-business', count: '12+', icon: Briefcase, desc: 'Invoice generator, receivables tracker', color: 'from-indigo-500/10 to-purple-500/10', border: 'border-indigo-200', iconColor: 'text-indigo-600' },
-  { name: 'Corporate Tools', path: '/corporate-finance', count: '20+', icon: Building2, desc: 'Business finance, valuation, analysis', color: 'from-slate-500/10 to-gray-500/10', border: 'border-slate-200', iconColor: 'text-slate-600' },
-  { name: 'All Tools', path: '/tools', count: '200+', icon: Zap, desc: 'Browse every tool on MoneyCal', color: 'from-violet-500/10 to-fuchsia-500/10', border: 'border-violet-200', iconColor: 'text-violet-600' },
-];
-
 // ── Learn Tracks ──
 const LEARN_TRACKS = [
   { name: 'Loan Basics', path: '/learn/loans', lessons: '20', icon: '🏦', desc: 'EMI, interest rates, eligibility & more' },
@@ -137,15 +121,6 @@ const ORG_SCHEMA = {
 };
 
 // Topic hubs: each fact is computed or stated on the hub page itself.
-const TOPIC_HUBS = [
-  { href: '/income-tax/', name: 'Income tax', icon: Landmark, color: 'from-red-500 to-rose-600', fact: 'No tax on salary up to ₹12.75 lakh under the new regime in FY 2026-27.', covers: 'Slabs, old vs new regime, tax on ₹5L to ₹50L salary' },
-  { href: '/salary/', name: 'Salary', icon: Banknote, color: 'from-green-500 to-emerald-600', fact: 'What a CTC offer pays in hand each month, after PF and tax.', covers: 'In-hand salary for ₹3L to ₹50L CTC, gratuity' },
-  { href: '/loans/', name: 'Loans', icon: HomeIcon, color: 'from-sky-500 to-blue-600', fact: 'EMI tables by amount, rate and tenure, and what prepaying saves.', covers: 'Home, car and personal loan EMIs' },
-  { href: '/mutual-funds/', name: 'Mutual funds', icon: TrendingUp, color: 'from-emerald-500 to-teal-600', fact: 'What a monthly SIP or a lump sum could grow to, at stated returns.', covers: 'SIP from ₹500 to ₹50,000, step-up SIP, lump sum' },
-  { href: '/savings-schemes/', name: 'Savings schemes', icon: PiggyBank, color: 'from-amber-500 to-orange-600', fact: 'Current PPF, SSY, SCSS, NSC and post office rates, with maturity tables.', covers: 'PPF, Sukanya Samriddhi, SCSS, MIS, NSC' },
-  { href: '/retirement/', name: 'Retirement', icon: Award, color: 'from-teal-500 to-cyan-600', fact: 'The corpus you need for your monthly expenses, and the SIP to build it.', covers: 'Corpus by age, NPS, EPF, pension' },
-];
-
 // ───────────────────────────────────────────────────────────────────────
 // Home Component
 // ───────────────────────────────────────────────────────────────────────
@@ -244,29 +219,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION 1b — BROWSE BY TOPIC (topic hubs)
-        ════════════════════════════════════════════════════════════════ */}
-        <section className="py-10 sm:py-14 px-4" id="topics">
-          <div className="max-w-6xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">Browse by topic</h2>
-            <p className="text-sm sm:text-base text-gray-500 mt-1.5 mb-6">Rules, current rates, worked examples and every related calculator on one page.</p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
-              {TOPIC_HUBS.map((t) => (
-                <Link key={t.href} href={t.href} className="group block p-5 bg-white border border-gray-200/80 hover:border-blue-300 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300">
-                  <div className="flex items-center gap-3 mb-2">
-                    <div className={`shrink-0 w-10 h-10 rounded-xl bg-gradient-to-br ${t.color} flex items-center justify-center shadow-md`}>
-                      <t.icon className="w-5 h-5 text-white" />
-                    </div>
-                    <h3 className="text-base font-bold text-gray-900 group-hover:text-blue-700 transition-colors">{t.name}</h3>
-                  </div>
-                  <p className="text-sm text-gray-600 leading-relaxed">{t.fact}</p>
-                  <p className="text-xs text-gray-400 mt-2">{t.covers}</p>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* ════════════════════════════════════════════════════════════════
             SECTION 2 — POPULAR CALCULATORS
         ════════════════════════════════════════════════════════════════ */}
@@ -329,39 +281,6 @@ export default function Home() {
               ].map(([q,href])=>(<Link key={href+q} href={href} className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold hover:border-blue-300 hover:text-blue-700">{q}</Link>))}
             </div>
             <p className="mt-4 text-xs text-slate-400">Rates checked 25 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (since 22 Sep 2025), RBI repo 6.00%. Calculator results are estimates, not financial advice.</p>
-          </div>
-        </section>
-
-        {/* ════════════════════════════════════════════════════════════════
-            SECTION 3 — TOOLS HUB
-        ════════════════════════════════════════════════════════════════ */}
-        <section className="py-12 sm:py-16 px-4 bg-gradient-to-b from-white to-gray-50/80" id="tools">
-          <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-10">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">
-                Financial Tools & Resources Hub
-              </h2>
-              <p className="text-sm sm:text-base text-gray-500 mt-2 max-w-xl mx-auto">
-                Tax tools, GST tools, Excel templates, bank tools, insurance & more — browse by category
-              </p>
-            </div>
-
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
-              {TOOL_HUBS.map((hub) => (
-                <Link
-                  key={hub.path}
-                  href={hub.path}
-                  className={`group relative p-4 bg-gradient-to-br ${hub.color} border ${hub.border} rounded-2xl hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5`}
-                >
-                  <div className="flex items-center gap-2.5 mb-2">
-                    <hub.icon className={`w-5 h-5 ${hub.iconColor}`} />
-                    <span className="text-xs font-bold text-gray-400 bg-white/80 px-2 py-0.5 rounded-full">{hub.count}</span>
-                  </div>
-                  <h3 className="text-sm font-bold text-gray-900 group-hover:text-blue-700 transition-colors">{hub.name}</h3>
-                  <p className="text-[11px] text-gray-500 mt-1 line-clamp-2 leading-relaxed">{hub.desc}</p>
-                </Link>
-              ))}
-            </div>
           </div>
         </section>
 
@@ -440,69 +359,6 @@ export default function Home() {
               <Link href="/learn" className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-700 bg-blue-50 hover:bg-blue-100 px-5 py-2.5 rounded-xl transition-colors">
                 Explore All Courses <ChevronRight className="w-4 h-4" />
               </Link>
-            </div>
-          </div>
-        </section>
-
-        {/* ════════════════════════════════════════════════════════════════
-            SECTION 6 — TRENDING / DISCOVER / BLOG
-        ════════════════════════════════════════════════════════════════ */}
-        <section className="py-12 sm:py-16 px-4" id="discover">
-          <div className="max-w-6xl mx-auto">
-            <div className="flex items-center justify-between mb-8">
-              <div>
-                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">
-                  Trending Finance Stories & Guides
-                </h2>
-                <p className="text-sm sm:text-base text-gray-500 mt-1.5">Latest from Discover, Blog & News</p>
-              </div>
-              <Link href="/discover" className="hidden sm:flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-700 bg-blue-50 hover:bg-blue-100 px-4 py-2 rounded-xl transition-colors">
-                All Stories <ChevronRight className="w-4 h-4" />
-              </Link>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {trendingArticles.map((article) => (
-                <Link
-                  key={article.id}
-                  href={`/discover/${article.slug}`}
-                  className="group p-4 bg-white border border-gray-200/80 hover:border-blue-300 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300"
-                >
-                  <div className="flex items-center gap-2 mb-2.5">
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 rounded-full text-[10px] font-bold text-blue-700">
-                      <TrendingUp className="w-3 h-3" /> TRENDING
-                    </span>
-                    <span className="text-[10px] text-gray-400 flex items-center gap-1">
-                      <Clock className="w-3 h-3" />
-                      {article.date ? new Date(article.date).toLocaleDateString('en-IN', { month: 'short', day: 'numeric', year: 'numeric' }) : ''}
-                    </span>
-                  </div>
-                  <h3 className="text-sm sm:text-base font-bold text-gray-900 group-hover:text-blue-700 line-clamp-2 transition-colors leading-snug">{article.title}</h3>
-                  {article.snippet && (
-                    <p className="text-xs text-gray-500 mt-2 line-clamp-2 leading-relaxed">{article.snippet}</p>
-                  )}
-                </Link>
-              ))}
-            </div>
-
-            {/* Quick Navigation Row */}
-            <div className="flex flex-wrap items-center justify-center gap-3 mt-8">
-              {[
-                { label: 'Discover', path: '/discover', icon: TrendingUp },
-                { label: 'Blog', path: '/blog', icon: BookOpen },
-                { label: 'News', path: '/news', icon: Newspaper },
-                { label: 'Govt Schemes', path: '/government-schemes', icon: Landmark },
-                { label: 'Crypto', path: '/crypto', icon: Globe2 },
-              ].map(nav => (
-                <Link
-                  key={nav.path}
-                  href={nav.path}
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 hover:border-blue-300 rounded-xl text-sm font-medium text-gray-700 hover:text-blue-700 hover:bg-blue-50 shadow-sm hover:shadow transition-all"
-                >
-                  <nav.icon className="w-4 h-4" />
-                  {nav.label}
-                </Link>
-              ))}
             </div>
           </div>
         </section>
@@ -677,127 +533,6 @@ export default function Home() {
                   {link.label}
                 </Link>
               ))}
-            </div>
-          </div>
-        </section>
-
-        {/* ════════════════════════════════════════════════════════════════
-            SECTION 11 — COMPREHENSIVE SITE NAVIGATION (SEO link equity)
-        ════════════════════════════════════════════════════════════════ */}
-        <section className="py-12 sm:py-16 px-4 bg-gradient-to-b from-gray-50/80 to-gray-100/50 border-t border-gray-200/60" id="explore">
-          <div className="max-w-6xl mx-auto">
-            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-8 text-center">
-              Explore MoneyCal — Complete Site Navigation
-            </h2>
-
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
-              {/* Calculators */}
-              <div>
-                <h3 className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3 flex items-center gap-1.5">
-                  <Calculator className="w-3.5 h-3.5" /> Calculators
-                </h3>
-                <ul className="space-y-1.5">
-                  {[
-                    { name: 'EMI Calculator', path: '/calculators/emi-calculator' },
-                    { name: 'SIP Calculator', path: '/calculators/sip-calculator' },
-                    { name: 'Income Tax', path: '/calculators/income-tax-calculator' },
-                    { name: 'PPF Calculator', path: '/calculators/ppf-calculator' },
-                    { name: 'FD Calculator', path: '/calculators/fd-calculator' },
-                    { name: 'NPS Calculator', path: '/calculators/nps-calculator' },
-                    { name: 'Home Loan', path: '/calculators/home-loan-calculator' },
-                    { name: 'GST Calculator', path: '/calculators/gst-calculator' },
-                    { name: 'All Calculators', path: '/calculators' },
-                  ].map(l => (
-                    <li key={l.path}><Link href={l.path} className="text-xs text-gray-600 hover:text-blue-600 transition-colors">{l.name}</Link></li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Tools */}
-              <div>
-                <h3 className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3 flex items-center gap-1.5">
-                  <Zap className="w-3.5 h-3.5" /> Tools
-                </h3>
-                <ul className="space-y-1.5">
-                  {[
-                    { name: 'Finance Tools', path: '/finance-tools' },
-                    { name: 'Tax Tools', path: '/tax-tools' },
-                    { name: 'GST Tools', path: '/gst-tools' },
-                    { name: 'Excel Tools', path: '/excel-tools-page' },
-                    { name: 'Loan Tools', path: '/loan-tools' },
-                    { name: 'Bank Tools', path: '/bank-tools' },
-                    { name: 'Insurance Tools', path: '/insurance-tools' },
-                    { name: 'Corporate Tools', path: '/corporate-finance' },
-                    { name: 'All Tools', path: '/tools' },
-                  ].map(l => (
-                    <li key={l.path}><Link href={l.path} className="text-xs text-gray-600 hover:text-blue-600 transition-colors">{l.name}</Link></li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Learn */}
-              <div>
-                <h3 className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3 flex items-center gap-1.5">
-                  <GraduationCap className="w-3.5 h-3.5" /> Learn
-                </h3>
-                <ul className="space-y-1.5">
-                  {[
-                    { name: 'Loan Basics', path: '/learn/loans' },
-                    { name: 'Home Loans', path: '/learn/home-loans' },
-                    { name: 'Personal Loans', path: '/learn/personal-loans' },
-                    { name: 'Investing', path: '/learn/investing' },
-                    { name: 'Taxation', path: '/learn/taxation' },
-                    { name: 'Credit Cards', path: '/learn/credit-cards' },
-                    { name: 'Insurance', path: '/learn/insurance' },
-                    { name: 'Money Management', path: '/learn/money-management' },
-                    { name: 'All Courses', path: '/learn' },
-                  ].map(l => (
-                    <li key={l.path}><Link href={l.path} className="text-xs text-gray-600 hover:text-blue-600 transition-colors">{l.name}</Link></li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Market & Resources */}
-              <div>
-                <h3 className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3 flex items-center gap-1.5">
-                  <BarChart3 className="w-3.5 h-3.5" /> Market & Resources
-                </h3>
-                <ul className="space-y-1.5">
-                  {[
-                    { name: 'Gold Rate Today', path: '/gold-rate' },
-                    { name: 'Silver Rate Today', path: '/silver-rate' },
-                    { name: 'IPO Dashboard', path: '/ipo' },
-                    { name: 'Stock Market', path: '/stock-market' },
-                    { name: 'Crypto Market', path: '/crypto' },
-                    { name: 'Govt Schemes', path: '/government-schemes' },
-                    { name: 'Market Rates', path: '/market' },
-                  ].map(l => (
-                    <li key={l.path}><Link href={l.path} className="text-xs text-gray-600 hover:text-blue-600 transition-colors">{l.name}</Link></li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Content & More */}
-              <div>
-                <h3 className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3 flex items-center gap-1.5">
-                  <BookOpen className="w-3.5 h-3.5" /> Content & More
-                </h3>
-                <ul className="space-y-1.5">
-                  {[
-                    { name: 'Discover', path: '/discover' },
-                    { name: 'Blog', path: '/blog' },
-                    { name: 'News', path: '/news' },
-                    { name: 'AI Assistant', path: '/finance-gpt' },
-                    { name: 'Personal Finance', path: '/personal-finance-management' },
-                    { name: 'Invoicing Tools', path: '/invoice-generator-business' },
-                    { name: 'Resume Builder', path: '/resume-builder' },
-                    { name: 'Help Center', path: '/help-center' },
-                    { name: 'Sitemap', path: '/sitemap' },
-                  ].map(l => (
-                    <li key={l.path}><Link href={l.path} className="text-xs text-gray-600 hover:text-blue-600 transition-colors">{l.name}</Link></li>
-                  ))}
-                </ul>
-              </div>
             </div>
           </div>
         </section>

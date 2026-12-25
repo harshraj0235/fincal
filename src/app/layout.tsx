@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [{ url: '/images/blog-default.jpg', width: 1200, height: 675, alt: 'MoneyCal finance news and calculators' }],
   },
+  other: { 'google-adsense-account': 'ca-pub-6815277662449747' },
   robots: {
     index: true,
     follow: true,
@@ -51,6 +53,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6815277662449747"
+          crossOrigin="anonymous"
+          strategy="beforeInteractive"
+        />
         <I18nProvider>
           <Header />
           <main className="flex-grow">
