@@ -210,7 +210,7 @@ const GSTSlabFinder: React.FC = () => {
           <div className="mt-10 prose prose-amber max-w-none">
             <h2>About GST Slabs in India</h2>
             <p>
-              Goods and Services Tax (GST) is levied at multiple slab rates: 0%, 5%, 12%, 18%, and 28%, depending on the nature of the supply.
+              Goods and Services Tax (GST) is levied at GST 2.0 slab rates: 0%, 5%, 18% and 40% (since 22 September 2025), depending on the nature of the supply.
               Certain goods/services may also attract cess in addition to the slab rate. Rates and coverage are subject to periodic changes by the GST Council.
             </p>
             <h3>Tips</h3>

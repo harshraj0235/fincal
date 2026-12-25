@@ -18,7 +18,7 @@ const BASE_URL = 'https://moneycal.in';
 
 // Date the tool and hub pages were last reviewed. Update when a tool's formula or content changes,
 // rather than stamping every URL with the build time (Google ignores lastmod that always changes).
-const SITE_REVIEWED = new Date('2026-12-06');
+const SITE_REVIEWED = new Date('2026-12-25');
 
 /** Absolute URL with the trailing slash that next.config (trailingSlash: true) serves. */
 function abs(path: string): string {

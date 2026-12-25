@@ -59,12 +59,12 @@ const GSTCalculator: React.FC = () => {
 
   const contentData = {
     title: "GST Calculator - Goods and Services Tax",
-    description: "The ultimate GST Calculator for Indian businesses and consumers. Easily add or remove GST from any amount. Calculate the exact CGST, SGST, and IGST breakdown. Whether you are generating an invoice, determining the actual cost of a product, or filing your GST returns, our tool ensures 100% accuracy with the latest tax slabs (5%, 12%, 18%, 28%).",
+    description: "The ultimate GST Calculator for Indian businesses and consumers. Easily add or remove GST from any amount. Calculate the exact CGST, SGST, and IGST breakdown. Whether you are generating an invoice, determining the actual cost of a product, or filing your GST returns, our tool ensures 100% accuracy with the GST 2.0 slabs in force since 22 September 2025 (5%, 18%, 40%).",
     
     benefits: [
       "Instantly calculate GST-inclusive and GST-exclusive prices",
       "Switch between 'Add GST' (forward calculation) and 'Remove GST' (backward calculation)",
-      "Supports all primary Indian GST slabs: 5%, 12%, 18%, and 28%",
+      "Supports GST 2.0 slabs: 0%, 5%, 18% and 40% (plus 3% gold/silver, 0.25% rough stones)",
       "Provides exact tax amount breakdown to help in invoice generation",
       "Download a clean PDF report of the calculation for your accounting records",
       "Completely free, fast, and secure for everyday business use"
@@ -136,7 +136,7 @@ const GSTCalculator: React.FC = () => {
       },
       {
         question: "What are the current GST slabs in India?",
-        answer: "The primary GST slabs in India are 5% (essential goods), 12% (standard rate), 18% (services and standard goods), and 28% (luxury and sin goods). There are also special rates like 0.25% for rough diamonds and 3% for gold."
+        answer: "Since 22 September 2025 the main GST slabs are 5% and 18%, with 40% for specified luxury/sin goods and 0% for exempt essentials. Special rates: 3% for gold/silver and 0.25% for rough precious stones. The old 12% and 28% slabs were removed."
       },
       {
         question: "Is this calculator suitable for both goods and services?",
@@ -169,7 +169,7 @@ const GSTCalculator: React.FC = () => {
           "Calculate GST-inclusive and GST-exclusive prices instantly",
           "Toggle between 'Add GST' and 'Remove GST' mathematical modes",
           "Download a PDF calculation report for invoice records",
-          "Supports standard Indian GST rates (5%, 12%, 18%, 28%)"
+          "Supports GST 2.0 rates (0%, 5%, 18%, 40%)"
         ]}
         faqData={contentData.faqs}
         howToSteps={contentData.howToSteps}

@@ -426,7 +426,7 @@ export const GSTAmountCalculator: React.FC = () => {
             <div>
               <h3 className="font-semibold text-neutral-800 mb-2">What are the different GST rates in India?</h3>
               <p className="text-neutral-600">
-                India has 4 main GST rates: 0% (exempt), 5%, 12%, 18%, and 28%. 
+                India has GST 2.0 rates since 22 September 2025: 0% (exempt), 5%, 18% and 40% (specified luxury/sin goods). 
                 There are also special rates like 0.25%, 3%, and 0.1% for specific items.
               </p>
             </div>
@@ -467,7 +467,7 @@ export const GSTAmountCalculator: React.FC = () => {
 
           <h3 className="mt-8 text-xl font-semibold text-neutral-900">GST Rate Slabs in India</h3>
           <p className="mt-3 text-sm text-neutral-600 leading-relaxed">
-            India uses multiple GST slabs based on the type of goods and services. The most common slabs are 0%, 5%, 12%, 18%, and 28%, along with special rates like 0.25% for rough diamonds and 3% for certain precious metals. Choosing the correct rate is critical because a small error can lead to incorrect invoices, wrong tax collection, and mismatched returns. If you are unsure about a rate, check your HSN or SAC classification and use the slab prescribed for your category.
+            India uses multiple GST slabs based on the type of goods and services. The slabs are 0%, 5%, 18% and 40%, along with special rates like 0.25% for rough precious stones and 3% for gold/silver. Choosing the correct rate is critical because a small error can lead to incorrect invoices, wrong tax collection, and mismatched returns. If you are unsure about a rate, check your HSN or SAC classification and use the slab prescribed for your category.
           </p>
           <div className="mt-4 grid grid-cols-1 gap-3 rounded-xl border border-neutral-200 bg-neutral-50 p-4 text-sm text-neutral-700 sm:grid-cols-2">
             <div className="flex items-center justify-between rounded-lg border border-neutral-200 bg-white px-3 py-2">

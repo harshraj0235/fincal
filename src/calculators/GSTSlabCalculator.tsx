@@ -386,7 +386,7 @@ export const GSTSlabCalculator: React.FC = () => {
             <div>
               <h3 className="font-semibold text-gray-800 mb-2">What are the different GST slabs in India?</h3>
               <p className="text-gray-600">
-                India has 5 main GST slabs: 0% (exempt items), 5%, 12%, 18%, and 28%. Essential items like food grains are exempt, 
+                India has GST 2.0 slabs since 22 September 2025: 0% (exempt items), 5%, 18% and 40%. Essential items like food grains are exempt, 
                 while luxury items attract 28% GST.
               </p>
             </div>

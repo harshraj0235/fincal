@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/api/'],
+      disallow: ['/api/', '/tools/tool-placeholder/', '/calculators/programmatic-master-dispatcher/', '/calculators/programmatic-emi-dispatcher/', '/calculators/programmatic-sip-dispatcher/', '/calculators/programmatic-income-tax-dispatcher/'],
     },
     sitemap: 'https://moneycal.in/sitemap.xml',
   };

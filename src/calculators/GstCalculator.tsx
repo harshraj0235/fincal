@@ -16,7 +16,7 @@ const FAQ_DATA = [
   { question: "What is the formula to Add GST?", answer: "To add GST to a base amount, the formula is: GST Amount = (Base Amount × GST Rate) / 100. Total Amount = Base Amount + GST Amount. For example, to add 18% GST to ₹1000: GST = (1000 × 18)/100 = ₹180. Total = ₹1180." },
   { question: "What is the formula to Remove GST (Inclusive GST)?", answer: "To extract the base amount from a GST-inclusive price, the formula is: Base Amount = Total Amount / (1 + (GST Rate/100)). GST Amount = Total Amount - Base Amount. For example, if the total is ₹1180 and GST is 18%: Base Amount = 1180 / 1.18 = ₹1000." },
   { question: "When do I use CGST + SGST vs IGST?", answer: "If you are selling goods or services to someone within your own state (Intra-state), you must charge CGST (Central GST) and SGST (State GST), splitting the total tax equally. If you are selling to someone in another state (Inter-state), you charge the full tax rate as IGST (Integrated GST)." },
-  { question: "What are the current GST slabs in India?", answer: "India currently follows a multi-tier GST structure: 0% (Essential goods), 5% (Mass consumption items), 12% (Standard rate 1), 18% (Standard rate 2 - most services fall here), and 28% (Luxury and demerit goods). Additionally, some items attract a GST Compensation Cess." }
+  { question: "What are the current GST slabs in India?", answer: "Since 22 September 2025, GST has two main slabs — 5% and 18% — plus 40% for specified luxury/sin goods, 0% for exempt essentials, 3% for gold/silver and 0.25% for rough precious stones." }
 ];
 
 export const GstCalculator: React.FC = () => {
@@ -73,7 +73,7 @@ export const GstCalculator: React.FC = () => {
     <>
       <SEOHelmet 
         title="GST Calculator India 2026 | Add/Remove GST & Generate Invoice" 
-        description="Free online GST Calculator. Easily add or remove GST from prices. Calculate CGST, SGST, and IGST components instantly for 5%, 12%, 18%, and 28% tax slabs." 
+        description="Free online GST Calculator. Easily add or remove GST from prices. Calculate CGST, SGST, and IGST components instantly for 5%, 18% and 40% GST 2.0 tax slabs." 
         keywords="gst calculator, add gst, remove gst, cgst calculator, sgst calculator, igst calculator, gst invoice format, reverse gst calculator" 
         url="/calculators/gst-calculator" 
         faqData={FAQ_DATA} 

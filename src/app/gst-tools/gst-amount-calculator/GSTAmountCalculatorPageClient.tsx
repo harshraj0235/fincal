@@ -23,7 +23,7 @@ const GSTAmountCalculatorPage: React.FC = () => {
     },
     {
       question: 'Which GST rate should I use in 2026?',
-      answer: 'Most goods and services fall into 0%, 5%, 12%, 18%, or 28% slabs. Use the rate prescribed for your product or service.'
+      answer: 'Since 22 September 2025 most goods and services fall into 0%, 5%, 18% or 40% slabs. Use the rate prescribed for your product or service.'
     }
   ];
   return (

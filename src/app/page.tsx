@@ -46,18 +46,18 @@ const FAQ_ITEMS = [
 
 // ── Popular Calculators with rich descriptions ──
 const POPULAR_CALCULATORS = [
-  { id: 'sip-calculator', name: 'SIP Calculator', desc: 'Calculate mutual fund SIP returns, wealth growth & step-up SIP', icon: TrendingUp, color: 'from-emerald-500 to-teal-600', searches: '4.5L+/mo' },
-  { id: 'emi-calculator', name: 'EMI Calculator', desc: 'Home loan, car loan, personal loan EMI & interest breakdown', icon: IndianRupee, color: 'from-blue-500 to-indigo-600', searches: '3.5L+/mo' },
-  { id: 'income-tax-calculator', name: 'Income Tax Calculator', desc: 'Old vs New Regime comparison, tax saving tips FY 2026-27', icon: Landmark, color: 'from-red-500 to-rose-600', searches: '2L+/mo' },
-  { id: 'mutual-fund-returns-calculator', name: 'Mutual Fund Calculator', desc: 'Calculate expected returns, CAGR & compare fund performance', icon: BarChart3, color: 'from-purple-500 to-violet-600', searches: '1.5L+/mo' },
-  { id: 'ppf-calculator', name: 'PPF Calculator', desc: 'Public Provident Fund maturity amount & yearly interest', icon: PiggyBank, color: 'from-amber-500 to-orange-600', searches: '1L+/mo' },
-  { id: 'fd-calculator', name: 'FD Calculator', desc: 'Fixed Deposit maturity, interest payout & compare bank rates', icon: Banknote, color: 'from-green-500 to-emerald-600', searches: '90K+/mo' },
-  { id: 'home-loan-calculator', name: 'Home Loan Calculator', desc: 'EMI, eligibility, prepayment benefits & amortization schedule', icon: HomeIcon, color: 'from-sky-500 to-blue-600', searches: '80K+/mo' },
-  { id: 'gst-calculator', name: 'GST Calculator', desc: 'GST inclusive/exclusive, IGST, CGST, SGST calculation', icon: Receipt, color: 'from-pink-500 to-fuchsia-600', searches: '70K+/mo' },
-  { id: 'nps-calculator', name: 'NPS Calculator', desc: 'National Pension Scheme returns, tax benefits & annuity', icon: Shield, color: 'from-indigo-500 to-blue-600', searches: '60K+/mo' },
-  { id: 'retirement-calculator', name: 'Retirement Calculator', desc: 'Plan retirement corpus, monthly income & inflation adjusted', icon: Award, color: 'from-teal-500 to-cyan-600', searches: '50K+/mo' },
-  { id: 'rd-calculator', name: 'RD Calculator', desc: 'Recurring Deposit maturity amount & monthly contribution', icon: Coins, color: 'from-lime-500 to-green-600', searches: '45K+/mo' },
-  { id: 'car-loan-calculator', name: 'Car Loan Calculator', desc: 'Auto loan EMI, down payment planning & loan comparison', icon: Car, color: 'from-orange-500 to-red-600', searches: '40K+/mo' },
+  { id: 'sip-calculator', name: 'SIP Calculator', desc: 'Calculate mutual fund SIP returns, wealth growth & step-up SIP', icon: TrendingUp, color: 'from-emerald-500 to-teal-600' },
+  { id: 'emi-calculator', name: 'EMI Calculator', desc: 'Home loan, car loan, personal loan EMI & interest breakdown', icon: IndianRupee, color: 'from-blue-500 to-indigo-600' },
+  { id: 'income-tax-calculator', name: 'Income Tax Calculator', desc: 'Old vs New Regime comparison, tax saving tips FY 2026-27', icon: Landmark, color: 'from-red-500 to-rose-600' },
+  { id: 'mutual-fund-returns-calculator', name: 'Mutual Fund Calculator', desc: 'Calculate expected returns, CAGR & compare fund performance', icon: BarChart3, color: 'from-purple-500 to-violet-600' },
+  { id: 'ppf-calculator', name: 'PPF Calculator', desc: 'Public Provident Fund maturity amount & yearly interest', icon: PiggyBank, color: 'from-amber-500 to-orange-600' },
+  { id: 'fd-calculator', name: 'FD Calculator', desc: 'Fixed Deposit maturity, interest payout & compare bank rates', icon: Banknote, color: 'from-green-500 to-emerald-600' },
+  { id: 'home-loan-calculator', name: 'Home Loan Calculator', desc: 'EMI, eligibility, prepayment benefits & amortization schedule', icon: HomeIcon, color: 'from-sky-500 to-blue-600' },
+  { id: 'gst-calculator', name: 'GST Calculator', desc: 'GST 2.0 calculator: 5%, 18%, 40% inclusive/exclusive, CGST/SGST/IGST', icon: Receipt, color: 'from-pink-500 to-fuchsia-600' },
+  { id: 'nps-calculator', name: 'NPS Calculator', desc: 'NPS corpus, 80% lump-sum exit, pension & tax benefits', icon: Shield, color: 'from-indigo-500 to-blue-600' },
+  { id: 'retirement-calculator', name: 'Retirement Calculator', desc: 'Plan retirement corpus, monthly income & inflation adjusted', icon: Award, color: 'from-teal-500 to-cyan-600' },
+  { id: 'rd-calculator', name: 'RD Calculator', desc: 'Recurring Deposit maturity amount & monthly contribution', icon: Coins, color: 'from-lime-500 to-green-600' },
+  { id: 'car-loan-calculator', name: 'Car Loan Calculator', desc: 'Auto loan EMI, down payment planning & loan comparison', icon: Car, color: 'from-orange-500 to-red-600' },
 ];
 
 // ── Tool Hub Categories ──
@@ -283,6 +283,27 @@ export default function Home() {
                 View All 200+ Calculators <ChevronRight className="w-4 h-4" />
               </Link>
             </div>
+          </div>
+        </section>
+
+
+        <section className="px-4 pb-12" aria-label="Popular money questions">
+          <div className="mx-auto max-w-6xl rounded-3xl border bg-white p-5 sm:p-8">
+            <h2 className="text-2xl font-black">Log ye bhi poochte hain</h2>
+            <p className="mt-1 text-sm text-slate-500">Seedhe jawab, calculator ke saath — Hindi + English.</p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {[
+                ['₹10,000 SIP 20 saal me kitna banega?','/calculators/sip-calculator'],
+                ['₹50 lakh home loan ki EMI kitni hogi?','/calculators/home-loan-calculator'],
+                ['₹12.75 lakh salary par tax kitna?','/tools/income-tax-calculator'],
+                ['Old vs new tax regime — kaunsa better hai?','/income-tax/old-vs-new-regime'],
+                ['PPF me ₹1.5 lakh saalana jama karne par maturity?','/calculators/ppf-calculator'],
+                ['GST inclusive price se base price kaise nikalein?','/gst-tools/gst-calculator'],
+                ['CTC se in-hand salary kaise calculate karein?','/salary/'],
+                ['1 crore ke liye monthly SIP kitni chahiye?','/mutual-funds/'],
+              ].map(([q,href])=>(<Link key={href+q} href={href} className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold hover:border-blue-300 hover:text-blue-700">{q}</Link>))}
+            </div>
+            <p className="mt-4 text-xs text-slate-400">Rates checked 25 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (since 22 Sep 2025), RBI repo 6.00%. Calculator results are estimates, not financial advice.</p>
           </div>
         </section>
 
