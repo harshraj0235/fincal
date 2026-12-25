@@ -1056,3 +1056,9 @@ input[type="radio"] {
 .mc-fade { animation: mc-fade-in 0.15s ease-out; }
 .mc-slide { animation: mc-slide-in 0.25s ease-out; }
 @media (prefers-reduced-motion: reduce) { .mc-fade, .mc-slide { animation: none; } }
+
+/* ── MoneyCal live ticker ── */
+@keyframes mc-ticker-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.mc-ticker { animation: mc-ticker-scroll 60s linear infinite; }
+.mc-ticker:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .mc-ticker { animation: none; } }
