@@ -13,6 +13,10 @@ import { ChevronRight, Home } from 'lucide-react';
 // Mapping of URL slugs to human-readable labels
 const SLUG_LABELS: Record<string, string> = {
   'calculators': 'Calculators',
+  'guides': 'Guides',
+  'jobs': 'Sarkari Jobs',
+  'schemes': 'Schemes',
+  'rates': 'Rates',
   'tools': 'Tools',
   'blog': 'Blog',
   'news': 'News',
@@ -69,7 +73,7 @@ export const AutoBreadcrumbs: React.FC = () => {
   const location = usePathname();
 
   const crumbs = useMemo((): BreadcrumbItem[] => {
-    const segments = location.pathname.split('/').filter(Boolean);
+    const segments = (location ?? '').split('/').filter(Boolean);
     if (segments.length === 0 || segments[0] === 'ask') return []; // Don't show breadcrumbs on home or chat pages
 
     const items: BreadcrumbItem[] = [];
@@ -79,7 +83,7 @@ export const AutoBreadcrumbs: React.FC = () => {
       items.push({ label: slugToLabel(seg), href: path });
     }
     return items;
-  }, [location.pathname]);
+  }, [location]);
 
   // Don't render on home page
   if (crumbs.length === 0) return null;

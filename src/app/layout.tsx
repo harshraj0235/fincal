@@ -45,6 +45,8 @@ export const metadata: Metadata = {
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { I18nProvider } from "@/components/I18nProvider";
+import NavControls from "@/components/NavControls";
+import { AutoBreadcrumbs } from "@/components/Breadcrumbs";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -61,10 +63,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <I18nProvider>
           <Header />
+          <AutoBreadcrumbs />
           <main className="flex-grow">
             {children}
           </main>
           <Footer />
+          <NavControls />
         </I18nProvider>
       </body>
     </html>
