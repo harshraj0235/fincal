@@ -37,7 +37,9 @@ function paletteFor(slug: string): [string, string] {
   if (/gold|silver/.test(slug)) return PALETTES.gold;
   if (/gst|gstr/.test(slug)) return PALETTES.tax;
   if (/upi|psu-bank|small-savings/.test(slug)) return PALETTES.salary;
-  if (/fraud|credit-card/.test(slug)) return PALETTES.loan;
+  if (/fraud|credit-card|recovery-agent|mis-selling/.test(slug)) return PALETTES.loan;
+  if (/fast-ds|nominees/.test(slug)) return PALETTES.salary;
+  if (/kisan|fd-rates/.test(slug)) return PALETTES.pf;
   return PALETTES.default;
 }
 

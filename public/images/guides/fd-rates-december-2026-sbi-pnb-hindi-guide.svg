@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="SBI 777 दिन 6.75%, PNB senior 7.50%">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1120" cy="40" r="220" fill="#ffffff" opacity="0.10"/><circle cx="60" cy="650" r="180" fill="#ffffff" opacity="0.08"/>
+<text x="64" y="86" font-family="'Noto Sans Devanagari',sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MoneyCal.in</text>
+<rect x="64" y="118" width="220" height="46" rx="23" fill="#ffffff" opacity="0.20"/>
+<text x="88" y="150" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#ffffff">FD RATES UP</text>
+<text x="64" y="300" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="78" font-weight="900" fill="#ffffff">FD ब्याज</text>
+<text x="64" y="400" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="78" font-weight="900" fill="#fef08a">बढ़ गया!</text>
+<text x="64" y="478" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="34" font-weight="600" fill="#ffffff">SBI 777 दिन 6.75%, PNB senior 7.50%</text>
+<rect x="64" y="540" width="170" height="64" rx="32" fill="#ffffff"/>
+<text x="149" y="583" text-anchor="middle" font-family="sans-serif" font-size="32" font-weight="900" fill="#134e4a">7.50%</text>
+<rect x="745" y="250" width="120" height="300" rx="22" fill="#ffffff" opacity="0.92"/><rect x="745" y="380" width="120" height="170" rx="22" fill="#0d9488"/><rect x="737" y="222" width="136" height="36" rx="14" fill="#713f12"/><text x="805" y="335" text-anchor="middle" font-size="34" font-weight="900" fill="#422006">SBI</text><text x="805" y="480" text-anchor="middle" font-size="44" font-weight="900" fill="#fff">₹</text><rect x="885" y="250" width="120" height="300" rx="22" fill="#ffffff" opacity="0.92"/><rect x="885" y="380" width="120" height="170" rx="22" fill="#2563eb"/><rect x="877" y="222" width="136" height="36" rx="14" fill="#713f12"/><text x="945" y="335" text-anchor="middle" font-size="34" font-weight="900" fill="#422006">PNB</text><text x="945" y="480" text-anchor="middle" font-size="44" font-weight="900" fill="#fff">₹</text><rect x="1025" y="250" width="120" height="300" rx="22" fill="#ffffff" opacity="0.92"/><rect x="1025" y="380" width="120" height="170" rx="22" fill="#db2777"/><rect x="1017" y="222" width="136" height="36" rx="14" fill="#713f12"/><text x="1085" y="335" text-anchor="middle" font-size="34" font-weight="900" fill="#422006">FD</text><text x="1085" y="480" text-anchor="middle" font-size="44" font-weight="900" fill="#fff">₹</text>
+</svg>

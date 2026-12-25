@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Demat और mutual fund — जांच लो">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1120" cy="40" r="220" fill="#ffffff" opacity="0.10"/><circle cx="60" cy="650" r="180" fill="#ffffff" opacity="0.08"/>
+<text x="64" y="86" font-family="'Noto Sans Devanagari',sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MoneyCal.in</text>
+<rect x="64" y="118" width="306" height="46" rx="23" fill="#ffffff" opacity="0.20"/>
+<text x="88" y="150" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#ffffff">SEBI NOMINEE RULES</text>
+<text x="64" y="300" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="78" font-weight="900" fill="#ffffff">अब 3 nominee</text>
+<text x="64" y="400" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="78" font-weight="900" fill="#fef08a">रख सकते हो</text>
+<text x="64" y="478" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="34" font-weight="600" fill="#ffffff">Demat और mutual fund — जांच लो</text>
+<rect x="64" y="540" width="234" height="64" rx="32" fill="#ffffff"/>
+<text x="181" y="583" text-anchor="middle" font-family="sans-serif" font-size="32" font-weight="900" fill="#1e3a8a">3 NOMINEE</text>
+<circle cx="830" cy="250" r="62" fill="#fde68a"/><path d="M755 540 C755 420 905 420 905 540 Z" fill="#2563eb"/><circle cx="830" cy="470" r="34" fill="#ffffff"/><text x="830" y="484" text-anchor="middle" font-size="36" font-weight="900" fill="#2563eb">1</text><circle cx="950" cy="250" r="62" fill="#fde68a"/><path d="M875 540 C875 420 1025 420 1025 540 Z" fill="#db2777"/><circle cx="950" cy="470" r="34" fill="#ffffff"/><text x="950" y="484" text-anchor="middle" font-size="36" font-weight="900" fill="#db2777">2</text><circle cx="1070" cy="250" r="62" fill="#fde68a"/><path d="M995 540 C995 420 1145 420 1145 540 Z" fill="#16a34a"/><circle cx="1070" cy="470" r="34" fill="#ffffff"/><text x="1070" y="484" text-anchor="middle" font-size="36" font-weight="900" fill="#16a34a">3</text><rect x="790" y="95" width="320" height="66" rx="33" fill="#facc15"/><text x="950" y="139" text-anchor="middle" font-size="34" font-weight="900" fill="#713f12">NOMINEE</text>
+</svg>

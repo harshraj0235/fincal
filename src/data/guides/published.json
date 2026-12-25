@@ -1,5 +1,551 @@
 [
   {
+    "slug": "fast-ds-foreign-assets-31-december-hindi-guide",
+    "title": "विदेशी shares या RSU return में छूटे? 31 दिसंबर आखिरी मौका",
+    "meta_description": "FAST-DS 2026 में विदेशी asset या income 31 दिसंबर 2026 तक Form 1 से declare कर सकते हैं। ₹1 lakh flat fee और 60% वाले दो रास्ते समझें।",
+    "summary_answer": "विदेशी bank account, shares या RSU अगर return के Schedule FA में छूट गए हैं, तो FAST-DS 2026 के तहत 31 दिसंबर 2026 तक Form 1 भरकर declare कर सकते हैं। Tax-paid asset पर ₹1 lakh flat fee और बिना tax वाली income पर 60% तक देना होगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "FAST-DS 2026 foreign assets 31 December Hindi",
+    "as_of": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://cadilbagh.com/fast-ds-2026-foreign-assets-disclosure-scheme",
+        "publisher": "CA Dilbagh Singh",
+        "title": "FAST-DS 2026: Declare Foreign Assets by 31 December",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://anagam.in/fast-ds-2026-foreign-assets-disclosure-scheme-31-december",
+        "publisher": "ANAGAM & CO",
+        "title": "FAST-DS 2026: Disclosing Foreign Assets Before 31 December 2026",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.incometax.gov.in/",
+        "publisher": "Income Tax Department",
+        "title": "Income Tax Department official portal",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "body_markdown": "विदेशी कंपनी के RSU, बाहर का bank account, या विदेश में नौकरी के समय का account — भारत लौटने के बाद बहुत से लोग इन्हें return के Schedule FA में भरना भूल जाते हैं। सरकार की one-time FAST-DS 2026 scheme इसी गलती को सुधारने का मौका दे रही है, लेकिन खिड़की 31 दिसंबर 2026 को बंद हो जाएगी। उसके बाद यही चूक Black Money Act के तहत भारी penalty और prosecution तक जा सकती है।\n\n## FAST-DS क्या है और किसके लिए है\n\nFAST-DS यानी Foreign Assets of Small Taxpayers Disclosure Scheme, 2026, Finance Act, 2026 के तहत आई है और 16 अगस्त 2026 से खुली है। यह उन लोगों के लिए है जो संबंधित साल में भारत के resident थे, या आज NRI/RNOR हैं लेकिन asset खरीदने या income होने के साल में resident थे। Declaration e-filing portal पर Form 1 में 31 दिसंबर 2026 तक भरना है; उसके बाद कोई declaration स्वीकार नहीं होगा। Assets की कीमत 31 मार्च 2026 के मूल्य पर आंकी जाएगी। पूरी रकम चुकाने पर declare की गई income या asset पर Black Money Act के तहत आगे tax, penalty और prosecution से immunity मिलेगी।\n\nScheme के दो रास्ते हैं और सही रास्ता चुनना सबसे जरूरी है। पहला, Category A: विदेशी income या asset जिस पर भारत में tax ही नहीं दिया गया। कुल मूल्य ₹1 crore तक हो तो 30% tax और उतनी ही अतिरिक्त रकम, यानी कुल 60% देना होगा। दूसरा, Category B: asset taxed income से खरीदा गया था या non-resident रहते हुए मिला था, बस return में report नहीं हुआ। कुल मूल्य ₹5 crore तक हो तो सिर्फ ₹1 lakh flat fee लगेगी, चाहे assets कितने भी सालों से छूटे हों। दोनों category एक ही Form 1 में आ सकती हैं।\n\n| स्थिति | सीमा | देना होगा |\n|---|---|---|\n| Income पर tax नहीं दिया (Category A) | ₹1 crore तक | मूल्य का 60% |\n| Tax दिया, सिर्फ report छूटा (Category B) | ₹5 crore तक | ₹1 lakh flat fee |\n| Form 1 की आखिरी तारीख | 31 दिसंबर 2026 | उसके बाद मौका नहीं |\n| Valuation तारीख | 31 मार्च 2026 | उसी दिन के मूल्य पर हिसाब |\n\n## उदाहरण: RSU वाला मामला\n\nमान लीजिए आपको विदेशी कंपनी से RSU मिले, salary के रूप में उन पर भारत में tax कट गया, लेकिन Schedule FA में shares दिखाना भूल गए। 31 मार्च 2026 को उनकी कीमत ₹40 lakh है। यह Category B है, इसलिए ₹5 crore की सीमा के भीतर रहने पर आपको सिर्फ ₹1 lakh flat fee देनी होगी। इसके उलट, अगर ₹10 lakh की विदेशी freelance income return में आई ही नहीं, तो वह Category A होगी और 60% के हिसाब से ₹6 lakh देना पड़ेगा। एक राहत यह भी है कि अगर विदेशी accounts का कुल balance साल भर ₹20 lakh या उससे कम रहा और पैसा disclosed source से आया था, तो कुछ मामलों में declaration की जरूरत ही नहीं पड़ती; FAQ से अपनी स्थिति जरूर मिलाएं। Capital gains का हिसाब समझने के लिए [Capital Gains Tax Calculator](/calculators/capital-gains-tax-calculator/) और कुल tax के लिए [Income Tax Calculator](/calculators/income-tax-calculator/) देखें।\n\n## जल्दबाजी में गलत declaration न करें\n\nयह scheme स्वैच्छिक है। अगर आपकी हर विदेशी income taxed है और Schedule FA में सही report हुई है, तो आपको कुछ नहीं करना है; बिना वजह fee भरना वापस नहीं मिलेगा। पहले हर साल की residential status, asset की खरीद का source और पुराने returns जांचें। Joint holder हैं तो हर व्यक्ति अपना हिस्सा अलग declare करेगा। Form 1 के बाद विभाग Form 2 में देय रकम बताएगा और payment उसके बाद होगा, इसलिए 31 दिसंबर की असली deadline declaration की है, payment की नहीं। फिर भी आखिरी दिन का इंतजार न करें, क्योंकि valuation और दस्तावेज जुटाने में समय लगता है। विदेशी निवेश का लंबा असर देखने के लिए [Compound Interest Calculator](/calculators/compound-interest-calculator/) भी उपयोगी है।\n\n## 31 दिसंबर से पहले checklist\n\n- विदेशी bank, shares, RSU, ESPP और property की पूरी सूची बनाएं।\n- हर asset का source तय करें: taxed income या बिना tax वाली income।\n- 31 मार्च 2026 के मूल्य के दस्तावेज जुटाएं।\n- पुराने returns में Schedule FA की स्थिति जांचें।\n- Category A और B का हिसाब अलग-अलग लगाएं।\n- Form 1 भरकर e-verify करें और acknowledgement संभालें।\n\n## अक्सर पूछे जाने वाले सवाल\n\n### FAST-DS की आखिरी तारीख क्या है?\nForm 1 भरने की आखिरी तारीख 31 दिसंबर 2026 है; उसके बाद declaration नहीं होगा।\n\n### RSU पर tax कट गया था, सिर्फ report छूटा, तो कितना देना होगा?\nयह Category B है: कुल मूल्य ₹5 crore तक हो तो ₹1 lakh flat fee लगेगी।\n\n### विदेशी income पर tax ही नहीं दिया तो?\nCategory A में कुल ₹1 crore तक की रकम पर 60% देना होगा, यानी 30% tax और उतनी ही अतिरिक्त रकम।\n\n### सब कुछ सही report किया है, तो क्या declaration जरूरी है?\nनहीं, scheme स्वैच्छिक है और सही report करने वालों को कुछ नहीं करना है।\n\nयह जानकारी general information है और not tax advice है। Declaration से पहले Income Tax Department के FAQs और अपने tax professional से पुष्टि जरूर करें।",
+    "image": "/images/guides/fast-ds-foreign-assets-31-december-hindi-guide.svg",
+    "image_alt": "Globe के साथ विदेशी shares और bank account दिखाती तस्वीर",
+    "og_title": "Videshi shares RSU chhoote? 31 December aakhiri mauka",
+    "language": "hi-IN",
+    "faqs": [
+      {
+        "a": "Form 1 भरने की आखिरी तारीख 31 दिसंबर 2026 है; उसके बाद declaration नहीं होगा।",
+        "q": "FAST-DS की आखिरी तारीख क्या है?"
+      },
+      {
+        "a": "यह Category B है: कुल मूल्य ₹5 crore तक हो तो ₹1 lakh flat fee लगेगी।",
+        "q": "RSU पर tax कट गया था, सिर्फ report छूटा, तो कितना देना होगा?"
+      },
+      {
+        "a": "Category A में कुल ₹1 crore तक की रकम पर 60% देना होगा, यानी 30% tax और उतनी ही अतिरिक्त रकम।",
+        "q": "विदेशी income पर tax ही नहीं दिया तो?"
+      },
+      {
+        "a": "नहीं, scheme स्वैच्छिक है और सही report करने वालों को कुछ नहीं करना है।",
+        "q": "सब कुछ सही report किया है, तो क्या declaration जरूरी है?"
+      }
+    ],
+    "related": [
+      {
+        "href": "/calculators/capital-gains-tax-calculator/",
+        "label": "Capital Gains Tax Calculator"
+      },
+      {
+        "href": "/calculators/income-tax-calculator/",
+        "label": "Income Tax Calculator"
+      },
+      {
+        "href": "/calculators/compound-interest-calculator/",
+        "label": "Compound Interest Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-25T15:30:00+05:30",
+    "published_at": "2026-12-25T09:42:31.557Z",
+    "updated_at": "2026-12-25T09:42:31.557Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-25"
+    },
+    "generated_by": "Muse batch3 2026-12-25"
+  },
+  {
+    "slug": "fd-rates-december-2026-sbi-pnb-hindi-guide",
+    "title": "FD पर ब्याज बढ़ा: SBI 777 दिन पर 6.75%, PNB senior को 7.50%",
+    "meta_description": "Repo rate 6% होने के बाद 17 banks ने FD rates बढ़ाए। SBI की 777 दिन FD पर 6.75% और PNB senior citizens को 7.50% तक मिल रहा है, तुलना समझें।",
+    "summary_answer": "RBI के repo rate 6% करने के बाद दिसंबर 2026 में 17 banks ने FD rates बढ़ाए हैं। SBI की नई 777 दिन की FD पर सामान्य ग्राहक को 6.75% और PNB में senior citizens को 680 दिन पर 7.50% तक ब्याज मिल रहा है।",
+    "kind": "news-explainer",
+    "primary_keyword": "FD rates December 2026 SBI PNB Hindi",
+    "as_of": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.outlookmoney.com/retirement/sbi-pnb-hdfc-idbi-dcb-and-12-more-banks-revise-fd-rates-check-details-for-senior-citizens?shem=dsdf,sharefoc,agadiscoversdl,adpse,,sh/x/discover/m1/4",
+        "publisher": "Outlook Money",
+        "title": "SBI, PNB, HDFC, IDBI and 15 More Banks Revise FD Rates",
+        "published_at": "2026-12-19",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://emikist.com/blog/sbi-raises-fd-rates-and-launches-a-777-day-fd-what-5-lakh-earns-now/",
+        "publisher": "EMI Kist",
+        "title": "SBI FD rate hike and 777-day FD explained",
+        "published_at": "2026-12-16",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rbi.org.in/",
+        "publisher": "Reserve Bank of India",
+        "title": "Reserve Bank of India official portal",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "body_markdown": "सालों बाद FD वालों के लिए अच्छी खबर है। RBI ने 4 दिसंबर 2026 को repo rate बढ़ाकर 6.00% कर दिया और उसके बाद banks ने deposit rates बढ़ाने शुरू कर दिए। 19 दिसंबर 2026 को खत्म हुए सप्ताह में SBI, PNB, HDFC और ICICI समेत 17 banks ने FD rates revise किए। अगर आपकी FD maturity के करीब है या नया पैसा रखने की सोच रहे हैं, तो दिसंबर के ये नए rates तुलना करके देखना फायदेमंद होगा।\n\n## SBI ने क्या बदला\n\nSBI ने 15 दिसंबर 2026 से ₹3 crore से कम की retail FD पर rates बढ़ाए। एक साल से दो साल से कम अवधि पर ब्याज 6.50% और दो साल से तीन साल से कम पर 6.65% हो गया है। सबसे चर्चा नई Sapta Nidhi-777 FD की है: 777 दिन की इस special FD पर सामान्य ग्राहक को 6.75%, senior citizens को 7.25% और super senior citizens को 7.35% ब्याज मिलेगा। 444 दिन की Amrit Vrishti FD पर भी दर बढ़कर 6.60% हो गई है। तीन साल से लंबी अवधि की दरों में बदलाव नहीं हुआ, यानी bank मध्यम अवधि के पैसे के लिए ज्यादा दे रहा है।\n\nPNB ने 18 दिसंबर 2026 से rates बदले। वहां 680 दिन की FD सबसे ऊंची है: सामान्य ग्राहक को 7.00% और senior citizens को 7.50% तक ब्याज मिल रहा है। Senior citizens को आमतौर पर सामान्य दर से अधिक मिलता है, इसलिए माता-पिता के नाम FD करने से पहले उनकी उम्र श्रेणी की दर जरूर जांचें।\n\n| Bank और FD | सामान्य दर | Senior दर |\n|---|---|---|\n| SBI Sapta Nidhi-777 (777 दिन) | 6.75% | 7.25% |\n| SBI 1 से 2 साल से कम | 6.50% | 7.00% |\n| SBI Amrit Vrishti (444 दिन) | 6.60% | 7.10% |\n| PNB 680 दिन | 7.00% | 7.50% |\n\nऊपर की senior दरें संबंधित bank की घोषित दरों पर आधारित हैं; booking से पहले bank की ताजा rate sheet जरूर देखें, क्योंकि rates कभी भी बदल सकते हैं।\n\n## ₹5 lakh पर कितना मिलेगा\n\nमान लीजिए आप SBI की 777 दिन वाली FD में ₹5 lakh रखते हैं। 6.75% दर पर maturity पर करीब ₹5,76,572 मिलेंगे, यानी ब्याज करीब ₹76,572 होगा। Senior citizen के लिए यही रकम 7.25% पर और अधिक देगी। लेकिन एक बात ध्यान रखें: 777 दिन यानी दो साल से कुछ अधिक समय पैसा बंद रहेगा। बीच में तोड़ने पर premature withdrawal penalty लगती है, इसलिए emergency fund FD में न डालें। अपनी रकम और अवधि के हिसाब से [FD Calculator](/calculators/fd-calculator/) और post office विकल्प के लिए [Post Office FD Calculator](/calculators/post-office-fd-calculator/) से तुलना करें।\n\n## पुरानी FD तोड़कर नई करना सही है क्या\n\nनए rates सिर्फ नई FD और renewal पर लागू होते हैं; चल रही FD की दर नहीं बदलती। पुरानी FD तोड़कर नई ऊंची दर पर जाना तभी फायदेमंद है जब बची अवधि लंबी हो और दर का अंतर penalty से अधिक कमा दे। छोटी बची अवधि में penalty अक्सर फायदा खा जाती है। Laddering यानी अलग-अलग maturity की FD बनाना भी अच्छा तरीका है, ताकि हर साल कुछ पैसा उपलब्ध होता रहे और ऊंची दर का लाभ भी मिले। महंगाई के असर को समझने के लिए [Inflation Calculator](/calculators/inflation-calculator/) देखें, क्योंकि असली कमाई ब्याज में से महंगाई घटाकर ही पता चलती है। FD ब्याज पर tax भी लगता है, इसलिए slab के हिसाब से post-tax return जरूर निकालें।\n\nदर बढ़ने का एक और पहलू है: जो लोग हर महीने ब्याज चाहते हैं, जैसे retired माता-पिता, उनके लिए monthly payout विकल्प की प्रभावी दर थोड़ी अलग होती है, क्योंकि ब्याज जल्दी मिल जाता है। Cumulative FD में ब्याज जुड़ता रहता है और maturity पर एक साथ मिलता है, इसलिए कुल रकम अधिक दिखती है। दोनों में से चुनाव जरूरत से करें, सिर्फ बड़ी संख्या देखकर नहीं। अगर घर का मासिक खर्च FD ब्याज से चलता है तो monthly विकल्प सही है, और लक्ष्य के लिए बचत है तो cumulative बेहतर रहेगा। Bank में यह विकल्प booking के समय ही तय होता है, बाद में बदलना मुश्किल होता है।\n\n## FD booking से पहले checklist\n\n- Bank की ताजा rate sheet पर अपनी अवधि की दर पुष्टि करें।\n- Senior या super senior दर लागू हो तो उसका लाभ लें।\n- Emergency पैसा अलग रखें, लंबी FD में न फंसाएं।\n- Premature withdrawal penalty की शर्त पढ़ें।\n- Nominee और maturity instruction सही भरें।\n- Tax के बाद की असली कमाई निकालकर तुलना करें।\n\n## अक्सर पूछे जाने वाले सवाल\n\n### FD rates क्यों बढ़े हैं?\nRBI ने repo rate 6.00% किया, जिसके बाद 17 banks ने दिसंबर में FD rates बढ़ाए।\n\n### SBI की सबसे ऊंची FD दर क्या है?\n777 दिन की Sapta Nidhi FD पर सामान्य ग्राहक को 6.75% और senior citizens को 7.25% मिल रहा है।\n\n### PNB में senior citizens को कितना मिलेगा?\n680 दिन की FD पर senior citizens को 7.50% तक ब्याज घोषित है।\n\n### क्या मेरी चल रही FD की दर भी बढ़ जाएगी?\nनहीं, नए rates नई FD और renewal पर लागू होते हैं; चल रही FD की दर तय रहती है।\n\nयह जानकारी general information है और not investment advice है। Booking से पहले अपने bank की ताजा दर और शर्तें जरूर पुष्टि करें।",
+    "image": "/images/guides/fd-rates-december-2026-sbi-pnb-hindi-guide.svg",
+    "image_alt": "Bank FD certificate और बढ़ता ब्याज दिखाती तस्वीर",
+    "og_title": "FD byaj badha: SBI 777 din 6.75%, PNB senior 7.50%",
+    "language": "hi-IN",
+    "faqs": [
+      {
+        "a": "RBI ने repo rate 6.00% किया, जिसके बाद 17 banks ने दिसंबर में FD rates बढ़ाए।",
+        "q": "FD rates क्यों बढ़े हैं?"
+      },
+      {
+        "a": "777 दिन की Sapta Nidhi FD पर सामान्य ग्राहक को 6.75% और senior citizens को 7.25% मिल रहा है।",
+        "q": "SBI की सबसे ऊंची FD दर क्या है?"
+      },
+      {
+        "a": "680 दिन की FD पर senior citizens को 7.50% तक ब्याज घोषित है।",
+        "q": "PNB में senior citizens को कितना मिलेगा?"
+      },
+      {
+        "a": "नहीं, नए rates नई FD और renewal पर लागू होते हैं; चल रही FD की दर तय रहती है।",
+        "q": "क्या मेरी चल रही FD की दर भी बढ़ जाएगी?"
+      }
+    ],
+    "related": [
+      {
+        "href": "/calculators/fd-calculator/",
+        "label": "FD Calculator"
+      },
+      {
+        "href": "/calculators/post-office-fd-calculator/",
+        "label": "Post Office FD Calculator"
+      },
+      {
+        "href": "/calculators/inflation-calculator/",
+        "label": "Inflation Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-25T15:30:00+05:30",
+    "published_at": "2026-12-25T09:42:31.557Z",
+    "updated_at": "2026-12-25T09:42:31.557Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-25"
+    },
+    "generated_by": "Muse batch3 2026-12-25"
+  },
+  {
+    "slug": "kisan-credit-card-6-year-rules-2027-hindi-guide",
+    "title": "Kisan Credit Card अब 6 साल का: 1 जनवरी से limit कैसे तय होगी",
+    "meta_description": "1 जनवरी 2027 से Kisan Credit Card 6 साल की composite limit के साथ मिलेगा। ₹2 lakh तक बिना collateral और marginal किसान को ₹50,000 तक flexi limit समझें।",
+    "summary_answer": "1 जनवरी 2027 से sanction होने वाले Kisan Credit Card loan 6 साल की composite limit पर मिलेंगे। ₹2 lakh तक collateral नहीं लगेगा और marginal किसानों को ₹10,000 से ₹50,000 तक की flexi limit मिल सकेगी।",
+    "kind": "news-explainer",
+    "primary_keyword": "Kisan Credit Card new rules January 2027 Hindi",
+    "as_of": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13523&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "title": "Kisan Credit Card (KCC) Scheme Directions, 2026",
+        "published_at": "2026-06-19",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://ipbnews.in/kisan-credit-card-rules-1-january-2027/",
+        "publisher": "IPB News",
+        "title": "Kisan Credit Card Rules From 1 January 2027: What Changes",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kisanpe.com/schemes/kcc-loan-limit/",
+        "publisher": "KisanPe",
+        "title": "KCC Loan Limit 2027: Per Acre Amount and RBI Formula",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "body_markdown": "Kisan Credit Card किसानों के लिए फसल loan का सबसे जाना-पहचाना रास्ता है, लेकिन इसकी limit कैसे तय होती है, यह बहुत कम लोगों को साफ पता होता है। 1 जनवरी 2027 से RBI के नए KCC Directions लागू होंगे और card की अवधि, limit का formula और कुछ सुविधाएं बदल जाएंगी। अगर आप नया KCC लेने या renew कराने की सोच रहे हैं, तो यह बदलाव सीधे आपके काम का है।\n\n## 5 साल से 6 साल: composite limit क्या है\n\nRBI ने 19 जून 2026 को KCC Scheme Directions, 2026 जारी किए, जो 1 जनवरी 2027 से sanction होने वाले loans पर लागू होंगे। पहले card पांच साल का होता था, अब facility छह साल की होगी। Short-term crop limit और long-term investment limit मिलकर एक composite limit बनेगी, और छठे साल की short-term limit के साथ term loan जोड़कर card की अधिकतम सीमा तय होगी। Limit हर साल पिछले साल से 10% बढ़ने का प्रावधान रहेगा और रकम निकटतम हजार में round होगी। छोटी अवधि की फसल के लिए season 12 महीने और लंबी अवधि की फसल के लिए 18 महीने माना जाएगा।\n\nसबसे राहत वाली बात collateral पर है। कृषि और संबद्ध गतिविधियों के loan पर ₹2 lakh प्रति borrower तक collateral security और margin दोनों waived रहेंगे। फसल बिक्री के tie-up के साथ यह छूट ₹3 lakh तक जा सकती है। उससे ऊपर collateral bank की credit policy से तय होगा। Marginal किसानों के लिए ₹10,000 से ₹50,000 तक की flexi KCC limit रहेगी, जो जमीन की कीमत से नहीं, bank के आकलन से तय होगी। Owner cultivator के साथ tenant farmer, sharecropper, self-help group और joint liability group भी इस framework में आते हैं।\n\n| बिंदु | 1 जनवरी 2027 से नियम |\n|---|---|\n| Card अवधि | 6 साल की composite facility |\n| बिना collateral loan | ₹2 lakh तक, tie-up के साथ ₹3 lakh तक |\n| Marginal किसान flexi limit | ₹10,000 से ₹50,000 |\n| Limit में वार्षिक वृद्धि | 10% |\n| पुराना card | Maturity या renewal तक पुराने नियम |\n\n## Limit का formula उदाहरण से समझें\n\nBank पहले आपकी फसल का scale of finance देखता है, यानी प्रति hectare फसल लागत, जो जिला या राज्य समिति तय करती है। फिर उसमें फसल कटाई के बाद के खर्च और घरेलू जरूरत के लिए 10% और खेत के रखरखाव, मिट्टी जांच, मौसम सलाह और drone सेवा जैसी चीजों के लिए 20% जोड़ा जाता है। Insurance premium, अगर आप सहमत हों, अलग से जुड़ सकता है।\n\nमान लीजिए scale of finance ₹50,000 प्रति hectare है और आप 2 hectare बोते हैं। मूल रकम ₹1 lakh हुई। इसमें 10% यानी ₹10,000 और 20% यानी ₹20,000 जोड़ने पर पहले साल की limit ₹1,30,000 बनेगी, insurance premium अलग। यही limit अगले सालों में 10% बढ़ती जाएगी। ध्यान रहे, यह formula अधिकतम सीमा देता है; bank आपकी जमीन के कागज, फसल pattern और repayment record देखकर कम limit भी sanction कर सकता है। किस्त का बोझ समझने के लिए [EMI Calculator](/calculators/emi-calculator/) और बचत योजना के लिए [FD Calculator](/calculators/fd-calculator/) देखें।\n\n## पुराने card वालों के लिए क्या बदलेगा\n\nअगर आपका KCC 1 जनवरी 2027 से पहले sanction हुआ है, तो वह maturity या अगले renewal तक पुराने नियमों पर ही चलेगा; तारीख बदलते ही आपकी शर्तें नहीं बदलेंगी। Renewal के समय नए Directions लागू होंगे, इसलिए renewal से पहले bank से नई limit का हिसाब लिखित में मांगें। ब्याज दर और interest subvention अलग व्यवस्था है; सस्ती दर का लाभ समय पर repayment से जुड़ा होता है, इसलिए due date कभी न चूकें। फसल बीमा और loan दोनों के कागज साथ संभालकर रखें। खेती के साथ लंबी बचत की योजना के लिए [PPF Calculator](/calculators/ppf-calculator/) भी उपयोगी रहेगा।\n\n## Bank जाने से पहले checklist\n\n- जमीन के कागज और फसल का विवरण तैयार रखें।\n- अपने जिले का scale of finance bank से पूछें।\n- Limit का पूरा हिसाब: मूल रकम, 10%, 20% और premium अलग-अलग लें।\n- ₹2 lakh तक collateral न मांगने का नियम याद रखें।\n- Repayment due date और ब्याज दर लिखित में लें।\n- Renewal की तारीख calendar में नोट करें।\n\n## अक्सर पूछे जाने वाले सवाल\n\n### KCC अब कितने साल का होगा?\n1 जनवरी 2027 से sanction होने वाले loan पर facility 6 साल की composite limit के साथ मिलेगी।\n\n### बिना collateral कितना loan मिलेगा?\n₹2 lakh तक collateral और margin waived रहेगा, फसल बिक्री tie-up के साथ ₹3 lakh तक छूट संभव है।\n\n### Marginal किसान को कितनी limit मिल सकती है?\nBank के आकलन पर ₹10,000 से ₹50,000 तक की flexi KCC limit मिल सकती है।\n\n### मेरा पुराना card है, क्या नियम तुरंत बदल जाएंगे?\nनहीं, पुराना loan maturity या renewal तक पुराने नियमों पर चलेगा।\n\nयह जानकारी general information है और not financial advice है। Loan लेने से पहले अपने bank और RBI के आधिकारिक directions से शर्तें पुष्टि करें।",
+    "image": "/images/guides/kisan-credit-card-6-year-rules-2027-hindi-guide.svg",
+    "image_alt": "खेत के साथ Kisan Credit Card दिखाती तस्वीर",
+    "og_title": "Kisan Credit Card ab 6 saal ka: limit kaise tay hogi",
+    "language": "hi-IN",
+    "faqs": [
+      {
+        "a": "1 जनवरी 2027 से sanction होने वाले loan पर facility 6 साल की composite limit के साथ मिलेगी।",
+        "q": "KCC अब कितने साल का होगा?"
+      },
+      {
+        "a": "₹2 lakh तक collateral और margin waived रहेगा, फसल बिक्री tie-up के साथ ₹3 lakh तक छूट संभव है।",
+        "q": "बिना collateral कितना loan मिलेगा?"
+      },
+      {
+        "a": "Bank के आकलन पर ₹10,000 से ₹50,000 तक की flexi KCC limit मिल सकती है।",
+        "q": "Marginal किसान को कितनी limit मिल सकती है?"
+      },
+      {
+        "a": "नहीं, पुराना loan maturity या renewal तक पुराने नियमों पर चलेगा।",
+        "q": "मेरा पुराना card है, क्या नियम तुरंत बदल जाएंगे?"
+      }
+    ],
+    "related": [
+      {
+        "href": "/calculators/emi-calculator/",
+        "label": "EMI Calculator"
+      },
+      {
+        "href": "/calculators/fd-calculator/",
+        "label": "FD Calculator"
+      },
+      {
+        "href": "/calculators/ppf-calculator/",
+        "label": "PPF Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-25T15:30:00+05:30",
+    "published_at": "2026-12-25T09:42:31.557Z",
+    "updated_at": "2026-12-25T09:42:31.557Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-25"
+    },
+    "generated_by": "Muse batch3 2026-12-25"
+  },
+  {
+    "slug": "loan-insurance-mis-selling-rbi-2027-hindi-guide",
+    "title": "Loan के साथ insurance थोपा गया? 1 जनवरी से bank नहीं कर पाएगा",
+    "meta_description": "1 जनवरी 2027 से bank loan की शर्त बनाकर insurance नहीं बेच सकेगा। बिना explicit consent premium जोड़ने पर पूरा refund मिलेगा, RBI नियम समझें।",
+    "summary_answer": "1 जनवरी 2027 से commercial bank loan या किसी product की शर्त बनाकर तीसरी कंपनी का insurance नहीं बेच सकेंगे। आपकी स्पष्ट सहमति के बिना premium loan में नहीं जुड़ेगा और mis-selling साबित होने पर पूरा पैसा वापस मिलेगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "loan insurance mis-selling RBI January 2027 Hindi",
+    "as_of": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.scripwise.co.in/blog/rbi-bundled-products-rule-banks-consent",
+        "publisher": "Scripwise",
+        "title": "RBI Rule: Banks Cannot Force Insurance With a Loan From 2027",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://allyoutools.in/blog/is-insurance-mandatory-for-personal-loan/",
+        "publisher": "AllYouTools",
+        "title": "Is Insurance Mandatory for Personal Loan? RBI Rule 2027",
+        "published_at": "2026-12-24",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rbi.org.in/",
+        "publisher": "Reserve Bank of India",
+        "title": "Reserve Bank of India official portal",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "body_markdown": "Home loan या personal loan लेते समय कई लोगों को सुनना पड़ता है — insurance लेना ही पड़ेगा, वरना loan approve नहीं होगा। फिर premium चुपचाप loan रकम में जुड़ जाता है और EMI बढ़ जाती है। 1 जनवरी 2027 से यह दबाव RBI के नए नियमों के खिलाफ होगा। Bank आपको product बेच सकता है, लेकिन शर्त बनाकर नहीं, और आपकी स्पष्ट सहमति के बिना बिल्कुल नहीं।\n\n## Compulsory bundling पर रोक\n\nRBI के Commercial Banks Responsible Business Conduct Second Amendment Directions, 2026, जो 15 जून 2026 को जारी हुए, 1 जनवरी 2027 से लागू होंगे। इनके अनुसार bank किसी loan या service को तीसरी कंपनी के product, जैसे insurance policy, खरीदने की शर्त से नहीं जोड़ सकता। इसे compulsory bundling कहा गया है और यह mis-selling की पांच श्रेणियों में से एक है। हां, अगर किसी loan के लिए सचमुच risk cover जरूरी है, तो bank cover मांग सकता है, लेकिन आप वह cover किसी भी insurer से खरीदने के लिए स्वतंत्र रहेंगे, सिर्फ bank के बताए insurer से नहीं। स्वैच्छिक package और मुफ्त add-on इस रोक से बाहर हैं।\n\nदूसरी बड़ी सुरक्षा explicit consent है। Bank कोई product तभी बेच सकेगा जब आपने स्पष्ट, जानकारी के साथ और बिना संदेह के सहमति दी हो — signed declaration, OTP approval, recorded confirmation या agreement में अलग consent section के जरिए। App या website पर पहले से tick किया हुआ consent नहीं चलेगा; screen पर default विकल्प No या I do not agree होना चाहिए। आपकी सहमति के बिना sanctioned loan से किसी product का premium भी नहीं काटा जा सकेगा। Bank को consent का record contract खत्म होने के एक साल बाद तक रखना होगा।\n\n| स्थिति | 1 जनवरी 2027 से नियम |\n|---|---|\n| Insurance के बिना loan नहीं | यह शर्त लगाना प्रतिबंधित |\n| Cover सचमुच जरूरी हो | किसी भी insurer से खरीद सकते हैं |\n| Premium loan में जोड़ना | सिर्फ explicit consent से |\n| Pre-ticked consent box | नहीं चलेगा, default No रहेगा |\n| Mis-selling साबित हो | पूरा पैसा refund और नुकसान की भरपाई |\n\n## उदाहरण: premium जुड़ने से EMI कैसे बढ़ती है\n\nमान लीजिए आपने ₹40 lakh का home loan लिया और बिना पूछे ₹60,000 का insurance premium उसमें जोड़ दिया गया। अब आपका loan ₹40,60,000 हो गया और आप उस premium पर भी सालों तक ब्याज चुकाएंगे। यानी बीमा की कीमत सिर्फ premium नहीं, उस पर लगा ब्याज भी है। नए नियम में ऐसा जोड़ आपकी explicit consent के बिना नहीं हो सकेगा। Loan लेने से पहले [Home Loan Calculator](/calculators/home-loan-calculator/) और [EMI Calculator](/calculators/emi-calculator/) से सिर्फ loan रकम और premium जुड़ी रकम, दोनों की EMI अलग-अलग निकालकर देखें।\n\nयह भी समझें कि नियम insurance को बेकार नहीं कहता। कमाने वाले सदस्य पर term cover या property insurance कई परिवारों के लिए सचमुच उपयोगी हो सकता है। फर्क सिर्फ इतना है कि फैसला आपका होगा, कीमत और शर्तें सामने रखकर, और तुलना करके खरीदने की आजादी के साथ। Product आपकी उम्र, आय और risk क्षमता के हिसाब से उपयुक्त न हो तो consent के बावजूद वह mis-selling माना जा सकता है।\n\n## अगर policy थोप दी गई हो तो क्या करें\n\nपहले policy का free-look period जांचें, जिसमें आप policy लौटाकर premium वापस पा सकते हैं। Signed agreement मिलने के 30 दिनों के भीतर bank को लिखित शिकायत करें कि product compulsory बताकर बेचा गया या consent के बिना जोड़ा गया। जहां product के regulator ने अलग समय तय किया है, वहां वही समय लागू होगा। Mis-selling साबित होने पर bank को पूरी रकम refund करनी होगी, sale रद्द करनी होगी और अपनी board-approved policy के अनुसार नुकसान की भरपाई करनी होगी। Bank जवाब न दे तो RBI Ombudsman में शिकायत का रास्ता खुला है। अपनी सुरक्षा जरूरत का अंदाजा लगाने के लिए [Retirement Calculator](/calculators/retirement-calculator/) से परिवार के लक्ष्य भी देख सकते हैं।\n\n## Loan sign करने से पहले checklist\n\n- पूछें: क्या यह insurance loan की शर्त है? जवाब लिखित में लें।\n- Premium, अवधि, lock-in और exit charge अलग से समझें।\n- Consent देने से पहले key features वाला दस्तावेज पढ़ें।\n- Cover जरूरी हो तो दो-तीन insurer से कीमत तुलना करें।\n- Sanction letter में loan रकम और premium अलग-अलग जांचें।\n- थोपा गया लगे तो 30 दिनों के भीतर लिखित शिकायत करें।\n\n## अक्सर पूछे जाने वाले सवाल\n\n### क्या personal loan के लिए insurance अनिवार्य है?\nनहीं, कोई RBI नियम personal loan के लिए insurance अनिवार्य नहीं करता और 1 जनवरी 2027 से bank इसे loan की शर्त भी नहीं बना सकेगा।\n\n### Cover जरूरी हो तो क्या bank के insurer से ही लेना होगा?\nनहीं, risk cover जरूरी होने पर भी आप किसी भी provider से वह cover खरीद सकते हैं।\n\n### Premium मेरी सहमति के बिना loan में जुड़ गया तो?\nयह mis-selling में आएगा; 30 दिनों के भीतर शिकायत करें, साबित होने पर पूरा refund मिलेगा।\n\n### क्या यह नियम सभी banks पर लागू है?\nयह set commercial banks के लिए है; अन्य श्रेणियों के लिए RBI ने समान उद्देश्य के अलग directions जारी किए हैं।\n\nयह जानकारी general information है और not financial advice है। अपने loan agreement और RBI के आधिकारिक directions को अंतिम आधार मानें।",
+    "image": "/images/guides/loan-insurance-mis-selling-rbi-2027-hindi-guide.svg",
+    "image_alt": "Loan दस्तावेज के साथ insurance policy दिखाती तस्वीर",
+    "og_title": "Loan ke saath insurance thopa? Naya RBI niyam",
+    "language": "hi-IN",
+    "faqs": [
+      {
+        "a": "नहीं, कोई RBI नियम personal loan के लिए insurance अनिवार्य नहीं करता और 1 जनवरी 2027 से bank इसे loan की शर्त भी नहीं बना सकेगा।",
+        "q": "क्या personal loan के लिए insurance अनिवार्य है?"
+      },
+      {
+        "a": "नहीं, risk cover जरूरी होने पर भी आप किसी भी provider से वह cover खरीद सकते हैं।",
+        "q": "Cover जरूरी हो तो क्या bank के insurer से ही लेना होगा?"
+      },
+      {
+        "a": "यह mis-selling में आएगा; 30 दिनों के भीतर शिकायत करें, साबित होने पर पूरा refund मिलेगा।",
+        "q": "Premium मेरी सहमति के बिना loan में जुड़ गया तो?"
+      },
+      {
+        "a": "यह set commercial banks के लिए है; अन्य श्रेणियों के लिए RBI ने समान उद्देश्य के अलग directions जारी किए हैं।",
+        "q": "क्या यह नियम सभी banks पर लागू है?"
+      }
+    ],
+    "related": [
+      {
+        "href": "/calculators/home-loan-calculator/",
+        "label": "Home Loan Calculator"
+      },
+      {
+        "href": "/calculators/emi-calculator/",
+        "label": "EMI Calculator"
+      },
+      {
+        "href": "/calculators/retirement-calculator/",
+        "label": "Retirement Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-25T15:30:00+05:30",
+    "published_at": "2026-12-25T09:42:31.557Z",
+    "updated_at": "2026-12-25T09:42:31.557Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-25"
+    },
+    "generated_by": "Muse batch3 2026-12-25"
+  },
+  {
+    "slug": "recovery-agent-rules-january-2027-hindi-guide",
+    "title": "रात 9 बजे recovery agent का call? 1 जनवरी से आपके अधिकार",
+    "meta_description": "1 जनवरी 2027 से recovery agent सिर्फ सुबह 8 से शाम 7 बजे तक call या visit कर सकेगा। गलत phone lock पर ₹250 प्रति घंटा मुआवजा मिलेगा, नियम समझें।",
+    "summary_answer": "1 जनवरी 2027 से bank और NBFC के recovery agent सिर्फ सुबह 8 बजे से शाम 7 बजे के बीच call या visit कर सकेंगे, वह भी पहले agency की जानकारी देकर। EMI पर लिए phone को गलत तरीके से lock रखने पर ₹250 प्रति घंटा मुआवजा मिलेगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "recovery agent rules January 2027 Hindi RBI",
+    "as_of": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-issues-stricter-loan-recovery-rules-to-protect-borrowers-from-harassment/article71314102.ece?utm_source=non-amp&utm_medium=quickdiscovery&utm_campaign=article",
+        "publisher": "The Hindu BusinessLine",
+        "title": "RBI issues stricter loan recovery rules, caps borrower contact hours from January 2027",
+        "published_at": "2026-08-06",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://emidesk.com/news/2026/12/rbi-loan-recovery-agent-rules-2027",
+        "publisher": "EMI Desk",
+        "title": "Loan recovery agent rules 2027: calling hours, phone locks",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rbi.org.in/",
+        "publisher": "Reserve Bank of India",
+        "title": "Reserve Bank of India official portal",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "body_markdown": "EMI छूट गई तो रात को अजनबी number से call, रिश्तेदारों को फोन, घर पर बिना बताए visit — यह डर बहुत से borrowers ने झेला है। 1 जनवरी 2027 से इस व्यवहार पर RBI का नया और सख्त rulebook लागू होगा। कर्ज चुकाना आपकी जिम्मेदारी बनी रहेगी, लेकिन वसूली का तरीका अब समय, पहचान और रिकॉर्ड के नियमों में बंधेगा। अगर आपके पास home loan, personal loan, credit card dues या EMI पर phone है, तो यह guide आपके काम की है।\n\n## सुबह 8 से शाम 7: call और visit की सीमा\n\nRBI के Responsible Business Conduct Amendment Directions, जो 6 अगस्त 2026 को जारी हुए, 1 जनवरी 2027 से लागू होंगे। इनके तहत bank और NBFC के कर्मचारी या recovery agent borrower या guarantor को सिर्फ सुबह 8 बजे से शाम 7 बजे के बीच call कर सकेंगे या घर आ सकेंगे। इस समय के बाहर संपर्क तभी होगा जब आप खुद स्पष्ट रूप से किसी और समय के लिए कहें। परिवार में शोक या medical emergency जैसे अनुचित अवसरों पर call या visit से बचने का भी निर्देश है। गाली-गलौज, धमकी, social media पर आपकी photo, video या personal details डालना और सार्वजनिक रूप से अपमान करना प्रतिबंधित व्यवहार में शामिल है।\n\nपहली visit से पहले lender को recovery agency की जानकारी कम से कम एक दिन पहले देनी होगी। Agent के पास identity card और lender का authorization letter होना चाहिए, और lender को अपनी website पर recovery agencies की सूची रखनी होगी। Recovery calls record होंगी और recording छह महीने तक रखी जाएगी, इसलिए शिकायत करनी हो तो देर न करें। आपके dues की चर्चा सिर्फ आपसे या guarantor से हो सकती है, पड़ोसी या रिश्तेदार से नहीं।\n\n| नियम | 1 जनवरी 2027 से क्या होगा |\n|---|---|\n| Call और visit का समय | सिर्फ सुबह 8 बजे से शाम 7 बजे तक |\n| पहली visit | Agency की जानकारी कम से कम एक दिन पहले |\n| Call recording | Record होगी, छह महीने तक सुरक्षित |\n| गलत phone lock | ₹250 प्रति घंटा मुआवजा, loan रकम तक सीमित |\n| Agent की पहचान | ID card और lender का authorization letter जरूरी |\n\n## EMI वाला phone lock: सबसे बड़ा बदलाव\n\nकई लोग phone EMI पर लेते हैं और किस्त छूटने पर lender phone की सुविधाएं remotely बंद कर देता है। नए नियमों में यह lock सिर्फ उसी device पर लग सकेगा जो उसी loan से खरीदा गया हो और loan agreement में इसका स्पष्ट उल्लेख हो, साथ ही आपको पहले notice मिला हो। Dues चुकाने के बाद restriction एक घंटे के भीतर हटानी होगी। अगर lender की गलती से lock गलत लगा या देर से हटा, तो हर घंटे के लिए ₹250 मुआवजा मिलेगा, हालांकि कुल मुआवजा disbursed loan रकम से अधिक नहीं होगा।\n\nमान लीजिए आपने ₹15,000 का phone loan लिया और dues चुकाने के बाद भी phone 4 घंटे अतिरिक्त lock रहा। तब मुआवजा 4 × ₹250 = ₹1,000 बनेगा। अगर delay पूरे 24 घंटे का हो जाए तो रकम ₹6,000 तक पहुंच सकती है, जो ₹15,000 की सीमा के भीतर है। ध्यान रहे, यह मुआवजा तभी मिलेगा जब delay lender की वजह से हो, इसलिए payment receipt और lock हटने का समय संभालकर रखें। अपनी EMI का बोझ पहले से समझने के लिए [EMI Calculator](/calculators/emi-calculator/) और card dues के लिए [Credit Card EMI Calculator](/calculators/credit-card-emi-calculator/) उपयोगी रहेगा।\n\n## शिकायत कहां और कैसे करें\n\nसबसे पहले lender के grievance officer को लिखित शिकायत भेजें; recovery message में उनका नाम और संपर्क जानकारी होनी चाहिए। Call का समय, number, agent का नाम और कही गई बातें नोट करें। अगर lender समाधान न दे तो RBI Ombudsman में शिकायत की जा सकती है, जो एक मुफ्त व्यवस्था है। Recording छह महीने तक रहती है, इसलिए सबूत ताजा रहते शिकायत करना बेहतर है। साथ ही यह भी याद रखें कि नियम वसूली के तरीके पर हैं, dues माफ नहीं करते। EMI छूटने पर late fee, ब्याज और credit score पर असर पहले की तरह पड़ सकता है, इसलिए lender से restructuring या नई तारीख पर बात करना अक्सर agent से बचने से बेहतर होता है। अपने खर्च और किस्त का संतुलन देखने के लिए [Compound Interest Calculator](/calculators/compound-interest-calculator/) भी मदद करेगा।\n\n## आपकी checklist\n\n- रात या सुबह जल्दी आए recovery call का समय और number नोट करें।\n- Visit पर agent से ID card और authorization letter मांगें।\n- Agency का नाम lender की website सूची से मिलाएं।\n- Dues चुकाएं तो receipt और phone unlock का समय संभालें।\n- गलत lock पर ₹250 प्रति घंटा मुआवजे की लिखित मांग करें।\n- जवाब न मिले तो RBI Ombudsman में शिकायत दर्ज करें।\n\n## अक्सर पूछे जाने वाले सवाल\n\n### क्या recovery agent रात 9 बजे call कर सकता है?\nनहीं, 1 जनवरी 2027 से call और visit सिर्फ सुबह 8 बजे से शाम 7 बजे के बीच होंगे, जब तक आप खुद किसी और समय के लिए न कहें।\n\n### क्या agent मेरे रिश्तेदारों को dues बता सकता है?\nनहीं, dues की चर्चा सिर्फ borrower या guarantor से हो सकती है और personal details का दुरुपयोग प्रतिबंधित है।\n\n### Phone गलत lock हो जाए तो कितना मुआवजा मिलेगा?\nLender की गलती से हुए हर घंटे के delay पर ₹250 मिलेगा, कुल मुआवजा loan रकम तक सीमित रहेगा।\n\n### क्या नए नियम से मेरी EMI माफ हो जाएगी?\nनहीं, dues और ब्याज पहले की तरह देय रहेंगे; बदलाव सिर्फ वसूली के तरीके और आपके अधिकारों में है।\n\nयह जानकारी general information है और not legal advice है। अपने loan agreement और RBI के आधिकारिक directions को अंतिम आधार मानें।",
+    "image": "/images/guides/recovery-agent-rules-january-2027-hindi-guide.svg",
+    "image_alt": "घड़ी के साथ recovery agent की call का समय दिखाती तस्वीर",
+    "og_title": "Recovery agent call sirf 8 se 7: naye adhikar",
+    "language": "hi-IN",
+    "faqs": [
+      {
+        "a": "नहीं, 1 जनवरी 2027 से call और visit सिर्फ सुबह 8 बजे से शाम 7 बजे के बीच होंगे, जब तक आप खुद किसी और समय के लिए न कहें।",
+        "q": "क्या recovery agent रात 9 बजे call कर सकता है?"
+      },
+      {
+        "a": "नहीं, dues की चर्चा सिर्फ borrower या guarantor से हो सकती है और personal details का दुरुपयोग प्रतिबंधित है।",
+        "q": "क्या agent मेरे रिश्तेदारों को dues बता सकता है?"
+      },
+      {
+        "a": "Lender की गलती से हुए हर घंटे के delay पर ₹250 मिलेगा, कुल मुआवजा loan रकम तक सीमित रहेगा।",
+        "q": "Phone गलत lock हो जाए तो कितना मुआवजा मिलेगा?"
+      },
+      {
+        "a": "नहीं, dues और ब्याज पहले की तरह देय रहेंगे; बदलाव सिर्फ वसूली के तरीके और आपके अधिकारों में है।",
+        "q": "क्या नए नियम से मेरी EMI माफ हो जाएगी?"
+      }
+    ],
+    "related": [
+      {
+        "href": "/calculators/emi-calculator/",
+        "label": "EMI Calculator"
+      },
+      {
+        "href": "/calculators/credit-card-emi-calculator/",
+        "label": "Credit Card EMI Calculator"
+      },
+      {
+        "href": "/calculators/compound-interest-calculator/",
+        "label": "Compound Interest Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-25T15:30:00+05:30",
+    "published_at": "2026-12-25T09:42:31.557Z",
+    "updated_at": "2026-12-25T09:42:31.557Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-25"
+    },
+    "generated_by": "Muse batch3 2026-12-25"
+  },
+  {
+    "slug": "revised-itr-fee-january-2027-hindi-guide",
+    "title": "ITR की गलती सुधारना जनवरी से महंगा: ₹1,000 या ₹5,000 fee",
+    "meta_description": "31 दिसंबर 2026 तक revised ITR मुफ्त है, 1 जनवरी 2027 से section 234-I के तहत ₹1,000 या ₹5,000 fee लगेगी। आखिरी तारीख 31 मार्च 2027 है, नियम समझें।",
+    "summary_answer": "AY 2026-27 का return 31 दिसंबर 2026 तक मुफ्त में revise हो सकता है। 1 जनवरी से 31 मार्च 2027 के बीच revise करने पर कुल आय ₹5 lakh तक हो तो ₹1,000 और उससे अधिक हो तो ₹5,000 fee लगेगी।",
+    "kind": "news-explainer",
+    "primary_keyword": "revised ITR fee January 2027 234-I Hindi",
+    "as_of": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://taxguru.in/income-tax/ay-2026-27-return-correction-window-belated-return-deadline-section-234-fee-31-december-2026.html",
+        "publisher": "TaxGuru",
+        "title": "AY 2026-27 Return Correction Window and Section 234-I Fee",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kyatax.com/blog-revised-itr-ay-2026-27-31-march-2027-section-234-i-fee.html",
+        "publisher": "KyaTax",
+        "title": "Revised ITR for AY 2026-27: 31 March 2027 Window and Section 234-I Fee",
+        "published_at": "2026-12-13",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.incometax.gov.in/",
+        "publisher": "Income Tax Department",
+        "title": "Income Tax Department official portal",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "body_markdown": "Return file करने के बाद याद आया कि bank interest छूट गया, या deduction गलत भर दिया? इस साल गलती सुधारने की खिड़की लंबी है, लेकिन जनवरी से उसकी कीमत लगेगी। AY 2026-27, यानी FY 2025-26 की आय के return को अब 31 मार्च 2027 तक revise किया जा सकता है, पर 31 दिसंबर 2026 के बाद हर revision पर नई fee देनी होगी। अगर गलती पता है, तो दिसंबर में सुधारना सीधा पैसा बचाएगा।\n\n## नया नियम: समय बढ़ा, पर fee आई\n\nFinance Act, 2026 ने section 139(5) बदलकर revised return की आखिरी तारीख assessment year के अंत, यानी AY 2026-27 के लिए 31 मार्च 2027, तक बढ़ा दी है, बशर्ते assessment उससे पहले पूरा न हो गया हो। साथ ही नया section 234-I आया है: 31 दिसंबर 2026 के बाद file हुए revised return पर fee लगेगी। कुल आय ₹5 lakh तक हो तो fee ₹1,000 और कुल आय उससे अधिक हो तो ₹5,000 होगी। यह fee गलती के आकार पर नहीं, आपकी कुल आय पर तय होती है। ध्यान रहे, यह belated return की section 234F late fee से अलग है; दोनों का अपना स्थान है।\n\n| Revised return कब file किया | Fee |\n|---|---|\n| 31 दिसंबर 2026 तक | कोई fee नहीं |\n| 1 जनवरी से 31 मार्च 2027, आय ₹5 lakh तक | ₹1,000 |\n| 1 जनवरी से 31 मार्च 2027, आय ₹5 lakh से अधिक | ₹5,000 |\n| 31 मार्च 2027 के बाद | Revised return संभव नहीं |\n\n## उदाहरण से समझें\n\nमान लीजिए आपकी कुल आय ₹8 lakh है और आप ₹20,000 का bank interest जोड़ना भूल गए। अगर आप 28 दिसंबर 2026 को return revise करते हैं, तो अतिरिक्त tax और लागू ब्याज के अलावा कोई revision fee नहीं लगेगी। वही काम 15 जनवरी 2027 को करें तो section 234-I की ₹5,000 fee अलग से जुड़ जाएगी, क्योंकि आपकी आय ₹5 lakh से अधिक है। दूसरी ओर कुल आय ₹4 lakh वाले व्यक्ति को जनवरी में revise करने पर ₹1,000 fee देनी होगी। यानी एक ही गलती, सिर्फ तारीख बदलने से, हजारों रुपये महंगी हो सकती है। अपना tax पहले से जांचने के लिए [Income Tax Calculator](/calculators/income-tax-calculator/) और regime तुलना के लिए [Income Tax Regime Comparison Calculator](/calculators/income-tax-regime-comparison-calculator/) देखें।\n\n## Belated और revised में भ्रम न रखें\n\nअगर आपने return file ही नहीं किया है, तो वह belated return है और उसकी आखिरी तारीख 31 दिसंबर 2026 ही है; जनवरी में वह रास्ता बंद हो जाएगा। Revised return सिर्फ उनके लिए है जिनका valid return पहले से file है और उसमें कोई omission या गलत statement है। इसलिए दिसंबर के बचे दिनों में दो काम अलग-अलग जांचें: return file हुआ है या नहीं, और file हुए return में कोई गलती तो नहीं। Annual Information Statement, Form 26AS, bank interest certificate और capital gains statement से return के आंकड़े मिलाना सबसे आसान तरीका है। Advance tax की स्थिति भी साथ में देख लें, उसके लिए [Advance Tax Calculator](/calculators/advance-tax-calculator/) उपयोगी है।\n\nएक और बात जो लोग भूल जाते हैं: revised return file करना ही काफी नहीं है, उसे e-verify भी करना होता है, वरना return अधूरा माना जा सकता है। अगर revision से refund बढ़ता है या नया refund बनता है, तो bank account pre-validated होना चाहिए ताकि रकम सीधे खाते में आए। जिन लोगों ने original return में गलत bank details या गलत regime चुन लिया था, उनके लिए भी यही revision का रास्ता है। इसलिए दिसंबर के बचे दिनों में सिर्फ आंकड़े नहीं, bank details, PAN-Aadhaar स्थिति और verification भी एक साथ जांच लें। छोटी सी जांच आज आपको जनवरी की fee और बाद की दौड़-धूप दोनों से बचा सकती है।\n\n## दिसंबर खत्म होने से पहले checklist\n\n- Portal पर AY 2026-27 return की filing और verification स्थिति देखें।\n- AIS और Form 26AS से आय के हर source का मिलान करें।\n- Bank interest, dividend और capital gains छूटे तो नोट करें।\n- गलती मिले तो 31 दिसंबर 2026 से पहले revise करें।\n- Revised return को e-verify करना न भूलें।\n- Acknowledgement संभालकर रखें।\n\n## अक्सर पूछे जाने वाले सवाल\n\n### Revised return की आखिरी तारीख क्या है?\nAY 2026-27 के लिए 31 मार्च 2027, या assessment पूरा होने की तारीख, जो पहले हो।\n\n### जनवरी में revise करने पर fee कितनी लगेगी?\nकुल आय ₹5 lakh तक हो तो ₹1,000 और उससे अधिक हो तो ₹5,000, section 234-I के तहत।\n\n### क्या यह fee belated return पर भी लगती है?\nनहीं, belated return की late fee section 234F में है और उसकी आखिरी तारीख 31 दिसंबर 2026 है।\n\n### Fee गलती के आकार से तय होती है क्या?\nनहीं, fee आपकी कुल आय से तय होती है, सुधार की रकम से नहीं।\n\nयह जानकारी general information है और not tax advice है। Filing से पहले incometax.gov.in पर आधिकारिक जानकारी या अपने tax professional से पुष्टि करें।",
+    "image": "/images/guides/revised-itr-fee-january-2027-hindi-guide.svg",
+    "image_alt": "Calendar के साथ income tax return सुधारने की तारीख दिखाती तस्वीर",
+    "og_title": "ITR sudharna January se mehnga: 1000 ya 5000 fee",
+    "language": "hi-IN",
+    "faqs": [
+      {
+        "a": "AY 2026-27 के लिए 31 मार्च 2027, या assessment पूरा होने की तारीख, जो पहले हो।",
+        "q": "Revised return की आखिरी तारीख क्या है?"
+      },
+      {
+        "a": "कुल आय ₹5 lakh तक हो तो ₹1,000 और उससे अधिक हो तो ₹5,000, section 234-I के तहत।",
+        "q": "जनवरी में revise करने पर fee कितनी लगेगी?"
+      },
+      {
+        "a": "नहीं, belated return की late fee section 234F में है और उसकी आखिरी तारीख 31 दिसंबर 2026 है।",
+        "q": "क्या यह fee belated return पर भी लगती है?"
+      },
+      {
+        "a": "नहीं, fee आपकी कुल आय से तय होती है, सुधार की रकम से नहीं।",
+        "q": "Fee गलती के आकार से तय होती है क्या?"
+      }
+    ],
+    "related": [
+      {
+        "href": "/calculators/income-tax-calculator/",
+        "label": "Income Tax Calculator"
+      },
+      {
+        "href": "/calculators/income-tax-regime-comparison-calculator/",
+        "label": "Income Tax Regime Comparison Calculator"
+      },
+      {
+        "href": "/calculators/advance-tax-calculator/",
+        "label": "Advance Tax Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-25T15:30:00+05:30",
+    "published_at": "2026-12-25T09:42:31.557Z",
+    "updated_at": "2026-12-25T09:42:31.557Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-25"
+    },
+    "generated_by": "Muse batch3 2026-12-25"
+  },
+  {
+    "slug": "sebi-3-nominees-demat-mutual-fund-hindi-guide",
+    "title": "Demat और mutual fund में अब 3 nominee: साल खत्म होने से पहले जांचें",
+    "meta_description": "SEBI के नियमों से demat account और mutual fund folio में अब अधिकतम 3 nominee रख सकते हैं। हिस्सा न लिखें तो बराबर बंटेगा, नया नियम समझें।",
+    "summary_answer": "SEBI के 1 सितंबर 2026 से लागू नियमों के तहत demat account और mutual fund folio में अधिकतम 3 nominee रख सकते हैं। प्रतिशत हिस्सा न लिखें तो संपत्ति बराबर बंटेगी और नया single account खोलने पर nominee या opt-out जरूरी है।",
+    "kind": "news-explainer",
+    "primary_keyword": "SEBI 3 nominees demat mutual fund Hindi",
+    "as_of": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://mfgenie.ai/blog/mutual-fund-nomination-rules",
+        "publisher": "MFGenie",
+        "title": "Mutual Fund Nomination: How to Add, Change or Opt Out",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.hemnxt.com/blog/nomination-in-a-demat-account-how-it-works",
+        "publisher": "Hemnxt",
+        "title": "Nomination in a demat account: how it works",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.sebi.gov.in/",
+        "publisher": "Securities and Exchange Board of India",
+        "title": "SEBI official portal",
+        "published_at": null,
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "body_markdown": "शादी हुई, बच्चा हुआ, या माता-पिता का देहांत हो गया — जीवन बदलता है, लेकिन demat account और mutual fund folio में nominee का नाम अक्सर सालों पुराना रह जाता है। साल खत्म होने से पहले यह छोटा सा काम जांचना सबसे जरूरी financial सफाई है। SEBI के नए नियमों के बाद अब आप एक account में अधिकतम 3 nominee रख सकते हैं और उनका हिस्सा भी तय कर सकते हैं।\n\n## नया नियम क्या कहता है\n\nSEBI का 29 मई 2026 का circular, जो 1 सितंबर 2026 से लागू है, demat accounts और mutual fund folios दोनों के nomination नियम एक साथ तय करता है। इसके तहत आप अधिकतम 3 nominee दे सकते हैं। अगर आप हर nominee का प्रतिशत हिस्सा लिखते हैं तो संपत्ति उसी अनुपात में बंटेगी; हिस्सा न लिखें तो सभी nominee बराबर के हकदार होंगे और बचा हुआ छोटा हिस्सा पहले nominee को जाएगा। 1 सितंबर 2026 के बाद खुले single-holder account या folio में nominee देना जरूरी है, या फिर आपको औपचारिक opt-out declaration देना होगा। Joint account में nomination वैकल्पिक है।\n\nNominee के लिए सिर्फ नाम और आपसे संबंध देना अनिवार्य है; nominee नाबालिग हो तो जन्मतिथि भी चाहिए। Nomination online OTP या e-sign से, या कागजी form पर signature करके दिया जा सकता है। आप nominee कभी भी बदल या रद्द कर सकते हैं; हर नया nomination पुराने को बदल देता है और आपको acknowledgement मिलता है। ध्यान रहे, हर demat account और हर mutual fund folio का nomination अलग होता है, इसलिए एक जगह बदलने से बाकी जगह अपने आप नहीं बदलेगा।\n\n| बिंदु | नियम |\n|---|---|\n| अधिकतम nominee | 3 |\n| हिस्सा न लिखें तो | बराबर बंटवारा |\n| नया single account | Nominee या opt-out जरूरी |\n| Joint account | Nomination वैकल्पिक |\n| Nominee बदलना | कभी भी, नया पुराने को बदलेगा |\n\n## उदाहरण: हिस्सा कैसे बंटेगा\n\nमान लीजिए आपके mutual fund folio की कीमत ₹10 lakh है और आपने तीन nominee को 50%, 30% और 20% हिस्सा दिया है। आपके बाद पहले nominee को ₹5 lakh, दूसरे को ₹3 lakh और तीसरे को ₹2 lakh मूल्य की units मिलेंगी। अगर आपने प्रतिशत लिखा ही नहीं होता, तो तीनों को बराबर हिस्सा मिलता। इसलिए परिवार की स्थिति के हिसाब से प्रतिशत लिखना अक्सर ज्यादा साफ रहता है। अपनी SIP का लक्ष्य देखते समय [SIP Calculator](/calculators/sip-calculator/) और कुल return के लिए [Mutual Fund Returns Calculator](/calculators/mutual-fund-returns-calculator/) उपयोगी है, लेकिन nominee की जानकारी इनसे अलग, account स्तर पर जांचनी होगी।\n\n## Nominee और will में फर्क समझें\n\nNominee वह व्यक्ति है जिसे आपके बाद account की संपत्ति सौंपी जाती है, ताकि वह कानूनी वारिसों के लिए उसे संभाले। Nomination will का विकल्प नहीं है; संपत्ति का अंतिम बंटवारा उत्तराधिकार कानून और will से तय हो सकता है। इसलिए nominee और will में विरोध न हो, इसका ध्यान रखें और बड़े परिवारिक फैसलों में वकील की सलाह लें। Nominee न होने पर वारिसों को अतिरिक्त कानूनी दस्तावेज जुटाने पड़ सकते हैं और transfer में देरी होती है। Brokerage और खर्च का हिसाब देखने के लिए [Brokerage Calculator](/calculators/brokerage-calculator/) भी देखें।\n\nएक व्यावहारिक सलाह यह भी है कि nominee की जानकारी परिवार के किसी भरोसेमंद सदस्य के साथ साझा रखें। अक्सर nominee को पता ही नहीं होता कि वह nominee है, और जरूरत के समय account की जानकारी ढूंढने में महीनों लग जाते हैं। अपने accounts की सूची, broker और fund house के नाम, और nominee विवरण एक सुरक्षित जगह लिखकर रखें, लेकिन password या OTP कभी किसी के साथ साझा न करें। साल में एक बार, जैसे दिसंबर में, यह सूची जांचना अच्छी आदत है। यही छोटी व्यवस्था कठिन समय में परिवार को कानूनी दौड़-धूप से बचाती है।\n\n## साल खत्म होने से पहले checklist\n\n- हर demat account में nominee का नाम और हिस्सा जांचें।\n- हर mutual fund folio का nomination अलग से देखें।\n- शादी, बच्चे या मृत्यु के बाद पुराना nominee बदलें।\n- प्रतिशत हिस्सा लिखकर बंटवारा साफ करें।\n- Nominee को बताएं कि वह nominee है और दस्तावेज कहां हैं।\n- बदलाव का acknowledgement संभालकर रखें।\n\n## अक्सर पूछे जाने वाले सवाल\n\n### अब कितने nominee रख सकते हैं?\nSEBI के नियमों से demat account और mutual fund folio में अधिकतम 3 nominee रख सकते हैं।\n\n### हिस्सा न लिखूं तो क्या होगा?\nसंपत्ति सभी nominee में बराबर बंटेगी और बचा छोटा हिस्सा पहले nominee को जाएगा।\n\n### Nominee बदलने की कोई सीमा है?\nनहीं, आप कभी भी nominee जोड़, बदल या रद्द कर सकते हैं; नया nomination पुराने को बदल देगा।\n\n### क्या nominee ही संपत्ति का मालिक बन जाता है?\nNominee संपत्ति को कानूनी वारिसों के लिए संभालता है; अंतिम बंटवारा उत्तराधिकार कानून और will से तय हो सकता है।\n\nयह जानकारी general information है और not legal advice है। अपने broker, fund house और SEBI के आधिकारिक circular से नियम पुष्टि करें।",
+    "image": "/images/guides/sebi-3-nominees-demat-mutual-fund-hindi-guide.svg",
+    "image_alt": "परिवार के तीन सदस्यों के साथ investment account दिखाती तस्वीर",
+    "og_title": "Demat mutual fund mein ab 3 nominee: niyam samjhen",
+    "language": "hi-IN",
+    "faqs": [
+      {
+        "a": "SEBI के नियमों से demat account और mutual fund folio में अधिकतम 3 nominee रख सकते हैं।",
+        "q": "अब कितने nominee रख सकते हैं?"
+      },
+      {
+        "a": "संपत्ति सभी nominee में बराबर बंटेगी और बचा छोटा हिस्सा पहले nominee को जाएगा।",
+        "q": "हिस्सा न लिखूं तो क्या होगा?"
+      },
+      {
+        "a": "नहीं, आप कभी भी nominee जोड़, बदल या रद्द कर सकते हैं; नया nomination पुराने को बदल देगा।",
+        "q": "Nominee बदलने की कोई सीमा है?"
+      },
+      {
+        "a": "Nominee संपत्ति को कानूनी वारिसों के लिए संभालता है; अंतिम बंटवारा उत्तराधिकार कानून और will से तय हो सकता है।",
+        "q": "क्या nominee ही संपत्ति का मालिक बन जाता है?"
+      }
+    ],
+    "related": [
+      {
+        "href": "/calculators/sip-calculator/",
+        "label": "SIP Calculator"
+      },
+      {
+        "href": "/calculators/mutual-fund-returns-calculator/",
+        "label": "Mutual Fund Returns Calculator"
+      },
+      {
+        "href": "/calculators/brokerage-calculator/",
+        "label": "Brokerage Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-25T15:30:00+05:30",
+    "published_at": "2026-12-25T09:42:31.557Z",
+    "updated_at": "2026-12-25T09:42:31.557Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-25"
+    },
+    "generated_by": "Muse batch3 2026-12-25"
+  },
+  {
     "slug": "credit-card-changes-january-2027-hindi-guide",
     "title": "जनवरी 2027: आपके credit card के rewards घटेंगे?",
     "meta_description": "जनवरी 2027 में Axis, HDFC, Kotak, BOBCARD और Canara के credit card rewards, fees और cash limit बदल रहे हैं। तारीखें और आपकी जेब पर असर हिंदी में समझें।",

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="सुबह 8 से शाम 7 — नए अधिकार समझो">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="1" stop-color="#dc2626"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1120" cy="40" r="220" fill="#ffffff" opacity="0.10"/><circle cx="60" cy="650" r="180" fill="#ffffff" opacity="0.08"/>
+<text x="64" y="86" font-family="'Noto Sans Devanagari',sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MoneyCal.in</text>
+<rect x="64" y="118" width="340" height="46" rx="23" fill="#ffffff" opacity="0.20"/>
+<text x="88" y="150" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#ffffff">RECOVERY AGENT RULES</text>
+<text x="64" y="300" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="78" font-weight="900" fill="#ffffff">रात को call</text>
+<text x="64" y="400" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="78" font-weight="900" fill="#fef08a">बंद होगा!</text>
+<text x="64" y="478" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="34" font-weight="600" fill="#ffffff">सुबह 8 से शाम 7 — नए अधिकार समझो</text>
+<rect x="64" y="540" width="234" height="64" rx="32" fill="#ffffff"/>
+<text x="181" y="583" text-anchor="middle" font-family="sans-serif" font-size="32" font-weight="900" fill="#7f1d1d">8 AM-7 PM</text>
+<circle cx="950" cy="340" r="190" fill="#fff7ed"/><circle cx="950" cy="340" r="165" fill="#ffffff" stroke="#dc2626" stroke-width="14"/><path d="M950 340 L950 235 M950 340 L1035 385" stroke="#7f1d1d" stroke-width="20" stroke-linecap="round"/><circle cx="950" cy="340" r="20" fill="#dc2626"/><text x="950" y="215" text-anchor="middle" font-size="42" font-weight="900" fill="#7f1d1d">8</text><text x="950" y="500" text-anchor="middle" font-size="42" font-weight="900" fill="#7f1d1d">7</text><rect x="800" y="95" width="300" height="70" rx="35" fill="#facc15"/><text x="950" y="142" text-anchor="middle" font-size="36" font-weight="900" fill="#713f12">CALL TIME</text>
+</svg>

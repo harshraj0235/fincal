@@ -20,3 +20,10 @@
 | 2026-12-25T03:49:22.220Z | /guides/rbi-fraud-compensation-25000-otp-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-25T03:49:22.220Z | /guides/small-savings-rates-january-2027-ppf-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-25T03:49:22.220Z | /guides/upi-sms-alert-500-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T09:42:31.557Z | /guides/fast-ds-foreign-assets-31-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T09:42:31.557Z | /guides/fd-rates-december-2026-sbi-pnb-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T09:42:31.557Z | /guides/kisan-credit-card-6-year-rules-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T09:42:31.557Z | /guides/loan-insurance-mis-selling-rbi-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T09:42:31.557Z | /guides/recovery-agent-rules-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T09:42:31.557Z | /guides/revised-itr-fee-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T09:42:31.557Z | /guides/sebi-3-nominees-demat-mutual-fund-hindi-guide/ | Harsh Raj | editor-approval | pass |
