@@ -5,7 +5,7 @@ export const sbiMfIpoStory: WebStory = {
     slug: 'sbi-mutual-fund-ipo-story',
     title: 'SBI Mutual Fund IPO: 5 Things to Know',
     coverImage: '/images/stories/sbi-page-1.png',
-    publisherLogo: 'https://moneycal.in/logo.png',
+    publisherLogo: 'https://moneycal.in/logo.svg',
     publisherName: 'MoneyCal',
     pages: [
         {

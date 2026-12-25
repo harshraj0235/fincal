@@ -86,7 +86,7 @@ const ORG_SCHEMA = {
   '@type': 'Organization',
   name: 'MoneyCal',
   url: 'https://moneycal.in',
-  logo: 'https://moneycal.in/logo.png',
+  logo: 'https://moneycal.in/logo.svg',
   description: 'Free financial calculators, Hindi finance news, sarkari jobs and schemes for India',
   sameAs: ['https://twitter.com/moneycal_in'],
   contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', url: 'https://moneycal.in/contact-us' },

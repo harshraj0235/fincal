@@ -65,7 +65,7 @@ const YMYLSchemaGenerator: React.FC<YMYLSchemaGeneratorProps> = ({
       url: 'https://moneycal.in',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://moneycal.in/logo.png',
+        url: 'https://moneycal.in/logo.svg',
         width: 250,
         height: 60,
       },
@@ -137,7 +137,7 @@ const YMYLSchemaGenerator: React.FC<YMYLSchemaGeneratorProps> = ({
       name: 'MoneyCal India',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://moneycal.in/logo.png',
+        url: 'https://moneycal.in/logo.svg',
       },
     },
     image: imageUrl || 'https://moneycal.in/default-og.jpg',

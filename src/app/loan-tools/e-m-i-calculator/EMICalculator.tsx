@@ -67,7 +67,7 @@ const EMICalculator: React.FC = () => {
       url: 'https://moneycal.in',
       logo: {
         '@type': 'ImageObject',
-        url: '/android-chrome-512x512.png',
+        url: '/logo.svg',
       },
     },
     datePublished: publishedDate,

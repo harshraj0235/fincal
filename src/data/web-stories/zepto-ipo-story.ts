@@ -5,7 +5,7 @@ export const zeptoIpoStory: WebStory = {
     slug: 'zepto-ipo-story',
     title: 'Zepto IPO: 10 Minute Delivery King',
     coverImage: '/images/stories/zepto-page-1.png',
-    publisherLogo: 'https://moneycal.in/logo.png',
+    publisherLogo: 'https://moneycal.in/logo.svg',
     publisherName: 'MoneyCal',
     pages: [
         {

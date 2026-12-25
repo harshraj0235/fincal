@@ -637,7 +637,7 @@ const GoldToolPage: React.FC = () => {
         keywords={(tool.seo?.keywords || [tool.slug, 'gold tools', 'india']).join(', ')}
         url={`/gold-tools/${tool.slug}`}
         type="website"
-        image="/android-chrome-512x512.png"
+        image="/logo.svg"
         tags={[tool.slug, 'gold']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

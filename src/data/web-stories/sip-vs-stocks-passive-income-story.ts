@@ -5,7 +5,7 @@ export const sipVsStocksPassiveIncomeStory: WebStory = {
     slug: 'sip-vs-stocks-passive-income-india-2026-story',
     title: 'SIP vs Stocks: Where to Invest?',
     coverImage: '/discover/sip-vs-stocks-passive-income-india-2026/cover.png',
-    publisherLogo: 'https://moneycal.in/logo.png',
+    publisherLogo: 'https://moneycal.in/logo.svg',
     publisherName: 'MoneyCal',
     pages: [
         {

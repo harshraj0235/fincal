@@ -183,7 +183,7 @@ export function generateSchema(post: ExistingBlogPost & { focusKeyword: string }
     publisher: {
       "@type": "Organization",
       name: "MoneyCal.in",
-      logo: `${baseUrl}/android-chrome-512x512.png`
+      logo: `${baseUrl}/logo.svg`
     },
     datePublished: publishedDate,
     dateModified: new Date().toISOString(),
@@ -200,7 +200,7 @@ export function generateOpenGraph(post: ExistingBlogPost & { focusKeyword: strin
   return {
     title: `${post.title} | MoneyCal.in`,
     description: post.metaDescription || post.excerpt || '',
-    image: `${baseUrl}/android-chrome-512x512.png`,
+    image: `${baseUrl}/logo.svg`,
     url: `${baseUrl}/${post.slug}`,
     type: "article",
     siteName: "MoneyCal.in"

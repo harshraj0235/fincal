@@ -119,7 +119,7 @@ const SEOBlogPost: React.FC = () => {
         "url": "https://moneycal.in",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://moneycal.in/logo.png",
+          "url": "https://moneycal.in/logo.svg",
           "width": 600,
           "height": 60
         },

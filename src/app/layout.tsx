@@ -26,7 +26,13 @@ export const metadata: Metadata = {
     siteName: 'MoneyCal.in',
     locale: 'en_IN',
     type: 'website',
-    images: [{ url: '/images/blog-default.jpg', width: 1200, height: 675, alt: 'MoneyCal finance news and calculators' }],
+  },
+  manifest: '/manifest.webmanifest',
+  icons: {
+    icon: [
+      { url: '/logo.svg', type: 'image/svg+xml' },
+    ],
+    apple: [{ url: '/apple-icon', sizes: '180x180', type: 'image/png' }],
   },
   other: { 'google-adsense-account': 'ca-pub-6815277662449747' },
   robots: {

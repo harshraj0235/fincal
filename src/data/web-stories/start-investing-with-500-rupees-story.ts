@@ -5,7 +5,7 @@ export const startInvestingWith500RupeesStory: WebStory = {
     slug: 'start-investing-with-500-rupees-story',
     title: 'Start Investing with Just ₹500: Beginner Guide',
     coverImage: '/discover/start-investing-with-500-rupees-beginner-guide-2026/cover.png',
-    publisherLogo: 'https://moneycal.in/logo.png',
+    publisherLogo: 'https://moneycal.in/logo.svg',
     publisherName: 'MoneyCal',
     pages: [
         {

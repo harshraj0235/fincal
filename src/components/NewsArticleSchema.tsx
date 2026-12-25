@@ -33,7 +33,7 @@ const NewsArticleSchema: React.FC<NewsArticleSchemaProps> = ({
   keywords,
   publisher = {
     name: 'MoneyCal',
-    logo: 'https://moneycal.in/logo.png',
+    logo: 'https://moneycal.in/logo.svg',
   },
 }) => {
   useEffect(() => {
@@ -62,7 +62,7 @@ const NewsArticleSchema: React.FC<NewsArticleSchemaProps> = ({
         url: publisher.url || 'https://moneycal.in',
         logo: {
           '@type': 'ImageObject',
-          url: publisher.logo || 'https://moneycal.in/logo.png',
+          url: publisher.logo || 'https://moneycal.in/logo.svg',
           width: 600,
           height: 60,
         },

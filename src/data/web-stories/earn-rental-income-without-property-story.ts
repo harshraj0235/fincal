@@ -5,7 +5,7 @@ export const earnRentalIncomeWithoutPropertyStory: WebStory = {
     slug: 'earn-rental-income-without-property-2026-story',
     title: 'Earn Rental Income Without Buying Property',
     coverImage: '/discover/earn-rental-income-without-property-2026/cover.png',
-    publisherLogo: 'https://moneycal.in/logo.png',
+    publisherLogo: 'https://moneycal.in/logo.svg',
     publisherName: 'MoneyCal',
     pages: [
         {

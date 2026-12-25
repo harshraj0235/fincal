@@ -70,7 +70,7 @@ const EMICalculatorCompleteGuide: React.FC = () => {
     publisher: {
       '@type': 'Organization',
       name: 'MoneyCal India',
-      logo: { '@type': 'ImageObject', url: '/android-chrome-512x512.png' },
+      logo: { '@type': 'ImageObject', url: '/logo.svg' },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',

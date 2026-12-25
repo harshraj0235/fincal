@@ -49,7 +49,7 @@ export const lazyLoadImages = () => {
 export const preloadCriticalResources = () => {
   const criticalResources = [
     { href: '/favicon.svg', as: 'image' },
-    { href: '/android-chrome-512x512.jpg', as: 'image' },
+    { href: '/logo.svg', as: 'image' },
   ];
 
   criticalResources.forEach(({ href, as }) => {

@@ -5,7 +5,7 @@ export const earnPassiveIncomeOnlineStory: WebStory = {
     slug: 'earn-passive-income-online-2026-story',
     title: '5 Proven Ways to Earn Passive Income Online',
     coverImage: '/discover/earn-passive-income-online-2026/cover.png',
-    publisherLogo: 'https://moneycal.in/logo.png',
+    publisherLogo: 'https://moneycal.in/logo.svg',
     publisherName: 'MoneyCal',
     pages: [
         {

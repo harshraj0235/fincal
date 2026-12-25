@@ -5,7 +5,7 @@ export const top7MonthlyIncomeInvestmentsStory: WebStory = {
     slug: 'top-7-monthly-income-investments-story',
     title: 'Top 7 Monthly Income Investments in India',
     coverImage: '/discover/top-7-monthly-income-investments-india-2026/cover.png',
-    publisherLogo: 'https://moneycal.in/logo.png',
+    publisherLogo: 'https://moneycal.in/logo.svg',
     publisherName: 'MoneyCal',
     pages: [
         {

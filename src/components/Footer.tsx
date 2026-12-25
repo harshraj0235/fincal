@@ -139,9 +139,7 @@ export const Footer: React.FC = () => {
             {/* Brand */}
             <div className="lg:w-72 flex-shrink-0">
               <Link href="/" className="flex items-center space-x-3 mb-5" aria-label="MoneyCal.in Home">
-                <div className="w-11 h-11 bg-gradient-to-br from-violet-600 to-blue-600 rounded-xl flex items-center justify-center shadow-lg shadow-blue-200">
-                  <IndianRupee className="w-6 h-6 text-white" />
-                </div>
+                <img src="/logo.svg" alt="MoneyCal logo" width={44} height={44} className="w-11 h-11 rounded-xl shadow-lg shadow-blue-200" />
                 <span className="text-2xl font-black tracking-tight text-gray-900">
                   MoneyCal<span className="text-blue-600">.in</span>
                 </span>

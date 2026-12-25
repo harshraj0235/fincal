@@ -46,7 +46,7 @@ const DiscoverArticlePage: React.FC = () => {
       "name": "MoneyCal",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://moneycal.in/logo.png"
+        "url": "https://moneycal.in/logo.svg"
       }
     },
     "description": article.snippet,

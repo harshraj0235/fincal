@@ -147,7 +147,7 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
     datePublished: publishDate,
     dateModified: freshDateISO,
     author: { '@type': 'Person', name: author.name },
-    publisher: { '@type': 'Organization', name: 'MoneyCal India', url: baseUrl, logo: { '@type': 'ImageObject', url: `${baseUrl}/android-chrome-512x512.jpg` } },
+    publisher: { '@type': 'Organization', name: 'MoneyCal India', url: baseUrl, logo: { '@type': 'ImageObject', url: `${baseUrl}/logo.svg` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
     articleSection: scheme.category,
     keywords: scheme.keywords?.slice(0, 10).join(', ') || scheme.category,

@@ -76,7 +76,7 @@ export const CalculatorSchema: React.FC<CalculatorSchemaProps> = ({
         "url": "https://moneycal.in",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://moneycal.in/android-chrome-512x512.png"
+          "url": "https://moneycal.in/logo.svg"
         }
       },
       "datePublished": "2024-01-01",
