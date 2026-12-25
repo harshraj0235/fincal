@@ -36,10 +36,10 @@ const PersonalLoanEmiCalculator: React.FC = () => {
         canonicalUrl="https://moneycal.in/calculators/personal-loan-emi-calculator"
       />
 
-      <div className="min-h-screen bg-gradient-to-br from-purple-50 via-pink-50 to-red-50 py-12">
+      <div className="min-h-screen bg-gradient-to-br from-sky-50 via-pink-50 to-red-50 py-12">
         <div className="max-w-6xl mx-auto px-4">
           <div className="text-center mb-12">
-            <h1 className="text-5xl font-black bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent mb-4">
+            <h1 className="text-5xl font-black bg-gradient-to-r from-sky-600 to-pink-600 bg-clip-text text-transparent mb-4">
               💵 Personal Loan EMI Calculator
             </h1>
             <p className="text-xl text-gray-700">Calculate instant personal loan EMI for weddings, medical, travel & more</p>
@@ -71,14 +71,14 @@ const PersonalLoanEmiCalculator: React.FC = () => {
             </div>
 
             <div className="lg:col-span-2 space-y-6">
-              <div className="bg-gradient-to-br from-purple-600 to-pink-600 rounded-2xl shadow-2xl p-8 text-white">
+              <div className="bg-gradient-to-br from-sky-600 to-pink-600 rounded-2xl shadow-2xl p-8 text-white">
                 <h2 className="text-2xl font-bold mb-4">Monthly EMI</h2>
                 <div className="text-6xl font-black">{formatCurrency(calculations.emi)}</div>
               </div>
 
               <div className="grid md:grid-cols-3 gap-6">
-                <div className="bg-white rounded-2xl shadow-xl p-6 border-2 border-purple-200">
-                  <DollarSign className="h-12 w-12 text-purple-600 mb-3" />
+                <div className="bg-white rounded-2xl shadow-xl p-6 border-2 border-sky-200">
+                  <DollarSign className="h-12 w-12 text-sky-600 mb-3" />
                   <h3 className="text-sm font-semibold text-gray-600 mb-2">Principal</h3>
                   <p className="text-3xl font-black text-gray-900">{formatCurrency(calculations.principal)}</p>
                 </div>

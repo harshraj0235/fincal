@@ -24,7 +24,9 @@ const FAQ_DATA = [
   { question: "What is an Amortization Schedule?", answer: "An amortization schedule is a complete table of periodic loan payments, showing the amount of principal and the amount of interest that comprise each payment until the loan is paid off at the end of its term." },
   { question: "Why does the interest component decrease over time?", answer: "In an EMI, interest is calculated on the outstanding balance. As you pay your EMI each month, a portion goes toward reducing the principal. Since the principal decreases every month, the interest calculated on it also decreases. Conversely, the principal repayment component increases." },
   { question: "Is it better to take a loan for 3 years or 5 years?", answer: "A shorter tenure (e.g., 3 years) means higher monthly EMIs but significantly lower total interest paid. A longer tenure (e.g., 5 years) reduces your monthly burden but increases the total interest you pay to the bank. Choose based on your monthly cash flow." },
-  { question: "What happens if I pre-pay my loan?", answer: "Pre-paying a part of your loan reduces the outstanding principal immediately. This drastically reduces the total interest you will pay over the remainder of the loan. You can either keep the same EMI and reduce the tenure, or keep the tenure and reduce your monthly EMI." }
+  { question: "What happens if I pre-pay my loan?", answer: "Pre-paying a part of your loan reduces the outstanding principal immediately. This drastically reduces the total interest you will pay over the remainder of the loan. You can either keep the same EMI and reduce the tenure, or keep the tenure and reduce your monthly EMI." },
+  { question: "Loan lene se pehle kya-kya check karna chahiye?", answer: "Sirf EMI nahi, total byaj, processing fee, prepayment charge aur interest rate fixed hai ya floating, ye sab check karein. Upar calculator se total bhugtan ka hisaab laga kar do bankon ki tulna karein." },
+  { question: "Floating aur fixed interest rate me kya farak hai?", answer: "Fixed rate poore tenure me ek jaisa rehta hai, floating rate repo rate ke saath upar-neeche hota hai. Floating aam taur par sasta shuru hota hai lekin EMI badh bhi sakti hai." }
 ];
 
 export const LoanCalculator: React.FC = () => {
@@ -116,9 +118,9 @@ export const LoanCalculator: React.FC = () => {
       <div className="container mx-auto px-4 py-8 max-w-5xl">
         {/* Breadcrumbs */}
         <nav className="mb-4 text-sm text-gray-500" aria-label="Breadcrumb">
-          <Link href="/" className="hover:text-indigo-600">Home</Link>
+          <Link href="/" className="hover:text-blue-600">Home</Link>
           <span className="mx-1">/</span>
-          <Link href="/calculators" className="hover:text-indigo-600">Calculators</Link>
+          <Link href="/calculators" className="hover:text-blue-600">Calculators</Link>
           <span className="mx-1">/</span>
           <span className="text-gray-800 font-semibold">Loan EMI Calculator</span>
         </nav>
@@ -138,7 +140,7 @@ export const LoanCalculator: React.FC = () => {
                 setInterestRate(preset.rate);
                 setLoanTenure(preset.tenure);
                 setTenureType(preset.type as any);
-              }} className="px-3 py-1.5 text-sm border border-gray-300 rounded bg-white hover:bg-indigo-50 hover:border-indigo-400 text-gray-700 transition-colors font-semibold">
+              }} className="px-3 py-1.5 text-sm border border-gray-300 rounded bg-white hover:bg-blue-50 hover:border-blue-400 text-gray-700 transition-colors font-semibold">
                 {preset.label}
               </button>
             ))}
@@ -148,23 +150,23 @@ export const LoanCalculator: React.FC = () => {
         <div className="flex flex-col md:flex-row gap-8">
           {/* ===== INPUT FORM ===== */}
           <div className="w-full md:w-1/2">
-            <div className="bg-indigo-50 border border-indigo-200 rounded-lg p-5 shadow-sm mb-6">
-              <h2 className="text-xl font-semibold mb-4 text-indigo-900 border-b border-indigo-200 pb-2">Loan Details</h2>
+            <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 shadow-sm mb-6">
+              <h2 className="text-xl font-semibold mb-4 text-blue-900 border-b border-blue-200 pb-2">Loan Details</h2>
               
               <table className="w-full text-left border-collapse">
                 <tbody>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium w-1/2">
                       <label htmlFor="loanAmount">Loan Amount (₹)</label>
                     </td>
                     <td className="py-3">
                       <input id="loanAmount" type="number" value={loanAmount}
                         onChange={(e) => setLoanAmount(Math.max(1000, Number(e.target.value) || 0))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500 text-lg font-bold text-indigo-700"
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500 text-lg font-bold text-blue-700"
                         min="1000" />
                     </td>
                   </tr>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium">
                       <label htmlFor="interestRate">Interest Rate (% p.a.)</label>
                       <p className="text-xs text-gray-500 font-normal">Reducing balance</p>
@@ -172,7 +174,7 @@ export const LoanCalculator: React.FC = () => {
                     <td className="py-3">
                       <input id="interestRate" type="number" step="0.1" value={interestRate}
                         onChange={(e) => setInterestRate(Math.max(1, Math.min(30, Number(e.target.value) || 0)))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="1" max="30" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="1" max="30" />
                     </td>
                   </tr>
                   <tr>
@@ -183,8 +185,8 @@ export const LoanCalculator: React.FC = () => {
                       <div className="flex gap-2">
                         <input id="loanTenure" type="number" value={loanTenure}
                           onChange={(e) => setLoanTenure(Math.max(1, Number(e.target.value) || 0))}
-                          className="w-16 p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="1" />
-                        <select value={tenureType} onChange={(e) => setTenureType(e.target.value as any)} className="p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500">
+                          className="w-16 p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="1" />
+                        <select value={tenureType} onChange={(e) => setTenureType(e.target.value as any)} className="p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500">
                           <option value="years">Years</option>
                           <option value="months">Months</option>
                         </select>
@@ -199,8 +201,8 @@ export const LoanCalculator: React.FC = () => {
           {/* ===== RESULTS ===== */}
           <div className="w-full md:w-1/2">
             <div className="bg-white border border-gray-200 rounded-lg shadow-md flex flex-col h-full overflow-hidden">
-              <div className="bg-gradient-to-r from-indigo-600 to-purple-700 p-6 text-white text-center">
-                <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-indigo-200">Equated Monthly Installment (EMI)</h2>
+              <div className="bg-gradient-to-r from-blue-600 to-sky-700 p-6 text-white text-center">
+                <h2 className="text-sm font-semibold uppercase tracking-wider mb-2 text-blue-200">Equated Monthly Installment (EMI)</h2>
                 <div className="text-4xl font-black mb-1">
                   ₹{fmtNum(Math.round(emi))} <span className="text-xl font-medium">/ month</span>
                 </div>
@@ -282,7 +284,7 @@ export const LoanCalculator: React.FC = () => {
             Banks in India calculate EMI on a <strong>reducing balance method</strong>. This means interest is calculated only on the outstanding principal at the end of each month, not on the original loan amount. 
           </p>
           <p>The universal formula to calculate EMI is:</p>
-          <div className="bg-gray-100 p-4 rounded-lg my-4 font-mono text-center text-lg border-l-4 border-indigo-600">
+          <div className="bg-gray-100 p-4 rounded-lg my-4 font-mono text-center text-lg border-l-4 border-blue-600">
             <strong>E = P × r × (1 + r)<sup>n</sup> / [ (1 + r)<sup>n</sup> - 1 ]</strong>
           </div>
           <ul>
@@ -377,10 +379,10 @@ export const LoanCalculator: React.FC = () => {
         <div className="mt-8 p-6 bg-gray-50 rounded-lg border">
           <h3 className="text-lg font-bold text-gray-900 mb-4">Popular Loan Calculators</h3>
           <div className="flex flex-wrap gap-2 text-sm">
-            <a href="/calculators/personal-loan-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">Personal Loan EMI</a>
-            <a href="/calculators/car-loan-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">Car Loan EMI</a>
-            <a href="/calculators/bike-loan-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">Two Wheeler Loan EMI</a>
-            <a href="/calculators/loan-prepayment-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-indigo-50 hover:border-indigo-400 text-gray-600">Loan Prepayment Calculator</a>
+            <a href="/calculators/personal-loan-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">Personal Loan EMI</a>
+            <a href="/calculators/car-loan-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">Car Loan EMI</a>
+            <a href="/calculators/bike-loan-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">Two Wheeler Loan EMI</a>
+            <a href="/calculators/loan-prepayment-calculator" className="px-3 py-1.5 bg-white border rounded hover:bg-blue-50 hover:border-blue-400 text-gray-600">Loan Prepayment Calculator</a>
           </div>
         </div>
 

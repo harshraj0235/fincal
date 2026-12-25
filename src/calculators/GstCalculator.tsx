@@ -16,7 +16,9 @@ const FAQ_DATA = [
   { question: "What is the formula to Add GST?", answer: "To add GST to a base amount, the formula is: GST Amount = (Base Amount × GST Rate) / 100. Total Amount = Base Amount + GST Amount. For example, to add 18% GST to ₹1000: GST = (1000 × 18)/100 = ₹180. Total = ₹1180." },
   { question: "What is the formula to Remove GST (Inclusive GST)?", answer: "To extract the base amount from a GST-inclusive price, the formula is: Base Amount = Total Amount / (1 + (GST Rate/100)). GST Amount = Total Amount - Base Amount. For example, if the total is ₹1180 and GST is 18%: Base Amount = 1180 / 1.18 = ₹1000." },
   { question: "When do I use CGST + SGST vs IGST?", answer: "If you are selling goods or services to someone within your own state (Intra-state), you must charge CGST (Central GST) and SGST (State GST), splitting the total tax equally. If you are selling to someone in another state (Inter-state), you charge the full tax rate as IGST (Integrated GST)." },
-  { question: "What are the current GST slabs in India?", answer: "Since 22 September 2025, GST has two main slabs — 5% and 18% — plus 40% for specified luxury/sin goods, 0% for exempt essentials, 3% for gold/silver and 0.25% for rough precious stones." }
+  { question: "What are the current GST slabs in India?", answer: "Since 22 September 2025, GST has two main slabs — 5% and 18% — plus 40% for specified luxury/sin goods, 0% for exempt essentials, 3% for gold/silver and 0.25% for rough precious stones." },
+  { question: "GST ke naye slab kya hain, 5% 18% 40% kab lagta hai?", answer: "22 September 2025 se GST ke mukhya slab 5%, 18% aur 40% hain, kuch cheezon par 0%, 3% aur 0.25% bhi hai. Zaroori cheezon par aam taur par 5%, aam services par 18% aur luxury/sin goods par 40% lagta hai. Upar amount daal kar GST jodkar ya nikaal kar dekhein." },
+  { question: "GST jodkar bill kaise banayein?", answer: "Agar keemat 1,000 hai aur GST 18% hai to bill 1,180 ka banega. Upar calculator me add GST chun kar turant hisaab karein." }
 ];
 
 export const GstCalculator: React.FC = () => {
@@ -194,9 +196,9 @@ export const GstCalculator: React.FC = () => {
                         </tr>
                       </>
                     ) : (
-                      <tr className="border-b border-gray-100 bg-purple-50">
-                        <td className="p-4 text-purple-800">IGST @ {gstRate}%</td>
-                        <td className="p-4 text-right font-medium text-purple-700">+₹{fmt(calculations.igst)}</td>
+                      <tr className="border-b border-gray-100 bg-sky-50">
+                        <td className="p-4 text-sky-800">IGST @ {gstRate}%</td>
+                        <td className="p-4 text-right font-medium text-sky-700">+₹{fmt(calculations.igst)}</td>
                       </tr>
                     )}
                     
@@ -271,7 +273,7 @@ export const GstCalculator: React.FC = () => {
               </tr>
               <tr>
                 <td className="border border-gray-300 p-2 font-semibold">Inter-State (Different States)</td>
-                <td className="border border-gray-300 p-2 text-center font-bold text-purple-700">IGST</td>
+                <td className="border border-gray-300 p-2 text-center font-bold text-sky-700">IGST</td>
                 <td className="border border-gray-300 p-2">A seller in Delhi sells to a buyer in Bangalore (Karnataka). The entire 18% is billed as IGST (Integrated GST), which is collected by the Central government and later apportioned to the destination state.</td>
               </tr>
             </tbody>

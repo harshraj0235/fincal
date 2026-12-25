@@ -114,13 +114,13 @@ Date: ${new Date().toLocaleDateString('en-IN')}
         }}
       />
 
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 py-8">
+      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-sky-50 to-pink-50 py-8">
         <div className="max-w-7xl mx-auto px-4">
           {/* Header */}
           <div className="text-center mb-12">
             <div className="flex items-center justify-center mb-4">
               <Home className="h-16 w-16 text-blue-600 mr-4" />
-              <h1 className="text-5xl font-black bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
+              <h1 className="text-5xl font-black bg-gradient-to-r from-blue-600 via-sky-600 to-pink-600 bg-clip-text text-transparent">
                 Home Loan EMI Calculator
               </h1>
             </div>
@@ -262,7 +262,7 @@ Date: ${new Date().toLocaleDateString('en-IN')}
                         url: window.location.href
                       });
                     }}
-                    className="py-3 px-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl font-bold hover:shadow-lg transition-all flex items-center justify-center"
+                    className="py-3 px-4 bg-gradient-to-r from-sky-600 to-pink-600 text-white rounded-xl font-bold hover:shadow-lg transition-all flex items-center justify-center"
                   >
                     <Share2 className="h-5 w-5 mr-2" />
                     Share
@@ -274,7 +274,7 @@ Date: ${new Date().toLocaleDateString('en-IN')}
             {/* Results Section */}
             <div className="lg:col-span-2 space-y-6">
               {/* EMI Result */}
-              <div className="bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl shadow-2xl p-8 text-white">
+              <div className="bg-gradient-to-br from-blue-600 to-sky-600 rounded-2xl shadow-2xl p-8 text-white">
                 <h2 className="text-2xl font-bold mb-6 flex items-center">
                   <Calendar className="h-7 w-7 mr-3" />
                   Your Monthly EMI
@@ -301,8 +301,8 @@ Date: ${new Date().toLocaleDateString('en-IN')}
                   <p className="text-3xl font-black text-gray-900">{formatCurrency(calculations.totalInterest)}</p>
                 </div>
 
-                <div className="bg-white rounded-2xl shadow-xl p-6 border-2 border-purple-200">
-                  <IndianRupee className="h-12 w-12 text-purple-600 mb-3" />
+                <div className="bg-white rounded-2xl shadow-xl p-6 border-2 border-sky-200">
+                  <IndianRupee className="h-12 w-12 text-sky-600 mb-3" />
                   <h3 className="text-sm font-semibold text-gray-600 mb-2">Total Payment</h3>
                   <p className="text-3xl font-black text-gray-900">{formatCurrency(calculations.totalAmount)}</p>
                 </div>
@@ -374,7 +374,7 @@ Date: ${new Date().toLocaleDateString('en-IN')}
                 <div className="overflow-x-auto">
                   <table className="w-full">
                     <thead>
-                      <tr className="bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+                      <tr className="bg-gradient-to-r from-blue-600 to-sky-600 text-white">
                         <th className="py-3 px-4 text-left rounded-tl-xl">Month</th>
                         <th className="py-3 px-4 text-right">EMI</th>
                         <th className="py-3 px-4 text-right">Principal</th>
@@ -455,7 +455,7 @@ Date: ${new Date().toLocaleDateString('en-IN')}
                   a: '1) Make lump-sum prepayments, 2) Increase tenure slightly, 3) Negotiate lower interest rates, 4) Transfer to lower-rate lender, 5) Claim full tax benefits, 6) Avoid loan moratoriums.'
                 }
               ].map((faq, idx) => (
-                <div key={idx} className="bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl p-6 border-2 border-blue-200">
+                <div key={idx} className="bg-gradient-to-r from-blue-50 to-sky-50 rounded-xl p-6 border-2 border-blue-200">
                   <h3 className="font-bold text-lg text-gray-900 mb-3">{faq.q}</h3>
                   <p className="text-gray-700 leading-relaxed">{faq.a}</p>
                 </div>
@@ -486,7 +486,7 @@ Date: ${new Date().toLocaleDateString('en-IN')}
           </div>
 
           {/* Related Tools */}
-          <div className="mt-12 bg-gradient-to-r from-purple-50 to-pink-50 rounded-2xl p-8 border-2 border-purple-200">
+          <div className="mt-12 bg-gradient-to-r from-sky-50 to-pink-50 rounded-2xl p-8 border-2 border-sky-200">
             <h3 className="text-2xl font-bold text-gray-900 mb-6">🔗 Related Loan Calculators</h3>
             <div className="grid md:grid-cols-3 gap-4">
               {[
@@ -500,12 +500,12 @@ Date: ${new Date().toLocaleDateString('en-IN')}
                 <a
                   key={idx}
                   href={tool.path}
-                  className="flex items-center gap-3 p-4 bg-white rounded-xl hover:shadow-lg transition-all border-2 border-purple-200 hover:border-purple-500"
+                  className="flex items-center gap-3 p-4 bg-white rounded-xl hover:shadow-lg transition-all border-2 border-sky-200 hover:border-sky-500"
                 >
                   <span className="text-3xl">{tool.icon}</span>
                   <div>
                     <h4 className="font-bold text-gray-900">{tool.name}</h4>
-                    <ArrowRight className="h-4 w-4 text-purple-600" />
+                    <ArrowRight className="h-4 w-4 text-sky-600" />
                   </div>
                 </a>
               ))}

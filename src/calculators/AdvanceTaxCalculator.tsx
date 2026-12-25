@@ -83,7 +83,7 @@ export const AdvanceTaxCalculator: React.FC = () => {
         }
       `}</style>
 
-      <div className="atc-premium min-h-screen bg-[#0e0e10] text-[#e7e4ec] font-['Inter'] selection:bg-indigo-500/30 pb-24">
+      <div className="atc-premium min-h-screen bg-[#0e0e10] text-[#e7e4ec] font-['Inter'] selection:bg-blue-500/30 pb-24">
         
         {/* Breadcrumbs */}
         <div className="pt-6 px-6 max-w-6xl mx-auto">
@@ -98,13 +98,13 @@ export const AdvanceTaxCalculator: React.FC = () => {
 
         {/* Hero Section */}
         <section className="atc-hero rounded-b-[40px] px-6 pt-10 pb-16 mb-12 shadow-[0_20px_50px_rgba(0,0,0,0.4)] relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-indigo-600/10 blur-[150px] rounded-full pointer-events-none translate-x-1/2 -translate-y-1/2"></div>
+          <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-600/10 blur-[150px] rounded-full pointer-events-none translate-x-1/2 -translate-y-1/2"></div>
           
           <div className="max-w-6xl mx-auto relative z-10">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
               <div className="space-y-4">
                 <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-white">
-                    Advance Tax <span className="text-indigo-400">Calculator 2026</span>
+                    Advance Tax <span className="text-blue-400">Calculator 2026</span>
                 </h1>
                 <p className="text-[#acaab1] max-w-xl text-lg font-medium">
                     Optimize your tax outgo with our high-precision forecasting engine. Designed for the upcoming fiscal year 2026-27 compliance.
@@ -113,7 +113,7 @@ export const AdvanceTaxCalculator: React.FC = () => {
               <div className="flex flex-wrap gap-3">
                 <span className="px-4 py-2 rounded-full bg-[#1e1e24] text-[#d4d4d8] text-[11px] font-bold tracking-widest uppercase border border-white/5">FY 2026-27</span>
                 <span className="px-4 py-2 rounded-full bg-[#1e1e24] text-[#d4d4d8] text-[11px] font-bold tracking-widest uppercase border border-white/5">New & Old Regime</span>
-                <span className="px-4 py-2 rounded-full bg-indigo-500/10 text-indigo-400 text-[11px] font-bold tracking-widest uppercase border border-indigo-500/20 flex items-center gap-2">
+                <span className="px-4 py-2 rounded-full bg-blue-500/10 text-blue-400 text-[11px] font-bold tracking-widest uppercase border border-blue-500/20 flex items-center gap-2">
                   <span className="material-symbols-outlined text-sm">auto_awesome</span>
                   AI Powered
                 </span>
@@ -138,7 +138,7 @@ export const AdvanceTaxCalculator: React.FC = () => {
               <div className="atc-glass p-8 space-y-6 shadow-[0_15px_30px_rgba(0,0,0,0.3)]">
                 <div className="flex items-center justify-between">
                    <h3 className="text-xs font-bold tracking-widest uppercase text-white">Payment Schedule</h3>
-                   <span className="px-2 py-1 rounded bg-[#131316] border border-white/5 text-[10px] text-indigo-400 font-bold uppercase tracking-widest">FY 26-27</span>
+                   <span className="px-2 py-1 rounded bg-[#131316] border border-white/5 text-[10px] text-blue-400 font-bold uppercase tracking-widest">FY 26-27</span>
                 </div>
                 
                 <div className="space-y-4">
@@ -148,12 +148,12 @@ export const AdvanceTaxCalculator: React.FC = () => {
                     { date: 'Dec 15',  pct: '75%', title: '3rd Installment', amt: installments[2] || 0 },
                     { date: 'March 15',pct: '100%',title: 'Final Installment', amt: installments[3] || 0 },
                   ].map((inst, i) => (
-                    <div key={i} className="group flex items-center justify-between p-4 rounded-2xl bg-[#000000]/40 border border-white/5 hover:border-indigo-500/30 hover:bg-indigo-500/5 transition-all">
+                    <div key={i} className="group flex items-center justify-between p-4 rounded-2xl bg-[#000000]/40 border border-white/5 hover:border-blue-500/30 hover:bg-blue-500/5 transition-all">
                       <div className="flex flex-col">
                         <span className="text-[9px] font-bold text-[#acaab1] uppercase tracking-widest mb-1">{inst.date} <span className="text-[#47474e] mx-1.5">•</span> Cumulative {inst.pct}</span>
                         <span className="text-sm font-bold text-[#e7e4ec] group-hover:text-white">{inst.title}</span>
                       </div>
-                      <span className="text-indigo-400 font-bold text-lg">₹ {Math.round(inst.amt).toLocaleString('en-IN')}</span>
+                      <span className="text-blue-400 font-bold text-lg">₹ {Math.round(inst.amt).toLocaleString('en-IN')}</span>
                     </div>
                   ))}
                 </div>

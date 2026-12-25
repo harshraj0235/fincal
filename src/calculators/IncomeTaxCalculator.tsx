@@ -31,6 +31,8 @@ const FAQ_DATA = [
   { question: 'Can I switch from New Regime to Old Regime every year?', answer: 'Salaried individuals with no business income can switch between Old and New regimes every year at the time of filing ITR. However, those with business or professional income (ITR-3/ITR-4) have only one lifetime opportunity to switch back to the Old regime once they have opted for the New regime.' },
   { question: 'FY 2026-27 में 12.75 लाख तक की सैलरी पर टैक्स क्यों नहीं लगता?', answer: 'नई व्यवस्था में ₹75,000 standard deduction के बाद taxable income ₹12 लाख रहती है, जिस पर धारा 87A के तहत ₹60,000 तक की छूट मिलती है। इसलिए ₹12.75 लाख तक की gross salary पर टैक्स शून्य होता है।' },
   { question: '12 लाख से थोड़ी ज़्यादा income हो तो क्या पूरा टैक्स लगेगा?', answer: 'नहीं। Marginal relief के कारण ₹12 लाख से ऊपर की income पर टैक्स उस अतिरिक्त income से ज़्यादा नहीं होगा।' },
+  { question: "12 lakh salary par kitna income tax lagega naye regime me?", answer: "Naye regime me 12 lakh tak ki taxable income par 60,000 rupaye tak ki rebate (section 87A) milti hai, aur salary par 75,000 ka standard deduction alag se milta hai. Isliye aam taur par 12.75 lakh tak ki salary par tax lagbhag zero ho sakta hai. Apni exact salary upar daal kar hisaab dekhein." },
+  { question: "Purana regime kab faydemand hota hai?", answer: "Agar aapke paas HRA, home loan interest aur 80C/80D jaisi badi deductions hain to purana regime sasta pad sakta hai. Dono ka hisaab laga kar jo kam tax de wahi chunein." }
 ];
 
 export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
@@ -98,7 +100,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
           <p className="text-gray-600">{subtitle || 'Compare your tax liability under the Old Regime vs New Regime (New Income Tax Act 2025). Find out how much you can save.'}</p>
           
           <div className="flex items-center gap-3 mt-4 pt-4 border-t border-gray-100">
-            <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 font-bold">MC</div>
+            <div className="w-10 h-10 rounded-full bg-sky-100 flex items-center justify-center text-sky-600 font-bold">MC</div>
             <div>
               <p className="text-sm font-bold text-gray-900">Maintained by the MoneyCal editorial team</p>
               <p className="text-xs text-gray-500">Slabs, rebate and surcharge per the Finance Act 2025 (unchanged for FY 2026-27), checked by automated tests | Updated: 25 December 2026</p>
@@ -109,23 +111,23 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
         <div className="flex flex-col lg:flex-row gap-8">
           {/* ===== INPUT FORM ===== */}
           <div className="w-full lg:w-1/2">
-            <div className="bg-indigo-50 border border-indigo-100 rounded-lg p-5 shadow-sm mb-6">
-              <h2 className="text-xl font-semibold mb-4 text-indigo-900 border-b border-indigo-200 pb-2">Basic Details</h2>
+            <div className="bg-blue-50 border border-blue-100 rounded-lg p-5 shadow-sm mb-6">
+              <h2 className="text-xl font-semibold mb-4 text-blue-900 border-b border-blue-200 pb-2">Basic Details</h2>
               
               <table className="w-full text-left border-collapse">
                 <tbody>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium w-1/2">
                       <label htmlFor="financialYear">Financial Year</label>
                     </td>
                     <td className="py-3">
-                      <select id="financialYear" value={selectedFY} onChange={(e) => setSelectedFY(e.target.value as any)} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500">
+                      <select id="financialYear" value={selectedFY} onChange={(e) => setSelectedFY(e.target.value as any)} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500">
                         <option value="2026-27">FY 2026-27 (AY 2027-28)</option>
                         <option value="2025-26">FY 2025-26 (AY 2026-27)</option>
                       </select>
                     </td>
                   </tr>
-                  <tr className="border-b border-indigo-100">
+                  <tr className="border-b border-blue-100">
                     <td className="py-3 pr-2 font-medium">
                       <label htmlFor="annualIncome">Gross Annual Income (₹)</label>
                       <p className="text-xs text-gray-500 font-normal">Salary, bonus, interest, rent</p>
@@ -133,7 +135,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
                     <td className="py-3">
                       <input id="annualIncome" type="number" value={annualIncome}
                         onChange={(e) => setAnnualIncome(Math.max(0, Number(e.target.value) || 0))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500 text-lg font-bold text-indigo-700"
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500 text-lg font-bold text-blue-700"
                         min="0" />
                     </td>
                   </tr>
@@ -142,7 +144,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
                       <label htmlFor="age">Age Category</label>
                     </td>
                     <td className="py-3">
-                      <select id="age" value={age} onChange={(e) => setAge(e.target.value as any)} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500">
+                      <select id="age" value={age} onChange={(e) => setAge(e.target.value as any)} className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500">
                         <option value="below60">Below 60 Years</option>
                         <option value="60to80">60 to 80 Years (Senior Citizen)</option>
                         <option value="above80">Above 80 Years (Super Senior)</option>
@@ -167,7 +169,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
                     <td className="py-3">
                       <input id="section80C" type="number" value={section80C}
                         onChange={(e) => setSection80C(Math.max(0, Number(e.target.value) || 0))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="0" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="0" />
                     </td>
                   </tr>
                   <tr className="border-b border-gray-200">
@@ -178,7 +180,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
                     <td className="py-3">
                       <input id="section80D" type="number" value={section80D}
                         onChange={(e) => setSection80D(Math.max(0, Number(e.target.value) || 0))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="0" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="0" />
                     </td>
                   </tr>
                   <tr className="border-b border-gray-200">
@@ -188,7 +190,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
                     <td className="py-3">
                       <input id="hra" type="number" value={hra}
                         onChange={(e) => setHra(Math.max(0, Number(e.target.value) || 0))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="0" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="0" />
                     </td>
                   </tr>
                   <tr className="border-b border-gray-200">
@@ -199,7 +201,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
                     <td className="py-3">
                       <input id="housingLoanInterest" type="number" value={housingLoanInterest}
                         onChange={(e) => setHousingLoanInterest(Math.max(0, Number(e.target.value) || 0))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="0" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="0" />
                     </td>
                   </tr>
                   <tr>
@@ -209,7 +211,7 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
                     <td className="py-3">
                       <input id="section80G" type="number" value={section80G}
                         onChange={(e) => setSection80G(Math.max(0, Number(e.target.value) || 0))}
-                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-indigo-500" min="0" />
+                        className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500" min="0" />
                     </td>
                   </tr>
                 </tbody>
@@ -220,13 +222,13 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
           {/* ===== RESULTS ===== */}
           <div className="w-full lg:w-1/2">
             <div className="bg-white border border-gray-200 rounded-lg shadow-md overflow-hidden">
-              <div className="bg-gradient-to-r from-indigo-600 to-purple-600 p-6 text-white text-center">
+              <div className="bg-gradient-to-r from-blue-600 to-sky-600 p-6 text-white text-center">
                 <h2 className="text-lg font-semibold uppercase tracking-wider mb-2">Recommendation</h2>
                 <div className="text-3xl font-black mb-1">
                   {compareResult.savings === 0 ? "Both Regimes are Equal" : `${compareResult.better === 'new' ? 'New' : 'Old'} Regime is Better`}
                 </div>
                 {compareResult.savings > 0 && (
-                  <p className="text-indigo-100 font-medium">You save {fmt(Math.round(compareResult.savings))} by choosing the {compareResult.better === 'new' ? 'New' : 'Old'} Regime.</p>
+                  <p className="text-blue-100 font-medium">You save {fmt(Math.round(compareResult.savings))} by choosing the {compareResult.better === 'new' ? 'New' : 'Old'} Regime.</p>
                 )}
               </div>
 
@@ -408,12 +410,12 @@ export const IncomeTaxCalculator: React.FC<IncomeTaxSEOProps> = ({
             <li><strong>In Old Regime:</strong> If taxable income (after all 80C/80D/HRA deductions) is ≤ ₹5,00,000, you get a rebate of up to ₹12,500. So, ₹0 tax.</li>
           </ul>
 
-          <div className="bg-purple-50 border border-purple-200 rounded-xl p-6 my-8 not-prose">
-            <h3 className="text-xl font-bold text-purple-900 mt-0 mb-4">Old vs New Tax Regime: How to Choose</h3>
-            <p className="text-purple-800 mb-4">
+          <div className="bg-sky-50 border border-sky-200 rounded-xl p-6 my-8 not-prose">
+            <h3 className="text-xl font-bold text-sky-900 mt-0 mb-4">Old vs New Tax Regime: How to Choose</h3>
+            <p className="text-sky-800 mb-4">
               The most common question is "Which regime should I choose?". Here is how to decide for FY 2026-27:
             </p>
-            <ul className="text-purple-800 space-y-3 list-disc pl-5">
+            <ul className="text-sky-800 space-y-3 list-disc pl-5">
               <li><strong>The ₹12.75 Lakh Rule:</strong> If your gross salary is ₹12.75 Lakhs or less, do not even think about the Old Regime. Simply choose the New Regime. The ₹75k standard deduction brings your taxable income to ₹12 Lakhs, and the Section 87A rebate makes your final tax exactly zero. No need to invest in 80C or ELSS just to save tax.</li>
               <li><strong>The Break-Even Point:</strong> If your salary is between ₹15 Lakhs and ₹20 Lakhs, the New Regime is almost always better unless you are paying a massive home loan EMI (claiming ₹2L interest) AND claiming full HRA (e.g., living in Mumbai/Bangalore paying ₹40k rent). You need total deductions of over ₹4.5 Lakhs to make the Old Regime worthwhile at these salary levels.</li>
               <li><strong>Avoid the Tax Trap:</strong> Many taxpayers blindly invest ₹1.5L in 5-year lock-in tax-saving FDs or ULIPs just for 80C, locking up their liquidity for poor returns. The New Regime frees up your cash flow. You can now invest in high-return equity mutual funds without worrying about 80C lock-ins.</li>
