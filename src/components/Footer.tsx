@@ -58,19 +58,17 @@ export const Footer: React.FC = () => {
       ]
     },
     {
-      title: 'Tools & Resources',
+      title: 'MoneyCal Sections',
       links: [
+        { name: 'Calculators', href: '/calculators' },
+        { name: 'Guides / Finance Khabar', href: '/guides' },
+        { name: 'Sarkari Jobs', href: '/jobs' },
+        { name: 'Schemes / Sarkari Yojana', href: '/schemes' },
+        { name: 'Rates / Aaj ke Bhav', href: '/rates' },
+        { name: 'Learn Finance', href: '/learn' },
         { name: 'Gold Rate Today', href: '/gold-rate' },
         { name: 'Silver Rate Today', href: '/silver-rate' },
-        { name: 'IPO Dashboard 2025', href: '/ipo' },
-        { name: 'Stock Market', href: '/stock-market' },
-        { name: 'Crypto Market', href: '/crypto' },
-        { name: 'Government Schemes', href: '/schemes-finder' },
-        { name: 'Stamp Duty Calculator', href: '/calculators/stamp-duty-calculator' },
-        { name: 'Excel Tools', href: '/excel-tools-page' },
-        { name: 'Bank Tools', href: '/bank-tools' },
-        { name: 'Insurance Tools', href: '/insurance-tools' },
-        { name: 'Discover Articles', href: '/discover' },
+        { name: 'IPO Dashboard', href: '/ipo' },
         { name: 'Govt Schemes List', href: '/government-schemes' },
       ]
     },
@@ -150,7 +148,7 @@ export const Footer: React.FC = () => {
               </Link>
 
               <p className="text-gray-500 text-sm leading-relaxed mb-6">
-                Free financial calculators for India. 200+ tools for EMI, SIP, tax planning, investments, and more — built for Indian users. No login required.
+                Paisa + Naukri, ek hi jagah: 200+ calculators, daily Hindi finance khabar, sarkari jobs, yojana aur roz ke rates — India ke liye, bina login.
               </p>
 
               {/* Trust badges */}

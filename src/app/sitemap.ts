@@ -3,6 +3,7 @@ import { MetadataRoute } from 'next';
 import { calculatorCategories } from '@/data/calculatorData';
 import { discoverMetadata } from '@/data/discover/metadata';
 import { guides } from '@/data/guides';
+import { jobs } from '@/data/jobs';
 import { contentRegistry } from '@/cms-content/contentRegistry';
 import { governmentSchemes } from '@/data/governmentSchemesData';
 import { allIpoData } from '@/services/ipoApi';
@@ -46,7 +47,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   [
     '', '/calculators', '/tools', '/finance-tools', '/tax-tools', '/gst-tools', '/loan-tools', '/bank-tools',
     '/insurance-tools', '/gold-tools', '/ipo', '/gold-rate', '/silver-rate', '/learn', '/blog', '/news',
-    '/discover', '/government-schemes', '/about-us', '/contact-us', '/editorial-policy', '/disclaimer',
+    '/discover', '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/about-us', '/contact-us', '/editorial-policy', '/disclaimer',
   ].forEach((p) => add(p, SITE_REVIEWED, 'daily', p === '' ? 1 : 0.8));
 
   // Calculators and tools
@@ -78,6 +79,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Editor-approved guides from the growth engine
   guides.forEach((g) => add(`/guides/${g.slug}`, toDate(g.updated_at), 'monthly', 0.8));
+
+  // Sarkari jobs
+  jobs.forEach((j) => add(`/jobs/${j.slug}`, toDate(j.updated_at), 'weekly', 0.8));
 
   // News
   contentRegistry.forEach((a) => add(`/news/${a.slug}`, toDate(a.datePublished), 'weekly', 0.7));

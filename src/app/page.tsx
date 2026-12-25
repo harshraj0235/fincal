@@ -163,7 +163,10 @@ export default function Home() {
             <Link href="/calculators/sip-calculator" className="hover:text-lime-300">SIP Calculator</Link><span className="text-slate-600">•</span>
             <Link href="/calculators/emi-calculator" className="hover:text-lime-300">EMI Calculator</Link><span className="text-slate-600">•</span>
             <Link href="/gold-rate" className="hover:text-lime-300">Gold Rate Today</Link><span className="text-slate-600">•</span>
-            <Link href="/ipo" className="hover:text-lime-300">IPO GMP</Link>
+            <Link href="/ipo" className="hover:text-lime-300">IPO GMP</Link><span className="text-slate-600">•</span>
+            <Link href="/jobs/" className="hover:text-lime-300">Sarkari Naukri</Link><span className="text-slate-600">•</span>
+            <Link href="/schemes/" className="hover:text-lime-300">Sarkari Yojana</Link><span className="text-slate-600">•</span>
+            <Link href="/rates/" className="hover:text-lime-300">Aaj ke Rates</Link>
           </div>
         </div>
         <section className="bg-slate-950 px-4 pb-12 pt-8 text-white sm:pt-12">
@@ -177,7 +180,7 @@ export default function Home() {
                 <Link href="/calculators" className="rounded-full border border-slate-600 px-6 py-3 font-bold hover:border-lime-300 hover:text-lime-300">200+ Calculators</Link>
               </div>
               <div className="mt-6 flex flex-wrap gap-2 text-xs font-semibold">
-                {['Markets','Mutual Funds','Tax','Loans & EMI','Banking','Gold','IPO'].map(c=><Link key={c} href="/guides/" className="rounded-full bg-white/10 px-3 py-1.5 hover:bg-white/20">{c}</Link>)}
+                {['Calculators','Guides','Sarkari Jobs','Schemes','Rates','Learn'].map(c=><Link key={c} href={c==='Calculators'?'/calculators/':c==='Sarkari Jobs'?'/jobs/':c==='Schemes'?'/schemes/':c==='Rates'?'/rates/':c==='Learn'?'/learn/':'/guides/'} className="rounded-full bg-white/10 px-3 py-1.5 hover:bg-white/20">{c}</Link>)}
               </div>
             </div>
             {guides[0] && (
@@ -214,6 +217,29 @@ export default function Home() {
                     <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600">{g.meta_description}</p></div>
                   </Link>
                 </article>))}
+            </div>
+          </div>
+        </section>
+
+
+        {/* MONEYCAL SECTIONS — Paisa + Naukri */}
+        <section className="px-4 pb-4" aria-label="MoneyCal sections">
+          <div className="mx-auto max-w-6xl">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                { name: 'Calculators', hindi: '200+ free tools', desc: 'SIP, EMI, tax, PPF, salary — hisaab seconds me', href: '/calculators/' },
+                { name: 'Guides', hindi: 'Daily finance khabar', desc: 'Hindi me trending paisa news, sources ke saath', href: '/guides/' },
+                { name: 'Sarkari Jobs', hindi: 'Naukri updates', desc: 'SSC, Banking, Railway bharti + salary calculator', href: '/jobs/' },
+                { name: 'Schemes', hindi: 'Sarkari yojana', desc: 'PM-Kisan, Ayushman, Ladli Behna — eligibility check', href: '/schemes/' },
+                { name: 'Rates', hindi: 'Aaj ke bhav', desc: 'Gold, silver, FD, PPF rates roz ek jagah', href: '/rates/' },
+                { name: 'Learn', hindi: 'Paisa seekho', desc: 'Investing, tax, credit score — depth articles', href: '/learn/' },
+              ].map((sec) => (
+                <Link key={sec.href} href={sec.href} className="group rounded-3xl border bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
+                  <p className="text-xs font-black uppercase tracking-widest text-blue-700">{sec.hindi}</p>
+                  <h2 className="mt-1 text-xl font-black text-slate-900 group-hover:underline">{sec.name}</h2>
+                  <p className="mt-1 text-sm leading-relaxed text-slate-600">{sec.desc}</p>
+                </Link>
+              ))}
             </div>
           </div>
         </section>

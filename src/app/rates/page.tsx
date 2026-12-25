@@ -1,0 +1,54 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+
+export const metadata: Metadata = {
+  title: 'Aaj ke Rates — Gold Rate, Silver Rate, FD Rates, PPF Interest | MoneyCal Rates',
+  description: 'Roz ke important rates ek jagah: gold rate today, silver rate today, bank FD rates, PPF/SSY/NSC interest rates, home loan rates aur IPO GMP — Hindi me, calculator ke saath.',
+  alternates: { canonical: 'https://moneycal.in/rates/' },
+  keywords: 'gold rate today, silver rate today, FD rates, PPF interest rate, aaj ka sona bhav, सोने का भाव',
+};
+
+const RATES = [
+  { name: 'Gold Rate Today', hindi: 'Aaj ka sone ka bhav', href: '/gold-rate/', desc: '22K aur 24K gold rates, sheher ke hisaab se' },
+  { name: 'Silver Rate Today', hindi: 'Aaj ka chandi ka bhav', href: '/silver-rate/', desc: 'Silver price per gram/kg, daily update' },
+  { name: 'FD Rates', hindi: 'Bank FD byaaj dar', href: '/calculators/fd-calculator/', desc: 'SBI, HDFC, ICICI FD rates + maturity calculator' },
+  { name: 'PPF Interest Rate', hindi: 'PPF byaaj dar', href: '/calculators/ppf-calculator/', desc: 'PPF 7.1% (Oct–Dec 2026), maturity hisaab' },
+  { name: 'Small Savings Rates', hindi: 'SSY, NSC, SCSS rates', href: '/savings-schemes/', desc: 'Sukanya 8.2%, SCSS 8.2%, NSC 7.7%, KVP 7.5%' },
+  { name: 'Home Loan Rates', hindi: 'Home loan byaaj dar', href: '/calculators/home-loan-calculator/', desc: 'EMI hisaab repo rate 6.00% ke baad ke rates par' },
+  { name: 'IPO GMP Today', hindi: 'IPO grey market premium', href: '/ipo/', desc: 'Current aur upcoming IPO, GMP, allotment' },
+  { name: 'EPF Interest Rate', hindi: 'PF byaaj dar', href: '/calculators/epf-calculator/', desc: 'EPF 8.25% FY2025-26, balance hisaab' },
+];
+
+export default function RatesPage() {
+  return (
+    <main className="mx-auto max-w-6xl px-4 py-10">
+      <p className="text-xs font-black uppercase tracking-widest text-red-600">MoneyCal Rates · Roz ke bhav</p>
+      <h1 className="mt-2 text-3xl font-black text-slate-900 sm:text-4xl">Aaj ke Rates — Gold, Silver, FD, PPF</h1>
+      <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
+        Sona-chandi ka bhav ho ya bank FD ki dar — paisa lagane se pehle rate check karna sabse pehla kaam hai.
+        Yahan har rate ke saath calculator bhi hai, taaki sirf bhav nahi, apna fayda bhi hisaab kar sako.
+      </p>
+      <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {RATES.map((r) => (
+          <li key={r.href} className="rounded-3xl border bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
+            <Link href={r.href} className="block">
+              <h2 className="text-lg font-extrabold leading-snug text-slate-900">{r.name}</h2>
+              <p className="text-sm font-semibold text-blue-700">{r.hindi}</p>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">{r.desc}</p>
+              <p className="mt-3 font-bold text-blue-700">Check karo →</p>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <section className="mt-10 rounded-3xl bg-slate-950 p-6 text-white sm:p-8">
+        <h2 className="text-2xl font-black">Rate ke saath khabar bhi</h2>
+        <p className="mt-2 max-w-2xl text-slate-300">Gold-Silver ETF, FD rate changes aur RBI decisions par daily Hindi guides padho.</p>
+        <div className="mt-5 flex flex-wrap gap-3">
+          <Link href="/guides/" className="rounded-full bg-lime-300 px-5 py-2.5 font-bold text-slate-950">Daily Finance Khabar</Link>
+          <Link href="/calculators/" className="rounded-full border border-slate-600 px-5 py-2.5 font-bold">200+ Calculators</Link>
+        </div>
+      </section>
+      <p className="mt-8 text-sm text-slate-500">Rates indicative hain aur samay ke saath badalte hain. Kharidne/invest karne se pehle bank/jeweller se final rate confirm karein.</p>
+    </main>
+  );
+}

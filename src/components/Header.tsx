@@ -110,69 +110,58 @@ export const Header: React.FC<HeaderProps> = () => {
   // ── Desktop Navigation Items ──
   const mainNavItems = [
     {
-      name: 'Topics', href: '/income-tax', color: 'text-emerald-600', hoverBg: 'hover:bg-emerald-50', submenu: [
+      name: t('nav.calculators', 'Calculators'), href: '/calculators', color: 'text-blue-600', hoverBg: 'hover:bg-blue-50', submenu: [
+        { name: 'EMI Calculator', href: '/calculators/emi-calculator' },
+        { name: 'SIP Calculator', href: '/calculators/sip-calculator' },
+        { name: 'Income Tax', href: '/calculators/income-tax-calculator' },
+        { name: 'Salary Calculator', href: '/calculators/ctc-calculator' },
+        { name: 'PPF Calculator', href: '/calculators/ppf-calculator' },
+        { name: 'GST Calculator', href: '/calculators/gst-calculator' },
+        { name: 'All Calculators →', href: '/calculators' }
+      ]
+    },
+    {
+      name: 'Guides', href: '/guides', color: 'text-red-600', hoverBg: 'hover:bg-red-50', submenu: [
+        { name: 'Aaj ki Finance Khabar', href: '/guides' },
         { name: 'Income Tax', href: '/income-tax' },
-        { name: 'Salary', href: '/salary' },
+        { name: 'Salary & Pay Commission', href: '/salary' },
         { name: 'Loans & EMI', href: '/loans' },
         { name: 'Mutual Funds & SIP', href: '/mutual-funds' },
+        { name: 'Finance Blog', href: '/blog' }
+      ]
+    },
+    {
+      name: 'Sarkari Jobs', href: '/jobs', color: 'text-emerald-600', hoverBg: 'hover:bg-emerald-50', submenu: [
+        { name: 'Latest Govt Jobs', href: '/jobs' },
+        { name: 'Salary Calculator', href: '/calculators/ctc-calculator' },
+        { name: 'Gratuity Calculator', href: '/calculators/gratuity-calculator' },
+        { name: 'NPS Calculator', href: '/calculators/nps-calculator' }
+      ]
+    },
+    {
+      name: 'Schemes', href: '/schemes', color: 'text-sky-600', hoverBg: 'hover:bg-sky-50', submenu: [
+        { name: 'Sarkari Yojana', href: '/schemes' },
+        { name: 'Yojana Finder', href: '/schemes-finder' },
         { name: 'Savings Schemes', href: '/savings-schemes' },
         { name: 'Retirement', href: '/retirement' }
       ]
     },
     {
-      name: t('nav.calculators', 'Calculators'), href: '/calculators', color: 'text-blue-600', hoverBg: 'hover:bg-blue-50', submenu: [
-        { name: 'EMI Calculator', href: '/calculators/emi-calculator' },
-        { name: 'SIP Calculator', href: '/calculators/sip-calculator' },
-        { name: 'Income Tax', href: '/calculators/income-tax-calculator' },
-        { name: 'Mutual Fund Calculator', href: '/calculators/mutual-fund-returns-calculator' },
-        { name: 'PPF Calculator', href: '/calculators/ppf-calculator' },
-        { name: 'All Calculators →', href: '/calculators' }
-      ]
-    },
-    {
-      name: t('nav.tools', 'More Tools'), href: '/tools', color: 'text-indigo-600', hoverBg: 'hover:bg-indigo-50', submenu: [
-        { name: 'Finance Tools', href: '/finance-tools' },
-        { name: 'Tax Tools', href: '/tax-tools' },
-        { name: 'GST Tools', href: '/gst-tools' },
-        { name: 'Excel Tools', href: '/excel-tools-page' },
-        { name: 'All Tools →', href: '/tools' }
-      ]
-    },
-    {
-      name: 'Market Rates', href: '/gold-rate', color: 'text-amber-600', hoverBg: 'hover:bg-amber-50', submenu: [
+      name: 'Rates', href: '/rates', color: 'text-amber-600', hoverBg: 'hover:bg-amber-50', submenu: [
+        { name: 'Aaj ke Rates', href: '/rates' },
         { name: 'Gold Rate Today', href: '/gold-rate' },
         { name: 'Silver Rate Today', href: '/silver-rate' },
-        { name: t('nav.ipo', 'IPO Dashboard'), href: '/ipo' }
+        { name: 'IPO Dashboard', href: '/ipo' }
       ]
     },
     {
-      name: t('nav.learn', 'Learn Finance'), href: '/learn', color: 'text-violet-600', hoverBg: 'hover:bg-violet-50', submenu: [
-        { name: 'Personal Loans', href: '/learn/personal-loans' },
-        { name: 'Home Loans', href: '/learn/home-loans' },
-        { name: 'Credit Score', href: '/learn/credit-score' },
-        { name: 'Credit Cards', href: '/learn/credit-cards' },
-        { name: 'Education Loans', href: '/learn/education-loans' },
+      name: t('nav.learn', 'Learn'), href: '/learn', color: 'text-violet-600', hoverBg: 'hover:bg-violet-50', submenu: [
         { name: 'Investing & Wealth', href: '/learn/investing' },
-        { name: 'Savings Bank', href: '/learn/savings-bank' },
-        { name: 'Insurance', href: '/learn/insurance' },
+        { name: 'Credit Score', href: '/learn/credit-score' },
         { name: 'Taxation', href: '/learn/taxation' },
-        { name: 'Gold Loans', href: '/learn/gold-loans' },
-        { name: 'Vehicle Loans', href: '/learn/vehicle-loans' },
-        { name: 'Business Loans', href: '/learn/business-loans' },
+        { name: 'Insurance', href: '/learn/insurance' },
         { name: 'Money Management', href: '/learn/money-management' },
-        { name: 'Advanced Finance', href: '/learn/advanced' },
-        { name: 'Behavioural Finance', href: '/learn/behavioural' },
-        { name: 'FinTech', href: '/learn/fintech' },
-        { name: 'Business & Startup', href: '/learn/business' },
-        { name: 'Loan Basics', href: '/learn/loans' },
         { name: 'All Learn Topics →', href: '/learn' }
-      ]
-    },
-    { name: t('nav.blog', 'Finance Blog'), href: '/blog', color: 'text-blue-500', hoverBg: 'hover:bg-blue-50' },
-    {
-      name: 'More', href: '/government-schemes', color: 'text-sky-600', hoverBg: 'hover:bg-sky-50', submenu: [
-        { name: t('nav.schemes', 'Govt Schemes'), href: '/government-schemes' },
-        { name: 'Discover', href: '/discover' },
       ]
     }
   ];
@@ -394,15 +383,15 @@ export const Header: React.FC<HeaderProps> = () => {
                   </Link>
 
                   {/* Topic hubs */}
-                  <p className="px-3 pt-2 pb-1 text-xs font-bold uppercase tracking-wide text-gray-400">Topics</p>
+                  <p className="px-3 pt-2 pb-1 text-xs font-bold uppercase tracking-wide text-gray-400">Sections</p>
                   <div className="grid grid-cols-2 gap-1 px-1 pb-2">
                     {[
-                      { name: 'Income Tax', href: '/income-tax/' },
-                      { name: 'Salary', href: '/salary/' },
-                      { name: 'Loans & EMI', href: '/loans/' },
-                      { name: 'Mutual Funds', href: '/mutual-funds/' },
-                      { name: 'Savings Schemes', href: '/savings-schemes/' },
-                      { name: 'Retirement', href: '/retirement/' },
+                      { name: 'Calculators', href: '/calculators/' },
+                      { name: 'Guides / Khabar', href: '/guides/' },
+                      { name: 'Sarkari Jobs', href: '/jobs/' },
+                      { name: 'Schemes / Yojana', href: '/schemes/' },
+                      { name: 'Rates / Bhav', href: '/rates/' },
+                      { name: 'Learn', href: '/learn/' },
                     ].map((item) => (
                       <Link
                         key={item.href}
@@ -661,10 +650,12 @@ export const Header: React.FC<HeaderProps> = () => {
                   <p className="px-3 pt-2 pb-1 text-[10px] font-bold text-gray-400 uppercase tracking-widest">Content</p>
 
                   {[
-                    { name: 'Blog', href: '/blog', icon: BookOpen, color: 'bg-blue-50 text-blue-600' },
+                    { name: 'Guides / Khabar', href: '/guides', icon: BookOpen, color: 'bg-blue-50 text-blue-600' },
+                    { name: 'Sarkari Jobs', href: '/jobs', icon: Briefcase, color: 'bg-emerald-50 text-emerald-600' },
                     { name: 'News', href: '/news', icon: Newspaper, color: 'bg-emerald-50 text-emerald-600' },
                     { name: 'Discover', href: '/discover', icon: Newspaper, color: 'bg-pink-50 text-pink-600' },
-                    { name: 'Government Schemes', href: '/government-schemes', icon: Building2, color: 'bg-sky-50 text-sky-600' },
+                    { name: 'Schemes / Yojana', href: '/schemes', icon: Building2, color: 'bg-sky-50 text-sky-600' },
+                    { name: 'Rates / Bhav', href: '/rates', icon: TrendingUp, color: 'bg-amber-50 text-amber-600' },
                     { name: 'Financial Education', href: '/financial-education', icon: GraduationCap, color: 'bg-indigo-50 text-indigo-600' },
                   ].map(item => {
                     const Icon = item.icon;
