@@ -40,6 +40,10 @@ function paletteFor(slug: string): [string, string] {
   if (/fraud|credit-card|recovery-agent|mis-selling/.test(slug)) return PALETTES.loan;
   if (/fast-ds|nominees/.test(slug)) return PALETTES.salary;
   if (/kisan|fd-rates/.test(slug)) return PALETTES.pf;
+  if (/fastag|failed-upi|motor-insurance/.test(slug)) return PALETTES.loan;
+  if (/sebi-kyc|aadhaar/.test(slug)) return PALETTES.salary;
+  if (/nps-pop/.test(slug)) return PALETTES.pension;
+  if (/treasury-bill/.test(slug)) return PALETTES.pf;
   return PALETTES.default;
 }
 

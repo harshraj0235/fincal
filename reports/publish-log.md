@@ -27,3 +27,10 @@
 | 2026-12-25T09:42:31.557Z | /guides/recovery-agent-rules-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-25T09:42:31.557Z | /guides/revised-itr-fee-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-25T09:42:31.557Z | /guides/sebi-3-nominees-demat-mutual-fund-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T17:21:29.422Z | /guides/aadhaar-free-email-update-31-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T17:21:29.422Z | /guides/failed-upi-imps-reversal-compensation-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T17:21:29.422Z | /guides/fastag-upi-card-wallet-link-rbi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T17:21:29.422Z | /guides/motor-insurance-4-layer-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T17:21:29.422Z | /guides/nps-pop-charges-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T17:21:29.422Z | /guides/sebi-kyc-validated-ckyc-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-25T17:21:29.422Z | /guides/treasury-bill-auction-30-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
