@@ -1,269 +1,311 @@
 "use client";
-import React, { useState, useMemo } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
-  Calculator, Search, ArrowRight, Star, TrendingUp, Wallet,
-  BadgePercent, Home, Car, Building2, Landmark, PiggyBank,
-  Shield, ChartBar, Coins, BarChart3, CreditCard, Users,
-  GraduationCap, Banknote, Scale
+  ArrowRight, BadgePercent, Banknote, BarChart3, Building2, Calculator,
+  ChartBar, CreditCard, GraduationCap, Home, Landmark, PiggyBank,
+  Scale, Search, Shield, Sparkles, TrendingUp, Wallet, X,
 } from 'lucide-react';
 import { calculatorCategories } from '@/data/calculatorData';
 
 const categoryIcons: Record<string, React.ReactNode> = {
-  'Loan Calculators': <Wallet className="w-5 h-5" />,
-  'Investment Calculators': <TrendingUp className="w-5 h-5" />,
-  'Tax Calculators': <BadgePercent className="w-5 h-5" />,
-  'Real Estate Calculators': <Home className="w-5 h-5" />,
-  'Insurance Calculators': <Shield className="w-5 h-5" />,
-  'Banking & Finance Tools': <Landmark className="w-5 h-5" />,
-  'Business Calculators': <Building2 className="w-5 h-5" />,
-  'FinTech & Payments': <CreditCard className="w-5 h-5" />,
-  'Investments & Wealth Management': <ChartBar className="w-5 h-5" />,
-  'Math & Education': <GraduationCap className="w-5 h-5" />,
-  'Personal Finance': <PiggyBank className="w-5 h-5" />,
-  'Trading & Markets': <BarChart3 className="w-5 h-5" />,
+  'Loan Calculators': <Wallet className="h-4 w-4" />,
+  'Investment Calculators': <TrendingUp className="h-4 w-4" />,
+  'Tax Calculators': <BadgePercent className="h-4 w-4" />,
+  'Salary & Government Calculators': <Banknote className="h-4 w-4" />,
+  'Real Estate & Tax Calculators': <Home className="h-4 w-4" />,
+  'Retirement Calculators': <PiggyBank className="h-4 w-4" />,
+  'Business Calculators': <Building2 className="h-4 w-4" />,
+  'Property Calculators': <Home className="h-4 w-4" />,
+  'Insurance Calculators': <Shield className="h-4 w-4" />,
+  'Banking & Finance Tools': <Landmark className="h-4 w-4" />,
+  'FinTech & Payments': <CreditCard className="h-4 w-4" />,
+  'Investments & Wealth Management': <ChartBar className="h-4 w-4" />,
+  'Personal Finance': <Scale className="h-4 w-4" />,
+  'Math & Education Calculators': <GraduationCap className="h-4 w-4" />,
+  'Advisor & Marketing Tools': <BarChart3 className="h-4 w-4" />,
 };
 
-const categoryGradients: string[] = [
-  'from-blue-500 to-blue-600',
-  'from-emerald-500 to-teal-600',
-  'from-amber-500 to-orange-600',
-  'from-blue-700 to-sky-500',
-  'from-rose-500 to-pink-600',
-  'from-cyan-500 to-sky-600',
-  'from-lime-500 to-green-600',
-  'from-sky-600 to-blue-500',
-  'from-red-500 to-rose-600',
-  'from-teal-500 to-emerald-600',
-  'from-blue-500 to-blue-600',
-  'from-orange-500 to-amber-600',
+const popular: { id: string; label: string; hint: string }[] = [
+  { id: 'emi-calculator', label: 'EMI', hint: 'Loan ki monthly kist' },
+  { id: 'sip-calculator', label: 'SIP', hint: 'Kitna paisa banega' },
+  { id: 'income-tax-calculator', label: 'Income Tax', hint: 'Tax kitna lagega' },
+  { id: 'salary-calculator', label: 'Salary', hint: 'CTC se in-hand' },
+  { id: 'ppf-calculator', label: 'PPF', hint: 'Maturity amount' },
+  { id: 'fd-calculator', label: 'FD', hint: 'Interest kitna milega' },
+  { id: 'home-loan-calculator', label: 'Home Loan', hint: 'EMI aur eligibility' },
+  { id: 'gst-calculator', label: 'GST', hint: 'GST jodein ya nikalein' },
 ];
 
-const popularCalcIds = [
-  'emi-calculator', 'sip-calculator', 'income-tax-calculator', 'mutual-fund-returns-calculator',
-  'ppf-calculator', 'fd-calculator', 'home-loan-calculator', 'gst-calculator',
-  'nps-calculator', 'retirement-calculator', 'rd-calculator', 'car-loan-calculator'
-];
+const quickSearches = ['EMI', 'SIP', 'income tax', 'PPF', 'GST', 'salary', 'home loan', 'FD', 'NPS', 'gratuity'];
+
+// Words people type that are not part of a calculator name.
+const stopWords = new Set(['kitni', 'kitna', 'kitne', 'hogi', 'hoga', 'banega', 'lagega', 'milega', 'kaise', 'nikalein', 'nikale', 'karein', 'calculator', 'calculators', 'online', 'free', 'india', 'me', 'mein', 'se', 'par', 'ka', 'ki', 'ke', 'aur']);
+
+function cleanCategory(name: string) {
+  return name.replace(/ Calculators?$/, '').replace(' & ', ' / ');
+}
 
 export default function CalculatorsHubClient() {
   const [search, setSearch] = useState('');
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
 
-  const allCalculators = useMemo(() =>
-    calculatorCategories.flatMap(cat =>
-      cat.calculators.map(calc => ({ ...calc, categoryName: cat.name, categoryId: cat.id }))
-    ), []
+  const allCalculators = useMemo(() => {
+    const seen = new Set<string>();
+    return calculatorCategories.flatMap((cat) =>
+      cat.calculators
+        .filter((calc) => {
+          if (seen.has(calc.id)) return false;
+          seen.add(calc.id);
+          return true;
+        })
+        .map((calc) => ({ ...calc, categoryName: cat.name, categoryId: cat.id })),
+    );
+  }, []);
+
+  const popularCalculators = useMemo(
+    () =>
+      popular
+        .map((p) => {
+          const calc = allCalculators.find((c) => c.id === p.id);
+          return calc ? { ...calc, label: p.label, hint: p.hint } : null;
+        })
+        .filter(Boolean) as (typeof allCalculators[number] & { label: string; hint: string })[],
+    [allCalculators],
   );
 
-  const popularCalculators = useMemo(() =>
-    popularCalcIds
-      .map(id => allCalculators.find(c => c.id === id))
-      .filter(Boolean) as typeof allCalculators,
-    [allCalculators]
-  );
+  const results = useMemo(() => {
+    const terms = search.toLowerCase().split(/[^a-z0-9\u0900-\u097f]+/).filter((t) => t && !stopWords.has(t));
+    const pool = activeCategory ? allCalculators.filter((c) => c.categoryId === activeCategory) : allCalculators;
+    if (terms.length === 0) return pool;
+    const scored = pool
+      .map((calc) => {
+        const name = calc.name.toLowerCase();
+        const haystack = [calc.name, calc.description, calc.categoryName, calc.hinglishTitle || '', ...(calc.keywords || [])]
+          .join(' ')
+          .toLowerCase();
+        if (!terms.every((t) => haystack.includes(t))) return null;
+        let score = 0;
+        for (const t of terms) {
+          if (name.startsWith(t)) score += 4;
+          else if (name.includes(t)) score += 3;
+          else if ((calc.keywords || []).some((k) => k.toLowerCase().includes(t))) score += 2;
+          else score += 1;
+        }
+        return { calc, score };
+      })
+      .filter(Boolean) as { calc: typeof allCalculators[number]; score: number }[];
+    return scored.sort((a, b) => b.score - a.score || a.calc.name.localeCompare(b.calc.name)).map((s) => s.calc);
+  }, [search, activeCategory, allCalculators]);
 
-  const filteredCategories = useMemo(() => {
-    if (!search.trim() && !activeCategory) return calculatorCategories;
-    
+  const grouped = useMemo(() => {
+    if (search.trim() || activeCategory) return null;
     return calculatorCategories
-      .filter(cat => !activeCategory || cat.id === activeCategory)
-      .map(cat => ({
-        ...cat,
-        calculators: cat.calculators.filter(calc =>
-          !search.trim() ||
-          calc.name.toLowerCase().includes(search.toLowerCase()) ||
-          calc.description.toLowerCase().includes(search.toLowerCase()) ||
-          (calc.keywords || []).some(k => k.toLowerCase().includes(search.toLowerCase()))
-        )
-      }))
-      .filter(cat => cat.calculators.length > 0);
-  }, [search, activeCategory]);
+      .map((cat) => ({ cat, items: results.filter((c) => c.categoryId === cat.id) }))
+      .filter((g) => g.items.length > 0);
+  }, [results, search, activeCategory]);
 
-  const totalCalcs = allCalculators.length;
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === '/' && document.activeElement?.tagName !== 'INPUT') {
+        e.preventDefault();
+        inputRef.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  const searching = Boolean(search.trim() || activeCategory);
+
+  const card = (calc: typeof allCalculators[number]) => (
+    <Link
+      key={calc.id}
+      href={calc.url || `/calculators/${calc.id}/`}
+      className="group flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3.5 transition hover:border-blue-300 hover:shadow-[0_6px_20px_-8px_rgba(37,99,235,0.45)] focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+    >
+      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+        {categoryIcons[calc.categoryName] || <Calculator className="h-4 w-4" />}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block truncate text-[15px] font-semibold text-slate-900 group-hover:text-blue-700">
+          {calc.name.replace(/ Calculator$/, '')}
+        </span>
+        <span className="block truncate text-xs text-slate-500">{cleanCategory(calc.categoryName)}</span>
+      </span>
+      <ArrowRight className="h-4 w-4 shrink-0 text-slate-300 group-hover:translate-x-0.5 group-hover:text-blue-600 transition" />
+    </Link>
+  );
 
   return (
-    <div className="min-h-screen bg-slate-50 pt-20 pb-16">
-      {/* Hero */}
-      <div className="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-800 to-blue-600 text-white">
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-10 left-10 w-72 h-72 bg-white rounded-full blur-3xl" />
-          <div className="absolute bottom-10 right-10 w-96 h-96 bg-sky-300 rounded-full blur-3xl" />
-        </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-          <div className="text-center max-w-4xl mx-auto">
-            <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium mb-6">
-              <Calculator className="w-4 h-4" />
-              <span>{totalCalcs}+ Free calculators — India ke liye</span>
-            </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4 tracking-tight">
-              Saare Finance Calculators — मुफ़्त, बिना login
-              <span className="block text-blue-200 text-xl sm:text-2xl font-medium mt-2">
-                EMI kitni hogi, SIP se kitna banega, tax kitna lagega — sab jawab ek jagah
-              </span>
-            </h1>
-            <p className="text-blue-100 text-base sm:text-lg max-w-2xl mx-auto mb-8">
-              Loan, investment, tax, PPF, NPS — har hisaab turant, sahi formula ke saath. Koi signup nahi, koi charge nahi.
-            </p>
+    <div className="min-h-screen bg-[#f7f9fc] pb-20 pt-20">
+      {/* Header + search */}
+      <header className="border-b border-slate-200 bg-white">
+        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+          <p className="mb-3 inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">
+            <Sparkles className="h-3.5 w-3.5" /> {allCalculators.length} free calculators · login nahi chahiye
+          </p>
+          <h1 className="text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
+            Kaunsa hisaab chahiye?
+          </h1>
+          <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-slate-600">
+            Neeche search karein — EMI, SIP, tax, salary, PPF… jo chahiye type karein, calculator turant milega.
+          </p>
 
-            {/* Search Bar */}
-            <div className="relative max-w-xl mx-auto">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" />
-              <input
-                type="text"
-                placeholder="Calculator khojein… jaise EMI, SIP, income tax, PPF"
-                value={search}
-                onChange={(e) => setSearch(e.target.value)}
-                className="w-full pl-12 pr-4 py-4 rounded-2xl bg-white text-slate-900 placeholder-slate-400 text-base shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-300"
-              />
-              {search && (
-                <button
-                  onClick={() => setSearch('')}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 text-sm font-medium"
-                >
-                  Clear
-                </button>
-              )}
-            </div>
+          <div className="relative mt-6 max-w-2xl">
+            <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />
+            <input
+              ref={inputRef}
+              type="search"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder="Search karein… jaise EMI, SIP, income tax"
+              aria-label="Calculator search karein"
+              className="w-full rounded-2xl border-2 border-slate-200 bg-white py-4 pl-12 pr-12 text-base text-slate-900 shadow-[0_10px_30px_-15px_rgba(15,23,42,0.35)] placeholder:text-slate-400 focus:border-blue-600 focus:outline-none"
+            />
+            {search ? (
+              <button
+                onClick={() => setSearch('')}
+                aria-label="Search saaf karein"
+                className="absolute right-3 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-700"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            ) : (
+              <kbd className="absolute right-4 top-1/2 hidden -translate-y-1/2 rounded border border-slate-200 bg-slate-50 px-1.5 text-xs text-slate-400 sm:block">/</kbd>
+            )}
+          </div>
+
+          <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
+            <span className="text-slate-500">Log ye khojte hain:</span>
+            {quickSearches.map((q) => (
+              <button
+                key={q}
+                onClick={() => setSearch(q)}
+                className={`rounded-full border px-3 py-1 text-[13px] font-medium transition ${
+                  search.toLowerCase() === q.toLowerCase()
+                    ? 'border-blue-600 bg-blue-600 text-white'
+                    : 'border-slate-200 bg-white text-slate-700 hover:border-blue-300 hover:text-blue-700'
+                }`}
+              >
+                {q}
+              </button>
+            ))}
           </div>
         </div>
-      </div>
+      </header>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Long-tail quick searches — log Google par aise hi poochte hain */}
-        <nav aria-label="Popular searches" className="flex flex-wrap gap-2 justify-center mt-6 mb-2">
-          {['EMI kitni hogi','SIP se kitna banega','income tax kitna lagega','PPF maturity','GST kaise nikalein','salary in hand','home loan eligibility','FD interest'].map((q) => (
-            <button key={q} onClick={() => setSearch(q.split(' ')[0])} className="px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-xs font-medium hover:bg-blue-600 hover:text-white transition-colors">{q}</button>
-          ))}
-        </nav>
-        <p className="text-center text-xs text-slate-500 mb-4">✓ Bilkul free &nbsp;·&nbsp; ✓ Login nahi chahiye &nbsp;·&nbsp; ✓ Latest rates ke saath update &nbsp;·&nbsp; ✓ Mobile par fast</p>
-        {/* Category Chips */}
-        <div className="flex flex-wrap gap-2 justify-center -mt-6 mb-10 relative z-10">
-          <button
-            onClick={() => setActiveCategory(null)}
-            className={`px-4 py-2 rounded-full text-sm font-medium transition-all shadow-sm ${
-              !activeCategory
-                ? 'bg-blue-600 text-white shadow-blue-200'
-                : 'bg-white text-slate-600 hover:bg-blue-50 border border-slate-200'
-            }`}
-          >
-            All ({totalCalcs})
-          </button>
-          {calculatorCategories.map(cat => (
-            <button
-              key={cat.id}
-              onClick={() => setActiveCategory(activeCategory === cat.id ? null : cat.id)}
-              className={`px-4 py-2 rounded-full text-sm font-medium transition-all shadow-sm ${
-                activeCategory === cat.id
-                  ? 'bg-blue-600 text-white shadow-blue-200'
-                  : 'bg-white text-slate-600 hover:bg-blue-50 border border-slate-200'
-              }`}
-            >
-              {cat.name.replace(' Calculators', '').replace(' Calculator', '')} ({cat.calculators.length})
-            </button>
-          ))}
-        </div>
-
-        {/* Popular Calculators (when not searching / filtering) */}
-        {!search && !activeCategory && (
-          <section className="mb-16">
-            <div className="flex items-center gap-3 mb-6">
-              <div className="p-2 bg-amber-100 rounded-xl">
-                <Star className="w-5 h-5 text-amber-600" />
-              </div>
-              <h2 className="text-2xl font-bold text-slate-900">Sabse zyada use hone wale calculators</h2>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        {/* Popular */}
+        {!searching && (
+          <section aria-label="Sabse zyada use hone wale" className="pt-10">
+            <h2 className="text-lg font-bold text-slate-950">Sabse zyada use hone wale</h2>
+            <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
               {popularCalculators.map((calc) => (
                 <Link
                   key={calc.id}
-                  href={calc.url || `/calculators/${calc.id}`}
-                  className="group relative bg-white rounded-2xl border border-slate-200 p-5 hover:shadow-xl hover:border-blue-200 hover:-translate-y-1 transition-all duration-300"
+                  href={calc.url || `/calculators/${calc.id}/`}
+                  className="group rounded-2xl bg-blue-700 p-4 text-white transition hover:bg-blue-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 sm:p-5"
                 >
-                  <div className="flex items-start gap-4">
-                    <div className="p-2.5 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl text-white flex-shrink-0 shadow-lg shadow-blue-200/50">
-                      <Calculator className="w-5 h-5" />
-                    </div>
-                    <div className="min-w-0">
-                      <h3 className="font-semibold text-slate-900 group-hover:text-blue-600 transition-colors text-sm leading-snug">
-                        {calc.name}
-                      </h3>
-                      <p className="text-xs text-slate-500 mt-1 line-clamp-2">
-                        {calc.description.substring(0, 80)}...
-                      </p>
-                    </div>
-                  </div>
-                  <div className="mt-3 flex items-center gap-1 text-xs text-blue-500 font-medium opacity-0 group-hover:opacity-100 transition-opacity">
-                    Calculator kholein <ArrowRight className="w-3 h-3" />
-                  </div>
+                  <span className="flex items-center justify-between">
+                    <span className="text-xl font-extrabold tracking-tight sm:text-2xl">{calc.label}</span>
+                    <ArrowRight className="h-5 w-5 opacity-60 transition group-hover:translate-x-1 group-hover:opacity-100" />
+                  </span>
+                  <span className="mt-1 block text-[13px] text-blue-100">{calc.hint}</span>
                 </Link>
               ))}
             </div>
           </section>
         )}
 
-        {/* All Categories */}
-        {filteredCategories.map((cat, catIndex) => (
-          <section key={cat.id} className="mb-12">
-            <div className="flex items-center gap-3 mb-5">
-              <div className={`p-2.5 rounded-xl bg-gradient-to-br ${categoryGradients[catIndex % categoryGradients.length]} text-white shadow-lg`}>
-                {categoryIcons[cat.name] || <Calculator className="w-5 h-5" />}
-              </div>
-              <div>
-                <h2 className="text-xl font-bold text-slate-900">{cat.name}</h2>
-                <p className="text-sm text-slate-500">{cat.calculators.length} calculators</p>
-              </div>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
-              {cat.calculators.map((calc) => (
-                <Link
-                  key={calc.id}
-                  href={calc.url || `/calculators/${calc.id}`}
-                  className="group flex items-center gap-3 bg-white rounded-xl border border-slate-200/80 p-4 hover:shadow-lg hover:border-blue-200 transition-all duration-200"
+        <div className="grid gap-10 pt-10 lg:grid-cols-[220px_1fr]">
+          {/* Categories */}
+          <aside className="lg:sticky lg:top-24 lg:self-start">
+            <h2 className="text-sm font-bold uppercase tracking-wide text-slate-500">Category chunein</h2>
+            <nav aria-label="Calculator categories" className="mt-3 flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0">
+              <button
+                onClick={() => setActiveCategory(null)}
+                className={`flex shrink-0 items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-sm font-medium transition ${
+                  !activeCategory ? 'bg-blue-700 text-white' : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:ring-blue-300 lg:bg-transparent lg:ring-0 lg:hover:bg-blue-50'
+                }`}
+              >
+                <span className="flex items-center gap-2"><Calculator className="h-4 w-4" /> Sab calculators</span>
+                <span className={!activeCategory ? 'text-blue-200' : 'text-slate-400'}>{allCalculators.length}</span>
+              </button>
+              {calculatorCategories.map((cat) => {
+                const count = allCalculators.filter((c) => c.categoryId === cat.id).length;
+                if (!count) return null;
+                const active = activeCategory === cat.id;
+                return (
+                  <button
+                    key={cat.id}
+                    onClick={() => setActiveCategory(active ? null : cat.id)}
+                    className={`flex shrink-0 items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-sm font-medium transition ${
+                      active ? 'bg-blue-700 text-white' : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:ring-blue-300 lg:bg-transparent lg:ring-0 lg:hover:bg-blue-50'
+                    }`}
+                  >
+                    <span className="flex items-center gap-2 whitespace-nowrap">
+                      {categoryIcons[cat.name] || <Calculator className="h-4 w-4" />}
+                      {cleanCategory(cat.name)}
+                    </span>
+                    <span className={active ? 'text-blue-200' : 'text-slate-400'}>{count}</span>
+                  </button>
+                );
+              })}
+            </nav>
+          </aside>
+
+          {/* Results */}
+          <main>
+            {searching && (
+              <p className="mb-4 text-sm text-slate-600" role="status">
+                <strong className="text-slate-900">{results.length}</strong>{' '}
+                {results.length === 1 ? 'calculator mila' : 'calculators mile'}
+                {search.trim() && <> “<strong className="text-slate-900">{search.trim()}</strong>” ke liye</>}
+                {' · '}
+                <button onClick={() => { setSearch(''); setActiveCategory(null); }} className="font-medium text-blue-700 hover:underline">
+                  Sab dikhayein
+                </button>
+              </p>
+            )}
+
+            {results.length === 0 ? (
+              <div className="rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-16 text-center">
+                <Search className="mx-auto h-10 w-10 text-slate-300" />
+                <h2 className="mt-4 text-lg font-bold text-slate-900">Ye calculator nahi mila</h2>
+                <p className="mx-auto mt-1 max-w-sm text-sm text-slate-500">
+                  Chhota shabd try karein — jaise “EMI”, “SIP” ya “tax”. Ya category se chunein.
+                </p>
+                <button
+                  onClick={() => { setSearch(''); setActiveCategory(null); }}
+                  className="mt-5 rounded-xl bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-800"
                 >
-                  <div className={`w-2 h-8 rounded-full bg-gradient-to-b ${categoryGradients[catIndex % categoryGradients.length]} flex-shrink-0`} />
-                  <div className="min-w-0 flex-1">
-                    <h3 className="font-medium text-slate-800 group-hover:text-blue-600 text-sm truncate transition-colors">
-                      {calc.name}
-                    </h3>
-                    <p className="text-xs text-slate-400 truncate">{calc.category}</p>
-                  </div>
-                  <ArrowRight className="w-4 h-4 text-slate-300 group-hover:text-blue-500 flex-shrink-0 transition-colors" />
-                </Link>
-              ))}
-            </div>
-          </section>
-        ))}
-
-        {filteredCategories.length === 0 && (
-          <div className="text-center py-20">
-            <Search className="w-12 h-12 text-slate-300 mx-auto mb-4" />
-            <h3 className="text-lg font-semibold text-slate-700 mb-2">No calculators found</h3>
-            <p className="text-slate-500">Try a different search term or browse all categories.</p>
-            <button onClick={() => { setSearch(''); setActiveCategory(null); }} className="mt-4 px-5 py-2 bg-blue-600 text-white rounded-lg text-sm font-medium hover:bg-blue-700 transition-colors">
-              Show All
-            </button>
-          </div>
-        )}
-
-        {/* Trust Banner */}
-        <div className="mt-16 bg-gradient-to-r from-slate-900 to-slate-800 rounded-3xl p-8 sm:p-12 text-white text-center">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-3">Why 10 Lakh+ Indians Trust MoneyCal</h2>
-          <p className="text-slate-300 max-w-2xl mx-auto mb-8">
-            Bank-grade accuracy, privacy-first design, and AI-powered insights — all 100% free, forever.
-          </p>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
-            {[
-              { label: 'Free Calculators', value: `${totalCalcs}+` },
-              { label: 'Monthly Users', value: '2M+' },
-              { label: 'Accuracy', value: '100%' },
-              { label: 'Cost', value: 'Free' },
-            ].map(stat => (
-              <div key={stat.label}>
-                <div className="text-3xl font-extrabold text-blue-400">{stat.value}</div>
-                <div className="text-sm text-slate-400 mt-1">{stat.label}</div>
+                  Sab calculators dikhayein
+                </button>
               </div>
-            ))}
-          </div>
+            ) : grouped ? (
+              grouped.map(({ cat, items }) => (
+                <section key={cat.id} className="mb-10" aria-label={cat.name}>
+                  <div className="mb-3 flex items-baseline justify-between gap-3">
+                    <h2 className="text-lg font-bold text-slate-950">{cleanCategory(cat.name)}</h2>
+                    <button onClick={() => setActiveCategory(cat.id)} className="shrink-0 text-[13px] font-medium text-blue-700 hover:underline">
+                      Sirf ye {items.length} dikhayein
+                    </button>
+                  </div>
+                  <div className="grid gap-2.5 sm:grid-cols-2">{items.map(card)}</div>
+                </section>
+              ))
+            ) : (
+              <div className="grid gap-2.5 sm:grid-cols-2">{results.map(card)}</div>
+            )}
+
+            <p className="mt-12 rounded-2xl bg-white p-5 text-sm leading-relaxed text-slate-600 ring-1 ring-slate-200">
+              <strong className="text-slate-900">Note:</strong> Saare calculators muft hain aur login nahi maangte.
+              Result andaaz ke liye hai — loan, tax ya investment ka final faisla lene se pehle bank / official
+              website par rate aur niyam zaroor check karein.
+            </p>
+          </main>
         </div>
       </div>
     </div>
