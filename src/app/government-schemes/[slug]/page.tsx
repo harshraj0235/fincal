@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const title = `${clean(scheme.titleHindi || scheme.title)} — पात्रता, लाभ, आवेदन कैसे करें (Dec 2026 अपडेट)`;
   const description = `${clean(scheme.excerptHindi || scheme.excerpt || '')} पात्रता, दस्तावेज़, आवेदन प्रक्रिया और official link के साथ पूरी Hindi guide।`.substring(0, 300);
   const url = `${BASE}/government-schemes/${scheme.slug}/`;
-  const image = `${BASE}/images/schemes/${scheme.slug}.svg`;
+  const image = `${url}opengraph-image`;
   return {
     title, description,
     keywords: [...(scheme.keywords || []), `${clean(scheme.titleHindi || scheme.title)} पात्रता`, 'sarkari yojana hindi', 'government scheme apply online'].slice(0, 15),
@@ -54,7 +54,7 @@ export default async function GovernmentSchemePostPage({ params }: { params: Pro
     { question: 'कौन से दस्तावेज़ लगेंगे?', answer: (scheme.documents || []).slice(0, 5).join(', ') || 'Aadhaar और bank details आमतौर पर ज़रूरी होते हैं।' },
   ];
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clean(scheme.titleHindi || scheme.title), description: clean(scheme.excerptHindi || scheme.excerpt || ''), image: [`${BASE}/images/schemes/${scheme.slug}.svg`], datePublished: scheme.launchDate || scheme.lastUpdated, dateModified: scheme.lastUpdated || '2026-12-25', author: { '@type': 'Person', name: 'Harsh Raj', url: BASE }, publisher: { '@type': 'Organization', name: 'MoneyCal India', url: BASE }, mainEntityOfPage: url, articleSection: scheme.categoryHindi || scheme.category, inLanguage: 'hi-IN' },
+    { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clean(scheme.titleHindi || scheme.title), description: clean(scheme.excerptHindi || scheme.excerpt || ''), image: [`${url}opengraph-image`], datePublished: scheme.launchDate || scheme.lastUpdated, dateModified: scheme.lastUpdated || '2026-12-25', author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE}/about-us/` }, publisher: { '@type': 'Organization', name: 'MoneyCal India', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/apple-icon` } }, mainEntityOfPage: url, articleSection: scheme.categoryHindi || scheme.category, inLanguage: 'hi-IN' },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f: any) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: BASE + '/' },

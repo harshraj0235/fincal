@@ -7,3 +7,9 @@
 /learn/*/opengraph-image
   Content-Type: image/png
   Cache-Control: public, max-age=86400
+/jobs/*/opengraph-image
+  Content-Type: image/png
+  Cache-Control: public, max-age=86400
+/government-schemes/*/opengraph-image
+  Content-Type: image/png
+  Cache-Control: public, max-age=86400

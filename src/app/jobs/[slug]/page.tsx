@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     openGraph: {
       title: job.title, description: job.meta_description, type: 'article',
       url: `https://moneycal.in/jobs/${job.slug}/`,
-      images: job.image ? [{ url: `https://moneycal.in${job.image}`, width: 1200, height: 675, alt: job.image_alt || job.title }] : undefined,
+      images: [{ url: `https://moneycal.in/jobs/${job.slug}/opengraph-image`, width: 1200, height: 675, alt: job.image_alt || job.title }],
     },
   };
 }
