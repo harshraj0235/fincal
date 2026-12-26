@@ -2,7 +2,9 @@
 // (/sitemap.xml) points at section sitemaps (/sitemaps/<section>.xml), and
 // each section is a partition of this list, so no URL can be missed or
 // duplicated across sections. Submit only /sitemap.xml in Search Console.
-export const SITEMAP_SECTIONS = ['pages','calculators','guides','jobs','schemes','rates','learn','news'] as const;
+// Legacy /blog, /news and /discover (~1,643 thin/future-dated pages) are
+// deliberately excluded and noindexed: /guides is the indexable news surface.
+export const SITEMAP_SECTIONS = ['pages','calculators','guides','jobs','schemes','rates','learn'] as const;
 export type SitemapSection = typeof SITEMAP_SECTIONS[number];
 
 export function sitemapSectionFor(url: string): SitemapSection {
@@ -12,7 +14,6 @@ export function sitemapSectionFor(url: string): SitemapSection {
   if (p.startsWith('/government-schemes') || p.startsWith('/schemes') || p.startsWith('/savings-schemes')) return 'schemes';
   if (p.startsWith('/rates') || p.startsWith('/gold-rate') || p.startsWith('/silver-rate') || p.startsWith('/ipo')) return 'rates';
   if (p.startsWith('/learn')) return 'learn';
-  if (p.startsWith('/news') || p.startsWith('/blog') || p.startsWith('/discover')) return 'news';
   if (/^\/(calculators|tools|finance-tools|tax-tools|gst-tools|loan-tools|bank-tools|insurance-tools|gold-tools|corporate-finance|invoicing-tools|invoice-generator-business|income-tax|salary|loans|mutual-funds|retirement)(\/|$)/.test(p)) return 'calculators';
   return 'pages';
 }
@@ -27,15 +28,12 @@ export function renderUrlset(entries: SitemapEntry[]): string {
 }
 
 import { calculatorCategories } from '@/data/calculatorData';
-import { discoverMetadata } from '@/data/discover/metadata';
 import { guides } from '@/data/guides';
 import { ratePosts } from '@/data/rates';
 import { learnArticles } from '@/data/learnArticles';
 import { jobs } from '@/data/jobs';
-import { contentRegistry } from '@/cms-content/contentRegistry';
 import { governmentSchemes } from '@/data/governmentSchemesData';
 import { allIpoData } from '@/services/ipoApi';
-import { loadAllBlogData } from '@/data/lazyBlogData';
 import { SCENARIO_LAKHS, scenarioSlug } from '@/lib/tax/salaryScenarios';
 import { CTC_LAKHS, ctcSlug } from '@/lib/salary/ctcScenarios';
 import { allSavingsPages } from '@/lib/finance/savingsScenarios';
@@ -75,8 +73,8 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
   // Hubs
   [
     '', '/calculators', '/tools', '/finance-tools', '/tax-tools', '/gst-tools', '/loan-tools', '/bank-tools',
-    '/insurance-tools', '/gold-tools', '/ipo', '/gold-rate', '/silver-rate', '/learn', '/blog', '/news',
-    '/discover', '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/about-us', '/contact-us', '/editorial-policy', '/disclaimer',
+    '/insurance-tools', '/gold-tools', '/ipo', '/gold-rate', '/silver-rate', '/learn',
+    '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/about-us', '/contact-us', '/editorial-policy', '/disclaimer',
   ].forEach((p) => add(p, SITE_REVIEWED, 'daily', p === '' ? 1 : 0.8));
 
   // Calculators and tools
@@ -116,8 +114,6 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
   // Sarkari jobs
   jobs.forEach((j) => add(`/jobs/${j.slug}`, toDate(j.updated_at), 'weekly', 0.8));
 
-  // News
-  contentRegistry.forEach((a) => add(`/news/${a.slug}`, toDate(a.datePublished), 'weekly', 0.7));
 
   // Government schemes
   (governmentSchemes as Array<{ slug?: string; lastUpdated?: string }>).forEach((s) => {
@@ -127,14 +123,7 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
   // IPOs
   allIpoData.forEach((ipo) => ipo?.slug && add(`/ipo/${ipo.slug}`, SITE_REVIEWED, 'weekly', 0.6));
 
-  // Discover
-  discoverMetadata.forEach((a) => add(`/discover/${a.slug}`, toDate(a.date), 'weekly', 0.6));
 
-  // Blog (finance posts; astrology posts are left out of the sitemap)
-  const posts = await loadAllBlogData();
-  posts.forEach((p: { slug?: string; date?: string; updatedAt?: string }) => {
-    if (p?.slug && !/astro|horoscope|zodiac|rashifal|lucky-days/.test(p.slug)) add(`/blog/${p.slug}`, toDate(p.updatedAt || p.date), 'monthly', 0.5);
-  });
 
   // Real tool/learn pages that exist as routes but were missing from the sitemap
   // (Search Console coverage 2026-12-25: 1,383 discovered-not-indexed). Scan the

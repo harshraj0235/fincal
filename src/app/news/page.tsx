@@ -5,6 +5,7 @@ import { contentRegistry } from '@/cms-content/contentRegistry';
 import { newsCategories } from '@/data/newsCategories';
 
 export const metadata: Metadata = {
+    robots: { index: false, follow: true },
   title: 'Finance News India: Markets, Economy, Tax and Personal Finance',
   description: 'MoneyCal finance news and explainers for India: markets, economy, tax rules, banking and personal finance, newest first.',
   alternates: { canonical: 'https://moneycal.in/news/' }

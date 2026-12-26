@@ -82,8 +82,6 @@ export const Footer: React.FC = () => {
         { name: 'Credit Score Guide', href: '/learn/credit-score' },
         { name: 'Insurance Guide', href: '/learn/insurance' },
         { name: 'Savings Bank Guide', href: '/learn/savings-bank' },
-        { name: 'Finance Blog', href: '/blog' },
-        { name: 'Market News', href: '/news' },
         { name: 'All Courses', href: '/learn' },
       ]
     },

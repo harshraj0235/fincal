@@ -127,7 +127,6 @@ export const Header: React.FC<HeaderProps> = () => {
         { name: 'Salary & Pay Commission', href: '/salary' },
         { name: 'Loans & EMI', href: '/loans' },
         { name: 'Mutual Funds & SIP', href: '/mutual-funds' },
-        { name: 'Finance Blog', href: '/blog' }
       ]
     },
     {
@@ -650,8 +649,6 @@ export const Header: React.FC<HeaderProps> = () => {
                   {[
                     { name: 'Guides / Khabar', href: '/guides', icon: BookOpen, color: 'bg-blue-50 text-blue-600' },
                     { name: 'Sarkari Jobs', href: '/jobs', icon: Briefcase, color: 'bg-emerald-50 text-emerald-600' },
-                    { name: 'News', href: '/news', icon: Newspaper, color: 'bg-emerald-50 text-emerald-600' },
-                    { name: 'Discover', href: '/discover', icon: Newspaper, color: 'bg-pink-50 text-pink-600' },
                     { name: 'Schemes / Yojana', href: '/schemes', icon: Building2, color: 'bg-sky-50 text-sky-600' },
                     { name: 'Rates / Bhav', href: '/rates', icon: TrendingUp, color: 'bg-amber-50 text-amber-600' },
                     { name: 'Financial Education', href: '/financial-education', icon: GraduationCap, color: 'bg-indigo-50 text-indigo-600' },
