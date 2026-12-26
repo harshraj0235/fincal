@@ -57,3 +57,10 @@
 | 2026-12-26T09:44:19.000Z | /guides/canara-bank-credit-card-cash-withdrawal-limit-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-26T09:44:19.000Z | /guides/kotak-reward-points-redemption-fee-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-26T09:44:19.000Z | /guides/ecommerce-consumer-protection-rules-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T17:23:21.000Z | /guides/axis-magnus-atlas-reward-changes-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T17:23:21.000Z | /guides/rbi-udgam-unclaimed-deposit-claim-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T17:23:21.000Z | /guides/msme-loan-collateral-free-20-lakh-cgtmse-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T17:23:21.000Z | /guides/gst-rule-14a-address-change-otp-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T17:23:21.000Z | /guides/sebi-nri-oci-kyc-without-india-travel-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T17:23:21.000Z | /guides/itr-u-updated-return-after-31-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T17:23:21.000Z | /guides/lpg-aadhaar-ekyc-subsidy-check-hindi-guide/ | Harsh Raj | editor-approval | pass |
