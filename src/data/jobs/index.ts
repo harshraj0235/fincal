@@ -23,6 +23,7 @@ export interface JobPost {
   image?: string;
   image_alt?: string;
   faqs?: { q: string; a: string }[];
+  valid_through?: string;
   published_at: string;
   updated_at: string;
 }

@@ -69,6 +69,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
     '@context': 'https://schema.org', '@type': 'JobPosting',
     title: job.title, description: job.meta_description,
     datePosted: job.published_at,
+    ...(job.valid_through ? { validThrough: job.valid_through } : {}),
     hiringOrganization: { '@type': 'Organization', name: job.organisation },
     employmentType: 'FULL_TIME',
     jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressCountry: 'IN' } },
@@ -140,6 +141,20 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
         <a href={job.source_url} target="_blank" rel="noopener noreferrer" className="rounded-full border border-slate-300 px-6 py-3 font-bold text-slate-800">Official Notification</a>
         <Link href="/calculators/ctc-calculator/" className="rounded-full border border-slate-300 px-6 py-3 font-bold text-slate-800">In-hand Salary Calculate Karo</Link>
       </div>
+
+      {job.body_markdown && (
+        <section aria-label="Job details in Hindi" className="mt-10 space-y-4 leading-relaxed text-slate-700">
+          {job.body_markdown.split(/\n\n+/).map((para, i) =>
+            para.startsWith('## ') ? (
+              <h2 key={i} className="pt-4 text-2xl font-black text-slate-900">{para.replace(/^##\s+/, '')}</h2>
+            ) : para.startsWith('- ') ? (
+              <ul key={i} className="list-disc space-y-2 pl-6">{para.split('\n').map((li) => <li key={li}>{li.replace(/^-\s+/, '')}</li>)}</ul>
+            ) : (
+              <p key={i}>{para}</p>
+            ),
+          )}
+        </section>
+      )}
 
       {job.faqs && job.faqs.length > 0 && (
         <section className="mt-10">
