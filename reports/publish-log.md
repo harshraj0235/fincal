@@ -64,3 +64,11 @@
 | 2026-12-26T17:23:21.000Z | /guides/sebi-nri-oci-kyc-without-india-travel-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-26T17:23:21.000Z | /guides/itr-u-updated-return-after-31-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-26T17:23:21.000Z | /guides/lpg-aadhaar-ekyc-subsidy-check-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T23:05:12.000Z | /guides/gold-rate-27-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T23:05:12.000Z | /guides/ipo-28-december-2026-oswal-transline-shriram-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T23:05:12.000Z | /guides/january-2027-ipo-approval-deadline-14-companies-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T23:05:12.000Z | /guides/pm-kisan-25th-installment-ekyc-camp-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T23:05:12.000Z | /guides/bank-demat-nominee-4-3-rules-claim-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T23:05:12.000Z | /guides/sebi-sme-ipo-new-framework-profit-3-crore-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T23:05:12.000Z | /guides/cash-cheque-rules-1-january-2027-viral-claim-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T23:05:12.000Z | /guides/itr-helpline-24x7-28-31-december-ais-check-hindi-guide/ | Harsh Raj | editor-approval | pass |
