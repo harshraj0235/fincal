@@ -113,8 +113,8 @@ function SectionHead({ kicker, title, href, linkLabel }: { kicker: string; title
 export default function Home() {
   const lead = guides[0];
   const sideStories = guides.slice(1, 5);
-  const mostRead = guides.slice(5, 10);
-  const latest = guides.slice(0, 6);
+  const mostRead = guides.slice(11, 16);
+  const latest = guides.slice(5, 11);
   const tickerItems = guides.slice(0, 8);
 
   return (
@@ -374,7 +374,7 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-4 text-xs text-slate-400">
-            Rates checked 25 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (22 Sep 2025 से), RBI repo 6.00%.
+            Rates checked 26 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (22 Sep 2025 से), RBI repo 6.00%.
             Calculator results estimates हैं, financial advice नहीं।
           </p>
         </div>

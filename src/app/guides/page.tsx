@@ -2,31 +2,128 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { guides } from '@/data/guides';
 
+const TITLE = 'पैसा ख़बर Hindi में: RBI, Tax, SIP, Bank नियम | MoneyCal Guides';
+const DESCRIPTION = 'रोज़ की finance ख़बर simple Hindi में — 1 जनवरी 2027 से bank, UPI, credit card और tax नियम, 31 दिसंबर की आखिरी तारीखें, SIP, PPF, EMI और sarkari yojana guides, official sources और free calculator के साथ।';
+
 export const metadata: Metadata = {
-  title: 'Personal Finance Guides for India',
-  description: 'Source-checked, editor-reviewed guides to Indian tax, banking, investing and government rules, each with the official sources we used.',
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: 'paisa khabar hindi, finance news hindi, 1 january 2027 naye niyam, bank niyam hindi, upi sms alert 500, rbi fraud compensation 25000, itr last date 31 december 2026, credit card changes january 2027, ppf rate january 2027, sip news hindi, hindi finance guide, moneycal guides',
   alternates: { canonical: 'https://moneycal.in/guides/' },
-  // Keep the hub out of the index until it has real content.
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: 'https://moneycal.in/guides/',
+    siteName: 'MoneyCal',
+    locale: 'hi_IN',
+    type: 'website',
+    images: [{ url: 'https://moneycal.in/opengraph-image', width: 1200, height: 630, alt: 'MoneyCal पैसा ख़बर Hindi guides' }],
+  },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
   ...(guides.length === 0 ? { robots: { index: false, follow: true } } : {}),
 };
 
+// High-demand year-end cluster: internal links so deadline guides rank together.
+const DEADLINE_CLUSTER: [string, string][] = [
+  ['31 दिसंबर: देरी से ITR भरने का आखिरी मौका', '/guides/itr-belated-revised-31-december-2026-hindi-guide/'],
+  ['ITR सुधार जनवरी से ₹1,000/₹5,000 fee', '/guides/revised-itr-fee-january-2027-hindi-guide/'],
+  ['1 जनवरी से ₹500 तक UPI SMS बंद?', '/guides/upi-sms-alert-500-january-2027-hindi-guide/'],
+  ['OTP fraud पर ₹25,000 तक मुआवजा', '/guides/rbi-fraud-compensation-25000-otp-hindi-guide/'],
+  ['जनवरी 2027 credit card rewards बदलाव', '/guides/credit-card-changes-january-2027-hindi-guide/'],
+  ['PPF rate बढ़ेगा? Small savings फैसला', '/guides/small-savings-rates-january-2027-ppf-hindi-guide/'],
+  ['Aadhaar email मुफ्त बदलने की आखिरी तारीख', '/guides/aadhaar-free-email-update-31-december-hindi-guide/'],
+  ['Loan के साथ insurance थोपना बंद', '/guides/loan-insurance-mis-selling-rbi-2027-hindi-guide/'],
+  ['Recovery agent call का समय तय', '/guides/recovery-agent-rules-january-2027-hindi-guide/'],
+  ['31 दिसंबर GSTR-9 किसे भरना है?', '/guides/gstr-9-9c-31-december-2026-hindi-guide/'],
+];
+
+const CALCULATORS: [string, string][] = [
+  ['SIP Calculator', '/calculators/sip-calculator'],
+  ['EMI Calculator', '/calculators/emi-calculator'],
+  ['Income Tax Calculator', '/calculators/income-tax-calculator'],
+  ['PPF Calculator', '/calculators/ppf-calculator'],
+  ['FD Calculator', '/calculators/fd-calculator'],
+  ['GST Calculator', '/gst-tools/gst-calculator'],
+];
+
+function fmtDate(iso: string) {
+  return new Date(iso).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+}
+
 export default function GuidesIndexPage() {
+  const itemList = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: TITLE,
+    description: DESCRIPTION,
+    url: 'https://moneycal.in/guides/',
+    inLanguage: 'hi-IN',
+    isPartOf: { '@type': 'WebSite', name: 'MoneyCal', url: 'https://moneycal.in' },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: guides.length,
+      itemListElement: guides.slice(0, 20).map((g, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: `https://moneycal.in/guides/${g.slug}/`,
+        name: g.title,
+      })),
+    },
+  };
+
   return (
     <main className="mx-auto max-w-6xl px-4 py-10">
-      <h1 className="text-3xl font-bold text-slate-900">Personal finance guides</h1>
-      <p className="mt-3 text-slate-600">Every guide lists the official sources it relies on and the date its facts were checked.</p>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }} />
+      <p className="text-[11px] font-black uppercase tracking-[0.25em] text-blue-600">MoneyCal · रोज़ अपडेट</p>
+      <h1 className="mt-2 text-3xl font-black leading-tight text-slate-950 sm:text-4xl">पैसा ख़बर, simple Hindi में</h1>
+      <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
+        RBI, SEBI, tax, bank, SIP और sarkari yojana की हर बड़ी ख़बर — बिना jargon, official sources और
+        तारीख के साथ, और हर ख़बर के साथ free calculator ताकि असर आपकी जेब पर तुरंत हिसाब हो सके।
+        हर guide में facts checked की तारीख दी है; नियम लागू है या प्रस्ताव है, यह साफ लिखा है।
+      </p>
+
+      <section aria-label="Saal ke aakhir ki zaroori taarikhen" className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-5">
+        <h2 className="text-lg font-black text-slate-950">31 दिसंबर – 1 जनवरी: ये तारीखें miss मत करो</h2>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {DEADLINE_CLUSTER.map(([label, href]) => (
+            <Link key={href} href={href} className="rounded-full border border-amber-300 bg-white px-3.5 py-1.5 text-[13px] font-semibold text-slate-800 transition hover:border-blue-500 hover:text-blue-700">
+              {label}
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {guides.length === 0 ? (
         <p className="mt-8 text-slate-500">New guides are being reviewed. Meanwhile, try our <Link href="/calculators/" className="text-blue-700 underline">calculators</Link>.</p>
       ) : (
         <ul className="mt-8 grid gap-5 md:grid-cols-2">
-          {guides.map((g) => (
-            <li key={g.slug} className="overflow-hidden rounded-2xl border bg-white shadow-sm"><Link href={`/guides/${g.slug}/`}>{/* eslint-disable-next-line @next/next/no-img-element */}<img src={g.image || "/images/blog-default.jpg"} alt={g.image_alt || g.title} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" /></Link><div className="p-5">
-              <Link href={`/guides/${g.slug}/`} className="text-xl font-semibold text-blue-700 hover:underline">{g.title}</Link>
-              <p className="mt-1 text-slate-600">{g.meta_description}</p>
-            </div></li>
+          {guides.map((g, i) => (
+            <li key={g.slug} className="overflow-hidden rounded-2xl border bg-white shadow-sm">
+              <Link href={`/guides/${g.slug}/`}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={g.image || '/images/blog-default.jpg'} alt={g.image_alt || g.title} width={1200} height={675} loading={i < 2 ? 'eager' : 'lazy'} className="aspect-[16/9] w-full object-cover" />
+              </Link>
+              <div className="p-5">
+                <p className="text-[11px] font-bold uppercase tracking-widest text-slate-400">{fmtDate(g.published_at)} · Hindi guide</p>
+                <Link href={`/guides/${g.slug}/`} className="mt-1 block text-xl font-semibold leading-snug text-blue-700 hover:underline">{g.title}</Link>
+                <p className="mt-1 text-slate-600">{g.meta_description}</p>
+              </div>
+            </li>
           ))}
         </ul>
       )}
+
+      <section aria-label="Free calculators" className="mt-10 rounded-2xl border border-blue-100 bg-blue-50 p-5">
+        <h2 className="text-lg font-black text-slate-950">ख़बर पढ़ी, अब हिसाब करो — free calculators</h2>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {CALCULATORS.map(([label, href]) => (
+            <Link key={href} href={href} className="rounded-full bg-blue-600 px-4 py-1.5 text-[13px] font-bold text-white transition hover:bg-blue-700">
+              {label}
+            </Link>
+          ))}
+        </div>
+        <p className="mt-3 text-xs text-slate-500">Calculator results estimates हैं, financial advice नहीं। Rates हर guide में तारीख के साथ दिए हैं।</p>
+      </section>
     </main>
   );
 }
