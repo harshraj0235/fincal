@@ -1,6 +1,7 @@
 import { ImageResponse } from 'next/og';
 
 // Apple touch icon: same MoneyCal logo, rendered to PNG at build time.
+export const dynamic = 'force-static';
 export const size = { width: 180, height: 180 };
 export const contentType = 'image/png';
 

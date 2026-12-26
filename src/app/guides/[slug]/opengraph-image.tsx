@@ -44,6 +44,10 @@ function paletteFor(slug: string): [string, string] {
   if (/sebi-kyc|aadhaar/.test(slug)) return PALETTES.salary;
   if (/nps-pop/.test(slug)) return PALETTES.pension;
   if (/treasury-bill/.test(slug)) return PALETTES.pf;
+  if (/upi-mdr|bank-holiday/.test(slug)) return PALETTES.salary;
+  if (/micro-enterprise|liquidity-deficit/.test(slug)) return PALETTES.gold;
+  if (/epfo-vishwas|state-government-securities/.test(slug)) return PALETTES.pf;
+  if (/sebi-pan-freeze|stock-market-holiday/.test(slug)) return PALETTES.pension;
   return PALETTES.default;
 }
 

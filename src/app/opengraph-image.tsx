@@ -2,6 +2,7 @@ import { ImageResponse } from 'next/og';
 
 // Site-wide OG image with the MoneyCal logo (M + green growth arrow).
 // Generated at build time as PNG because sharing surfaces do not render SVG.
+export const dynamic = 'force-static';
 export const alt = 'MoneyCal.in — Paisa + Naukri, ek hi jagah';
 export const size = { width: 1200, height: 675 };
 export const contentType = 'image/png';
