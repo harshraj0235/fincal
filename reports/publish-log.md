@@ -42,3 +42,11 @@
 | 2026-12-25T23:07:22.871Z | /guides/state-government-securities-auction-29-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-25T23:07:22.871Z | /guides/stock-market-holiday-28-december-settlement-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-25T23:07:22.871Z | /guides/upi-mdr-charge-deferred-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T03:40:48.000Z | /guides/bobcard-cashback-redemption-fee-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T03:40:48.000Z | /guides/mca-aoc-4-31-december-mgt-7-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T03:40:48.000Z | /guides/rodtep-rosctl-31-december-exporter-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T03:40:48.000Z | /guides/sbi-rupay-debit-card-charge-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T03:40:48.000Z | /guides/sebi-celebrity-ad-approval-april-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T03:40:48.000Z | /guides/shop-qr-code-proprietary-ban-rbi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T03:40:48.000Z | /guides/upi-lite-offline-payment-500-limit-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-26T03:40:48.000Z | /guides/whatsapp-sim-binding-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |

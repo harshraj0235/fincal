@@ -48,6 +48,10 @@ function paletteFor(slug: string): [string, string] {
   if (/micro-enterprise|liquidity-deficit/.test(slug)) return PALETTES.gold;
   if (/epfo-vishwas|state-government-securities/.test(slug)) return PALETTES.pf;
   if (/sebi-pan-freeze|stock-market-holiday/.test(slug)) return PALETTES.pension;
+  if (/upi-lite|shop-qr|whatsapp-sim/.test(slug)) return PALETTES.salary;
+  if (/sebi-celebrity/.test(slug)) return PALETTES.pension;
+  if (/mca-aoc|rodtep/.test(slug)) return PALETTES.tax;
+  if (/sbi-rupay|bobcard/.test(slug)) return PALETTES.loan;
   return PALETTES.default;
 }
 

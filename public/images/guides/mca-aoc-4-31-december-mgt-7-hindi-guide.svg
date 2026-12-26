@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="AOC-4 की आखिरी तारीख 31 दिसंबर">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1120" cy="40" r="220" fill="#ffffff" opacity="0.10"/><circle cx="60" cy="650" r="180" fill="#ffffff" opacity="0.08"/>
+<text x="64" y="86" font-family="sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MoneyCal.in</text>
+<rect x="64" y="118" width="252" height="46" rx="23" fill="#ffffff" opacity="0.20"/>
+<text x="88" y="150" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#ffffff">MCA DEADLINE</text>
+<text x="64" y="300" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="72" font-weight="900" fill="#ffffff">AOC-4 की आखिरी</text>
+<text x="64" y="398" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="72" font-weight="900" fill="#fef08a">तारीख 31 दिसंबर</text>
+<text x="64" y="478" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="33" font-weight="600" fill="#ffffff">देर हुई तो ₹100 रोज additional fee</text>
+<rect x="64" y="540" width="200" height="64" rx="32" fill="#ffffff"/>
+<text x="164" y="583" text-anchor="middle" font-family="sans-serif" font-size="32" font-weight="900" fill="#7c2d12">31 DEC</text>
+<rect x="820" y="110" width="300" height="440" rx="20" fill="#fff"/><g fill="#7c2d12" opacity=".55"><rect x="860" y="180" width="220" height="20" rx="10"/><rect x="860" y="240" width="220" height="20" rx="10"/><rect x="860" y="300" width="160" height="20" rx="10"/></g><circle cx="1040" cy="470" r="70" fill="#dc2626"/><text x="1040" y="490" text-anchor="middle" font-size="34" font-weight="900" fill="#fff">31</text>
+</svg>

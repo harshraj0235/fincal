@@ -63,7 +63,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const url = `${BASE_URL}/guides/${guide.slug}/`;
   const image = `${url}opengraph-image`;
   const imageAlt = guide.image_alt || guide.title;
-  const faqs = guide.faqs && guide.faqs.length ? guide.faqs : [{ q: guide.title, a: guide.summary_answer }];
+  const faqs = guide.faqs && guide.faqs.length ? guide.faqs.map((f: any) => ({ q: f.q || f.question, a: f.a || f.answer })) : [{ q: guide.title, a: guide.summary_answer }];
   const related = guide.related && guide.related.length ? guide.related : [
     { label: 'EMI calculator', href: '/calculators/emi-calculator/' },
     { label: 'SIP calculator', href: '/calculators/sip-calculator/' },

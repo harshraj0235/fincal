@@ -1,5 +1,769 @@
 [
   {
+    "slug": "upi-lite-offline-payment-500-limit-hindi-guide",
+    "title": "बिना Internet पेमेंट: Offline ₹500, UPI Lite ₹1,000 लिमिट",
+    "meta_description": "RBI के 24 दिसंबर 2026 निर्देश से offline पेमेंट ₹500 और UPI Lite ₹1,000 प्रति transaction तक। कुल लिमिट, consent और AFA के नियम आसान हिंदी में समझें।",
+    "summary_answer": "RBI के 24 दिसंबर 2026 के निर्देशों के अनुसार offline small-value पेमेंट ₹500 प्रति transaction और कुल ₹2,000 तक होगा, जबकि UPI Lite में ₹1,000 प्रति transaction और कुल ₹5,000 तक की सीमा है। बैलेंस दोबारा भरना सिर्फ़ online और AFA के साथ होगा। सुविधा आपके ऐप में कब आएगी, यह ऐप पर निर्भर करेगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "upi lite offline payment limit 500 1000 hindi guide",
+    "as_of": "2026-12-26",
+    "language": "hi-IN",
+    "og_title": "Bina Internet Payment: UPI Lite 1000 Limit",
+    "image": "/images/guides/upi-lite-offline-payment-500-limit-hindi-guide.svg",
+    "image_alt": "बिना internet offline पेमेंट और UPI Lite की ₹500 व ₹1,000 लिमिट समझाती तस्वीर",
+    "sources": [
+      {
+        "url": "https://taxguru.in/rbi/reserve-bank-india-payment-systems-miscellaneous-directions-2026.html",
+        "publisher": "TaxGuru",
+        "title": "RBI Payment Systems–Miscellaneous Directions 2026",
+        "published_at": "2026-12-24",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://wealthfeedz.com/news/rbi-payment-directions-upi-lite-offline-qr-december-2026/",
+        "publisher": "WealthFeedz",
+        "title": "RBI payment directions: UPI Lite, offline, QR",
+        "published_at": "2026-12-25",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.corplawupdates.in/updates/rbi-payment-systems-miscellaneous-directions-2026",
+        "publisher": "CorpLawUpdates",
+        "title": "RBI Payment Systems Miscellaneous Directions 2026",
+        "published_at": "2026-12-24",
+        "retrieved_at": "2026-12-26"
+      }
+    ],
+    "body_markdown": "मेट्रो की सुरंग में, पहाड़ी रास्ते पर या दुकान के अंदर जहाँ मोबाइल नेटवर्क गायब हो जाता है, वहाँ पेमेंट अटकना आम बात है। ऐसे ही छोटे पेमेंट के लिए RBI ने नियमों की किताब में साफ़ लिमिट लिख दी है। 24 दिसंबर 2026 को जारी Payment Systems–Miscellaneous Directions 2026 (RBI/DPSS/2026-27/485) तुरंत प्रभाव से लागू हुए हैं और ये 10 पुराने सर्कुलर को एक जगह समेटते हैं। इसमें offline small-value payment और UPI Lite, दोनों की लिमिट अलग-अलग तय की गई है। सबसे ज़रूरी बात पहले समझ लीजिए — नियम में लिमिट होना और आपके ऐप में वह सुविधा आज ही मिल जाना, ये दो अलग बातें हैं।\n\n## पहले सीधा जवाब: कितने रुपये तक बिना internet?\n\nOffline small-value payment में एक transaction की सीमा ₹500 है, और instrument पर किसी भी समय कुल ₹2,000 से ज़्यादा नहीं रह सकता। UPI Lite के लिए सीमा बढ़ाकर ₹1,000 प्रति transaction और कुल ₹5,000 तक रखी गई है। यानी चाय, ऑटो, सब्ज़ी या छोटी खरीदारी जैसे पेमेंट के लिए ये व्यवस्था बनाई गई है, बड़े पेमेंट के लिए नहीं।\n\n| सुविधा | एक transaction की लिमिट | instrument पर कुल अधिकतम |\n|---|---|---|\n| Offline small-value payment | ₹500 | ₹2,000 |\n| UPI Lite (enhanced) | ₹1,000 | ₹5,000 |\n\nयह table ही पूरे नियम का सार है। अगर कोई ऐप या सोशल मीडिया पोस्ट इससे बड़ी offline लिमिट का दावा करे, तो उसे RBI के इस निर्देश से मिलाकर ही भरोसा करें।\n\n## Offline पेमेंट का मतलब क्या है, और शर्तें क्या हैं?\n\nयहाँ offline का मतलब यह नहीं है कि आप घर बैठे, दूर से, बिना नेटवर्क के किसी को भी पैसे भेज देंगे। निर्देश के अनुसार offline पेमेंट face-to-face proximity में होना चाहिए, यानी देने वाला और लेने वाला आमने-सामने, पास-पास हों। यह शर्त इसलिए है ताकि बिना नेटवर्क के भी पेमेंट का भरोसा बना रहे और ग़लत इस्तेमाल का जोखिम घटे।\n\nदूसरी शर्त है explicit customer consent — सुविधा चालू करने के लिए आपकी साफ़ सहमति चाहिए। कोई ऐप चुपचाप आपके लिए offline पेमेंट enable नहीं कर सकता; आपको खुद उसे ऑन करना होगा। तीसरी बात, offline transaction बिना AFA यानी additional factor authentication के हो सकता है, क्योंकि हर छोटे पेमेंट पर PIN या OTP माँगना इस सुविधा का मकसद ही ख़त्म कर देगा। लेकिन इसका उल्टा पहलू भी समझिए — बिना AFA वाले पेमेंट में फोन किसी और के हाथ लग जाए तो छोटे पेमेंट का जोखिम रहता है, इसीलिए लिमिट भी छोटी रखी गई है।\n\n## Replenishment यानी बैलेंस दोबारा भरना — सिर्फ़ online\n\nOffline बैलेंस ख़त्म हो जाए तो उसे दोबारा भरना यानी replenishment सिर्फ़ online होगा, और वह भी AFA के साथ। यानी पहले नेटवर्क में आकर, authentication पूरा करके बैलेंस भरिए, फिर offline पेमेंट कीजिए। यह डिज़ाइन समझदारी भरा है — पैसे डालने का कदम सुरक्षित और online, खर्च करने का छोटा कदम तेज़ और offline। अगर कोई तरीका बिना AFA के offline बैलेंस भरने का दावा करे, तो वह इस निर्देश से मेल नहीं खाता।\n\n## एक worked example से समझिए\n\nमान लीजिए आपने UPI Lite में ₹5,000 की कुल सीमा के अंदर बैलेंस रखा है। दिन में आप ₹1,000 तक के अलग-अलग पेमेंट कर सकते हैं — जैसे ₹180 की सब्ज़ी, ₹250 का ऑटो और ₹600 की किराना खरीदारी। हर पेमेंट ₹1,000 की सीमा के अंदर है, इसलिए चलेगा। लेकिन ₹1,200 का एक ही पेमेंट UPI Lite की प्रति-transaction सीमा से ऊपर होगा, वह इस रास्ते से नहीं होगा; उसके लिए सामान्य online UPI पेमेंट करना होगा। इसी तरह सामान्य offline small-value में ₹500 से ऊपर का एक पेमेंट नहीं चलेगा, भले ही कुल सीमा ₹2,000 क्यों न हो।\n\n## क्या बदला है और क्या नहीं बदला?\n\nबदला यह है कि लिमिट अब एक ही consolidated निर्देश में साफ़ लिखी है — offline के लिए ₹500 और ₹2,000, UPI Lite के लिए ₹1,000 और ₹5,000, replenishment सिर्फ़ online और AFA के साथ, और offline पेमेंट के लिए face-to-face proximity व explicit consent की शर्त। नहीं बदला यह है कि सामान्य UPI पेमेंट के नियम वैसे ही हैं; यह निर्देश बड़े पेमेंट को offline नहीं बनाता। और सबसे बड़ी ग़लतफ़हमी से बचिए — यह प्रस्ताव नहीं है, निर्देश 24 दिसंबर 2026 से प्रभावी हैं, लेकिन features अलग-अलग ऐप्स में अलग-अलग समय पर पहुँचते हैं। नियम-पुस्तिका में लिमिट होना इस बात की गारंटी नहीं है कि हर ऐप आज ही वह सुविधा दे रहा है। अपने ऐप में UPI Lite या offline विकल्प दिखे तभी उसे इस्तेमाल करें, और ऐप update रखना भी ज़रूरी है।\n\n## इस्तेमाल से पहले की checklist\n\n- ऐप में सुविधा दिख रही है या नहीं, पहले यह जाँचें; सिर्फ़ ख़बर पढ़कर मान न लें कि सुविधा चालू हो गई है।\n- Explicit consent देते समय लिमिट समझकर ही enable करें — offline ₹500 प्रति पेमेंट, UPI Lite ₹1,000 प्रति पेमेंट।\n- फोन का screen lock मज़बूत रखें, क्योंकि offline पेमेंट बिना AFA हो सकता है।\n- बैलेंस भरना हो तो नेटवर्क में आकर AFA के साथ online replenishment करें।\n- पेमेंट fail हो या पैसे कटकर न पहुँचें, तो [failed UPI/IMPS reversal और compensation गाइड](/guides/failed-upi-imps-reversal-compensation-hindi-guide/) पढ़ें।\n\n## संबंधित नियम भी जान लीजिए\n\nUPI से जुड़े दूसरे बदलावों पर हमारी गाइड्स मदद करेंगी — [₹500 से ऊपर SMS alert वाला नियम](/guides/upi-sms-alert-500-january-2027-hindi-guide/), [FASTag और UPI wallet link पर RBI नियम](/guides/fastag-upi-card-wallet-link-rbi-hindi-guide/) और [UPI MDR charge टलने की जानकारी](/guides/upi-mdr-charge-deferred-december-2026-hindi-guide/)। धोखाधड़ी की स्थिति में [RBI fraud compensation गाइड](/guides/rbi-fraud-compensation-25000-otp-hindi-guide/) भी देख लें। छोटे पेमेंट की योजना के लिए [EMI Calculator](/calculators/emi-calculator/) और बचत के लिए [SIP Calculator](/calculators/sip-calculator/) भी उपयोगी हैं।\n\nकुल मिलाकर, बिना internet छोटे पेमेंट की राह अब नियमों में साफ़ है, लेकिन असली सुविधा आपके ऐप पर निर्भर करेगी। लिमिट याद रखिए, consent सोचकर दीजिए, और बड़े पेमेंट के लिए online UPI ही सही रास्ता है।",
+    "faqs": [
+      {
+        "question": "बिना internet कितने रुपये का पेमेंट हो सकता है?",
+        "answer": "Offline small-value पेमेंट में ₹500 प्रति transaction और कुल ₹2,000 तक, जबकि UPI Lite में ₹1,000 प्रति transaction और कुल ₹5,000 तक की सीमा है।"
+      },
+      {
+        "question": "क्या offline पेमेंट के लिए PIN या OTP लगेगा?",
+        "answer": "Offline पेमेंट बिना AFA यानी additional factor authentication के हो सकता है, लेकिन सुविधा चालू करने के लिए आपकी explicit consent ज़रूरी है।"
+      },
+      {
+        "question": "UPI Lite का बैलेंस दोबारा कैसे भरेगा?",
+        "answer": "Replenishment सिर्फ़ online होगा और AFA के साथ होगा। पहले नेटवर्क में आकर बैलेंस भरें, फिर offline पेमेंट करें।"
+      },
+      {
+        "question": "क्या यह सुविधा मेरे ऐप में आज ही मिल जाएगी?",
+        "answer": "ज़रूरी नहीं। निर्देश 24 दिसंबर 2026 से प्रभावी हैं, लेकिन features अलग-अलग ऐप्स में अलग-अलग समय पर पहुँचते हैं। अपने ऐप में विकल्प दिखे तभी इस्तेमाल करें।"
+      }
+    ],
+    "related": [
+      {
+        "label": "EMI Calculator",
+        "href": "/calculators/emi-calculator/"
+      },
+      {
+        "label": "SIP Calculator",
+        "href": "/calculators/sip-calculator/"
+      },
+      {
+        "label": "Compound Interest Calculator",
+        "href": "/calculators/compound-interest-calculator/"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "fact_ledger": [
+      {
+        "claim": "RBI directions dated 24 Dec 2026, effective immediately, consolidate 10 circulars",
+        "source_url": "https://taxguru.in/rbi/reserve-bank-india-payment-systems-miscellaneous-directions-2026.html"
+      },
+      {
+        "claim": "Offline small-value: Rs500/txn, Rs2,000 total on instrument",
+        "source_url": "https://taxguru.in/rbi/reserve-bank-india-payment-systems-miscellaneous-directions-2026.html"
+      },
+      {
+        "claim": "UPI Lite enhanced: Rs1,000/txn, Rs5,000 total",
+        "source_url": "https://wealthfeedz.com/news/rbi-payment-directions-upi-lite-offline-qr-december-2026/"
+      },
+      {
+        "claim": "Replenishment only online with AFA; offline face-to-face proximity with explicit consent, may be without AFA",
+        "source_url": "https://www.corplawupdates.in/updates/rbi-payment-systems-miscellaneous-directions-2026"
+      }
+    ],
+    "generated_by": "Muse batch2 2026-12-26",
+    "approved_at": "2026-12-26T09:10:00+05:30",
+    "published_at": "2026-12-26T03:40:48.000Z",
+    "updated_at": "2026-12-26T03:40:48.000Z",
+    "fact_check": {
+      "at": "2026-12-26",
+      "verdict": "pass"
+    }
+  },
+  {
+    "slug": "shop-qr-code-proprietary-ban-rbi-hindi-guide",
+    "title": "दुकान QR बंद होगा? RBI का Proprietary QR नियम समझें",
+    "meta_description": "RBI निर्देश 24 दिसंबर 2026: UPI QR और Bharat QR जारी रहेंगे, नए proprietary QR पर रोक। Geo-tagging और 7 दिन में fraud reporting का दुकानदार गाइड।",
+    "summary_answer": "RBI के 24 दिसंबर 2026 के निर्देशों में UPI QR और Bharat QR जारी रहेंगे, लेकिन कोई PSO नया proprietary QR code launch नहीं करेगा। Payment touch points की geo-tagging होगी और बदलाव 7 calendar days में CIMS से report होगा। Fraud, कोशिश समेत और किसी भी रकम का, 7 calendar days में DAKSH से report करना होगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "rbi proprietary qr code ban shopkeeper hindi guide",
+    "as_of": "2026-12-26",
+    "language": "hi-IN",
+    "og_title": "Dukaan QR Band Hoga? RBI Ka Naya Niyam",
+    "image": "/images/guides/shop-qr-code-proprietary-ban-rbi-hindi-guide.svg",
+    "image_alt": "दुकान के QR code पर RBI के proprietary QR प्रतिबंध और fraud reporting नियम समझाती तस्वीर",
+    "sources": [
+      {
+        "url": "https://taxguru.in/rbi/reserve-bank-india-payment-systems-miscellaneous-directions-2026.html",
+        "publisher": "TaxGuru",
+        "title": "RBI Payment Systems–Miscellaneous Directions 2026",
+        "published_at": "2026-12-24",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.refogo.com/blog/rbi-payment-directions-2026-analysis-merchants-fintechs-exporters-checklist/",
+        "publisher": "Refogo",
+        "title": "RBI Payment Directions 2026 analysis: merchants checklist",
+        "published_at": "2026-12-25",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.caclubindia.com/notice_circulars/rbi-notification-no-rbi-dpss-2026-27-485-payment-system-rules-on-qr-codes-offline-payments-aeps-and-fraud-reporting-11846.asp",
+        "publisher": "CAclubindia",
+        "title": "RBI notification RBI/DPSS/2026-27/485 on QR codes and fraud reporting",
+        "published_at": "2026-12-24",
+        "retrieved_at": "2026-12-26"
+      }
+    ],
+    "body_markdown": "दुकान के काउंटर पर चिपका QR code आज हर छोटे-बड़े व्यापारी की पहचान बन चुका है। ऐसे में RBI के नए निर्देश पढ़कर कई दुकानदारों के मन में सवाल उठा — क्या मेरा QR कल से बंद हो जाएगा? सीधा जवाब है: नहीं। 24 दिसंबर 2026 से प्रभावी Payment Systems–Miscellaneous Directions 2026 (RBI/DPSS/2026-27/485) में UPI QR और Bharat QR जैसे interoperable QR जारी रहेंगे। रोक नए proprietary यानी बंद-घेरे वाले QR code launch करने पर है। इस गाइड में दुकानदार के नज़रिए से तीन बातें साफ़ करते हैं — QR का नियम, geo-tagging, और fraud reporting।\n\n## QR code पर असली नियम क्या है?\n\nInteroperable QR का मतलब है ऐसा QR जिसे अलग-अलग ऐप और बैंक स्कैन करके पेमेंट कर सकें — UPI QR और Bharat QR इसी श्रेणी में आते हैं और ये जारी रहेंगे। निर्देश कहता है कि कोई भी PSO (payment system operator) किसी भी payment transaction के लिए नया proprietary QR code launch नहीं करेगा। Proprietary QR वह होता है जो सिर्फ़ एक ही कंपनी के ऐप या बंद व्यवस्था में चले, जिससे ग्राहक एक ही प्लेटफ़ॉर्म में फँस जाए।\n\nयहाँ proposal बनाम in-force और नया बनाम मौजूदा का फ़र्क़ सबसे ज़रूरी है। निर्देश 24 दिसंबर 2026 से प्रभावी है, यह सिर्फ़ प्रस्ताव नहीं है। लेकिन रोक नए proprietary QR launch करने पर है — इसका मतलब यह बिल्कुल नहीं है कि दुकान पर लगा मौजूदा interoperable QR कल से काम करना बंद कर देगा। अगर कोई एजेंट आकर कहे कि पुराना QR बंद हो रहा है और नया बंद-घेरे वाला QR लेना पड़ेगा, तो उस दावे को इस निर्देश से मिलाकर देखें; निर्देश तो उल्टा नए proprietary QR पर रोक लगाता है।\n\n| बात | नियम |\n|---|---|\n| UPI QR / Bharat QR (interoperable) | जारी रहेंगे |\n| नया proprietary QR launch करना | किसी PSO के लिए नहीं |\n| मौजूदा दुकान QR कल बंद होगा | ऐसा निर्देश नहीं है |\n| नए/बदले payment touch point की रिपोर्ट | 7 calendar days के अंदर (CIMS) |\n| Fraud (कोशिश समेत) की रिपोर्ट | 7 calendar days के अंदर (DAKSH) |\n\n## Geo-tagging: आपकी दुकान की location दर्ज होगी\n\nनिर्देश के अनुसार banks और non-bank PSOs को payment touch points की location capture करनी है — इसमें PoS machine, paper QR और soft QR, सब शामिल हैं। कोई नया touch point लगे या मौजूदा में बदलाव हो, तो उसकी जानकारी 7 calendar days के अंदर CIMS के ज़रिए report करनी होगी। दुकानदार के लिए इसका मतलब है कि QR लगवाते समय सही दुकान का पता और location देना ज़रूरी होगा, और दुकान शिफ़्ट हो या QR बदले तो अपने बैंक या provider को समय पर बताना होगा, ताकि रिकॉर्ड सही रहे। यह कदम इसलिए है ताकि पेमेंट की जगह का पता रहे और ग़लत या फ़र्ज़ी touch points पर निगरानी आसान हो।\n\n## Fraud reporting: कोशिश भी, हर रकम भी, 7 दिन के अंदर\n\nतीसरा बड़ा नियम fraud reporting का है। सभी payment frauds — जिनमें fraud की कोशिश यानी attempt भी शामिल है — चाहे रकम कितनी भी छोटी क्यों न हो, Central Payments Fraud Information Registry में DAKSH के ज़रिए report किए जाएँगे। समय-सीमा है ग्राहक की शिकायत या detection के 7 calendar days के अंदर। ज़िम्मेदारी उस issuer की होगी जिसका instrument इस्तेमाल हुआ। दुकानदार के लिए सीख साफ़ है: संदिग्ध पेमेंट, फ़र्ज़ी screenshot या ग़लत QR से हुआ नुकसान दिखे तो देर न करें — तुरंत अपने बैंक/provider और ग्राहक के साथ मिलकर शिकायत दर्ज कराएँ, क्योंकि रिपोर्टिंग की घड़ी शिकायत या पता चलने से चलती है। धोखाधड़ी में compensation के नियमों के लिए [RBI fraud compensation गाइड](/guides/rbi-fraud-compensation-25000-otp-hindi-guide/) पढ़ें।\n\n## दुकानदार की practical checklist\n\n- काउंटर पर interoperable UPI QR / Bharat QR ही रखें, ताकि हर ग्राहक किसी भी ऐप से पेमेंट कर सके।\n- QR स्कैन करने पर ग्राहक के ऐप में दिखने वाला नाम अपनी दुकान के नाम से मिलाएँ; नाम ग़लत दिखे तो QR बदलवाएँ।\n- कोई नया closed-loop यानी सिर्फ़ एक ऐप में चलने वाला QR देने आए, तो मना करें — नए proprietary QR launch करने पर रोक है।\n- QR लगवाते या बदलते समय सही location दें और बदलाव की जानकारी provider को तुरंत दें, ताकि 7 दिन की रिपोर्टिंग समय पर हो।\n- हर पेमेंट की पुष्टि अपने ऐप या SMS से करें, ग्राहक के screenshot पर भरोसा न करें।\n- Fraud या कोशिश का शक हो तो उसी दिन शिकायत करें; 7 calendar days की सीमा याद रखें।\n- पेमेंट अटके या fail हो, तो [failed UPI/IMPS reversal गाइड](/guides/failed-upi-imps-reversal-compensation-hindi-guide/) देखें, और [UPI MDR charge की स्थिति](/guides/upi-mdr-charge-deferred-december-2026-hindi-guide/) भी जान लें।\n\n## क्या नहीं बदला?\n\nग्राहक के लिए पेमेंट का तरीका नहीं बदला — वही QR स्कैन, वही UPI पेमेंट। दुकानदार के मौजूदा interoperable QR को हटाने का कोई आदेश नहीं है। बदला यह है कि नए बंद-घेरे वाले QR नहीं आएँगे, touch points की location दर्ज होगी, और fraud की रिपोर्टिंग हर रकम और हर कोशिश के लिए 7 दिन के अंदर अनिवार्य होगी। हिसाब-किताब के लिए [GST Calculator](/calculators/gst-calculator/) और [Income Tax Calculator](/calculators/income-tax-calculator/) दुकानदारों के काम आएँगे।\n\n## ग्राहक को क्या बताएँ, जब वह पूछे?\n\nत्योहार या भीड़ के समय ग्राहक अक्सर पूछता है कि पेमेंट सुरक्षित है या नहीं और QR बदला क्यों नहीं गया। आप साफ़ कह सकते हैं कि दुकान का QR interoperable है, यानी किसी भी UPI ऐप से पेमेंट हो सकता है, और RBI के नए निर्देश में ऐसे QR जारी रखने की बात है। ग्राहक को स्कैन के बाद दुकान का नाम जाँचने को कहें — यह एक छोटी आदत ग़लत QR पर पेमेंट और फ़र्ज़ी sticker वाली धोखाधड़ी, दोनों से बचाती है। काउंटर पर QR ऐसी जगह लगाएँ जहाँ कोई दूसरा sticker चिपकाकर उसे ढक न सके, और दिन की शुरुआत में एक बार खुद स्कैन करके नाम व खाता जाँच लेना अच्छी आदत है। पेमेंट की पुष्टि हमेशा अपने ऐप, sound box या बैंक संदेश से करें, ग्राहक की स्क्रीन देखकर सामान न दें। ये छोटी सावधानियाँ नए नियमों की भावना से भी मेल खाती हैं — सही touch point, सही location और fraud पर तुरंत रिपोर्ट।\n\nसार यह है कि घबराने की ज़रूरत नहीं, बस सतर्क रहने की है — सही QR रखें, नाम जाँचें, location सही दें और fraud दिखते ही तुरंत रिपोर्ट करें।",
+    "faqs": [
+      {
+        "question": "क्या मेरी दुकान का मौजूदा QR code बंद हो जाएगा?",
+        "answer": "नहीं। UPI QR और Bharat QR जैसे interoperable QR जारी रहेंगे। रोक सिर्फ़ नए proprietary QR code launch करने पर है।"
+      },
+      {
+        "question": "Proprietary QR code क्या होता है?",
+        "answer": "यह बंद-घेरे वाला QR होता है जो सिर्फ़ एक ही कंपनी के ऐप या व्यवस्था में चलता है। RBI ने किसी भी PSO द्वारा नया proprietary QR launch करने पर रोक लगाई है।"
+      },
+      {
+        "question": "Geo-tagging में दुकानदार को क्या करना होगा?",
+        "answer": "QR लगवाते समय सही location देनी होगी। नया या बदला touch point बैंक/PSO द्वारा 7 calendar days के अंदर CIMS से report किया जाएगा, इसलिए बदलाव की जानकारी provider को तुरंत दें।"
+      },
+      {
+        "question": "Fraud हो जाए तो रिपोर्ट कितने दिन में होगी?",
+        "answer": "Fraud की कोशिश समेत हर payment fraud, किसी भी रकम का, ग्राहक की शिकायत या detection के 7 calendar days के अंदर DAKSH से Central Payments Fraud Information Registry में report होगा।"
+      }
+    ],
+    "related": [
+      {
+        "label": "GST Calculator",
+        "href": "/calculators/gst-calculator/"
+      },
+      {
+        "label": "Income Tax Calculator",
+        "href": "/calculators/income-tax-calculator/"
+      },
+      {
+        "label": "Credit Card EMI Calculator",
+        "href": "/calculators/credit-card-emi-calculator/"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "fact_ledger": [
+      {
+        "claim": "UPI QR and Bharat QR continue; no new proprietary QR shall be launched by any PSO",
+        "source_url": "https://taxguru.in/rbi/reserve-bank-india-payment-systems-miscellaneous-directions-2026.html"
+      },
+      {
+        "claim": "Geo-tagging of PoS, paper/soft QR; new/modified touch points reported within 7 calendar days via CIMS",
+        "source_url": "https://www.refogo.com/blog/rbi-payment-directions-2026-analysis-merchants-fintechs-exporters-checklist/"
+      },
+      {
+        "claim": "All payment frauds incl attempts, any value, reported via DAKSH within 7 calendar days",
+        "source_url": "https://www.caclubindia.com/notice_circulars/rbi-notification-no-rbi-dpss-2026-27-485-payment-system-rules-on-qr-codes-offline-payments-aeps-and-fraud-reporting-11846.asp"
+      },
+      {
+        "claim": "Issuer of instrument used is responsible for fraud reporting",
+        "source_url": "https://taxguru.in/rbi/reserve-bank-india-payment-systems-miscellaneous-directions-2026.html"
+      }
+    ],
+    "generated_by": "Muse batch2 2026-12-26",
+    "approved_at": "2026-12-26T09:10:00+05:30",
+    "published_at": "2026-12-26T03:40:48.000Z",
+    "updated_at": "2026-12-26T03:40:48.000Z",
+    "fact_check": {
+      "at": "2026-12-26",
+      "verdict": "pass"
+    }
+  },
+  {
+    "slug": "sebi-celebrity-ad-approval-april-2027-hindi-guide",
+    "title": "Celebrity देखकर Invest मत करो: SEBI का नया Ad नियम",
+    "meta_description": "SEBI का Common Advertisement Code 8 अप्रैल 2027 से लागू होगा। Celebrity ad में prior approval और disclaimer जरूरी होगा, जानें investor के लिए मतलब।",
+    "summary_answer": "SEBI का Common Advertisement Code 8 अप्रैल 2027 से लागू होगा, अभी in force नहीं है। Celebrity विज्ञापन का draft पहले supervisory body से approve होगा, process 4 working days में होगा और disclaimer में साफ होगा कि celebrity सिर्फ brand promotion के लिए है, investment advice नहीं। Non-celebrity विज्ञापन issue के 3 working days में report होंगे।",
+    "kind": "news-explainer",
+    "primary_keyword": "SEBI celebrity advertisement approval rule April 2027 Hindi guide",
+    "as_of": "2026-12-26",
+    "language": "hi-IN",
+    "og_title": "SEBI Celebrity Ad Rule April 2027 Explained",
+    "image": "/images/guides/sebi-celebrity-ad-approval-april-2027-hindi-guide.svg",
+    "image_alt": "Celebrity विज्ञापन और SEBI disclaimer समझाता Hindi guide thumbnail",
+    "sources": [
+      {
+        "url": "https://nsearchives.nseindia.com/content/circulars/COMP78097.pdf",
+        "publisher": "NSE",
+        "title": "NSE circular with SEBI circular annexure",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.medianama.com/2026/12/223-sebi-supervisory-bodies-digital-ad-filing-portals/",
+        "publisher": "MediaNama",
+        "title": "SEBI supervisory bodies digital ad filing portals",
+        "published_at": "2026-12-21",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://taxguru.in/sebi/common-advertisement-code-sebi-regulated-entities.html",
+        "publisher": "TaxGuru",
+        "title": "Common Advertisement Code for SEBI regulated entities",
+        "published_at": "2026-12-18",
+        "retrieved_at": "2026-12-26"
+      }
+    ],
+    "body_markdown": "## Celebrity का चेहरा, आपका पैसा — यही फर्क समझना है\n\nकिसी जाने-पहचाने अभिनेता, खिलाड़ी या influencer को किसी broker, mutual fund या investment app के विज्ञापन में देखकर बहुत से लोग यह मान लेते हैं कि वह व्यक्ति खुद उस product को अच्छा मानता है, उसमें पैसा लगाता है या उसके नतीजे की गारंटी दे रहा है। यही गलतफहमी सबसे खतरनाक है। SEBI का नया Common Advertisement Code इसी गलतफहमी को रोकने के लिए बनाया गया है। 8 अप्रैल 2027 से लागू होने वाले इस code के तहत celebrity वाले विज्ञापन में साफ disclaimer देना होगा कि celebrity की मौजूदगी सिर्फ brand promotion के लिए है। वह investment advice नहीं है, recommendation नहीं है और किसी product, service या outcome का endorsement भी नहीं है। आसान शब्दों में, चेहरा पहचान के लिए है, निवेश का फैसला आपके research से होना चाहिए, चेहरे से नहीं।\n\n## SEBI ने क्या बदला है?\n\nSEBI ने Intermediaries Regulations 2008 में Chapter IIID जोड़कर Common Advertisement Code का ढांचा दिया है। यह code 8 अप्रैल 2027 से in force होगा। इसके बाद 18 दिसंबर 2026 को circular संख्या HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 जारी किया गया, जिसमें विज्ञापन approval और reporting की प्रक्रिया बताई गई है। ध्यान दें, यह कोई ऐसा नियम नहीं है जो आज ही लागू हो गया हो। 26 दिसंबर 2026 को यह आने वाला नियम है, लागू नियम नहीं। इसलिए अगर आज आपको कोई celebrity विज्ञापन दिखे, तो उस पर इस code की प्रक्रिया उसी तरह लागू नहीं होगी जैसी 8 अप्रैल 2027 के बाद होगी। यही proposal और in-force के बीच का फर्क हर investor को समझना चाहिए, ताकि वह तारीख से पहले ही सुरक्षा मानकर लापरवाह न हो जाए।\n\n## यह नियम किन पर लागू होगा?\n\nयह code सिर्फ एक तरह की कंपनी के लिए नहीं है। इसमें brokers, depository participants यानी DPs, investment advisers, research analysts, online bond platforms, portfolio managers और mutual funds यानी AMCs शामिल हैं। इन सभी से जुड़े विज्ञापनों पर एक जैसा अनुशासन लागू होगा। फिर भी, code लागू होने का मतलब यह नहीं है कि हर विज्ञापन वाला product आपके लिए सही है। आपकी income, लक्ष्य, risk capacity और समय सीमा ही सही चुनाव तय करेंगे।\n\n| बात | Celebrity विज्ञापन | Non-celebrity विज्ञापन |\n|---|---|---|\n| प्रक्रिया | Draft पहले supervisory body से approve कराना होगा | जारी करने के बाद report करना होगा |\n| समय सीमा | Approval process 4 working days के अंदर | Issue के 3 working days के अंदर reporting |\n| Disclaimer | तय disclaimer अनिवार्य, brand promotion only | Code के सामान्य नियम लागू |\n| लागू तारीख | 8 अप्रैल 2027 से | 8 अप्रैल 2027 से |\n\n## Celebrity विज्ञापन के लिए prior approval क्यों जरूरी है?\n\nनए code में सबसे बड़ा बदलाव यही है कि celebrity वाले विज्ञापन का draft जारी करने से पहले supervisory body से approve कराना होगा। Supervisory body उस draft को 4 working days के अंदर process करेगी। इससे विज्ञापन public तक पहुंचने से पहले जांच हो जाएगी कि वह भ्रामक दावा तो नहीं कर रहा और disclaimer सही है या नहीं। हालांकि, approval मिलने का मतलब यह बिल्कुल नहीं है कि SEBI या supervisory body उस product को आपके लिए अच्छा कह रही है। Approval सिर्फ विज्ञापन की प्रक्रिया और प्रस्तुति से जुड़ा है, आपके personal निवेश फैसले से नहीं।\n\n## Disclaimer में क्या लिखा होगा और उसे कैसे पढ़ें?\n\nतय disclaimer का सार यह है कि celebrity का दिखना सिर्फ brand promotion के लिए है। यह investment advice नहीं है, recommendation नहीं है और product, service या outcome का endorsement नहीं है। जब आप ऐसा विज्ञापन देखें, तो disclaimer को छोटे अक्षरों वाली औपचारिकता समझकर छोड़ न दें। उसे पढ़कर खुद से तीन सवाल पूछें। पहला, क्या मैं इस product को celebrity के बिना भी समझता हूं? दूसरा, क्या मुझे इसके risk, charges और exit नियम पता हैं? तीसरा, क्या यह मेरे लक्ष्य और समय के हिसाब से ठीक है? अगर इनमें से किसी का जवाब नहीं है, तो विज्ञापन देखकर तुरंत account खोलना या पैसा लगाना सही कदम नहीं है। पहले documents पढ़ें, फिर फैसला लें। Demat और nominee जैसे बुनियादी कदमों के लिए हमारा [SEBI 3 nominees वाला guide](/guides/sebi-3-nominees-demat-mutual-fund-hindi-guide/) भी पढ़ सकते हैं।\n\n## Non-celebrity विज्ञापनों का क्या होगा?\n\nहर विज्ञापन में celebrity नहीं होता। ऐसे non-celebrity विज्ञापनों के लिए prior approval की जगह reporting की व्यवस्था है। इन्हें issue करने के 3 working days के अंदर report करना होगा। साथ ही, supervisory bodies digital portals बनाएंगी, ताकि filing और reporting ऑनलाइन, दर्ज और जांच योग्य तरीके से हो सके। Digital portal से record रहेगा कि कौन सा विज्ञापन कब जारी हुआ, जिससे जांच आसान होगी। फिर भी report होने का मतलब यह नहीं कि विज्ञापन की हर बात आपके लिए उपयुक्त है।\n\n## एक worked example से समझिए\n\nमान लीजिए 8 अप्रैल 2027 के बाद आपको एक प्रसिद्ध खिलाड़ी किसी investment platform का विज्ञापन करते दिखते हैं। विज्ञापन में disclaimer साफ लिखा है कि खिलाड़ी सिर्फ brand promotion के लिए हैं। सही तरीका यह होगा कि आप पहले platform की पहचान जांचें, वह SEBI-regulated है या नहीं देखें, charges और risk पढ़ें, और यह तय करें कि product आपके लक्ष्य से मिलता है या नहीं। गलत तरीका यह होगा कि आप सोचें कि खिलाड़ी इतना बड़ा है, तो platform जरूर सुरक्षित होगा और return भी अच्छा मिलेगा। नया code पहले तरीके को आसान बनाता है, क्योंकि disclaimer आपको रुककर सोचने का संकेत देता है। SME IPO जैसे विषयों में भी यही सावधानी काम आती है, जिसके लिए [SEBI SME IPO नए नियम वाला guide](/guides/sebi-sme-ipo-1-lakh-naye-niyam-hindi-guide/) उपयोगी रहेगा।\n\n## अभी क्या करें, 8 अप्रैल 2027 का इंतजार क्यों न करें?\n\n Code अभी in force नहीं है, यह 8 अप्रैल 2027 से शुरू होगा और पहले से चल रहे विज्ञापनों के लिए कोई अलग transition rule नहीं है। इसलिए आज से ही विज्ञापन देखकर तुरंत पैसा न लगाएं, पहले document, risk और charges देखें। SIP के आंकड़ों को सही संदर्भ में समझने के लिए [SIP contributions November 2026 वाला लेख](/guides/sip-contributions-november-2026-amfi-data-explained/) भी देखें।\n\n## Investor checklist\n\n- Celebrity दिखे तो पहले disclaimer पढ़ें, product बाद में देखें।\n- पूछें कि यह advice है या सिर्फ brand promotion, जवाब disclaimer में मिलेगा।\n- Broker, adviser, research analyst या AMC की regulated पहचान जांचें।\n- Charges, risk, lock-in या exit नियम document में पढ़ें।\n- अपने लक्ष्य, समय और risk capacity से product को मिलाएं।\n- गारंटी वाले दावे पर रुकें और स्वतंत्र जानकारी से जांच करें।\n- जल्दबाजी में account या निवेश न करें, एक दिन सोचकर फैसला लें।\n\n## निष्कर्ष\n\nSEBI का Common Advertisement Code investor protection की दिशा में एक साफ कदम है, क्योंकि यह celebrity की लोकप्रियता और निवेश सलाह के बीच की रेखा स्पष्ट करता है। Prior approval, तय disclaimer, 3 working days में reporting और digital portals मिलकर विज्ञापनों को ज्यादा जवाबदेह बनाएंगे। लेकिन अंतिम सुरक्षा आपकी समझ है। चेहरा देखकर नहीं, document पढ़कर निवेश करें। 8 अप्रैल 2027 से नियम लागू होगा, पर समझदारी आज से लागू हो सकती है।\n",
+    "faqs": [
+      {
+        "question": "SEBI का celebrity advertisement नियम कब से लागू होगा?",
+        "answer": "यह Common Advertisement Code 8 अप्रैल 2027 से in force होगा। 26 दिसंबर 2026 को यह लागू नहीं है, इसलिए आज के विज्ञापनों पर यह प्रक्रिया उसी रूप में लागू नहीं होती।"
+      },
+      {
+        "question": "Celebrity विज्ञापन में disclaimer क्या कहेगा?",
+        "answer": "Disclaimer में साफ होगा कि celebrity की मौजूदगी सिर्फ brand promotion के लिए है। यह investment advice, recommendation या product, service अथवा outcome का endorsement नहीं है।"
+      },
+      {
+        "question": "Celebrity ad का approval कितने दिन में होगा?",
+        "answer": "Draft विज्ञापन जारी करने से पहले supervisory body से approve कराना होगा और supervisory body उसे 4 working days के अंदर process करेगी।"
+      },
+      {
+        "question": "Non-celebrity विज्ञापनों के लिए क्या नियम है?",
+        "answer": "Non-celebrity विज्ञापनों को issue करने के 3 working days के अंदर report करना होगा। Supervisory bodies इसके लिए digital portals बनाएंगी।"
+      }
+    ],
+    "related": [
+      {
+        "label": "SIP Calculator",
+        "href": "/calculators/sip-calculator/"
+      },
+      {
+        "label": "Compound Interest Calculator",
+        "href": "/calculators/compound-interest-calculator/"
+      },
+      {
+        "label": "Income Tax Calculator",
+        "href": "/calculators/income-tax-calculator/"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "fact_ledger": [
+      {
+        "claim": "Common Advertisement Code Chapter IIID Intermediaries Regulations 2008 के तहत 8 अप्रैल 2027 से in force होगा",
+        "source_url": "https://taxguru.in/sebi/common-advertisement-code-sebi-regulated-entities.html"
+      },
+      {
+        "claim": "SEBI circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 दिनांक 18 दिसंबर 2026",
+        "source_url": "https://nsearchives.nseindia.com/content/circulars/COMP78097.pdf"
+      },
+      {
+        "claim": "Celebrity ad draft prior approval, 4 working days में process, तय disclaimer brand promotion only",
+        "source_url": "https://www.medianama.com/2026/12/223-sebi-supervisory-bodies-digital-ad-filing-portals/"
+      },
+      {
+        "claim": "Non-celebrity ads 3 working days में report, supervisory bodies digital portals बनाएंगी",
+        "source_url": "https://www.medianama.com/2026/12/223-sebi-supervisory-bodies-digital-ad-filing-portals/"
+      }
+    ],
+    "generated_by": "Muse batch2 2026-12-26",
+    "approved_at": "2026-12-26T09:10:00+05:30",
+    "published_at": "2026-12-26T03:40:48.000Z",
+    "updated_at": "2026-12-26T03:40:48.000Z",
+    "fact_check": {
+      "at": "2026-12-26",
+      "verdict": "pass"
+    }
+  },
+  {
+    "slug": "mca-aoc-4-31-december-mgt-7-hindi-guide",
+    "title": "AOC-4 की आखिरी तारीख 31 दिसंबर: सिर्फ 5 दिन बचे",
+    "meta_description": "MCA Circular 05/2026: FY2025-26 AOC-4 31 दिसंबर 2026 और MGT-7 31 जनवरी 2027 तक बिना additional fee file करें। देरी पर ₹100 रोज लगेगा, पूरी जानकारी।",
+    "summary_answer": "MCA General Circular 05/2026 के तहत FY2025-26 के AOC-4 variants 31 दिसंबर 2026 तक और MGT-7/MGT-7A 31 जनवरी 2027 तक बिना additional fee file हो सकते हैं, normal fee अब भी देनी होगी। 26 दिसंबर से AOC-4 के लिए सिर्फ 5 दिन बचे हैं। Deadline चूकने पर ₹100 प्रति दिन प्रति form, बिना cap, original statutory due date से गिना जाएगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "MCA AOC-4 due date 31 December 2026 MGT-7 Hindi guide",
+    "as_of": "2026-12-26",
+    "language": "hi-IN",
+    "og_title": "MCA AOC-4 Deadline 31 Dec 2026 Guide",
+    "image": "/images/guides/mca-aoc-4-31-december-mgt-7-hindi-guide.svg",
+    "image_alt": "MCA AOC-4 और MGT-7 filing deadline समझाता Hindi guide thumbnail",
+    "sources": [
+      {
+        "url": "https://kyatax.com/blog-aoc-4-mgt-7-fy-2025-26-fee-waiver-31-december-2026-31-january-2027.html",
+        "publisher": "KyaTax",
+        "title": "AOC-4 MGT-7 FY 2025-26 fee waiver 31 December 2026 31 January 2027",
+        "published_at": "2026-12-13",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://bookmytm.com/mca-aoc-4-31-december-mgt-7-31-january-2027-no-additional-fees/",
+        "publisher": "BookMyTM",
+        "title": "MCA AOC-4 31 December MGT-7 31 January 2027 no additional fees",
+        "published_at": "2026-12-01",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://smacas.com/blogs/aoc-4-mgt-7-due-date-extended",
+        "publisher": "SMACAS",
+        "title": "AOC-4 MGT-7 due date extended",
+        "published_at": "2026-12-22",
+        "retrieved_at": "2026-12-26"
+      }
+    ],
+    "body_markdown": "## Directors और CA के लिए सबसे जरूरी तारीख\n\nअगर आपकी company का financial year 2025-26 का AOC-4 अभी तक file नहीं हुआ है, तो समय बहुत कम बचा है। 26 दिसंबर 2026 से गिनें तो 31 दिसंबर 2026 की deadline में सिर्फ 5 दिन बचे हैं। MCA के General Circular 05/2026, जो 24 अक्टूबर 2026 को जारी हुआ था, के तहत FY2025-26 के AOC-4 variants को 31 दिसंबर 2026 तक बिना additional fee के file किया जा सकता है। इसका मतलब यह नहीं है कि filing बिल्कुल मुफ्त हो गई है। Normal filing fee अब भी देनी होगी। छूट सिर्फ additional fee पर है, वह भी तय तारीख तक और सिर्फ नामित forms के लिए। आखिरी दिन का इंतजार न करें, portal या DSC की समस्या भारी पड़ सकती है।\n\n## Circular में exactly क्या कहा गया है?\n\nGeneral Circular 05/2026 के अनुसार FY2025-26 के लिए AOC-4 के variants, जिनमें CFS, XBRL और NBFC Ind AS शामिल हैं, 31 दिसंबर 2026 तक बिना additional fee file किए जा सकते हैं। वहीं MGT-7 और MGT-7A, जो OPC और small companies के लिए है, उन्हें 31 जनवरी 2027 तक बिना additional fee file करने की सुविधा दी गई है। यह सुविधा सिर्फ FY2025-26 के नामित forms के लिए है। इसे हर साल की स्थायी छूट या सभी MCA forms पर लागू नियम न समझें। साथ ही, AGM की deadline extend नहीं की गई है। यानी AGM समय पर कराने की जिम्मेदारी अपनी जगह बनी रहती है, सिर्फ इन forms की filing पर additional fee की राहत दी गई है। यही फर्क directors को board meeting और compliance calendar में साफ रखना चाहिए।\n\n| Form | किसके लिए | बिना additional fee आखिरी तारीख |\n|---|---|---|\n| AOC-4 variants (CFS, XBRL, NBFC Ind AS) | FY2025-26 financial statements | 31 दिसंबर 2026 |\n| MGT-7 | Annual return | 31 जनवरी 2027 |\n| MGT-7A | OPC और small companies | 31 जनवरी 2027 |\n| Normal filing fee | सभी नामित forms | अब भी payable |\n\n## Additional fee छूट का मतलब penalty छूट नहीं है\n\nयह सबसे ज्यादा गलत समझी जाने वाली बात है। Additional fee और penalty दो अलग चीजें हैं। Circular से additional fee में राहत मिलती है, लेकिन Act के तहत लगने वाली penalty अलग से लागू हो सकती है। Fee waiver को penalty waiver समझ लेना खतरनाक गलती होगी। इसलिए अगर किसी company ने AGM या अन्य statutory जिम्मेदारी में देरी की है, तो सिर्फ form file कर देने से हर जोखिम खत्म नहीं हो जाता। CA या company secretary से अपनी स्थिति की अलग से समीक्षा कराना जरूरी है। Normal filing fee भी देनी है, payment record संभालकर रखें।\n\n## Deadline चूक गई तो कितना खर्च आएगा?\n\nअगर आप राहत वाली तारीख चूक जाते हैं, तो additional fee ₹100 प्रति दिन प्रति form लगेगी और इसकी कोई cap नहीं है। यह गिनती राहत वाली तारीख से नहीं, बल्कि original statutory due date से होगी। AOC-4 के लिए original due date AGM के 30 दिन बाद होती है। उदाहरण के लिए, अगर AGM 30 सितंबर 2026 को हुई हो, तो AOC-4 की original due date 30 अक्टूबर 2026 होगी। MGT-7 के लिए यह AGM के 60 दिन बाद होती है, यानी उसी उदाहरण में 29 नवंबर 2026। इसलिए deadline चूकने पर fee अचानक बड़ी लग सकती है, क्योंकि बीच के सारे दिन गिने जाएंगे। यही कारण है कि 31 दिसंबर 2026 और 31 जनवरी 2027 की तारीखों को सिर्फ calendar की तारीख न समझें, इन्हें पैसे बचाने की आखिरी सीमा समझें।\n\n## Worked example: 2 जनवरी को file करने का खर्च\n\nएक उदाहरण से समझिए। मान लीजिए किसी company की AGM 30 सितंबर 2026 को हुई और AOC-4 की original statutory due date 30 अक्टूबर 2026 थी। अगर वह company 31 दिसंबर 2026 की राहत तारीख चूककर 2 जनवरी 2027 को AOC-4 file करती है, तो देरी लगभग 64 दिन गिनी जाएगी। ₹100 प्रति दिन के हिसाब से additional fee लगभग 64 गुणा ₹100, यानी ₹6,400 extra होगी। यह रकम normal filing fee के अलावा होगी और penalty का सवाल इससे अलग रहेगा। यह उदाहरण 30 सितंबर की AGM मानकर दिया गया है, इसलिए आपकी company की असली रकम आपकी AGM तारीख और filing तारीख से तय होगी। फिर भी, संदेश साफ है कि सिर्फ दो दिन की देरी भी हजारों रुपये का अतिरिक्त खर्च ला सकती है, क्योंकि गिनती original due date से शुरू होती है।\n\n## अगले 5 दिन में क्या करना चाहिए?\n\nसबसे पहले यह जांचें कि आपकी company को AOC-4 का कौन सा variant file करना है, सामान्य AOC-4, CFS, XBRL या NBFC Ind AS। फिर financial statements, board report, auditor report और जरूरी attachments तैयार हैं या नहीं, यह CA के साथ बैठकर जांचें। DSC valid है या नहीं, director के विवरण सही हैं या नहीं और MCA portal पर login काम कर रहा है या नहीं, यह आज ही test कर लें। आखिरी दिन portal slow होने या payment fail होने पर आपके पास दूसरा मौका नहीं बचेगा। MGT-7 या MGT-7A को भी अंत तक न टालें। साल के अंत की अन्य deadlines के लिए [GSTR-9 और 9C वाला guide](/guides/gstr-9-9c-31-december-2026-hindi-guide/) और [belated या revised ITR वाला guide](/guides/itr-belated-revised-31-december-2026-hindi-guide/) भी देख लें, ताकि कोई तारीख छूट न जाए।\n\n## Directors और CA checklist\n\n- FY2025-26 का सही AOC-4 variant पहचानें, CFS, XBRL या NBFC Ind AS समेत।\n- Financial statements और attachments की final copy तैयार रखें।\n- DSC validity और MCA login आज ही जांचें।\n- Normal filing fee के payment की व्यवस्था पहले से रखें।\n- 31 दिसंबर 2026 से पहले AOC-4 submit करके SRN संभालें।\n- MGT-7 या MGT-7A के लिए 31 जनवरी 2027 की internal deadline तय करें।\n- Penalty जोखिम पर CA या company secretary से अलग राय लें।\n- AGM deadline extend नहीं हुई है, यह board record में साफ रखें।\n\n## आम गलतफहमियां दूर करें\n\nपहली गलतफहमी यह है कि filing मुफ्त हो गई है, जबकि normal fee अब भी payable है। दूसरी गलतफहमी यह है कि AGM की तारीख भी बढ़ गई है, जबकि ऐसा नहीं है। तीसरी गलतफहमी यह है कि यह राहत सभी forms और सभी सालों के लिए है, जबकि यह सिर्फ FY2025-26 के नामित forms के लिए है। चौथी गलतफहमी यह है कि deadline चूकने पर fee सिर्फ चूक के बाद के दिनों की लगेगी, जबकि गिनती original statutory due date से होती है। पांचवीं और सबसे महंगी गलतफहमी यह है कि fee waiver से penalty भी माफ हो गई, जबकि penalty अलग विषय है। इन पांच बातों को समझ लेने से ही आधी compliance समस्या खत्म हो जाती है। बाकी काम समय पर filing करना है।\n\n## निष्कर्ष\n\nMCA General Circular 05/2026 ने companies को additional fee से बचने का एक सीमित मौका दिया है। AOC-4 के लिए 31 दिसंबर 2026 और MGT-7 या MGT-7A के लिए 31 जनवरी 2027 आखिरी तारीखें हैं। 26 दिसंबर से AOC-4 के लिए सिर्फ 5 दिन बचे हैं, इसलिए आज ही documents, DSC और payment तैयार करके filing पूरी करें। देरी पर ₹100 प्रति दिन प्रति form, बिना cap, original due date से गिना जाएगा। समय पर file करना ही सबसे सस्ता और सबसे सुरक्षित रास्ता है।\n",
+    "faqs": [
+      {
+        "question": "AOC-4 बिना additional fee कब तक file कर सकते हैं?",
+        "answer": "FY2025-26 के AOC-4 variants, CFS, XBRL और NBFC Ind AS समेत, 31 दिसंबर 2026 तक बिना additional fee file किए जा सकते हैं। Normal filing fee अब भी देनी होगी।"
+      },
+      {
+        "question": "MGT-7 और MGT-7A की आखिरी तारीख क्या है?",
+        "answer": "MGT-7 और OPC/small companies के लिए MGT-7A 31 जनवरी 2027 तक बिना additional fee file किए जा सकते हैं, यह सुविधा MCA General Circular 05/2026 के तहत है।"
+      },
+      {
+        "question": "Deadline चूकने पर कितनी additional fee लगेगी?",
+        "answer": "Additional fee ₹100 प्रति दिन प्रति form लगेगी, कोई cap नहीं है और गिनती original statutory due date से होगी, राहत वाली तारीख से नहीं।"
+      },
+      {
+        "question": "क्या fee waiver से penalty भी माफ हो जाएगी?",
+        "answer": "नहीं। Additional fee की छूट और Act के तहत penalty अलग-अलग हैं। Fee waiver का मतलब penalty waiver नहीं है, इसलिए CA से अलग समीक्षा कराएं।"
+      }
+    ],
+    "related": [
+      {
+        "label": "GST Calculator",
+        "href": "/calculators/gst-calculator/"
+      },
+      {
+        "label": "Income Tax Calculator",
+        "href": "/calculators/income-tax-calculator/"
+      },
+      {
+        "label": "EMI Calculator",
+        "href": "/calculators/emi-calculator/"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "fact_ledger": [
+      {
+        "claim": "MCA General Circular 05/2026 दिनांक 24 अक्टूबर 2026, AOC-4 variants 31 दिसंबर 2026 तक बिना additional fee",
+        "source_url": "https://kyatax.com/blog-aoc-4-mgt-7-fy-2025-26-fee-waiver-31-december-2026-31-january-2027.html"
+      },
+      {
+        "claim": "MGT-7/MGT-7A 31 जनवरी 2027 तक बिना additional fee, normal fee payable, AGM deadline extend नहीं",
+        "source_url": "https://bookmytm.com/mca-aoc-4-31-december-mgt-7-31-january-2027-no-additional-fees/"
+      },
+      {
+        "claim": "देरी पर ₹100 प्रति दिन प्रति form बिना cap, original statutory due date से गिनती",
+        "source_url": "https://smacas.com/blogs/aoc-4-mgt-7-due-date-extended"
+      }
+    ],
+    "generated_by": "Muse batch2 2026-12-26",
+    "approved_at": "2026-12-26T09:10:00+05:30",
+    "published_at": "2026-12-26T03:40:48.000Z",
+    "updated_at": "2026-12-26T03:40:48.000Z",
+    "fact_check": {
+      "at": "2026-12-26",
+      "verdict": "pass"
+    }
+  },
+  {
+    "as_of": "2026-12-26",
+    "body_markdown": "## पहले साफ समझिए: यह चार्ज हर SBI ग्राहक पर नहीं है\n\nजनवरी 2027 को लेकर कई बैंकिंग बदलावों की खबरें चल रही हैं, लेकिन SBI RuPay debit card वाला मामला सबके लिए नहीं है। रिपोर्टों के अनुसार 2 जनवरी 2027 से SBI कुछ RuPay कार्डों पर annual maintenance charge लेना शुरू करेगा, पर यह तभी लागू होगा जब salary package account बदलकर regular या non-salary account बन जाए। अगर आपकी salary उसी SBI खाते में आ रही है और खाता अब भी eligible salary package में है, तो आपके लिए स्थिति नहीं बदलती। यही एक लाइन इस पूरे बदलाव की कुंजी है, इसलिए घबराने से पहले अपने खाते की category जरूर जांचिए।\n\nअभी eligible salary package holders के लिए इन कार्डों पर यह annual maintenance charge शून्य यानी nil बताया गया है। बदलाव का असर तब दिखेगा जब नौकरी बदलने, salary बंद होने या किसी और वजह से खाता salary package से बाहर निकलकर सामान्य खाते में बदल जाएगा। उस स्थिति में कार्ड वही रहेगा, लेकिन उसकी सालाना कीमत बदल जाएगी। इसलिए यह खबर नौकरी बदलने वालों, salary account को पुराना छोड़ देने वालों और कई खाते संभालने वालों के लिए सबसे ज्यादा काम की है।\n\n## कितना चार्ज लगेगा?\n\nरिपोर्टों में दो कार्ड श्रेणियों का जिक्र है। RuPay Platinum debit card पर ₹800 प्रति वर्ष और RuPay Select debit card पर ₹1,200 प्रति वर्ष annual maintenance charge बताया गया है। दोनों राशियों पर GST अलग से जुड़ेगा। अगर गणना के लिए 18% GST मानकर चलें, तो Platinum का illustrative total ₹944 और Select का illustrative total ₹1,416 बनता है। यह कुल राशि हमारी गणना है, इसलिए statement में दिखने वाली अंतिम राशि GST दर और बैंक की billing प्रक्रिया के अनुसार ही पक्की मानी जाएगी।\n\n| कार्ड | सालाना चार्ज | GST | 18% GST पर illustrative total |\n|---|---|---|---|\n| RuPay Platinum | ₹800 | अलग से | ₹944 |\n| RuPay Select | ₹1,200 | अलग से | ₹1,416 |\n\nयह तालिका सिर्फ समझने के लिए है। असली सवाल यह नहीं है कि चार्ज ₹944 होगा या ₹1,416, असली सवाल यह है कि आपका खाता salary package में है या नहीं। अगर खाता salary package में बना रहता है, तो यह नया चार्ज आप पर लागू नहीं होना चाहिए। अगर खाता regular बन चुका है, तो साल में एक बार यह रकम कट सकती है और आपको पहले से इसके लिए तैयार रहना चाहिए।\n\n## यह जानकारी कहां से आई?\n\n10 दिसंबर 2026 को ET और CNBC-TV18 की रिपोर्टों में SBI के public notice के हवाले से यह बदलाव बताया गया था। बाद में जनवरी 2027 के money changes पर लिखी गई रिपोर्टों में भी यही बात दोहराई गई कि charge salary package से regular account में बदलने पर लगेगा। इसलिए इसे अफवाह मानकर टालना ठीक नहीं है, लेकिन इसे हर SBI ग्राहक पर लागू मान लेना भी गलत होगा। सही तरीका है कि आप अपने खाते की मौजूदा category और कार्ड का प्रकार दोनों जांच लें।\n\nरिपोर्टों में कार्ड series भी बताई गई हैं। RuPay Platinum के लिए शुरुआती series 353814, 652373, 652374, 652375 और 652494 बताई गई हैं। RuPay Select के लिए 353703, 652410 और 652497 series का जिक्र है। कार्ड की शुरुआती संख्याएं देखकर आप अंदाजा लगा सकते हैं कि आपका कार्ड किस श्रेणी में आता है, लेकिन किसी को अपना पूरा कार्ड नंबर, CVV या OTP कभी न भेजें। जांच के लिए सिर्फ अपने पास कार्ड देखना काफी है, किसी link पर नंबर डालने की जरूरत नहीं है।\n\n## नौकरी बदलते ही खाता चुपचाप बदल सकता है\n\nसबसे बड़ा जोखिम यही है कि नौकरी बदलने पर पुराना salary account धीरे-धीरे regular account में बदल जाए और आपको पता ही न चले। नई नौकरी में salary किसी दूसरे बैंक में आने लगती है, पुराना खाता खुला रह जाता है, और कुछ समय बाद उस पर maintenance charge कट जाता है। कई लोग statement तभी देखते हैं जब रकम कट चुकी होती है। इसलिए नौकरी बदलते समय पुराने salary account को लेकर साफ फैसला लेना चाहिए: उसे बंद करना है, regular account के रूप में रखना है, या नई salary उसी में लानी है।\n\n### Job change checklist\n\n- नई नौकरी join करने से पहले पुराने SBI खाते की category नोट करें।\n- देखें कि आपके पास RuPay Platinum है या RuPay Select।\n- अगर खाता रखना है, तो सालाना ₹944 या ₹1,416 के illustrative खर्च को budget में जोड़ें।\n- अगर खाता उपयोग में नहीं है, तो बंद करने की प्रक्रिया branch से पूछें।\n- Salary बंद होने के बाद पहले कुछ महीनों के statement जरूर देखें।\n- पता, mobile number और email updated रखें ताकि बैंक की सूचना मिल सके।\n- किसी अनजान call या message पर कार्ड नंबर, OTP या PIN साझा न करें।\n\n## पहले से converted खातों में billing कब होगी?\n\nयहां एक बात अभी साफ नहीं है। जो खाते पहले ही salary package से regular account में बदल चुके हैं, उनके लिए exact billing date रिपोर्टों में स्पष्ट रूप से नहीं बताई गई है। इसलिए यह मानकर न चलें कि 2 जनवरी 2027 को ही सबके खाते से रकम कट जाएगी। हो सकता है billing कार्ड की anniversary, account conversion की तारीख या बैंक के तय cycle से जुड़ी हो, लेकिन इसकी पुष्टि रिपोर्टों से नहीं होती। पक्की जानकारी के लिए SBI branch, customer care के आधिकारिक channel या अपने statement से पुष्टि करें।\n\n## एक worked example से समझिए\n\nमान लीजिए आपकी पुरानी नौकरी की salary SBI में आती थी और आपके पास RuPay Select कार्ड है। नई नौकरी में salary दूसरे बैंक में जाने लगी और SBI खाता regular बन गया। ऐसी स्थिति में सालाना charge ₹1,200 + GST होगा, जो 18% GST की गणना पर ₹1,416 बनता है। अगर यही स्थिति RuPay Platinum के साथ होती, तो illustrative total ₹944 होता। लेकिन अगर नई salary भी उसी SBI salary package खाते में आती रहती और package status बना रहता, तो यह नया charge लागू नहीं होना चाहिए।\n\n## जनवरी 2027 के दूसरे बदलावों से जोड़कर देखें\n\nजनवरी 2027 में सिर्फ यही एक बदलाव नहीं है। Credit card नियमों पर हमारा [credit card changes guide](/guides/credit-card-changes-january-2027-hindi-guide/) और UPI व SMS alert पर [UPI SMS alert guide](/guides/upi-sms-alert-500-january-2027-hindi-guide/) भी पढ़ सकते हैं। धोखाधड़ी से बचाव के लिए [RBI fraud compensation guide](/guides/rbi-fraud-compensation-25000-otp-hindi-guide/) काम आएगा, और पहचान से जुड़े update के लिए [Aadhaar free email update guide](/guides/aadhaar-free-email-update-31-december-hindi-guide/) देख सकते हैं। इन सबका साझा संदेश यही है कि जनवरी से पहले अपने खाते, कार्ड और alert settings की एक बार जांच कर लेना फायदेमंद रहेगा।\n\n## अंत में क्या करें?\n\nअगर salary SBI में आ रही है और package status बना है, तो फिलहाल कुछ बदलने की जरूरत नहीं है। अगर नौकरी बदली है या salary बंद हो गई है, तो खाते की category तुरंत जांचिए। कार्ड Platinum है या Select, यह देखें, सालाना खर्च का हिसाब लगाएं और तय करें कि खाता रखना है या बंद करना है। Billing date को लेकर संदेह हो तो branch या statement से पुष्टि करें। इतनी सी जांच आपको अचानक कटौती और बेकार के सालाना खर्च दोनों से बचा सकती है।",
+    "fact_ledger": [
+      {
+        "claim": "2 जनवरी 2027 से RuPay Platinum ₹800+GST और RuPay Select ₹1,200+GST, केवल salary package से regular खाते में बदलने पर",
+        "source_url": "https://moneyhabit.blog/article/sbi-rupay-debit-card-800-1200-salary-account-january-2027"
+      },
+      {
+        "claim": "जनवरी 2027 के money changes में SBI RuPay चार्ज का जिक्र",
+        "source_url": "https://www.outlookmoney.com/news/january-2027-money-changes-new-upi-rbi-credit-card-and-income-tax-rules-to-know-about"
+      },
+      {
+        "claim": "जनवरी 2027 से banking fees में बदलाव की रिपोर्ट",
+        "source_url": "https://www.jagranjosh.com/lite/general-knowledge/from-upi-bank-account-to-credit-cards-fees-how-financial-transactions-banking-crules-hange-for-consumers-from-january-2027-1820015017-1"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "नहीं। यह चार्ज तभी लगेगा जब salary package खाता regular या non-salary खाते में बदल जाए। Salary आती रहे और package status बना रहे तो चार्ज नहीं लगेगा।",
+        "question": "क्या SBI RuPay कार्ड का चार्ज सभी ग्राहकों पर लगेगा?"
+      },
+      {
+        "answer": "RuPay Platinum पर ₹800+GST प्रति वर्ष और RuPay Select पर ₹1,200+GST प्रति वर्ष। 18% GST की गणना पर कुल क्रमशः ₹944 और ₹1,416 बनता है।",
+        "question": "RuPay Platinum और Select पर कितना चार्ज है?"
+      },
+      {
+        "answer": "पुराने SBI खाते की category जांचें, कार्ड का प्रकार देखें और तय करें कि खाता रखना है, नई salary उसी में लानी है या खाता बंद करना है। Statement भी देखते रहें।",
+        "question": "नौकरी बदलने पर क्या करना चाहिए?"
+      },
+      {
+        "answer": "Exact billing date रिपोर्टों में स्पष्ट नहीं है। पक्की जानकारी के लिए SBI branch या अपने statement से पुष्टि करें।",
+        "question": "पहले से regular बने खाते में billing कब होगी?"
+      }
+    ],
+    "generated_by": "Muse batch2 2026-12-26",
+    "image": "/images/guides/sbi-rupay-debit-card-charge-january-2027-hindi-guide.svg",
+    "image_alt": "SBI RuPay Platinum और Select debit card पर जनवरी 2027 से लगने वाले सालाना चार्ज की जानकारी",
+    "kind": "news-explainer",
+    "language": "hi-IN",
+    "meta_description": "2 जनवरी 2027 से SBI RuPay Platinum पर ₹800+GST और Select पर ₹1,200+GST चार्ज तभी लगेगा जब salary package खाता regular बने। जानें किसे छूट है।",
+    "og_title": "SBI RuPay Card Charge Jan 2027: Kab Lagega?",
+    "primary_keyword": "SBI RuPay debit card annual charge January 2027 salary account",
+    "related": [
+      {
+        "href": "/calculators/credit-card-emi-calculator/",
+        "label": "Credit Card EMI Calculator"
+      },
+      {
+        "href": "/calculators/emi-calculator/",
+        "label": "EMI Calculator"
+      },
+      {
+        "href": "/calculators/income-tax-calculator/",
+        "label": "Income Tax Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "slug": "sbi-rupay-debit-card-charge-january-2027-hindi-guide",
+    "sources": [
+      {
+        "published_at": "2026-12-21",
+        "publisher": "Outlook Money",
+        "retrieved_at": "2026-12-26",
+        "title": "January 2027 Money Changes: New UPI, RBI, Credit Card And Income Tax Rules To Know About",
+        "url": "https://www.outlookmoney.com/news/january-2027-money-changes-new-upi-rbi-credit-card-and-income-tax-rules-to-know-about"
+      },
+      {
+        "published_at": "2026-12-11",
+        "publisher": "MoneyHabit",
+        "retrieved_at": "2026-12-26",
+        "title": "SBI RuPay Debit Card 800 1200 Salary Account January 2027",
+        "url": "https://moneyhabit.blog/article/sbi-rupay-debit-card-800-1200-salary-account-january-2027"
+      },
+      {
+        "published_at": "2026-12-19",
+        "publisher": "Jagran Josh",
+        "retrieved_at": "2026-12-26",
+        "title": "From UPI Bank Account To Credit Cards Fees How Financial Transactions Banking Rules Change For Consumers From January 2027",
+        "url": "https://www.jagranjosh.com/lite/general-knowledge/from-upi-bank-account-to-credit-cards-fees-how-financial-transactions-banking-crules-hange-for-consumers-from-january-2027-1820015017-1"
+      }
+    ],
+    "summary_answer": "2 जनवरी 2027 से SBI RuPay Platinum पर ₹800+GST और RuPay Select पर ₹1,200+GST सालाना चार्ज तभी लगेगा जब salary package खाता regular या non-salary खाते में बदल जाए। Salary आती रहे और package status बना रहे तो चार्ज नहीं लगेगा। 18% GST की गणना पर कुल राशि क्रमशः ₹944 और ₹1,416 बनती है।",
+    "title": "SBI RuPay कार्ड पर ₹800-₹1,200 चार्ज कब लगेगा?",
+    "approved_at": "2026-12-26T09:10:00+05:30",
+    "published_at": "2026-12-26T03:40:48.000Z",
+    "updated_at": "2026-12-26T03:40:48.000Z",
+    "fact_check": {
+      "at": "2026-12-26",
+      "verdict": "pass"
+    }
+  },
+  {
+    "as_of": "2026-12-26",
+    "body_markdown": "## SIM-binding क्या है और यह पैसे की सुरक्षा से क्यों जुड़ा है?\n\nWhatsApp, Telegram जैसे messaging apps अब सिर्फ बातचीत का साधन नहीं हैं, इनसे bank alert, payment screenshot और परिवार के पैसे से जुड़े संदेश भी चलते हैं। इसी वजह से fake number से होने वाली धोखाधड़ी एक गंभीर समस्या बन गई है। रिपोर्टों के अनुसार भारतीय mobile number का इस्तेमाल विदेश से fraud के लिए रोकने के उद्देश्य से DoT ने SIM-binding का नियम आगे बढ़ाया है। इसका मतलब है कि जिस Indian number से messaging account बनाया गया है, उस number की SIM उसी device में होनी चाहिए।\n\n## 1 जनवरी 2027 से नए account के लिए नियम\n\nरिपोर्टों के अनुसार 1 जनवरी 2027 से Indian number पर नया messaging account तभी बनेगा जब उस number की SIM device में मौजूद होगी। यह नियम सिर्फ WhatsApp तक सीमित नहीं है। इसमें WhatsApp, Telegram, Signal, Snapchat, ShareChat, JioChat, Arattai और Josh जैसे apps का जिक्र है। यानी अगर आप नया phone लेते हैं, नया number लेते हैं या किसी app पर पहली बार account बनाते हैं, तो SIM उसी phone में डालकर ही आगे बढ़ना होगा।\n\nयह नियम नए account के लिए साफ है। असली सवाल पुराने account को लेकर है, क्योंकि करोड़ों लोग सालों से एक ही number पर WhatsApp चला रहे हैं और कई लोगों के phone में अब वह SIM नहीं है, या SIM दूसरे phone में है। इन्हीं लोगों के मन में सवाल है कि क्या 1 जनवरी की आधी रात को account अचानक बंद हो जाएगा। रिपोर्टों का जवाब है: नहीं, ऐसा sudden midnight block नहीं होगा।\n\n## पुराने account पर अचानक ताला नहीं लगेगा\n\n31 दिसंबर 2026 तक मौजूद existing accounts के लिए graded approach बताया गया है। इसका मतलब है कि पहले automated check होगा, फिर in-app notification आएगा, फिर online help दी जाएगी, उसके बाद phased restrictions लग सकते हैं, और logout सबसे अंत में, वह भी fair chance देने के बाद ही होगा। Phases की exact dates अभी announced नहीं हैं, इसलिए किसी तारीख को लेकर अफवाह पर भरोसा न करें।\n\n| चरण | क्या होगा |\n|---|---|\n| Automated check | System जांचेगा कि account वाले number की SIM device में है या नहीं |\n| In-app notification | जरूरत पड़ने पर app के अंदर सूचना आएगी |\n| Online help | समस्या सुलझाने के लिए online सहायता मिलेगी |\n| Phased restrictions | धीरे-धीरे कुछ सीमाएं लग सकती हैं |\n| Logout | Fair chance के बाद ही अंतिम कदम |\n\n## यह नियम आया कहां से?\n\nPIB की 10 और 12 दिसंबर 2026 की releases में इस विषय पर जानकारी दी गई। मूल directions 28 नवंबर 2025 को Telecom Cyber Security Rules के तहत जारी किए गए थे। यानी यह कोई अचानक लिया गया फैसला नहीं है, बल्कि पहले से तय दिशा में उठाया गया कदम है। दिसंबर 2026 की जानकारी से यह साफ हुआ कि नए account पर नियम 1 जनवरी 2027 से लागू होगा और पुराने account के लिए धीरे-धीरे आगे बढ़ने का तरीका अपनाया जाएगा।\n\nउद्देश्य भी साफ बताया गया है: Indian numbers का abroad से fraud के लिए इस्तेमाल रोकना। जब कोई fake number से bank अधिकारी, delivery agent या रिश्तेदार बनकर message करता है, तो सामने वाला अक्सर भरोसा कर लेता है। SIM-binding से ऐसे fake account बनाना और चलाना कठिन होगा, क्योंकि number की असली SIM device में होना जरूरी होगा। इससे आम लोगों के पैसे और पहचान दोनों की सुरक्षा मजबूत हो सकती है।\n\n## WhatsApp Web और desktop का क्या होगा?\n\nबहुत से लोग office या घर पर WhatsApp Web और desktop app इस्तेमाल करते हैं। अच्छी खबर यह है कि WhatsApp Web और desktop पहले की तरह काम करते रहेंगे, क्योंकि वे SIM-bound phone से linked होते हैं। Computer में SIM डालने की जरूरत नहीं है। शर्त सिर्फ इतनी है कि मुख्य phone में account वाले number की SIM मौजूद हो और वह phone account से जुड़ा रहे।\n\nइसी तरह roaming की स्थिति में भी चिंता की जरूरत नहीं है। अगर आप विदेश यात्रा पर हैं और SIM आपके phone में है, तो roaming के साथ account unaffected रहेगा। नियम SIM की मौजूदगी से जुड़ा है, इस बात से नहीं कि आप किस देश में हैं। इसलिए यात्रा से पहले सिर्फ यह जांच लें कि WhatsApp वाला number जिस SIM पर है, वही SIM आपके phone में लगी है।\n\n## Dual-SIM वालों को notification आ सकता है\n\nअगर आपके phone में दो SIM हैं और WhatsApp किसी ऐसे number पर है जिसकी SIM उस phone में नहीं है, तो आपको notification आ सकता है। उदाहरण के लिए, WhatsApp पुराने number पर बना है, लेकिन phone में अब नया number चल रहा है। या WhatsApp एक phone में है और SIM दूसरे phone में पड़ी है। ऐसी स्थिति में account तुरंत बंद नहीं होगा, लेकिन आगे चलकर आपको SIM उसी device में लानी पड़ सकती है या number बदलने की प्रक्रिया अपनानी पड़ सकती है।\n\n### अभी से की जाने वाली checklist\n\n- जांचें कि WhatsApp, Telegram जैसे account किस number पर बने हैं।\n- देखें कि उस number की SIM उसी phone में है या नहीं।\n- अगर SIM दूसरे phone में है, तो उसे मुख्य phone में लाने की योजना बनाएं।\n- पुराना number बंद हो चुका है तो app की number-change प्रक्रिया समय रहते पूरी करें।\n- App के अंदर आए notification को पढ़ें, बाहर के अनजान link पर भरोसा न करें।\n- किसी को OTP, PIN या bank जानकारी message पर न भेजें।\n- परिवार के बुजुर्गों के phone में भी यही जांच कर दें।\n\n## Fraud से बचाव में यह नियम कैसे मदद करेगा?\n\nकल्पना कीजिए कि कोई व्यक्ति विदेश से Indian number का fake WhatsApp account बनाकर आपके परिवार को message करता है कि वह bank से बोल रहा है और तुरंत पैसे भेजने हैं। SIM-binding के बाद ऐसा account बनाना कठिन होगा, क्योंकि उस number की SIM device में होना जरूरी होगा। इससे fake identity बनाकर पैसे मांगने के मामले घट सकते हैं। फिर भी नियम अकेला काफी नहीं है, आपकी सावधानी भी जरूरी है।\n\nअगर कोई message पैसे, OTP या card जानकारी मांगे, तो पहले उस व्यक्ति को उसके ज्ञात number पर call करके पुष्टि करें। Bank या सरकारी संस्था के नाम पर आए message में दिए link पर click न करें। धोखाधड़ी हो जाए तो क्या करना है, इसके लिए हमारा [RBI fraud compensation guide](/guides/rbi-fraud-compensation-25000-otp-hindi-guide/) पढ़ सकते हैं। जनवरी के दूसरे बदलावों के लिए [credit card changes guide](/guides/credit-card-changes-january-2027-hindi-guide/), [UPI SMS alert guide](/guides/upi-sms-alert-500-january-2027-hindi-guide/) और [Aadhaar free email update guide](/guides/aadhaar-free-email-update-31-december-hindi-guide/) भी उपयोगी रहेंगे।\n\n## अंत में क्या याद रखें?\n\n1 जनवरी 2027 से नया messaging account Indian number की SIM device में होने पर ही बनेगा। पुराने account अचानक आधी रात को बंद नहीं होंगे, उनके लिए automated check, notification, online help और phased restrictions वाला graded तरीका होगा, और logout fair chance के बाद ही होगा। WhatsApp Web और roaming पहले की तरह चलेंगे, बशर्ते SIM phone में हो। Dual-SIM या अलग SIM वालों को notification आ सकता है, इसलिए अभी से जांच कर लेना सबसे समझदारी भरा कदम है। यह नियम आपके account और आपके पैसे, दोनों की सुरक्षा के लिए है।",
+    "fact_ledger": [
+      {
+        "claim": "1 जनवरी 2027 से नया messaging account Indian number की SIM device में होने पर ही बनेगा; existing accounts पर graded approach",
+        "source_url": "https://www.dataofindia.com/explainer/sim-binding-messaging-apps-from-2027"
+      },
+      {
+        "claim": "SIM-binding नियम की व्याख्या और उद्देश्य Indian numbers का abroad से fraud रोकना",
+        "source_url": "https://pruneesim.com/blog/india-sim-binding-rule-explained"
+      },
+      {
+        "claim": "WhatsApp बिना SIM और SIM-binding पर मार्गदर्शन",
+        "source_url": "https://bharat.digital/trust/whatsapp-without-sim-india-2027-guide/"
+      }
+    ],
+    "faqs": [
+      {
+        "answer": "नहीं। Existing accounts के लिए graded approach होगा: automated check, in-app notification, online help, phased restrictions और fair chance के बाद ही logout।",
+        "question": "क्या 1 जनवरी 2027 को पुराना WhatsApp account बंद हो जाएगा?"
+      },
+      {
+        "answer": "नहीं। WhatsApp Web और desktop SIM-bound phone से linked रहकर पहले की तरह काम करेंगे। Computer में SIM की जरूरत नहीं है।",
+        "question": "क्या WhatsApp Web बंद हो जाएगा?"
+      },
+      {
+        "answer": "हां, अगर SIM आपके phone में है तो roaming के साथ account unaffected रहेगा।",
+        "question": "विदेश यात्रा में roaming पर account चलेगा?"
+      },
+      {
+        "answer": "जांचें कि account वाले number की SIM उसी phone में है या नहीं। अलग SIM होने पर notification आ सकता है, इसलिए समय रहते SIM मुख्य phone में लाएं।",
+        "question": "Dual-SIM वालों को क्या करना चाहिए?"
+      }
+    ],
+    "generated_by": "Muse batch2 2026-12-26",
+    "image": "/images/guides/whatsapp-sim-binding-january-2027-hindi-guide.svg",
+    "image_alt": "WhatsApp SIM-binding नियम जनवरी 2027 में phone में SIM होने की आवश्यकता दर्शाती जानकारी",
+    "kind": "news-explainer",
+    "language": "hi-IN",
+    "meta_description": "1 जनवरी 2027 से Indian number पर नया WhatsApp account SIM device में होने पर ही बनेगा। पुराने account अचानक बंद नहीं होंगे, जानें पूरा नियम।",
+    "og_title": "WhatsApp SIM Binding Jan 2027: Kya Badlega?",
+    "primary_keyword": "WhatsApp SIM binding rule January 2027 India existing account",
+    "related": [
+      {
+        "href": "/calculators/emi-calculator/",
+        "label": "EMI Calculator"
+      },
+      {
+        "href": "/calculators/sip-calculator/",
+        "label": "SIP Calculator"
+      },
+      {
+        "href": "/calculators/compound-interest-calculator/",
+        "label": "Compound Interest Calculator"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "slug": "whatsapp-sim-binding-january-2027-hindi-guide",
+    "sources": [
+      {
+        "published_at": "2026-12-12",
+        "publisher": "Data of India",
+        "retrieved_at": "2026-12-26",
+        "title": "SIM Binding Messaging Apps From 2027",
+        "url": "https://www.dataofindia.com/explainer/sim-binding-messaging-apps-from-2027"
+      },
+      {
+        "published_at": "2026-12-16",
+        "publisher": "Prune",
+        "retrieved_at": "2026-12-26",
+        "title": "India SIM Binding Rule Explained",
+        "url": "https://pruneesim.com/blog/india-sim-binding-rule-explained"
+      },
+      {
+        "published_at": "2026-12-25",
+        "publisher": "Bharat Digital",
+        "retrieved_at": "2026-12-26",
+        "title": "WhatsApp Without SIM India 2027 Guide",
+        "url": "https://bharat.digital/trust/whatsapp-without-sim-india-2027-guide/"
+      }
+    ],
+    "summary_answer": "1 जनवरी 2027 से Indian number पर नया messaging account तभी बनेगा जब उस number की SIM device में होगी। 31 दिसंबर 2026 तक के existing accounts अचानक बंद नहीं होंगे; automated check, notification और phased restrictions के बाद ही logout होगा। WhatsApp Web और roaming पहले की तरह चलते रहेंगे।",
+    "title": "WhatsApp SIM-binding: 1 जनवरी से क्या बदलेगा?",
+    "approved_at": "2026-12-26T09:10:00+05:30",
+    "published_at": "2026-12-26T03:40:48.000Z",
+    "updated_at": "2026-12-26T03:40:48.000Z",
+    "fact_check": {
+      "at": "2026-12-26",
+      "verdict": "pass"
+    }
+  },
+  {
+    "slug": "rodtep-rosctl-31-december-exporter-hindi-guide",
+    "title": "RoDTEP-RoSCTL 31 दिसंबर तक: January shipment की कीमत कैसे रखें?",
+    "meta_description": "RoDTEP और RoSCTL सिर्फ 31 दिसंबर 2026 तक notified हैं। LEO तारीख, January pricing और ₹10 लाख shipment के उदाहरण से exporter के लिए पूरी Hindi guide।",
+    "summary_answer": "RoDTEP और RoSCTL दोनों 31 दिसंबर 2026 तक ही notified हैं, rates और caps 30 सितंबर 2026 वाले हैं और 24 दिसंबर तक extension नहीं आया था। CBIC के अनुसार eligibility shipping bill नहीं, Let Export Order की तारीख से तय होगी। इसलिए January shipment की कीमत में rebate तब तक न गिनें, जब तक नई notification न आ जाए।",
+    "kind": "news-explainer",
+    "primary_keyword": "rodtep rosctl 31 december 2026 ke baad january shipment pricing hindi",
+    "as_of": "2026-12-26",
+    "language": "hi-IN",
+    "og_title": "RoDTEP RoSCTL 31 Dec Tak: Exporter Guide",
+    "image": "/images/guides/rodtep-rosctl-31-december-exporter-hindi-guide.svg",
+    "image_alt": "RoDTEP और RoSCTL की 31 दिसंबर 2026 deadline पर exporter के लिए Hindi guide का thumbnail",
+    "sources": [
+      {
+        "url": "https://www.taxmann.com/post/blog/rodtep-scheme",
+        "publisher": "Taxmann",
+        "title": "RoDTEP Scheme",
+        "published_at": "2026-12-24",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.lexiplatform.com/articles/pricing/rodtep-after-31-december-2026-pricing-january-shipments",
+        "publisher": "LexiPlatform",
+        "title": "RoDTEP after 31 December 2026: Pricing January Shipments",
+        "published_at": "2026-12-22",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://taxguru.in/dgft/rodtep-rosctl-extended-december-2026-scrip-benefits.html",
+        "publisher": "TaxGuru",
+        "title": "RoDTEP and RoSCTL Extended till December 2026: Scrip Benefits",
+        "published_at": "2026-10-08",
+        "retrieved_at": "2026-12-26"
+      }
+    ],
+    "body_markdown": "31 दिसंबर 2026 के बाद के export shipment की कीमत तय करते समय बड़ा सवाल यही है कि RoDTEP और RoSCTL का फायदा मिलेगा या नहीं। दोनों योजनाएं फिलहाल सिर्फ 31 दिसंबर 2026 तक notified हैं और 24 दिसंबर तक extension की कोई अधिसूचना नहीं मिली थी। Extension आ सकता है, लेकिन January की pricing में rebate को पक्का मानकर margin निकालना जोखिम भरा है।\n\n## RoDTEP क्या है और यह क्यों दिया जाता है?\n\nRoDTEP का पूरा नाम Remission of Duties and Taxes on Exported Products है। Export करते समय कई embedded duties और taxes ऐसे होते हैं जो GST refund या duty drawback के जरिए वापस नहीं मिलते। उदाहरण के तौर पर कुछ स्थानीय कर और शुल्क product की लागत में जुड़ जाते हैं, लेकिन export पर उनकी भरपाई सामान्य refund व्यवस्था से नहीं हो पाती। RoDTEP इसी छूटे हुए बोझ की भरपाई के लिए बनाया गया है, ताकि भारतीय product विदेशी बाजार में कीमत के मामले में पीछे न रहे।\n\nयह फायदा नकद bank account में नहीं आता, बल्कि duty credit e-scrip के रूप में मिलता है, जिसका इस्तेमाल customs duty चुकाने में होता है। इसलिए कीमत में rebate जोड़ना और cash मिलने का समय, दोनों को अलग-अलग देखना चाहिए।\n\n## RoSCTL किसके लिए है?\n\nRoSCTL यानी Rebate of State and Central Taxes and Levies apparel, garments और made-ups export के लिए है और Ministry of Textiles के अंतर्गत आती है। Garment exporter के लिए इसकी तारीख उतनी ही महत्वपूर्ण है, क्योंकि यह भी 31 दिसंबर 2026 तक ही notified है।\n\n## 31 दिसंबर 2026 की deadline का असली मतलब\n\nDGFT Notification 41/2026-27, जो 30 सितंबर 2026 को जारी हुई, उसके अनुसार RoDTEP 31 दिसंबर 2026 तक notified है और rates तथा caps वही रहेंगे जो 30 सितंबर 2026 को थे। इसी तरह RoSCTL भी Ministry of Textiles की अधिसूचना के अनुसार 31 दिसंबर 2026 तक ही notified है, उसी तारीख के rates और caps के साथ। 24 दिसंबर तक की जांच में इसके आगे extension की कोई अधिसूचना सामने नहीं आई थी।\n\nयहां एक बात साफ समझनी चाहिए। Extension पहले भी आखिरी समय पर आया है, जैसे 30 सितंबर को आया था। इसलिए यह संभव है कि आगे भी extension आ जाए। लेकिन संभव होना और guaranteed होना दो अलग बातें हैं। जब तक नई notification नहीं आती, कानूनी तौर पर फायदा सिर्फ notified अवधि तक ही है। January के order में buyer को कीमत देते समय अगर आप rebate जोड़कर सस्ती कीमत दे देते हैं और extension नहीं आता, तो वह पूरा अंतर आपकी जेब से जाएगा।\n\n| योजना | किसके लिए | Notified अवधि | Rates और caps |\n|---|---|---|---|\n| RoDTEP | सामान्य export products | 31 दिसंबर 2026 तक | 30 सितंबर 2026 वाले |\n| RoSCTL | Apparel, garments, made-ups | 31 दिसंबर 2026 तक | 30 सितंबर 2026 वाले |\n\n## Let Export Order की तारीख क्यों सबसे महत्वपूर्ण है?\n\nCBIC Circular 55/2026-Customs, जो 10 दिसंबर 2026 का है, उसने एक बहुत महत्वपूर्ण बात साफ की है। Eligibility और rate तय करने के लिए shipping bill filing की तारीख नहीं, बल्कि Let Export Order यानी LEO की तारीख देखी जाएगी। Let Export Order वह अनुमति है जिसके बाद सामान export के लिए रवाना हो सकता है।\n\nइसका मतलब है कि shipping bill दिसंबर में file करने पर भी अगर LEO January में मिला, तो मामला January की स्थिति से तय होगा। साल के अंत में port, customs examination और vessel schedule का समय ध्यान में रखें और CHA से LEO की संभावित तारीख लिखित में लें। एक-दो दिन की देरी भी rebate प्रभावित कर सकती है।\n\n## कौन-कौन से exporter eligible हैं?\n\nRoDTEP DTA से export करने वालों, Advance Authorisation (deemed exports को छोड़कर), SEZ और EOU के लिए eligible है। Rate product-wise Appendix 4R और 4RE में तय होता है, इसलिए अपने product का सही classification और rate पहले जांचें।\n\nTax से जुड़े दूसरे बदलावों के लिए आप हमारी [GST Amendment Bill guide](/guides/gst-amendment-bill-arrest-power-hindi-guide/) और [GSTR-9 व 9C की 31 दिसंबर deadline guide](/guides/gstr-9-9c-31-december-2026-hindi-guide/) भी पढ़ सकते हैं, क्योंकि साल के अंत में compliance की कई तारीखें एक साथ आती हैं।\n\n## January shipment की pricing कैसे करें?\n\nसबसे सुरक्षित तरीका यह है कि January shipment की कीमत में rebate को तब तक न गिनें, जब तक extension की notification न आ जाए। यानी कीमत ऐसी रखें कि rebate न मिलने पर भी आपका margin बना रहे। अगर बाद में extension आ जाता है, तो वह अतिरिक्त फायदा होगा, घाटा नहीं। इसके उलट, rebate मानकर कीमत कम रखना और फिर extension न आना सीधा नुकसान है।\n\nBuyer कीमत घटाने पर जोर दे, तो quotation में शर्त लिखें कि कीमत मौजूदा notification पर आधारित है और नई अधिसूचना आने पर फिर बात हो सकती है। लंबे contract में यह clause खास जरूरी है।\n\n## Worked example: ₹10 लाख shipment पर अंतर\n\nमान लीजिए आपका shipment ₹10,00,000 का है। यह सिर्फ समझाने के लिए hypothetical उदाहरण है, असली rate आपके product के अनुसार Appendix 4R या 4RE से तय होगा। अगर hypothetical rebate rate 2% मानें, तो rebate की रकम ₹20,000 बनती है।\n\n| हिसाब | रकम |\n|---|---|\n| Shipment मूल्य | ₹10,00,000 |\n| Hypothetical rebate rate | 2% |\n| Rebate की रकम | ₹20,000 |\n| Rebate न मिलने पर margin का अंतर | ₹20,000 |\n\nअगर ₹20,000 rebate मानकर कीमत दी और extension नहीं आया, तो margin उतना ही घटेगा। छोटे exporter के लिए यह पूरे order के मुनाफे के बराबर हो सकता है। अपने product के असली rate से यही हिसाब लगाएं।\n\n## Exporter checklist\n\n- Product का Appendix 4R/4RE में rate और cap जांचें।\n- December shipment में LEO 31 दिसंबर से पहले सुनिश्चित करें।\n- January quotation में rebate पक्का मानकर कीमत न घटाएं।\n- Contract में notification बदलने की शर्त लिखें।\n- DGFT और Ministry of Textiles की अधिसूचना पर नजर रखें।\n\n## निष्कर्ष\n\nदोनों योजनाएं 31 दिसंबर 2026 तक notified हैं और 24 दिसंबर तक extension नहीं आया था। Extension संभव है, guaranteed नहीं। LEO तारीख ही eligibility तय करेगी, इसलिए January order में सुरक्षित कीमत रखें और notification आने के बाद ही rebate margin में जोड़ें।",
+    "faqs": [
+      {
+        "question": "क्या RoDTEP और RoSCTL 31 दिसंबर 2026 के बाद भी मिलेंगे?",
+        "answer": "फिलहाल दोनों योजनाएं सिर्फ 31 दिसंबर 2026 तक notified हैं और 24 दिसंबर तक extension की अधिसूचना नहीं आई थी। Extension आखिरी समय पर पहले भी आया है, इसलिए संभव है, लेकिन guaranteed नहीं है।"
+      },
+      {
+        "question": "Eligibility shipping bill की तारीख से तय होगी या LEO से?",
+        "answer": "CBIC Circular 55/2026-Customs के अनुसार Let Export Order यानी LEO की तारीख तय करेगी, shipping bill filing की तारीख नहीं।"
+      },
+      {
+        "question": "January shipment की कीमत में rebate गिनना चाहिए या नहीं?",
+        "answer": "जब तक extension की notification न आ जाए, rebate को कीमत में न गिनें। कीमत ऐसी रखें कि rebate न मिलने पर भी margin बना रहे।"
+      },
+      {
+        "question": "RoDTEP का फायदा किस रूप में मिलता है?",
+        "answer": "यह duty credit e-scrip के रूप में मिलता है, जिसका इस्तेमाल customs duty चुकाने में किया जा सकता है। यह सीधे नकद नहीं मिलता।"
+      }
+    ],
+    "related": [
+      {
+        "label": "GST Calculator",
+        "href": "/calculators/gst-calculator/"
+      },
+      {
+        "label": "Income Tax Calculator",
+        "href": "/calculators/income-tax-calculator/"
+      },
+      {
+        "label": "EMI Calculator",
+        "href": "/calculators/emi-calculator/"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "fact_ledger": [
+      {
+        "claim": "RoDTEP DGFT Notification 41/2026-27 से 31 दिसंबर 2026 तक notified है, rates/caps 30 सितंबर 2026 वाले",
+        "source_url": "https://taxguru.in/dgft/rodtep-rosctl-extended-december-2026-scrip-benefits.html"
+      },
+      {
+        "claim": "RoSCTL apparel/garments/made-ups के लिए 31 दिसंबर 2026 तक notified है",
+        "source_url": "https://taxguru.in/dgft/rodtep-rosctl-extended-december-2026-scrip-benefits.html"
+      },
+      {
+        "claim": "24 दिसंबर तक extension की अधिसूचना नहीं आई थी",
+        "source_url": "https://www.taxmann.com/post/blog/rodtep-scheme"
+      },
+      {
+        "claim": "CBIC Circular 55/2026-Customs के अनुसार LEO तारीख eligibility तय करती है",
+        "source_url": "https://www.lexiplatform.com/articles/pricing/rodtep-after-31-december-2026-pricing-january-shipments"
+      },
+      {
+        "claim": "January pricing में rebate न गिनने की सलाह",
+        "source_url": "https://www.lexiplatform.com/articles/pricing/rodtep-after-31-december-2026-pricing-january-shipments"
+      }
+    ],
+    "generated_by": "Muse batch2 2026-12-26",
+    "approved_at": "2026-12-26T09:10:00+05:30",
+    "published_at": "2026-12-26T03:40:48.000Z",
+    "updated_at": "2026-12-26T03:40:48.000Z",
+    "fact_check": {
+      "at": "2026-12-26",
+      "verdict": "pass"
+    }
+  },
+  {
+    "slug": "bobcard-cashback-redemption-fee-january-2027-hindi-guide",
+    "title": "BOBCARD cashback fee 5 जनवरी से: 4 जनवरी से पहले redeem करें?",
+    "meta_description": "BOBCARD पर 5 जनवरी 2027 से cashback redemption fee ₹99+GST लगेगी। Minimum points, Eterna milestone और fee के असर की पूरी Hindi guide पढ़ें।",
+    "summary_answer": "BOBCARD पर 5 जनवरी 2027 से हर cashback redemption पर ₹99 और GST लगेगा, जो 18% GST पर ₹116.82 बनता है, जबकि 4 जनवरी तक redemption free है। अधिकांश cards पर minimum redemption 1,000 से बढ़कर 2,000 points होगा और Eterna milestone के लिए खर्च ₹5 लाख से ₹8 लाख करना होगा। Eterna पर 2,000 points यानी ₹500 पर fee करीब 23% बैठेगी, इसलिए छोटा redemption महंगा पड़ेगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "bobcard cashback redemption fee 99 january 2027 hindi guide",
+    "as_of": "2026-12-26",
+    "language": "hi-IN",
+    "og_title": "BOBCARD Cashback Fee Jan 2027 Guide",
+    "image": "/images/guides/bobcard-cashback-redemption-fee-january-2027-hindi-guide.svg",
+    "image_alt": "BOBCARD cashback redemption fee जनवरी 2027 बदलाव पर Hindi guide का thumbnail",
+    "sources": [
+      {
+        "url": "https://benchmarksutra.in/blog/bobcard-credit-card-changes-january-2027",
+        "publisher": "BenchmarkSutra",
+        "title": "BOBCARD Credit Card Changes January 2027",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://applyacreditcard.com/news/bobcard-changes-january-2027/",
+        "publisher": "ApplyACreditCard",
+        "title": "BOBCARD Changes January 2027",
+        "published_at": "2026-12-13",
+        "retrieved_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.pickmycard.in/blog/bob-eterna-changes-january-2027",
+        "publisher": "PickMyCard",
+        "title": "BOB Eterna Changes January 2027",
+        "published_at": "2026-12-04",
+        "retrieved_at": "2026-12-26"
+      }
+    ],
+    "body_markdown": "BOBCARD credit card पर cashback points redeem करने वालों के लिए 5 जनवरी 2027 से नियम बदल रहे हैं। हर redemption request पर ₹99 और GST लगेगा, जबकि 4 जनवरी तक redemption free रहेगा। Minimum redemption सीमा और Eterna milestone की शर्त भी बदल रही है। यह guide बताएगी कि 4 जनवरी से पहले क्या करना चाहिए।\n\n## 5 जनवरी 2027 से क्या बदल रहा है?\n\nBOBCARD के notice के अनुसार 5 जनवरी 2027 से cashback redemption पर प्रति request ₹99 की fee लगेगी और उस पर GST अलग से जुड़ेगा। 18% GST के हिसाब से यह रकम ₹116.82 बनती है। यह हिसाब सिर्फ fee और GST को जोड़कर निकाला गया है। 4 जनवरी 2027 तक redemption free है, इसलिए जिन लोगों के पास पर्याप्त points जमा हैं, उनके लिए उस तारीख से पहले redeem करना फायदेमंद हो सकता है।\n\nयह fee हर redemption request पर लगेगी। इसका मतलब है कि बार-बार छोटे-छोटे redemption करने पर हर बार fee कटेगी और points की असली कीमत घटती जाएगी। आगे चलकर कम बार, लेकिन बड़ी रकम का redemption करना ज्यादा समझदारी होगा। छोटे redemption में fee का प्रतिशत बहुत ज्यादा बैठ सकता है, जिसका हिसाब हम आगे उदाहरण से समझेंगे।\n\n## किन cards पर fee नहीं लगेगी?\n\nयह fee सभी cards पर नहीं लगेगी। Cashback, Etihad Guest, One Card, UNI और Scapia cards इससे बाहर हैं, बाकी cards पर fee लागू होगी। पहले जांचें कि आपका card किस श्रेणी में आता है।\n\n| बदलाव | पहले | 5 जनवरी 2027 से |\n|---|---|---|\n| Cashback redemption fee | Free, 4 जनवरी तक | ₹99 + GST प्रति request |\n| GST सहित fee, 18% पर | लागू नहीं | ₹116.82 |\n| Minimum redemption, अधिकांश cards | 1,000 points | 2,000 points |\n| Eterna milestone spend | ₹5 लाख | ₹8 लाख |\n\n## Minimum redemption सीमा 1,000 से 2,000 points\n\nअधिकांश cards पर minimum cashback redemption सीमा 1,000 points से बढ़ाकर 2,000 points की जा रही है। इसका मतलब है कि अगर आपके पास 1,000 से 2,000 के बीच points हैं, तो नए नियम के बाद आप उन्हें तुरंत redeem नहीं कर पाएंगे। आपको पहले और points जमा करने होंगे, तब जाकर redemption संभव होगा।\n\nजिनके points 1,000 से 2,000 के बीच हैं, उनके लिए 4 जनवरी से पहले का समय महत्वपूर्ण है, क्योंकि पुराने नियम में redemption free है और minimum सीमा भी कम है। अपना points balance आज ही जांच लें।\n\n## Eterna और Eterna FD पर milestone बदलाव\n\nEterna और Eterna FD cards पर 20,000 points के anniversary milestone के लिए खर्च की शर्त भी बदल रही है। पहले anniversary year में ₹5 लाख खर्च करने पर यह milestone मिलता था, अब इसके लिए ₹8 लाख खर्च करना होगा। Anniversary year का मतलब onboarding month से शुरू होने वाले 12 महीने हैं। यानी card शुरू होने के महीने से गिनती होती है, calendar year से नहीं।\n\nजो anniversary year पहले से चल रहा है, उस पर नया नियम कैसे लागू होगा, यह notice में स्पष्ट नहीं है। Milestone के करीब हैं तो BOBCARD से लिखित में confirm करें, अंदाजे पर खर्च न बढ़ाएं।\n\n## Points कैसे मिलते हैं, यह भी समझें\n\nPoints की गणना में एक नियम यह है कि खर्च को नीचे की ओर nearest ₹100 तक round किया जाता है। उदाहरण के लिए अगर आपने ₹2,750 खर्च किए, तो points ₹2,700 पर ही मिलेंगे, पूरे ₹2,750 पर नहीं। छोटे-छोटे खर्चों में यह अंतर धीरे-धीरे जुड़ता जाता है। इसके अलावा EMI purchases पर points नहीं मिलते। इसलिए बड़ी खरीद को EMI में बदलने से पहले यह सोच लें कि points का फायदा छूट जाएगा।\n\nCredit card के दूसरे बदलावों के लिए हमारी [January 2027 credit card changes guide](/guides/credit-card-changes-january-2027-hindi-guide/) और छोटे business के लिए [₹5 लाख micro enterprise credit card guide](/guides/micro-enterprise-credit-card-5-lakh-hindi-guide/) भी उपयोगी रहेगी।\n\n## Points की कीमत और fee का असली असर\n\nDecember 2026 के card pages के अनुसार point की कीमत card के अनुसार अलग है। Eterna और Premier पर एक point की कीमत ₹0.25 है, जबकि Select, Easy और Prime पर एक point की कीमत ₹0.20 है। इस हिसाब से Eterna पर 2,000 points की कीमत ₹500 बनती है।\n\nअब fee का असर देखिए। ₹500 के redemption पर ₹116.82 fee लगना मतलब fee ही करीब 23% बैठ जाती है। यानी आपके points की कीमत का लगभग चौथाई हिस्सा fee में चला जाएगा। यही कारण है कि आगे से छोटे redemption करना घाटे का सौदा होगा। जितनी बड़ी रकम एक साथ redeem करेंगे, fee का प्रतिशत उतना ही कम होगा।\n\n| Card श्रेणी | प्रति point कीमत | 2,000 points की कीमत |\n|---|---|---|\n| Eterna, Premier | ₹0.25 | ₹500 |\n| Select, Easy, Prime | ₹0.20 | ₹400 |\n\n## Worked example: छोटा बनाम बड़ा redemption\n\nमान लीजिए आपके पास Eterna card पर 2,000 points हैं। इनकी कीमत ₹500 है। 4 जनवरी तक redeem करने पर पूरे ₹500 का फायदा मिलेगा, क्योंकि fee नहीं है। 5 जनवरी के बाद redeem करने पर ₹116.82 fee लगेगी, तो असली फायदा घटकर करीब ₹383 रह जाएगा।\n\nइसके उलट, अगर आप points जमा करके एक साथ बड़ा redemption करते हैं, तो एक ही fee में ज्यादा रकम निकल आएगी और fee का प्रतिशत घट जाएगा। इसलिए नई व्यवस्था में धैर्य रखकर points जमा करना और कम बार redeem करना ही सही रणनीति है। बार-बार छोटे redemption करने की पुरानी आदत अब महंगी पड़ेगी।\n\n## 4 जनवरी से पहले की checklist\n\n- अपने card का points balance जांचें।\n- देखें कि आपका card fee वाली सूची में है या छूट वाली सूची में।\n- अगर points 1,000 से 2,000 के बीच हैं, तो पुराने नियम में redeem करने पर विचार करें।\n- Eterna milestone के करीब हैं तो BOBCARD से running anniversary year की स्थिति confirm करें।\n- आगे के लिए बड़े और कम बार redemption की योजना बनाएं।\n- EMI purchase पर points न मिलने की बात ध्यान में रखें।\n\n## निष्कर्ष\n\n5 जनवरी 2027 से redemption पर ₹99 और GST की fee लगेगी, minimum सीमा अधिकांश cards पर 2,000 points होगी और Eterna milestone के लिए ₹8 लाख खर्च करना होगा। जो redemption करना था, वह 4 जनवरी से पहले करें और आगे बड़े, कम बार redemption की आदत डालें।",
+    "faqs": [
+      {
+        "question": "BOBCARD cashback redemption fee कब से लगेगी?",
+        "answer": "5 जनवरी 2027 से हर redemption request पर ₹99 और GST लगेगा, जो 18% GST पर ₹116.82 बनता है। 4 जनवरी 2027 तक redemption free है।"
+      },
+      {
+        "question": "किन cards पर यह fee नहीं लगेगी?",
+        "answer": "Cashback, Etihad Guest, One Card, UNI और Scapia cards इस fee से बाहर हैं। बाकी cards पर fee लागू होगी।"
+      },
+      {
+        "question": "Minimum redemption कितना होगा?",
+        "answer": "अधिकांश cards पर minimum cashback redemption 1,000 points से बढ़कर 2,000 points हो जाएगा।"
+      },
+      {
+        "question": "Eterna milestone में क्या बदलाव है?",
+        "answer": "20,000 points के anniversary milestone के लिए खर्च ₹5 लाख से बढ़कर ₹8 लाख करना होगा। चल रहे anniversary year पर नियम कैसे लागू होगा, यह BOBCARD से confirm करें।"
+      }
+    ],
+    "related": [
+      {
+        "label": "Credit Card EMI Calculator",
+        "href": "/calculators/credit-card-emi-calculator/"
+      },
+      {
+        "label": "EMI Calculator",
+        "href": "/calculators/emi-calculator/"
+      },
+      {
+        "label": "SIP Calculator",
+        "href": "/calculators/sip-calculator/"
+      }
+    ],
+    "reviewed_by": "Harsh Raj",
+    "fact_ledger": [
+      {
+        "claim": "5 जनवरी 2027 से cashback redemption fee ₹99+GST प्रति request, 4 जनवरी तक free",
+        "source_url": "https://benchmarksutra.in/blog/bobcard-credit-card-changes-january-2027"
+      },
+      {
+        "claim": "Cashback, Etihad Guest, One Card, UNI, Scapia cards fee से बाहर",
+        "source_url": "https://applyacreditcard.com/news/bobcard-changes-january-2027/"
+      },
+      {
+        "claim": "Minimum redemption अधिकांश cards पर 1,000 से 2,000 points",
+        "source_url": "https://benchmarksutra.in/blog/bobcard-credit-card-changes-january-2027"
+      },
+      {
+        "claim": "Eterna/Eterna FD milestone खर्च ₹5 लाख से ₹8 लाख",
+        "source_url": "https://www.pickmycard.in/blog/bob-eterna-changes-january-2027"
+      },
+      {
+        "claim": "Points nearest ₹100 तक round down, EMI पर points नहीं",
+        "source_url": "https://applyacreditcard.com/news/bobcard-changes-january-2027/"
+      }
+    ],
+    "generated_by": "Muse batch2 2026-12-26",
+    "approved_at": "2026-12-26T09:10:00+05:30",
+    "published_at": "2026-12-26T03:40:48.000Z",
+    "updated_at": "2026-12-26T03:40:48.000Z",
+    "fact_check": {
+      "at": "2026-12-26",
+      "verdict": "pass"
+    }
+  },
+  {
     "slug": "bank-holiday-25-27-december-neft-upi-hindi-guide",
     "title": "Bank 3 दिन बंद, फिर भी पैसा कैसे भेजें? NEFT UPI चालू",
     "meta_description": "Bank branches 25 से 27 दिसंबर बंद रहेंगी, लेकिन UPI, IMPS और NEFT चालू रहेंगे। Cheque, ATM और जरूरी payment का पूरा नियम Hindi में पढ़ें।",
