@@ -1,511 +1,418 @@
 "use client";
 import Link from 'next/link';
 import React, { useMemo, useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
-import { ChevronRight, ChevronUp } from 'lucide-react';
+import { useParams, useRouter } from 'next/navigation';
 import { loadGovSchemesData } from '@/data/lazyGovSchemesData';
-import { teamProfiles } from '@/data/teamProfiles';
-import { getCurrentDateISO, formatLatestUpdate } from '@/utils/randomCalculators';
 
-import WhatsAppBanner from '@/components/WhatsAppBanner';
+/**
+ * Scheme post — guide-post layout (same structure as /guides/[slug]/):
+ * breadcrumb → category/status pills → H1 → date/author meta → 16:9 thumbnail →
+ * summary box → quick-facts → TOC → clean body → आवेदन steps → दस्तावेज़ →
+ * FAQ → related calculators → related schemes → official source + disclaimer.
+ * One component renders every scheme post, so all posts share this structure.
+ */
 
-import AlsoRead from '@/components/AlsoRead';
-import MasterArticleLayout from '@/components/articles/MasterArticleLayout';
-import PremiumHero from '@/components/articles/PremiumHero';
-import AISummaryBox from '@/components/articles/AISummaryBox';
-import StickyShareBar from '@/components/articles/StickyShareBar';
-import TrendingSidebar from '@/components/articles/TrendingSidebar';
-import { useParams } from 'next/navigation';
+const clean = (s: string) => (s || '').replace(/\s*2025\s*/g, ' ').replace(/\s+/g, ' ').trim();
+const statusLabel: Record<string, string> = {
+  active: 'चालू योजना (Active)',
+  upcoming: 'आगामी योजना',
+  past: 'पुरानी योजना',
+  future: 'आगामी योजना',
+};
 
-interface TocItem {
-  idx: number;
-  text: string | undefined;
-  type: 'heading' | 'subheading';
-}
-
-function hashCode(str: string): number {
-  let h = 0;
-  for (let i = 0; i < str.length; i++) {
-    h = ((h << 5) - h) + str.charCodeAt(i);
-    h = h & h;
-  }
-  return Math.abs(h);
-}
-
-/** Pick a stable author per scheme (existing team) for SEO and attribution */
-function getAuthorForSlug(slug: string) {
-  if (!teamProfiles.length) return { name: 'Harsh Raj', role: 'Software Engineer', bio: 'MoneyCal India team.' };
-  const idx = hashCode(slug) % teamProfiles.length;
-  const p = teamProfiles[idx];
-  return { name: p.name, role: p.role, bio: p.bio || 'MoneyCal India team.', linkedin: p.socialProfiles?.linkedin, twitter: p.socialProfiles?.twitter };
-}
-
-const baseUrl = 'https://moneycal.in';
-
-/** initialScheme/related come from the server page so the scheme text is in the HTML. */
 const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> = ({ initialScheme, related }) => {
-  const { slug } = (useParams<{ slug: string }>() || {});
+  const { slug } = useParams<{ slug: string }>() || {};
   const navigate = useRouter();
   const [scheme, setScheme] = useState<any>(initialScheme ?? null);
   const [relatedSchemes, setRelatedSchemes] = useState<any[]>(related ?? []);
   const [loading, setLoading] = useState(!initialScheme);
-
-  const author = useMemo(() => getAuthorForSlug(slug || ''), [slug]);
-  const freshDateISO = getCurrentDateISO();
-  const freshDateDisplay = formatLatestUpdate();
-  const [showHelpPill, setShowHelpPill] = useState<boolean>(false);
-  const [kishorLoanAmount, setKishorLoanAmount] = useState<number>((typeof window !== 'undefined' ? (window as any) : {}).__kishorLoanAmount ?? 200000);
-  const [kishorTenure, setKishorTenure] = useState<number>((typeof window !== 'undefined' ? (window as any) : {}).__kishorTenure ?? 48);
-  const [kishorRate, setKishorRate] = useState<number>((typeof window !== 'undefined' ? (window as any) : {}).__kishorRate ?? 10);
+  const [kishorLoanAmount, setKishorLoanAmount] = useState<number>(200000);
+  const [kishorTenure, setKishorTenure] = useState<number>(48);
+  const [kishorRate, setKishorRate] = useState<number>(10);
 
   useEffect(() => {
     if (initialScheme) return;
-    const fetchData = async () => {
+    (async () => {
       const { schemes } = await loadGovSchemesData();
-      const currentScheme = schemes.find(s => s.slug === slug);
-      setScheme(currentScheme);
-
-      if (currentScheme) {
-        // Simple related schemes logic: same category
-        const related = schemes
-          .filter(s => s.slug !== slug && s.category === currentScheme.category)
-          .slice(0, 3);
-        setRelatedSchemes(related);
+      const current = schemes.find((s: any) => s.slug === slug);
+      setScheme(current ? { ...current, coverImage: `/images/schemes/${current.slug}.svg` } : current);
+      if (current) {
+        setRelatedSchemes(
+          schemes
+            .filter((s: any) => s.slug !== slug && s.category === current.category)
+            .slice(0, 3)
+            .map((s: any) => ({ ...s, coverImage: `/images/schemes/${s.slug}.svg` }))
+        );
       }
       setLoading(false);
-    };
-    fetchData();
+    })();
   }, [slug, initialScheme]);
 
-  // Table of Contents
-  const toc = useMemo(() => {
-    if (!scheme || !scheme.content) return [];
-    return (scheme.content as any[])
-      .map((section: any, idx: number) => {
-        if (section.type === 'heading' || section.type === 'subheading') {
-          return { idx, text: section.content, type: section.type } as TocItem;
-        }
-        return null;
-      })
-      .filter((item: any): item is TocItem => item !== null);
-  }, [scheme]);
-
-  useEffect(() => {
-    const onScroll = () => {
-      const y = window.scrollY || 0;
-      setShowHelpPill(y > 600);
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
-  // handleCopyLink and shareUrls are used via other mechanisms or are legacy
-
-  // shareUrls is unused
-  // const shareUrls = useMemo(() => {
-  //   const url = encodeURIComponent((typeof window !== 'undefined' ? window.location.href : ''));
-  //   const text = encodeURIComponent(scheme?.title ?? '');
-  //   return {
-  //     whatsapp: `https://wa.me/?text=${text}%20${url}`,
-  //     twitter: `https://twitter.com/intent/tweet?text=${text}&url=${url}`,
-  //     facebook: `https://www.facebook.com/sharer/sharer.php?u=${url}`,
-  //     linkedin: `https://www.linkedin.com/shareArticle?mini=true&url=${url}&title=${text}`,
-  //   };
-  // }, [scheme]);
-
-  // handleCopyLink and shareUrls are used via other mechanisms or are legacy
+  const toc = useMemo(
+    () =>
+      ((scheme?.content || []) as any[])
+        .map((section: any, idx: number) =>
+          section.type === 'heading' || section.type === 'subheading'
+            ? { idx, text: section.content as string }
+            : null
+        )
+        .filter(Boolean) as { idx: number; text: string }[],
+    [scheme]
+  );
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center pt-20">
-        <div className="w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full animate-spin mb-4"></div>
-        <p className="text-slate-600 font-medium">Loading Scheme Details...</p>
+      <div className="mx-auto max-w-3xl px-4 py-20 text-center text-slate-600">
+        <div className="mx-auto mb-4 h-10 w-10 animate-spin rounded-full border-4 border-blue-600 border-t-transparent" />
+        योजना की जानकारी लोड हो रही है…
       </div>
     );
   }
 
   if (!scheme) {
     return (
-      <div className="text-center py-20 bg-slate-50 min-h-screen pt-40">
-        <h1 className="text-2xl font-bold text-slate-900 mb-4">Scheme Not Found</h1>
-        <button onClick={() => navigate.push('/government-schemes')} className="bg-blue-700 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition-colors">
-          Back to Schemes
+      <div className="mx-auto max-w-3xl px-4 py-20 text-center">
+        <h1 className="mb-4 text-2xl font-bold text-slate-900">Scheme Not Found</h1>
+        <button
+          onClick={() => navigate.push('/schemes/')}
+          className="rounded-lg bg-blue-700 px-6 py-2 text-white hover:bg-blue-800"
+        >
+          सभी योजनाएँ देखें
         </button>
       </div>
     );
   }
 
-  const canonicalUrl = `${baseUrl}/government-schemes/${scheme.slug}`;
-  const publishDate = scheme.launchDate || scheme.lastUpdated || freshDateISO;
-  const articleSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: scheme.title,
-    description: scheme.seoDescription,
-    image: scheme.coverImage?.startsWith('/') ? baseUrl + scheme.coverImage : scheme.coverImage,
-    datePublished: publishDate,
-    dateModified: freshDateISO,
-    author: { '@type': 'Person', name: author.name },
-    publisher: { '@type': 'Organization', name: 'MoneyCal India', url: baseUrl, logo: { '@type': 'ImageObject', url: `${baseUrl}/logo.svg` } },
-    mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
-    articleSection: scheme.category,
-    keywords: scheme.keywords?.slice(0, 10).join(', ') || scheme.category,
-  };
-
-  const hero = (
-    <PremiumHero 
-      title={scheme.titleHindi}
-      excerpt={scheme.excerptHindi}
-      coverImage={scheme.coverImage || '/default-scheme-hero.jpg'}
-      categories={[scheme.categoryHindi || scheme.category]}
-      authorName={author.name}
-      authorImage={`/authors/${author.name.toLowerCase().replace(' ', '-')}.jpg`}
-      date={freshDateDisplay}
-      readingTime={10}
-    />
-  );
-
-  const leftSidebar = <StickyShareBar title={scheme.titleHindi} url={(typeof window !== 'undefined' ? window.location.href : '')} />;
-  const rightSidebar = (
-    <TrendingSidebar 
-      trendingItems={relatedSchemes.map(s => ({
-        id: s.slug,
-        slug: s.slug,
-        title: s.titleHindi || s.title,
-        category: s.categoryHindi || s.category
-      }))}
-    />
-  );
-
-  const aiSummary = {
-    title: "योजना का मुख्य सारांश (AI Quick Take)",
-    points: scheme.faqSchema?.slice(0, 3).map((f: any) => f.answer) || [
-      "सरकारी योजनाओं की सटीक और ताज़ा जानकारी।",
-      "पात्रता और आवेदन प्रक्रिया की पूरी मार्गदर्शिका।",
-      "सीधे आधिकारिक पोर्टल्स के लिंक्स।"
-    ]
-  };
+  const title = clean(scheme.titleHindi || scheme.title);
+  const summary = clean(scheme.excerptHindi || scheme.excerpt || '');
+  const url = `https://moneycal.in/government-schemes/${scheme.slug}/`;
+  const shareText = encodeURIComponent(title);
+  const shareUrl = encodeURIComponent(url);
+  const updated = scheme.lastUpdated || '2026-12-25';
 
   return (
-    <>
-      <WhatsAppBanner />
-      
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+    <article className="mx-auto max-w-3xl px-4 py-10 text-slate-800" lang="hi-IN">
+      {/* Breadcrumb — same as guide posts */}
+      <nav aria-label="Breadcrumb" className="mb-4 text-sm text-slate-500">
+        <Link href="/" className="hover:underline">Home</Link> /{' '}
+        <Link href="/schemes/" className="hover:underline">Sarkari Yojana</Link>
+        {scheme.categoryHindi ? (
+          <> / <span>{scheme.categoryHindi}</span></>
+        ) : null}
+      </nav>
 
-      <MasterArticleLayout
-        hero={hero}
-        leftSidebar={leftSidebar}
-        rightSidebar={rightSidebar}
-      >
-        {/* Quick Help / AI Summary */}
-        <div className="mb-12">
-          <AISummaryBox 
-            summary={aiSummary.title}
-            points={aiSummary.points}
-          />
-        </div>
-
-        <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 sm:p-10 mb-10 overflow-hidden">
-          {/* Breadcrumb - Internal */}
-          <nav aria-label="Breadcrumb" className="text-sm text-slate-500 mb-8 pb-6 border-b border-slate-50">
-            <ol className="flex flex-wrap items-center gap-2">
-              <li><Link href="/" className="hover:text-blue-600">Home</Link></li>
-              <ChevronRight className="h-3 w-3" />
-              <li><Link href="/government-schemes" className="hover:text-blue-600">Schemes</Link></li>
-              <ChevronRight className="h-3 w-3" />
-              <li className="font-medium text-slate-900 truncate max-w-[150px]">{scheme.titleHindi}</li>
-            </ol>
-          </nav>
-
-
-          {/* Guide quick-facts box */}
-          <section aria-label="योजना की मुख्य जानकारी" className="mb-10 rounded-3xl border border-blue-100 bg-blue-50/60 p-6 sm:p-8">
-            <h2 className="text-xl font-black text-slate-900 mb-4">एक नज़र में: लाभ, पात्रता और आवेदन</h2>
-            <dl className="grid sm:grid-cols-2 gap-4 text-slate-700">
-              <div><dt className="font-bold text-slate-900">मुख्य लाभ</dt><dd>{scheme.benefits?.[0] || 'पूरी जानकारी नीचे guide में है'}</dd></div>
-              <div><dt className="font-bold text-slate-900">किसे मिलेगा</dt><dd>{scheme.eligibility?.[0] || scheme.targetAudience?.join(', ') || 'पात्रता नीचे देखें'}</dd></div>
-              <div><dt className="font-bold text-slate-900">स्थिति</dt><dd>{scheme.status === 'active' ? 'चालू योजना (Active)' : scheme.status} • अपडेट: {scheme.lastUpdated || 'Dec 2026'}</dd></div>
-              <div><dt className="font-bold text-slate-900">Official website</dt><dd>{scheme.officialWebsite ? <a className="text-blue-700 underline" href={scheme.officialWebsite} target="_blank" rel="noopener noreferrer">{scheme.officialWebsite}</a> : 'सरकारी portal पर पुष्टि करें'}{scheme.helpline ? ` • Helpline: ${scheme.helpline}` : ''}</dd></div>
-            </dl>
-            <nav className="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
-              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/schemes/">सभी सरकारी योजनाएँ</Link>
-              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/calculators/">Finance calculators</Link>
-              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/jobs/">Sarkari Jobs</Link>
-              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/rates/">आज के Rates</Link>
-              <Link className="rounded-full bg-white border border-blue-200 px-4 py-2 text-blue-700" href="/guides/">ताज़ा Finance ख़बरें</Link>
-            </nav>
-            <p className="mt-4 text-xs text-slate-500">Disclaimer: यह जानकारी समझाने के लिए है, सरकारी सूचना नहीं है। आवेदन से पहले official website पर ताज़ा नियम, तारीख और पात्रता ज़रूर check करें। किसी agent को पैसे न दें।</p>
-          </section>
-
-          {(slug === 'calculate-mudra-kishor-loan-repayments-moneycal') && (
-            <div className="mb-12 bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-100">
-              <div className="flex items-center justify-between mb-6">
-                <div className="text-xl font-bold text-slate-900 border-l-4 border-blue-500 pl-4">Quick EMI Preview</div>
-                <div className="text-sm text-slate-500">Instant Calculator</div>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-                <div>
-                  <label className="text-sm font-bold text-slate-700 mb-2 block">Loan Amount (₹)</label>
-                  <input
-                    type="number"
-                    min={50000}
-                    max={500000}
-                    value={kishorLoanAmount}
-                    onChange={(e) => {
-                      const nextValue = Number(e.target.value);
-                      (typeof window !== 'undefined' ? (window as any) : {}).__kishorLoanAmount = nextValue;
-                      setKishorLoanAmount(nextValue);
-                    }}
-                    className="w-full border-slate-200 rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
-                  />
-                </div>
-                <div>
-                  <label className="text-sm font-bold text-slate-700 mb-2 block">Tenure (months)</label>
-                  <input
-                    type="number"
-                    min={12}
-                    max={84}
-                    value={kishorTenure}
-                    onChange={(e) => {
-                      const nextValue = Number(e.target.value);
-                      (typeof window !== 'undefined' ? (window as any) : {}).__kishorTenure = nextValue;
-                      setKishorTenure(nextValue);
-                    }}
-                    className="w-full border-slate-200 rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
-                  />
-                </div>
-                <div>
-                  <label className="text-sm font-bold text-slate-700 mb-2 block">Rate: {kishorRate.toFixed(1)}%</label>
-                  <input
-                    type="range"
-                    min={8.5}
-                    max={12}
-                    step={0.1}
-                    value={kishorRate}
-                    onChange={(e) => {
-                      const nextValue = Number(e.target.value);
-                      (typeof window !== 'undefined' ? (window as any) : {}).__kishorRate = nextValue;
-                      setKishorRate(nextValue);
-                    }}
-                    className="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer mt-4"
-                  />
-                </div>
-              </div>
-              <KishorEMIPanel amount={kishorLoanAmount} tenure={kishorTenure} rate={kishorRate} />
-            </div>
-          )}
-
-          {(slug === 'mahila-samman-savings-benefit-moneycal-planner') && (
-            <div className="mb-12 bg-sky-50/30 p-6 sm:p-8 rounded-3xl border border-sky-100">
-              <div className="flex items-center justify-between mb-6">
-                <div className="text-xl font-bold text-sky-900 border-l-4 border-sky-500 pl-4">Mahila Samman Calculator</div>
-                <div className="text-sm text-sky-600">Estimate Maturity</div>
-              </div>
-              <MahilaCalculator />
-            </div>
-          )}
-
-          {/* Table of Contents */}
-          {toc.length > 2 && (
-            <div className="mb-12 bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-100">
-              <div className="font-bold mb-6 text-slate-900 text-lg sm:text-xl">मुख्य विषय:</div>
-              <ul className="grid sm:grid-cols-2 gap-4">
-                {toc.map(item => item && (
-                  <li key={item.idx}>
-                    <a
-                      href={`#section-${item.idx}`}
-                      className="text-slate-600 hover:text-blue-600 text-sm flex items-center gap-3 transition-colors py-2 px-3 hover:bg-white rounded-lg group"
-                      onClick={e => {
-                        e.preventDefault();
-                        const el = document.getElementById(`section-${item.idx}`);
-                        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                      }}
-                    >
-                      <div className="w-6 h-6 rounded-full bg-slate-200 flex items-center justify-center text-[10px] group-hover:bg-blue-100 group-hover:text-blue-600 transition-colors">
-                        {item.idx + 1}
-                      </div>
-                      <span className="font-medium">{item.text}</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
-          {/* Blog Content Rendering */}
-          <article className="prose prose-slate prose-lg max-w-none prose-headings:font-black prose-h2:mb-12 prose-h3:mb-12 prose-h4:mb-12 prose-h5:mb-12 prose-p:leading-[1.8] prose-p:text-slate-600 prose-p:mb-12 prose-img:rounded-3xl prose-blockquote:rounded-2xl prose-blockquote:bg-slate-50 prose-blockquote:border-blue-500">
-            {scheme.content && scheme.content.map((section: any, idx: number) => {
-              switch (section.type) {
-                case 'heading':
-                  return <h2 id={`section-${idx}`} key={idx} className="scroll-mt-24">{section.content}</h2>;
-                case 'subheading':
-                  return <h3 id={`section-${idx}`} key={idx} className="scroll-mt-24">{section.content}</h3>;
-                case 'paragraph':
-                  return <p key={idx}>{section.content}</p>;
-                case 'highlight':
-                  return (
-                    <div key={idx} className="my-10 rounded-3xl border-2 border-slate-100 bg-slate-50 p-8 shadow-sm">
-                      <div className="font-black text-slate-900 text-xl mb-4">{section.content}</div>
-                      {section.items && (
-                        <ul className="grid sm:grid-cols-2 gap-3">
-                          {section.items.map((item: any, i: number) => (
-                            <li key={i} className="flex items-start gap-3 text-slate-600 list-none font-medium">
-                              <div className="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2.5 shrink-0" />
-                              {item}
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </div>
-                  );
-                case 'list':
-                  return (
-                    <ul key={idx} className="my-8">
-                      {section.items?.map((item: any, i: number) => <li key={i}>{item}</li>)}
-                    </ul>
-                  );
-                case 'image':
-                  return (
-                    <figure key={idx} className="my-12">
-                      <img src={section.url} alt={section.caption || ''} className="w-full shadow-2xl" loading="lazy" />
-                      {section.caption && <figcaption className="text-center text-sm text-slate-500 mt-4 italic font-medium">{section.caption}</figcaption>}
-                    </figure>
-                  );
-                case 'quote':
-                  return (
-                    <blockquote key={idx} className="p-8 my-10 font-bold text-slate-800 text-xl italic leading-relaxed">
-                      “{section.content}”
-                      {section.author && <div className="text-sm text-blue-600 mt-4 not-italic font-black uppercase tracking-wider">— {section.author}</div>}
-                    </blockquote>
-                  );
-                case 'table':
-                  return (
-                    <div key={idx} className="overflow-x-auto my-12 p-1 bg-slate-100 rounded-2xl border border-slate-200">
-                      <table className="min-w-full m-0">
-                        <thead>
-                          <tr className="bg-slate-800 text-white border-none">
-                            {section.tableData?.headers.map((header: any, i: number) => (
-                              <th key={i} className="px-6 py-4 text-left font-black tracking-wider border-none first:rounded-tl-2xl last:rounded-tr-2xl">{header}</th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody className="bg-white">
-                          {section.tableData?.rows.map((row: any, i: number) => (
-                            <tr key={i} className="border-b border-slate-100 last:border-none hover:bg-slate-50 transition-colors">
-                              {row.map((cell: any, j: number) => (
-                                <td key={j} className="px-6 py-4 text-slate-600 font-medium">{cell}</td>
-                              ))}
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  );
-                default:
-                  return null;
-              }
-            })}
-          </article>
-        </div>
-
-        {/* FAQ Section */}
-        {scheme.faqSchema && scheme.faqSchema.length > 0 && (
-          <div id="faq" className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 sm:p-10 mb-10">
-            <h2 className="text-3xl font-black text-slate-900 mb-8 pb-6 border-b border-slate-50">अक्सर पूछे जाने वाले सवाल (FAQs)</h2>
-            <div className="space-y-8">
-              {scheme.faqSchema.map((faq: any, idx: number) => (
-                <div key={idx} className="group">
-                  <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">{faq.question}</h3>
-                  <p className="text-slate-600 leading-relaxed font-medium">{faq.answer}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+      <div className="mb-4 flex flex-wrap gap-2">
+        {scheme.categoryHindi && (
+          <span className="rounded-full border border-blue-100 bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">
+            {scheme.categoryHindi}
+          </span>
         )}
-
-        <div className="mb-10">
-          <AlsoRead
-            items={relatedSchemes
-              .slice(0, 3)
-              .map(s => ({
-                title: s.titleHindi || s.title,
-                link: `/government-schemes/${s.slug}`
-              }))
-            }
-          />
-        </div>
-
-        {/* Related Schemes */}
-        {relatedSchemes.length > 0 && (
-          <div className="mb-10">
-            <h2 className="text-2xl font-black text-slate-900 mb-8 uppercase tracking-tight flex items-center gap-3">
-              <div className="w-2 h-8 bg-blue-500 rounded-full" />
-              संबंधित योजनाएं
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              {relatedSchemes.map(relatedScheme => (
-                <Link
-                  key={relatedScheme.id}
-                  href={`/government-schemes/${relatedScheme.slug}`}
-                  className="group bg-white border border-slate-100 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col"
-                >
-                  <div className="relative h-48 overflow-hidden">
-                    <img src={relatedScheme.coverImage} alt={relatedScheme.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                    <div className="absolute top-4 left-4">
-                       <span className={`px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest shadow-lg ${relatedScheme.status === 'active' ? 'bg-green-500 text-white' :
-                        relatedScheme.status === 'upcoming' ? 'bg-blue-500 text-white' :
-                          'bg-slate-500 text-white'
-                        }`}>
-                        {relatedScheme.status === 'active' ? 'सक्रिय' :
-                          relatedScheme.status === 'upcoming' ? 'आगामी' : 'पुरानी'}
-                      </span>
-                    </div>
-                  </div>
-                  <div className="p-6 flex-1 flex flex-col">
-                    <h3 className="font-bold text-slate-900 line-clamp-2 mb-3 group-hover:text-blue-600 transition-colors leading-snug">
-                      {relatedScheme.titleHindi}
-                    </h3>
-                    <div className="mt-auto text-[10px] font-black text-slate-400 uppercase tracking-widest">
-                      {relatedScheme.categoryHindi}
-                    </div>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        )}
-
-        {/* Disclaimer */}
-        <div className="mb-10 bg-slate-900 rounded-3xl p-8 text-white/70 text-sm border border-white/5 shadow-2xl">
-          <div className="flex items-center gap-3 mb-4">
-            <div className="w-12 h-1 bg-blue-500 rounded-full" />
-            <span className="font-black text-white uppercase tracking-widest text-xs">Aesthetically Verified Disclaimer</span>
-          </div>
-          <p className="leading-relaxed">
-            <b>Disclaimer:</b> This content is for educational purposes only. I am not a certified financial expert or advisor. All information is based on personal experience, research, and knowledge, and should not be considered as professional or legal advice. Please consult with a qualified expert before making any financial decisions. All risks associated with your actions are your own responsibility. If you find any mistakes or inaccuracies, please contact me as soon as possible so I can make corrections.
-          </p>
-        </div>
-      </MasterArticleLayout>
-
-      <div className={`fixed bottom-8 right-8 flex flex-col items-end gap-3 transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] ${showHelpPill ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10 pointer-events-none'}`}>
-        {scheme.faqSchema && scheme.faqSchema.length > 0 && (
-          <a
-            href="#faq"
-            className="px-8 py-3 rounded-full shadow-2xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-black transition-all hover:scale-105 active:scale-95 flex items-center gap-2"
-          >
-            Need Help?
-          </a>
-        )}
-        <button
-          aria-label="Back to Top"
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="w-14 h-14 rounded-full shadow-2xl bg-slate-900 border border-white/10 text-white flex items-center justify-center transition-all hover:bg-slate-800 hover:scale-105 active:scale-95 group"
+        <span
+          className={`rounded-full px-3 py-1 text-xs font-bold text-white ${
+            scheme.status === 'active' ? 'bg-green-600' : 'bg-slate-500'
+          }`}
         >
-          <ChevronUp className="h-6 w-6 group-hover:-translate-y-1 transition-transform" />
-        </button>
+          {statusLabel[scheme.status] || scheme.status}
+        </span>
       </div>
-    </>
+
+      <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{title}</h1>
+      <p className="mt-3 text-sm text-slate-500">
+        Updated {updated} · MoneyCal Team · पात्रता, लाभ और आवेदन की पूरी Hindi guide
+      </p>
+
+      {/* Topic thumbnail 16:9 — same as guide hero image */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={scheme.coverImage || `/images/schemes/${scheme.slug}.svg`}
+        alt={`${title} — पात्रता, लाभ, आवेदन`}
+        width={1200}
+        height={675}
+        fetchPriority="high"
+        className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover"
+      />
+
+      {/* Summary box — same as guide summary_answer */}
+      {summary && (
+        <p className="mt-6 rounded-lg border-l-4 border-blue-600 bg-blue-50 p-4 text-base leading-relaxed">
+          {summary}
+        </p>
+      )}
+
+      {/* Quick facts */}
+      <section aria-label="योजना की मुख्य जानकारी" className="mt-8 rounded-2xl border border-blue-100 bg-blue-50/60 p-5 sm:p-6">
+        <h2 className="mb-4 text-lg font-bold text-slate-900">एक नज़र में: लाभ, पात्रता और आवेदन</h2>
+        <dl className="grid gap-4 text-[15px] leading-relaxed text-slate-700 sm:grid-cols-2">
+          <div>
+            <dt className="font-bold text-slate-900">मुख्य लाभ</dt>
+            <dd>{scheme.benefits?.[0] || 'पूरी जानकारी नीचे guide में है'}</dd>
+          </div>
+          <div>
+            <dt className="font-bold text-slate-900">किसे मिलेगा</dt>
+            <dd>{scheme.eligibility?.[0] || scheme.targetAudience?.join(', ') || 'पात्रता नीचे देखें'}</dd>
+          </div>
+          <div>
+            <dt className="font-bold text-slate-900">स्थिति</dt>
+            <dd>{statusLabel[scheme.status] || scheme.status} · अपडेट: {updated}</dd>
+          </div>
+          <div>
+            <dt className="font-bold text-slate-900">Official website</dt>
+            <dd>
+              {scheme.officialWebsite ? (
+                <a className="break-all text-blue-700 underline" href={scheme.officialWebsite} target="_blank" rel="noopener noreferrer">
+                  {scheme.officialWebsite}
+                </a>
+              ) : (
+                'सरकारी portal पर पुष्टि करें'
+              )}
+              {scheme.helpline ? ` · Helpline: ${scheme.helpline}` : ''}
+            </dd>
+          </div>
+          {scheme.budget && (
+            <div>
+              <dt className="font-bold text-slate-900">Budget</dt>
+              <dd>{scheme.budget}</dd>
+            </div>
+          )}
+          {scheme.beneficiaries && (
+            <div>
+              <dt className="font-bold text-slate-900">लाभार्थी</dt>
+              <dd>{scheme.beneficiaries}</dd>
+            </div>
+          )}
+        </dl>
+      </section>
+
+      {/* Share row */}
+      <div className="mt-6 flex flex-wrap gap-2 text-sm font-semibold">
+        <a className="rounded-full border border-green-200 bg-green-50 px-4 py-2 text-green-700" href={`https://wa.me/?text=${shareText}%20${shareUrl}`} target="_blank" rel="noopener noreferrer">WhatsApp पर भेजें</a>
+        <a className="rounded-full border border-sky-200 bg-sky-50 px-4 py-2 text-sky-700" href={`https://t.me/share/url?url=${shareUrl}&text=${shareText}`} target="_blank" rel="noopener noreferrer">Telegram पर भेजें</a>
+        <a className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-slate-700" href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`} target="_blank" rel="noopener noreferrer">X पर share करें</a>
+      </div>
+
+      {/* Special calculators kept inline */}
+      {slug === 'calculate-mudra-kishor-loan-repayments-moneycal' && (
+        <section className="mt-10 rounded-2xl bg-slate-50 p-5 sm:p-6">
+          <h2 className="mb-4 text-xl font-bold text-slate-900">Quick EMI Preview</h2>
+          <div className="grid gap-4 sm:grid-cols-3">
+            <label className="text-sm font-semibold text-slate-700">
+              Loan Amount (₹)
+              <input type="number" min={50000} max={500000} value={kishorLoanAmount} onChange={(e) => setKishorLoanAmount(Number(e.target.value))} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2" />
+            </label>
+            <label className="text-sm font-semibold text-slate-700">
+              Tenure (months)
+              <input type="number" min={12} max={84} value={kishorTenure} onChange={(e) => setKishorTenure(Number(e.target.value))} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2" />
+            </label>
+            <label className="text-sm font-semibold text-slate-700">
+              Rate: {kishorRate.toFixed(1)}%
+              <input type="range" min={8.5} max={12} step={0.1} value={kishorRate} onChange={(e) => setKishorRate(Number(e.target.value))} className="mt-3 w-full" />
+            </label>
+          </div>
+          <KishorEMIPanel amount={kishorLoanAmount} tenure={kishorTenure} rate={kishorRate} />
+        </section>
+      )}
+      {slug === 'mahila-samman-savings-benefit-moneycal-planner' && (
+        <section className="mt-10 rounded-2xl bg-sky-50 p-5 sm:p-6">
+          <h2 className="mb-4 text-xl font-bold text-sky-900">Mahila Samman Calculator</h2>
+          <MahilaCalculator />
+        </section>
+      )}
+
+      {/* Table of contents */}
+      {toc.length > 2 && (
+        <nav aria-label="मुख्य विषय" className="mt-10 rounded-2xl bg-slate-50 p-5">
+          <h2 className="mb-3 font-bold text-slate-900">इस guide में क्या है</h2>
+          <ol className="list-decimal space-y-1.5 pl-5 text-[15px]">
+            {toc.map((item) => (
+              <li key={item.idx}>
+                <a href={`#section-${item.idx}`} className="text-blue-700 hover:underline">{item.text}</a>
+              </li>
+            ))}
+            {scheme.faqSchema?.length > 0 && (
+              <li><a href="#faq" className="text-blue-700 hover:underline">अक्सर पूछे जाने वाले सवाल</a></li>
+            )}
+          </ol>
+        </nav>
+      )}
+
+      {/* Body — guide typography */}
+      <div className="mt-8 space-y-4 leading-relaxed [&_a]:text-blue-700 [&_a]:underline">
+        {(scheme.content || []).map((section: any, idx: number) => {
+          switch (section.type) {
+            case 'heading':
+              return <h2 id={`section-${idx}`} key={idx} className="mt-10 scroll-mt-24 text-2xl font-semibold text-slate-900">{section.content}</h2>;
+            case 'subheading':
+              return <h3 id={`section-${idx}`} key={idx} className="mt-6 scroll-mt-24 text-xl font-semibold text-slate-900">{section.content}</h3>;
+            case 'paragraph':
+              return <p key={idx}>{section.content}</p>;
+            case 'highlight':
+              return (
+                <div key={idx} className="rounded-2xl border border-blue-100 bg-blue-50/60 p-5">
+                  <p className="font-bold text-slate-900">{section.content}</p>
+                  {section.items && (
+                    <ul className="mt-3 list-disc space-y-1.5 pl-5">
+                      {section.items.map((item: any, i: number) => <li key={i}>{item}</li>)}
+                    </ul>
+                  )}
+                </div>
+              );
+            case 'list':
+              return (
+                <ul key={idx} className="list-disc space-y-1.5 pl-6">
+                  {section.items?.map((item: any, i: number) => <li key={i}>{item}</li>)}
+                </ul>
+              );
+            case 'image':
+              return (
+                <figure key={idx}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={section.url} alt={section.caption || title} loading="lazy" className="w-full rounded-2xl" />
+                  {section.caption && <figcaption className="mt-2 text-center text-sm italic text-slate-500">{section.caption}</figcaption>}
+                </figure>
+              );
+            case 'quote':
+              return (
+                <blockquote key={idx} className="rounded-r-lg border-l-4 border-blue-600 bg-slate-50 p-4 italic">
+                  “{section.content}”
+                  {section.author && <footer className="mt-2 text-sm font-semibold not-italic text-blue-700">— {section.author}</footer>}
+                </blockquote>
+              );
+            case 'table':
+              return (
+                <div key={idx} className="overflow-x-auto">
+                  <table className="w-full border-collapse text-[15px]">
+                    <thead>
+                      <tr>
+                        {section.tableData?.headers.map((header: any, i: number) => (
+                          <th key={i} className="border bg-slate-100 p-2 text-left font-semibold">{header}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {section.tableData?.rows.map((row: any, i: number) => (
+                        <tr key={i} className="odd:bg-white even:bg-slate-50">
+                          {row.map((cell: any, j: number) => (
+                            <td key={j} className="border p-2">{cell}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              );
+            default:
+              return null;
+          }
+        })}
+      </div>
+
+      {/* आवेदन steps + दस्तावेज़ — structured guide sections */}
+      {scheme.applicationProcess?.length > 0 && (
+        <section className="mt-12">
+          <h2 className="text-2xl font-semibold text-slate-900">आवेदन कैसे करें — step by step</h2>
+          <ol className="mt-4 list-decimal space-y-2 pl-6 leading-relaxed">
+            {scheme.applicationProcess.map((step: string, i: number) => <li key={i}>{step}</li>)}
+          </ol>
+          {scheme.officialWebsite && (
+            <a href={scheme.officialWebsite} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block rounded-xl bg-blue-700 px-5 py-3 font-bold text-white hover:bg-blue-800">
+              Official website पर आवेदन करें →
+            </a>
+          )}
+        </section>
+      )}
+      {scheme.documents?.length > 0 && (
+        <section className="mt-10">
+          <h2 className="text-2xl font-semibold text-slate-900">कौन से दस्तावेज़ लगेंगे</h2>
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {scheme.documents.map((doc: string, i: number) => (
+              <li key={i} className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-medium">{doc}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* FAQ accordion */}
+      {scheme.faqSchema?.length > 0 && (
+        <section id="faq" className="mt-12 scroll-mt-24">
+          <h2 className="text-2xl font-semibold text-slate-900">अक्सर पूछे जाने वाले सवाल (FAQs)</h2>
+          <div className="mt-4 space-y-3">
+            {scheme.faqSchema.map((faq: any, idx: number) => (
+              <details key={idx} className="rounded-2xl border border-slate-200 bg-white p-4 open:bg-blue-50/40">
+                <summary className="cursor-pointer font-bold text-slate-900">{faq.question}</summary>
+                <p className="mt-2 leading-relaxed text-slate-700">{faq.answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Related calculators — same block as guide posts */}
+      <section className="mt-12 rounded-2xl bg-slate-50 p-5">
+        <h2 className="font-semibold">Related calculators — apne numbers khud check karo</h2>
+        <ul className="mt-3 grid gap-2 text-sm sm:grid-cols-3">
+          {[
+            { label: 'EMI calculator', href: '/calculators/emi-calculator/' },
+            { label: 'SIP calculator', href: '/calculators/sip-calculator/' },
+            { label: 'PPF calculator', href: '/calculators/ppf-calculator/' },
+          ].map((r) => (
+            <li key={r.href}>
+              <Link className="block rounded-xl border bg-white px-4 py-3 font-semibold text-blue-700 hover:underline" href={r.href}>{r.label} →</Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-3 text-sm">
+          <Link className="text-blue-700 underline" href="/schemes/">सभी सरकारी योजनाएँ</Link> ·{' '}
+          <Link className="text-blue-700 underline" href="/jobs/">Sarkari Jobs</Link> ·{' '}
+          <Link className="text-blue-700 underline" href="/rates/">आज के Rates</Link> ·{' '}
+          <Link className="text-blue-700 underline" href="/guides/">ताज़ा Finance ख़बरें</Link>
+        </p>
+      </section>
+
+      {/* Related schemes */}
+      {relatedSchemes.length > 0 && (
+        <section className="mt-12">
+          <h2 className="text-2xl font-semibold text-slate-900">संबंधित योजनाएं</h2>
+          <div className="mt-4 grid gap-4 sm:grid-cols-3">
+            {relatedSchemes.map((rel: any) => (
+              <Link
+                key={rel.slug}
+                href={`/government-schemes/${rel.slug}/`}
+                className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:shadow-md"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={rel.coverImage} alt={clean(rel.titleHindi || rel.title)} loading="lazy" className="aspect-[16/9] w-full object-cover" />
+                <div className="p-4">
+                  <h3 className="line-clamp-2 font-bold leading-snug text-slate-900 group-hover:text-blue-700">
+                    {clean(rel.titleHindi || rel.title)}
+                  </h3>
+                  <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-slate-400">{rel.categoryHindi}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Official source + disclaimer — same footer as guide posts */}
+      <section className="mt-12 border-t pt-6 text-sm text-slate-600">
+        <h2 className="mb-2 font-semibold text-slate-800">Official source</h2>
+        {scheme.officialWebsite ? (
+          <p>
+            <a href={scheme.officialWebsite} target="_blank" rel="noopener noreferrer" className="break-all text-blue-700 underline">
+              {scheme.officialWebsite}
+            </a>
+            {scheme.helpline ? ` · Helpline: ${scheme.helpline}` : ''}
+          </p>
+        ) : (
+          <p>आवेदन से पहले संबंधित सरकारी विभाग के official portal पर ताज़ा नियम check करें।</p>
+        )}
+        <p className="mt-4 leading-relaxed">
+          Disclaimer: यह जानकारी समझाने के लिए है, सरकारी सूचना नहीं है। आवेदन से पहले official website पर ताज़ा
+          नियम, तारीख और पात्रता ज़रूर check करें। किसी agent को पैसे न दें। Read our{' '}
+          <Link href="/editorial-policy/" className="text-blue-700 underline">editorial policy</Link>.
+        </p>
+      </section>
+    </article>
   );
 };
 
@@ -515,43 +422,20 @@ function KishorEMIPanel({ amount, tenure, rate }: { amount: number; tenure: numb
   const emi = r === 0 ? amount / tenure : (amount * r * pow) / (pow - 1);
   const total = emi * tenure;
   const interest = Math.max(0, total - amount);
+  const cells: [string, number][] = [
+    ['Monthly EMI', emi],
+    ['Total Interest', interest],
+    ['Total Payment', total],
+  ];
   return (
-    <>
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
-        <div className="p-4 rounded bg-blue-50 border border-blue-100">
-          <div className="text-sm text-slate-600">Monthly EMI</div>
-          <div className="text-xl font-bold text-blue-800">₹{Math.round(emi).toLocaleString()}</div>
+    <div className="mt-4 grid gap-4 sm:grid-cols-3">
+      {cells.map(([label, value]) => (
+        <div key={label} className="rounded-xl border border-blue-100 bg-blue-50 p-4">
+          <div className="text-sm text-slate-600">{label}</div>
+          <div className="text-xl font-bold text-blue-800">₹{Math.round(value).toLocaleString('en-IN')}</div>
         </div>
-        <div className="p-4 rounded bg-blue-50 border border-blue-100">
-          <div className="text-sm text-slate-600">Total Interest</div>
-          <div className="text-xl font-bold text-blue-800">₹{Math.round(interest).toLocaleString()}</div>
-        </div>
-        <div className="p-4 rounded bg-blue-50 border border-blue-100">
-          <div className="text-sm text-slate-600">Total Payment</div>
-          <div className="text-xl font-bold text-blue-800">₹{Math.round(total).toLocaleString()}</div>
-        </div>
-      </div>
-      <div className="mt-4">
-        <button
-          className="px-4 py-2 rounded bg-blue-700 hover:bg-blue-800 text-white text-sm"
-          onClick={async () => {
-            const doc = new (await import('jspdf')).default();
-            doc.setFontSize(14);
-            doc.text('MUDRA Kishor Loan EMI Summary', 14, 18);
-            doc.setFontSize(11);
-            doc.text(`Loan Amount: ₹${Math.round(amount).toLocaleString()}`, 14, 30);
-            doc.text(`Tenure: ${tenure} months`, 14, 38);
-            doc.text(`Interest Rate: ${rate.toFixed(2)}% p.a.`, 14, 46);
-            doc.text(`Monthly EMI: ₹${Math.round(emi).toLocaleString()}`, 14, 58);
-            doc.text(`Total Interest: ₹${Math.round(interest).toLocaleString()}`, 14, 66);
-            doc.text(`Total Payment: ₹${Math.round(total).toLocaleString()}`, 14, 74);
-            doc.save('mudra-kishor-emi-summary.pdf');
-          }}
-        >
-          Download PDF
-        </button>
-      </div>
-    </>
+      ))}
+    </div>
   );
 }
 
@@ -561,55 +445,34 @@ function MahilaCalculator() {
   const [years, setYears] = useState<number>(2);
   const interest = amount * (rate / 100) * years;
   const maturity = amount + interest;
+  const cells: [string, string][] = [
+    ['Total Interest', `₹${Math.round(interest).toLocaleString('en-IN')}`],
+    ['Maturity Value', `₹${Math.round(maturity).toLocaleString('en-IN')}`],
+    ['Effective Annual Return', `${rate.toFixed(2)}%`],
+  ];
   return (
     <div className="space-y-4">
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div>
-          <label className="text-sm font-medium text-slate-700">Deposit Amount (₹)</label>
-          <input type="number" min={1000} max={200000} value={amount} onChange={(e) => setAmount(Number(e.target.value))} className="mt-1 w-full border rounded px-3 py-2" />
-        </div>
-        <div>
-          <label className="text-sm font-medium text-slate-700">Interest Rate (% p.a.)</label>
-          <input type="range" min={6} max={9} step={0.1} value={rate} onChange={(e) => setRate(Number(e.target.value))} className="mt-2 w-full" />
-          <div className="text-sm text-slate-600 mt-1">{rate.toFixed(1)}%</div>
-        </div>
-        <div>
-          <label className="text-sm font-medium text-slate-700">Tenure (years)</label>
-          <input type="number" min={1} max={3} value={years} onChange={(e) => setYears(Number(e.target.value))} className="mt-1 w-full border rounded px-3 py-2" />
-        </div>
+      <div className="grid gap-4 sm:grid-cols-3">
+        <label className="text-sm font-semibold text-slate-700">
+          Deposit Amount (₹)
+          <input type="number" min={1000} max={200000} value={amount} onChange={(e) => setAmount(Number(e.target.value))} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2" />
+        </label>
+        <label className="text-sm font-semibold text-slate-700">
+          Interest Rate: {rate.toFixed(1)}%
+          <input type="range" min={6} max={9} step={0.1} value={rate} onChange={(e) => setRate(Number(e.target.value))} className="mt-3 w-full" />
+        </label>
+        <label className="text-sm font-semibold text-slate-700">
+          Tenure (years)
+          <input type="number" min={1} max={3} value={years} onChange={(e) => setYears(Number(e.target.value))} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2" />
+        </label>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div className="p-4 rounded bg-sky-50 border">
-          <div className="text-sm text-slate-600">Total Interest</div>
-          <div className="text-xl font-bold text-sky-800">₹{Math.round(interest).toLocaleString()}</div>
-        </div>
-        <div className="p-4 rounded bg-sky-50 border">
-          <div className="text-sm text-slate-600">Maturity Value</div>
-          <div className="text-xl font-bold text-sky-800">₹{Math.round(maturity).toLocaleString()}</div>
-        </div>
-        <div className="p-4 rounded bg-sky-50 border">
-          <div className="text-sm text-slate-600">Effective Annual Return</div>
-          <div className="text-xl font-bold text-sky-800">{rate.toFixed(2)}%</div>
-        </div>
-      </div>
-      <div>
-        <button
-          className="px-4 py-2 rounded bg-sky-600 hover:bg-sky-700 text-white text-sm"
-          onClick={async () => {
-            const doc = new (await import('jspdf')).default();
-            doc.setFontSize(14);
-            doc.text('Mahila Samman Savings Maturity Summary', 14, 18);
-            doc.setFontSize(11);
-            doc.text(`Deposit Amount: ₹${Math.round(amount).toLocaleString()}`, 14, 30);
-            doc.text(`Interest Rate: ${rate.toFixed(2)}% p.a.`, 14, 38);
-            doc.text(`Tenure: ${years} years`, 14, 46);
-            doc.text(`Total Interest: ₹${Math.round(interest).toLocaleString()}`, 14, 58);
-            doc.text(`Maturity Value: ₹${Math.round(maturity).toLocaleString()}`, 14, 66);
-            doc.save('mahila-samman-maturity-summary.pdf');
-          }}
-        >
-          Download PDF
-        </button>
+      <div className="grid gap-4 sm:grid-cols-3">
+        {cells.map(([label, value]) => (
+          <div key={label} className="rounded-xl border border-sky-100 bg-white p-4">
+            <div className="text-sm text-slate-600">{label}</div>
+            <div className="text-xl font-bold text-sky-800">{value}</div>
+          </div>
+        ))}
       </div>
     </div>
   );
