@@ -143,6 +143,17 @@ const TermInsuranceCalculator = dynamic(() => import('@/calculators/TermInsuranc
 const UpiFailureTroubleshooter = dynamic(() => import('@/calculators/UpiFailureTroubleshooter'));
 const VirtualCardIssuer = dynamic(() => import('@/calculators/VirtualCardIssuer'));
 const XirrTracker = dynamic(() => import('@/calculators/XirrTracker'));
+// Dec 2026 trending tools (shared engine, own formulas)
+const Nps80WithdrawalCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.Nps80WithdrawalCalculator));
+const PensionCommutationCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.PensionCommutationCalculator));
+const EpfoPf10WithdrawalCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.EpfoPf10WithdrawalCalculator));
+const GoldMakingChargesCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldMakingChargesCalculator));
+const CreditCardMinimumDueCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.CreditCardMinimumDueCalculator));
+const AdvanceTaxInterest234cCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.AdvanceTaxInterest234cCalculator));
+const ItrLateFee234fCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.ItrLateFee234fCalculator));
+const HomeLoanPrepaymentVsSipCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.HomeLoanPrepaymentVsSipCalculator));
+const PmSuryaGharSubsidyCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.PmSuryaGharSubsidyCalculator));
+const EducationLoanTax80eCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.EducationLoanTax80eCalculator));
 
 export default function ClientCalculatorDispatcher({ calculatorId }: { calculatorId: string }) {
   const navigate = useRouter();
@@ -287,6 +298,16 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'upi-failure-troubleshooter': return <UpiFailureTroubleshooter />;
       case 'virtual-card-issuer': return <VirtualCardIssuer />;
       case 'xirr-tracker': return <XirrTracker />;
+      case 'nps-80-percent-withdrawal-calculator': return <Nps80WithdrawalCalculator />;
+      case 'pension-commutation-calculator': return <PensionCommutationCalculator />;
+      case 'epfo-pf-10-percent-withdrawal-calculator': return <EpfoPf10WithdrawalCalculator />;
+      case 'gold-making-charges-calculator': return <GoldMakingChargesCalculator />;
+      case 'credit-card-minimum-due-calculator': return <CreditCardMinimumDueCalculator />;
+      case 'advance-tax-interest-234c-calculator': return <AdvanceTaxInterest234cCalculator />;
+      case 'itr-late-fee-234f-calculator': return <ItrLateFee234fCalculator />;
+      case 'home-loan-prepayment-vs-sip-calculator': return <HomeLoanPrepaymentVsSipCalculator />;
+      case 'pm-surya-ghar-subsidy-calculator': return <PmSuryaGharSubsidyCalculator />;
+      case 'education-loan-tax-80e-calculator': return <EducationLoanTax80eCalculator />;
       default:
         return <div className="p-8 text-center text-red-500 font-bold">Calculator component mapping not found for {calculatorId}</div>;
     }

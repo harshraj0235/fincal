@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
+import { learnArticles } from '@/data/learnArticles';
 
 export const metadata: Metadata = {
   title: 'Learn Finance Free - Personal Finance Courses in Hindi & English',
@@ -34,6 +35,23 @@ export default function LearnHubPage() {
           <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">Learn Finance — Free</h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">Master personal finance with our comprehensive courses in Hindi & English. From loans to investing — learn everything for free.</p>
         </div>
+
+        <section className="mt-14 text-left">
+          <h2 className="text-2xl font-extrabold text-gray-900">Naye in-depth Hindi articles</h2>
+          <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2">
+            {learnArticles.map((a) => (
+              <Link key={a.slug} href={`/learn/${a.slug}/`} className="group block overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-xl">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={a.image} alt={a.image_alt} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" />
+                <span className="block p-5">
+                  <span className="text-xs font-bold uppercase tracking-widest text-violet-600">{a.category}</span>
+                  <span className="mt-1 block text-lg font-bold leading-snug text-gray-900 group-hover:text-violet-700">{a.title}</span>
+                  <span className="mt-2 block text-sm text-gray-500">{a.summary_answer}</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {LEARN_CATEGORIES.map(cat => (
             <Link key={cat.slug} href={`/learn/${cat.slug}`} className="group block bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:border-violet-200 transition-all duration-300 p-6">

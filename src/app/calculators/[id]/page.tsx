@@ -61,6 +61,12 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const title = calculator.seoTitle || calculator.hinglishTitle || `${calculator.name} India - Free Online Calculator`;
   const description = calculator.description;
   const keywords = calculator.keywords?.join(', ');
+  // Topic thumbnail (1200x675) when the tool ships one in public/images/calculators/.
+  const fs = await import('fs');
+  const path = await import('path');
+  const thumb = `/images/calculators/${resolvedParams.id}.svg`;
+  const hasThumb = fs.existsSync(path.join(process.cwd(), 'public', thumb));
+  const images = hasThumb ? [{ url: `https://moneycal.in${thumb}`, width: 1200, height: 675, alt: calculator.hinglishTitle || calculator.name }] : undefined;
 
   return {
     title,
@@ -76,11 +82,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
       siteName: 'MoneyCal India',
       locale: 'en_IN',
       type: 'website',
+      images,
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
+      images,
     }
   };
 }

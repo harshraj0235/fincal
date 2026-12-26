@@ -29,6 +29,8 @@ export function renderUrlset(entries: SitemapEntry[]): string {
 import { calculatorCategories } from '@/data/calculatorData';
 import { discoverMetadata } from '@/data/discover/metadata';
 import { guides } from '@/data/guides';
+import { ratePosts } from '@/data/rates';
+import { learnArticles } from '@/data/learnArticles';
 import { jobs } from '@/data/jobs';
 import { contentRegistry } from '@/cms-content/contentRegistry';
 import { governmentSchemes } from '@/data/governmentSchemesData';
@@ -106,6 +108,10 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
 
   // Editor-approved guides from the growth engine
   guides.forEach((g) => add(`/guides/${g.slug}`, toDate(g.updated_at), 'monthly', 0.8));
+
+  // Rates posts and in-depth Learn articles (daily batch)
+  ratePosts.forEach((p) => add(`/rates/${p.slug}`, toDate(p.updated_at), 'daily', 0.8));
+  learnArticles.forEach((a) => add(`/learn/${a.slug}`, toDate(a.updated_at), 'monthly', 0.8));
 
   // Sarkari jobs
   jobs.forEach((j) => add(`/jobs/${j.slug}`, toDate(j.updated_at), 'weekly', 0.8));

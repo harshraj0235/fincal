@@ -1,0 +1,113 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+import { learnArticles, getLearnArticle } from '@/data/learnArticles';
+
+const BASE_URL = 'https://moneycal.in';
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  return learnArticles.map((a) => ({ slug: a.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const article = getLearnArticle(slug);
+  if (!article) return { title: 'Article not found' };
+  const url = `${BASE_URL}/learn/${article.slug}/`;
+  const image = `${BASE_URL}${article.image}`;
+  return {
+    title: article.title,
+    description: article.meta_description,
+    keywords: [article.primary_keyword],
+    alternates: { canonical: url },
+    openGraph: {
+      title: article.title, description: article.meta_description, url, type: 'article',
+      siteName: 'MoneyCal.in', locale: 'hi_IN',
+      publishedTime: article.published_at, modifiedTime: article.updated_at,
+      images: [{ url: image, width: 1200, height: 675, alt: article.image_alt }],
+    },
+    twitter: { card: 'summary_large_image', title: article.title, description: article.meta_description, images: [{ url: image, alt: article.image_alt }] },
+  };
+}
+
+const formatDate = (iso: string) =>
+  new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
+
+export default async function LearnArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const article = getLearnArticle(slug);
+  if (!article) notFound();
+  const url = `${BASE_URL}/learn/${article.slug}/`;
+  const image = `${BASE_URL}${article.image}`;
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article', image: [image], inLanguage: 'hi-IN', headline: article.title,
+        description: article.meta_description, datePublished: article.published_at,
+        dateModified: article.updated_at, mainEntityOfPage: url,
+        articleSection: article.category,
+        publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL },
+        citation: article.sources.map((s) => s.url),
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: article.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Learn', item: `${BASE_URL}/learn/` },
+          { '@type': 'ListItem', position: 3, name: article.title, item: url },
+        ],
+      },
+    ],
+  };
+  return (
+    <article className="mx-auto max-w-3xl px-4 py-10 text-slate-800" lang="hi-IN">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
+      <nav aria-label="Breadcrumb" className="mb-4 text-sm text-slate-500">
+        <Link href="/" className="hover:underline">Home</Link> / <Link href="/learn/" className="hover:underline">Learn</Link> / {article.category}
+      </nav>
+      <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{article.title}</h1>
+      <p className="mt-3 text-sm text-slate-500">Facts as of {formatDate(article.as_of)} · Updated {formatDate(article.updated_at)} · {article.category}</p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={article.image} alt={article.image_alt} width={1200} height={675} fetchPriority="high" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
+      <p className="mt-6 rounded-lg border-l-4 border-violet-600 bg-violet-50 p-4 text-base">{article.summary_answer}</p>
+      <div className="mt-8 space-y-4 leading-relaxed [&_a]:text-blue-700 [&_a]:underline [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_li]:ml-6 [&_ol]:list-decimal [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:bg-slate-100 [&_th]:p-2 [&_ul]:list-disc">
+        <ReactMarkdown remarkPlugins={[remarkGfm]}>{article.body_markdown}</ReactMarkdown>
+      </div>
+      <section className="mt-12">
+        <h2 className="text-2xl font-semibold text-slate-900">अक्सर पूछे जाने वाले सवाल</h2>
+        {article.faqs.map((f) => (
+          <div key={f.q} className="mt-4 rounded-xl border bg-white p-4">
+            <h3 className="font-semibold text-slate-900">{f.q}</h3>
+            <p className="mt-1 text-slate-700">{f.a}</p>
+          </div>
+        ))}
+      </section>
+      <section className="mt-12 rounded-2xl bg-slate-50 p-5">
+        <h2 className="font-semibold">आगे पढ़ें और हिसाब लगाएं</h2>
+        <ul className="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+          {article.related.map((r) => (
+            <li key={r.href}><Link className="block rounded-xl border bg-white px-4 py-3 font-semibold text-blue-700 hover:underline" href={r.href}>{r.label} →</Link></li>
+          ))}
+        </ul>
+        <p className="mt-3 text-sm"><Link className="text-blue-700 underline" href="/learn/">सभी Learn courses</Link> · <Link className="text-blue-700 underline" href="/calculators/">सभी calculators</Link> · <Link className="text-blue-700 underline" href="/guides/">Daily finance khabar</Link></p>
+      </section>
+      <section className="mt-12 border-t pt-6 text-sm text-slate-600">
+        <h2 className="mb-2 font-semibold text-slate-800">Sources checked</h2>
+        <ul className="list-disc space-y-1 pl-6">
+          {article.sources.map((s) => (
+            <li key={s.url}><a href={s.url} rel="noopener" className="text-blue-700 underline">{s.title || s.url}</a> — {s.publisher}</li>
+          ))}
+        </ul>
+        <p className="mt-4">यह सामान्य शिक्षा के लिए है, निवेश या tax सलाह नहीं। नियम बदल सकते हैं; फैसला लेने से पहले official source जरूर देखें।</p>
+      </section>
+    </article>
+  );
+}

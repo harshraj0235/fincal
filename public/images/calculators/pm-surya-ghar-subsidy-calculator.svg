@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="सूर्य घर सब्सिडी ₹78,000">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b45309"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/><circle cx="1050" cy="120" r="190" fill="#ffffff" opacity="0.14"/><circle cx="1120" cy="560" r="130" fill="#ffffff" opacity="0.10"/>
+<rect x="64" y="58" width="52" height="52" rx="14" fill="#0f172a"/><path d="M76 98 V74 l14 16 14-16 v24" fill="none" stroke="#a3e635" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="132" y="94" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">MoneyCal</text>
+<text x="70" y="168" font-family="Arial, sans-serif" font-size="24" font-weight="bold" letter-spacing="3" fill="#a3e635">CALCULATOR · 26 DEC 2026</text>
+<text y="248" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ffffff"><tspan x="70" dy="0">सूर्य घर सब्सिडी ₹78,000</tspan></text>
+<text x="70" y="600" font-family="Arial, sans-serif" font-size="28" fill="#e2e8f0">अपने सिस्टम की लागत जानें</text>
+</svg>
