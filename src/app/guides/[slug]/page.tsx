@@ -81,8 +81,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         datePublished: guide.published_at,
         dateModified: guide.updated_at,
         mainEntityOfPage: url,
-        publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL },
-        ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by } } : {}),
+        publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
+        ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by, url: `${BASE_URL}/about-us/` } } : {}),
         citation: guide.sources.map((s) => s.url),
       },
       {
@@ -109,7 +109,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{guide.title}</h1>
       <p className="mt-3 text-sm text-slate-500">
         Facts as of {formatDate(guide.as_of)} · Updated {formatDate(guide.updated_at)}
-        {guide.reviewed_by ? <> · Reviewed by {guide.reviewed_by}</> : null}
+        {guide.reviewed_by ? <> · Reviewed by <Link href="/about-us/" className="underline">{guide.reviewed_by}</Link></> : null}
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={guide.image || '/images/blog-default.jpg'} alt={imageAlt} width={1200} height={675} fetchPriority="high" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />

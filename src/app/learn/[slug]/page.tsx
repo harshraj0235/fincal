@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = getLearnArticle(slug);
   if (!article) return { title: 'Article not found' };
   const url = `${BASE_URL}/learn/${article.slug}/`;
-  const image = `${BASE_URL}${article.image}`;
+  const image = `${url}opengraph-image`;
   return {
     title: article.title,
     description: article.meta_description,
@@ -41,7 +41,7 @@ export default async function LearnArticlePage({ params }: { params: Promise<{ s
   const article = getLearnArticle(slug);
   if (!article) notFound();
   const url = `${BASE_URL}/learn/${article.slug}/`;
-  const image = `${BASE_URL}${article.image}`;
+  const image = `${url}opengraph-image`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -50,7 +50,7 @@ export default async function LearnArticlePage({ params }: { params: Promise<{ s
         description: article.meta_description, datePublished: article.published_at,
         dateModified: article.updated_at, mainEntityOfPage: url,
         articleSection: article.category,
-        publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL },
+        author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/about-us/` }, publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
         citation: article.sources.map((s) => s.url),
       },
       {

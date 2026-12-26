@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getRatePost(slug);
   if (!post) return { title: 'Rate post not found' };
   const url = `${BASE_URL}/rates/${post.slug}/`;
-  const image = `${BASE_URL}${post.image}`;
+  const image = `${url}opengraph-image`;
   return {
     title: post.title,
     description: post.meta_description,
@@ -41,7 +41,7 @@ export default async function RatePostPage({ params }: { params: Promise<{ slug:
   const post = getRatePost(slug);
   if (!post) notFound();
   const url = `${BASE_URL}/rates/${post.slug}/`;
-  const image = `${BASE_URL}${post.image}`;
+  const image = `${url}opengraph-image`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -49,7 +49,7 @@ export default async function RatePostPage({ params }: { params: Promise<{ slug:
         '@type': 'Article', image: [image], inLanguage: 'hi-IN', headline: post.title,
         description: post.meta_description, datePublished: post.published_at,
         dateModified: post.updated_at, mainEntityOfPage: url,
-        publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL },
+        author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/about-us/` }, publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
         citation: post.sources.map((s) => s.url),
       },
       {
