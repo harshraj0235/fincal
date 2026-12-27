@@ -405,6 +405,7 @@ export default function Home() {
             <div className="mt-5 flex flex-wrap gap-3">
               <Link href="/guides/" className="rounded-full bg-amber-300 px-6 py-3 font-black text-slate-950 transition hover:bg-amber-200">Guides पढ़ना शुरू करो →</Link>
               <Link href="/jobs/" className="rounded-full border border-slate-600 px-6 py-3 font-bold transition hover:border-amber-300 hover:text-amber-300">Sarkari Jobs</Link>
+              <a href="https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j" target="_blank" rel="noopener noreferrer" className="rounded-full bg-[#25D366] px-6 py-3 font-black text-slate-950 transition hover:bg-[#1ebe5b]">WhatsApp Channel Join Karo</a>
             </div>
           </div>
         </div>

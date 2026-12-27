@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import Link from 'next/link';
-import { IndianRupee, ArrowUp, Mail, Globe, Shield, Star, Clock } from "lucide-react";
+import { IndianRupee, ArrowUp, Mail, Globe, Shield, Star, Clock, MessageCircle } from "lucide-react";
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -116,6 +116,7 @@ export const Footer: React.FC = () => {
   ];
 
   const socialLinks = [
+    { name: 'WhatsApp Channel', icon: MessageCircle, href: 'https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j' },
     { name: 'Telegram', icon: Globe, href: 'https://t.me/moneycalx' },
   ];
 
@@ -165,6 +166,21 @@ export const Footer: React.FC = () => {
                 </div>
                 support@moneycal.in
               </a>
+
+              {/* WhatsApp Channel */}
+              <div className="mt-5">
+                <a
+                  href="https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-black text-slate-950 transition hover:bg-[#1ebe5b]"
+                  aria-label="Join MoneyCal WhatsApp Channel"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  WhatsApp Channel Join Karo
+                </a>
+                <p className="mt-2 text-xs text-gray-400">Roz ki finance khabar aur sarkari job updates, seedha WhatsApp par.</p>
+              </div>
             </div>
 
             {/* Newsletter signup */}
