@@ -87,3 +87,10 @@
 | 2026-12-27T09:33:29.000Z | /guides/rupee-92-93-dollar-weekly-fall-ghar-budget-asar-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-27T09:33:29.000Z | /guides/silver-rate-27-december-2026-weekly-fall-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-27T09:33:29.000Z | /guides/train-superfast-tag-hatne-se-ticket-sasta-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T17:22:37.000Z | /guides/bank-credit-deposit-ratio-83-9-fd-loan-asar-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T17:22:37.000Z | /guides/conceptia-utazzo-sme-ipo-28-december-2-5-lakh-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T17:22:37.000Z | /guides/cpi-inflation-6-17-percent-november-2026-budget-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T17:22:37.000Z | /guides/krishna-buildspace-ipo-allotment-28-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T17:22:37.000Z | /guides/nri-oci-corporate-bond-rbi-new-rule-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T17:22:37.000Z | /guides/supreet-chemicals-ipo-allotment-28-december-45-times-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T17:22:37.000Z | /guides/trai-network-outage-compensation-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
