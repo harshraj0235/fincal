@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: post.title, description: post.meta_description, url, type: 'article',
       siteName: 'MoneyCal.in', locale: 'hi_IN',
       publishedTime: post.published_at, modifiedTime: post.updated_at,
+      authors: ['https://moneycal.in/author/harsh-raj/'],
       images: [{ url: image, width: 1200, height: 675, alt: post.image_alt }],
     },
     twitter: { card: 'summary_large_image', title: post.title, description: post.meta_description, images: [{ url: image, alt: post.image_alt }] },
@@ -46,9 +47,13 @@ export default async function RatePostPage({ params }: { params: Promise<{ slug:
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Article', image: [image], inLanguage: 'hi-IN', headline: post.title,
+        // Dated rate posts are news explainers (they sit in the news
+        // sitemap), so NewsArticle — same as guide posts.
+        '@type': 'NewsArticle', image: [image], thumbnailUrl: image, inLanguage: 'hi-IN', headline: post.title,
         description: post.meta_description, datePublished: post.published_at,
         dateModified: post.updated_at, mainEntityOfPage: url,
+        articleSection: 'Rates', isAccessibleForFree: true,
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1'] },
         author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] }, publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
         citation: post.sources.map((s) => s.url),
       },

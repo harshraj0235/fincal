@@ -26,7 +26,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const scheme = getScheme(slug);
   if (!scheme) return { title: 'Scheme Not Found | MoneyCal' };
-  const title = `${clean(scheme.titleHindi || scheme.title)} — पात्रता, लाभ, आवेदन कैसे करें (Dec 2026 अपडेट)`;
+  // Title freshness must match the real lastUpdated date — claiming a
+  // Dec 2026 update on a page untouched since 2025 is a fake-freshness signal.
+  const updated = scheme.lastUpdated || '2026-12-25';
+  const updatedLabel = new Date(updated).toLocaleDateString('en-IN', { month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
+  const title = `${clean(scheme.titleHindi || scheme.title)} — पात्रता, लाभ, आवेदन कैसे करें (${updatedLabel} अपडेट)`;
   const description = `${clean(scheme.excerptHindi || scheme.excerpt || '')} पात्रता, दस्तावेज़, आवेदन प्रक्रिया और official link के साथ पूरी Hindi guide।`.substring(0, 300);
   const url = `${BASE}/government-schemes/${scheme.slug}/`;
   const image = `${url}opengraph-image`;
@@ -34,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title, description,
     keywords: [...(scheme.keywords || []), `${clean(scheme.titleHindi || scheme.title)} पात्रता`, 'sarkari yojana hindi', 'government scheme apply online'].slice(0, 15),
     alternates: { canonical: url },
-    openGraph: { title, description, url, siteName: 'MoneyCal India', locale: 'hi_IN', type: 'article', images: [{ url: image, width: 1200, height: 675, alt: clean(scheme.titleHindi || scheme.title) }] },
+    openGraph: { title, description, url, siteName: 'MoneyCal India', locale: 'hi_IN', type: 'article', publishedTime: updated, modifiedTime: updated, authors: [`${BASE}/author/harsh-raj/`], images: [{ url: image, width: 1200, height: 675, alt: clean(scheme.titleHindi || scheme.title) }] },
     twitter: { card: 'summary_large_image', title, description, images: [image] },
   };
 }
@@ -54,7 +58,9 @@ export default async function GovernmentSchemePostPage({ params }: { params: Pro
     { question: 'कौन से दस्तावेज़ लगेंगे?', answer: (scheme.documents || []).slice(0, 5).join(', ') || 'Aadhaar और bank details आमतौर पर ज़रूरी होते हैं।' },
   ];
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'Article', headline: clean(scheme.titleHindi || scheme.title), description: clean(scheme.excerptHindi || scheme.excerpt || ''), image: [`${url}opengraph-image`], datePublished: scheme.launchDate || scheme.lastUpdated, dateModified: scheme.lastUpdated || '2026-12-25', author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] }, publisher: { '@type': 'Organization', name: 'MoneyCal India', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/apple-icon` } }, mainEntityOfPage: url, articleSection: scheme.categoryHindi || scheme.category, inLanguage: 'hi-IN' },
+    // datePublished is the article's own date (lastUpdated), not the scheme's
+    // launchDate — bulk launch dates made every post look published the same day.
+    { '@context': 'https://schema.org', '@type': 'Article', headline: clean(scheme.titleHindi || scheme.title), description: clean(scheme.excerptHindi || scheme.excerpt || ''), image: [`${url}opengraph-image`], thumbnailUrl: `${url}opengraph-image`, datePublished: scheme.lastUpdated || '2026-12-25', dateModified: scheme.lastUpdated || '2026-12-25', author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] }, publisher: { '@type': 'Organization', name: 'MoneyCal India', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/apple-icon` } }, mainEntityOfPage: url, articleSection: scheme.categoryHindi || scheme.category, inLanguage: 'hi-IN', isAccessibleForFree: true, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1'] } },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f: any) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: BASE + '/' },

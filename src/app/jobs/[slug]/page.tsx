@@ -20,7 +20,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     openGraph: {
       title: job.title, description: job.meta_description, type: 'article',
       url: `https://moneycal.in/jobs/${job.slug}/`,
+      siteName: 'MoneyCal.in', locale: 'hi_IN',
+      publishedTime: job.published_at, modifiedTime: job.updated_at || job.published_at,
+      authors: ['https://moneycal.in/author/harsh-raj/'],
       images: [{ url: `https://moneycal.in/jobs/${job.slug}/opengraph-image`, width: 1200, height: 675, alt: job.image_alt || job.title }],
+    },
+    twitter: {
+      card: 'summary_large_image', title: job.title, description: job.meta_description,
+      images: [{ url: `https://moneycal.in/jobs/${job.slug}/opengraph-image`, alt: job.image_alt || job.title }],
     },
   };
 }
@@ -65,16 +72,24 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
     );
   }
 
+  // JobPosting description must be the full job description, not the meta
+  // snippet. baseSalary is omitted on purpose: salary strings here are ranges
+  // / pay-level text, and a non-numeric MonetaryAmount value invalidates the
+  // rich result. The salary text stays visible in the summary table.
+  const fullDescription = [job.meta_description, (job.body_markdown || '').replace(/^##\s+/gm, '').replace(/^-\s+/gm, '')]
+    .filter(Boolean).join('\n\n');
   const schema = {
     '@context': 'https://schema.org', '@type': 'JobPosting',
-    title: job.title, description: job.meta_description,
+    title: job.title, description: fullDescription,
+    image: `https://moneycal.in/jobs/${job.slug}/opengraph-image`,
+    url: `https://moneycal.in/jobs/${job.slug}/`,
+    inLanguage: 'hi-IN',
     datePosted: job.published_at,
     ...(job.valid_through ? { validThrough: job.valid_through } : {}),
     hiringOrganization: { '@type': 'Organization', name: job.organisation, sameAs: job.apply_url }, directApply: false, identifier: { '@type': 'PropertyValue', name: job.organisation, value: job.slug }, applicantLocationRequirements: { '@type': 'Country', name: 'India' },
     employmentType: 'FULL_TIME',
     jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressCountry: 'IN' } },
     qualifications: job.qualification,
-    ...(job.salary ? { baseSalary: { '@type': 'MonetaryAmount', currency: 'INR', value: job.salary } } : {}),
   };
   const faqSchema = job.faqs?.length ? {
     '@context': 'https://schema.org', '@type': 'FAQPage',

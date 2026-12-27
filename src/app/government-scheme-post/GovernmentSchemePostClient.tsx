@@ -35,13 +35,13 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
     (async () => {
       const { schemes } = await loadGovSchemesData();
       const current = schemes.find((s: any) => s.slug === slug);
-      setScheme(current ? { ...current, coverImage: `/images/schemes/${current.slug}.svg` } : current);
+      setScheme(current ? { ...current, coverImage: `https://moneycal.in/government-schemes/${current.slug}/opengraph-image` } : current);
       if (current) {
         setRelatedSchemes(
           schemes
             .filter((s: any) => s.slug !== slug && s.category === current.category)
             .slice(0, 3)
-            .map((s: any) => ({ ...s, coverImage: `/images/schemes/${s.slug}.svg` }))
+            .map((s: any) => ({ ...s, coverImage: `https://moneycal.in/government-schemes/${s.slug}/opengraph-image` }))
         );
       }
       setLoading(false);
@@ -118,13 +118,14 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
 
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{title}</h1>
       <p className="mt-3 text-sm text-slate-500">
-        Updated {updated} · MoneyCal Team · पात्रता, लाभ और आवेदन की पूरी Hindi guide
+        अपडेट {new Date(updated).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' })} · लेखक{' '}
+        <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link> · पात्रता, लाभ और आवेदन की पूरी Hindi guide
       </p>
 
       {/* Topic thumbnail 16:9 — same as guide hero image */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={scheme.coverImage || `/images/schemes/${scheme.slug}.svg`}
+        src={scheme.coverImage || `https://moneycal.in/government-schemes/${scheme.slug}/opengraph-image`}
         alt={`${title} — पात्रता, लाभ, आवेदन`}
         width={1200}
         height={675}
