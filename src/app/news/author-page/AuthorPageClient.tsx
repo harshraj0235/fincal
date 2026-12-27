@@ -142,7 +142,7 @@ const AuthorPage: React.FC = () => {
                   alt={article.title}
                   className="w-full h-40 sm:h-48 object-cover group-hover:scale-110 transition-transform duration-500"
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src = 'https://via.placeholder.com/400x300?text=News';
+                    (e.target as HTMLImageElement).src = '/logo.svg';
                   }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>

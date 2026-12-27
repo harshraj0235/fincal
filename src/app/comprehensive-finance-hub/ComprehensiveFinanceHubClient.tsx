@@ -728,7 +728,7 @@ const ComprehensiveFinanceHub: React.FC = () => {
                   <Shield className="h-8 w-8 text-orange-600" />
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">Trusted Platform</h3>
-                <p className="text-gray-600">Secure, reliable, and trusted by millions of users</p>
+                <p className="text-gray-600">Free calculators and Hindi finance guides, no sign-up needed</p>
               </div>
             </div>
           </div>
@@ -741,7 +741,7 @@ const ComprehensiveFinanceHub: React.FC = () => {
               Start Your Financial Journey Today
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Join millions of Indians who trust MoneyCal for their financial planning and decision-making
+              Use MoneyCal calculators and guides for your financial planning and decision-making
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

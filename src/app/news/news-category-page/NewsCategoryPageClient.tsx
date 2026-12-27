@@ -165,7 +165,7 @@ const NewsCategoryPage: React.FC = () => {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform"
                     loading="lazy"
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src = 'https://via.placeholder.com/400x300?text=News';
+                      (e.target as HTMLImageElement).src = '/logo.svg';
                     }}
                   />
                 </div>

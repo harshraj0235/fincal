@@ -102,7 +102,7 @@ export const Blog: React.FC = () => {
                     >
                         <div className="relative aspect-[16/9] overflow-hidden bg-slate-100">
                             <img 
-                                src={post.coverImage || post.featuredImage || 'https://via.placeholder.com/600x400'} 
+                                src={post.coverImage || post.featuredImage || '/logo.svg'} 
                                 alt={post.title}
                                 className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy"

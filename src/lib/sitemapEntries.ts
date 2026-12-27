@@ -65,8 +65,24 @@ type Entry = SitemapEntry;
 
 export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
   const entries = new Map<string, Entry>();
+  // Never list a URL that 301-redirects: sitemaps must contain only canonical
+  // 200 URLs (44 redirected duplicates were listed before this guard).
+  const redirectSources = new Set<string>();
+  const redirectPrefixes: string[] = [];
+  try {
+    const fs = await import('fs');
+    const path = await import('path');
+    for (const line of fs.readFileSync(path.join(process.cwd(), 'public/_redirects'), 'utf8').split('\n')) {
+      const src = line.trim().split(/\s+/)[0];
+      if (!src || src.startsWith('#')) continue;
+      if (src.endsWith('*')) redirectPrefixes.push(src.slice(0, -1));
+      else redirectSources.add(src.endsWith('/') ? src : `${src}/`);
+    }
+  } catch { /* curated entries still returned */ }
   const add = (path: string, lastModified: Date, changeFrequency: Entry['changeFrequency'], priority: number) => {
     const url = abs(path);
+    const pathname = new URL(url).pathname;
+    if (redirectSources.has(pathname) || redirectPrefixes.some((pre) => pathname.startsWith(pre))) return;
     if (!entries.has(url)) entries.set(url, { url, lastModified, changeFrequency, priority });
   };
 

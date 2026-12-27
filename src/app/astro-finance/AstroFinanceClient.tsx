@@ -324,7 +324,7 @@ const AstroFinance: React.FC = () => {
                       viewMode === 'list' ? 'lg:w-1/3' : ''
                     }`}>
                       <img
-                        src={post.coverImage || 'https://via.placeholder.com/400x250/8B5CF6/FFFFFF?text=Astro+Finance'}
+                        src={post.coverImage || '/logo.svg'}
                         alt={post.title}
                         className="w-full h-48 lg:h-64 object-cover transition-transform hover:scale-105"
                       />
@@ -386,7 +386,7 @@ const AstroFinance: React.FC = () => {
                       <div className="flex items-center justify-between">
                         <div className="flex items-center space-x-2">
                           <img
-                            src={post.authorImage || 'https://via.placeholder.com/32x32/8B5CF6/FFFFFF?text=AF'}
+                            src={post.authorImage || '/logo.svg'}
                             alt={post.author || 'Astro Finance Expert'}
                             className="w-8 h-8 rounded-full"
                           />
