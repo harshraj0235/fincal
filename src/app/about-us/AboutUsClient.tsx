@@ -345,7 +345,7 @@ const AboutUs: React.FC = () => {
                 Explore All Tools
               </motion.a>
               <motion.a
-                href="/contact"
+                href="/contact-us/"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="px-8 py-4 bg-white/20 backdrop-blur-sm text-white rounded-full font-bold text-lg hover:bg-white/30 transition-all"

@@ -1,3 +1,4 @@
+import SectionIndexLinks from '@/components/SectionIndexLinks';
 import { Metadata } from 'next';
 import GSTToolsClient from './GSTToolsClient';
 
@@ -8,5 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function GSTToolsPage() {
-  return <GSTToolsClient />;
+  return (<><div><GSTToolsClient /></div><SectionIndexLinks section="gst-tools" title="Saare GST Tools" /></>);
 }

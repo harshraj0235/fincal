@@ -208,7 +208,7 @@ const ToolsHub: React.FC = () => {
       description: 'Calculate returns for irregular investments',
       icon: <IndianRupee className="h-6 w-6" />,
       category: 'Stock Market Tools',
-      path: '/calculators/xirr-calculator',
+      path: '/calculators/xirr-tracker/',
       color: 'from-lime-500 to-lime-600'
     },
 
@@ -495,7 +495,7 @@ const ToolsHub: React.FC = () => {
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">Quick pathways</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li><span className="font-medium">Loans:</span> <Link href="/calculators/emi-calculator" className="text-blue-600 hover:underline">EMI Calculator</Link> → <Link href="/calculators/loan-prepayment-calculator" className="text-blue-600 hover:underline">Prepayment</Link> → <Link href="/calculators/loan-refinance-calculator" className="text-blue-600 hover:underline">Refinancing</Link></li>
-                  <li><span className="font-medium">Investments:</span> <Link href="/calculators/sip-calculator" className="text-blue-600 hover:underline">SIP Calculator</Link> → <Link href="/calculators/xirr-calculator" className="text-blue-600 hover:underline">XIRR</Link> → <Link href="/finance-tools/portfolio-diversification-visualizer" className="text-blue-600 hover:underline">Diversification</Link></li>
+                  <li><span className="font-medium">Investments:</span> <Link href="/calculators/sip-calculator" className="text-blue-600 hover:underline">SIP Calculator</Link> → <Link href="/calculators/xirr-tracker/" className="text-blue-600 hover:underline">XIRR</Link> → <Link href="/finance-tools/portfolio-diversification-visualizer" className="text-blue-600 hover:underline">Diversification</Link></li>
                   <li><span className="font-medium">Taxes:</span> <Link href="/calculators/income-tax-calculator" className="text-blue-600 hover:underline">Income Tax</Link> → <Link href="/calculators/income-tax-regime-comparison-calculator" className="text-blue-600 hover:underline">Regime Comparison</Link> → <Link href="/calculators/section-80c-calculator" className="text-blue-600 hover:underline">80C Visualizer</Link></li>
                 </ul>
               </div>

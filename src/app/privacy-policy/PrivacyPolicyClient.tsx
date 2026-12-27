@@ -312,7 +312,7 @@ const PrivacyPolicy: React.FC = () => {
             <div className="mt-6 bg-blue-50 p-4 rounded-lg">
               <p className="text-gray-800">
                 To exercise any of these rights, please contact us at <strong>privacy@moneycal.in</strong> or use our 
-                <a href="/contact" className="text-blue-600 underline ml-1">Contact page</a>.
+                <a href="/contact-us/" className="text-blue-600 underline ml-1">Contact page</a>.
               </p>
               </div>
           </motion.div>
@@ -381,7 +381,7 @@ const PrivacyPolicy: React.FC = () => {
               </div>
               <div className="flex items-center">
                 <strong className="w-32">Contact Form:</strong>
-                <a href="/contact" className="underline">moneycal.in/contact</a>
+                <a href="/contact-us/" className="underline">moneycal.in/contact-us</a>
             </div>
           </div>
             <div className="mt-6 pt-6 border-t border-white/20">

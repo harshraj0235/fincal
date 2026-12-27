@@ -1,4 +1,5 @@
 import React from 'react';
+import SectionIndexLinks from '@/components/SectionIndexLinks';
 import { Metadata } from 'next';
 import ClientComponent from './BankToolsClient';
 
@@ -11,5 +12,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <ClientComponent />;
+  return (<><div><ClientComponent /></div><SectionIndexLinks section="bank-tools" title="Saare Bank Tools" /></>);
 }

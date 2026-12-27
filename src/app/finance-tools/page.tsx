@@ -1,4 +1,5 @@
 import React from 'react';
+import SectionIndexLinks from '@/components/SectionIndexLinks';
 import { Metadata } from 'next';
 import ClientComponent from './FinanceToolsClient';
 
@@ -11,5 +12,5 @@ export const metadata: Metadata = {
 };
 
 export default function HubPage() {
-  return <ClientComponent />;
+  return (<><div><ClientComponent /></div><SectionIndexLinks section="finance-tools" title="Saare Finance Tools" /></>);
 }

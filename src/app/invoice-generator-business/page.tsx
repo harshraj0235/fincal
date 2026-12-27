@@ -1,4 +1,5 @@
 import React from 'react';
+import SectionIndexLinks from '@/components/SectionIndexLinks';
 import { Metadata } from 'next';
 import InvoiceGeneratorBusinessClient from './InvoiceGeneratorBusinessClient';
 
@@ -11,5 +12,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <InvoiceGeneratorBusinessClient />;
+  return (<><div><InvoiceGeneratorBusinessClient /></div><SectionIndexLinks section="invoice-generator-business" title="Saare Invoice Tools" /></>);
 }

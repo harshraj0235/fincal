@@ -1,4 +1,5 @@
 import React from 'react';
+import SectionIndexLinks from '@/components/SectionIndexLinks';
 import { Metadata } from 'next';
 import ToolsHubClient from './ToolsHubClient';
 
@@ -11,5 +12,5 @@ export const metadata: Metadata = {
 };
 
 export default function ToolsHubPage() {
-  return <ToolsHubClient />;
+  return (<><div><ToolsHubClient /></div><SectionIndexLinks section="tools" title="Saare Tools" /></>);
 }

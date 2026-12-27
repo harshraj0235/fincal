@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
+import SectionIndexLinks from '@/components/SectionIndexLinks';
 import { learnArticles } from '@/data/learnArticles';
 
 export const metadata: Metadata = {
@@ -63,6 +64,7 @@ export default function LearnHubPage() {
           ))}
         </div>
       </div>
-    </div>
+    <SectionIndexLinks section="learn" title="Saare Learn Articles" />
+</div>
   );
 }

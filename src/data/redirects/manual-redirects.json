@@ -1,5 +1,75 @@
 [
   {
+    "source": "/author-profile-page/",
+    "destination": "/author/harsh-raj/",
+    "why": "Soft-404 template page; real author page exists."
+  },
+  {
+    "source": "/loan-tools/loan-comparison-calculator/",
+    "destination": "/calculators/loan-comparison-calculator/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/loan-tools/gold-loan-emi-calculator/",
+    "destination": "/calculators/gold-loan-emi-calculator/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/loan-tools/education-loan-calculator/",
+    "destination": "/calculators/education-loan-calculator/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/loan-tools/personal-loan-calculator/",
+    "destination": "/calculators/personal-loan-calculator/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/loan-tools/car-loan-calculator/",
+    "destination": "/calculators/car-loan-calculator/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/loan-tools/home-loan-calculator/",
+    "destination": "/tools/home-loan-calculator/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/finance-tools/mutual-fund-comparison-tool/",
+    "destination": "/finance-tools/etfvs-mutual-fund-comparison/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/finance-tools/gold-vs-equity-10-year-return-comparator/",
+    "destination": "/finance-tools/gold-vs-equity-ten-year-return-comparator/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/finance-tools/5y-cagr-vs-volatility-analyzer/",
+    "destination": "/finance-tools/five-ycagrvs-volatility-analyzer/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/calculators/xirr-calculator/",
+    "destination": "/calculators/xirr-tracker/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/calculators/gold-return-calculator/",
+    "destination": "/calculators/gold-investment-calculator/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/contact/",
+    "destination": "/contact-us/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
+    "source": "/about/",
+    "destination": "/about-us/",
+    "why": "Indexing fix 27Dec2026: internal/external 404 found in live crawl; 301 to canonical tool/page."
+  },
+  {
     "source": "/astro-finance*",
     "destination": "/guides/",
     "why": "Prune 25Dec2026: off-topic astro thin pages removed for topical focus; 301 to finance guides."

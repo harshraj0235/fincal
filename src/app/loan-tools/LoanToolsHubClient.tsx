@@ -8,13 +8,13 @@ import ToolArticle from '@/components/ToolArticle';
 
 const LOAN_TOOLS = [
   { name: 'EMI Calculator', path: '/loan-tools/emi-calculator', description: 'Calculate monthly EMI for any loan', icon: '💰' },
-  { name: 'Home Loan Calculator', path: '/loan-tools/home-loan-calculator', description: 'Home loan EMI & eligibility', icon: '🏠' },
-  { name: 'Personal Loan Calculator', path: '/loan-tools/personal-loan-calculator', description: 'Personal loan EMI calculator', icon: '👤' },
-  { name: 'Car Loan Calculator', path: '/loan-tools/car-loan-calculator', description: 'Car loan EMI & comparison', icon: '🚗' },
-  { name: 'Education Loan Calculator', path: '/loan-tools/education-loan-calculator', description: 'Education loan planning', icon: '🎓' },
-  { name: 'Loan Comparison', path: '/loan-tools/loan-comparison-calculator', description: 'Compare different loan offers', icon: '⚖️' },
+  { name: 'Home Loan Calculator', path: '/tools/home-loan-calculator/', description: 'Home loan EMI & eligibility', icon: '🏠' },
+  { name: 'Personal Loan Calculator', path: '/calculators/personal-loan-calculator/', description: 'Personal loan EMI calculator', icon: '👤' },
+  { name: 'Car Loan Calculator', path: '/calculators/car-loan-calculator/', description: 'Car loan EMI & comparison', icon: '🚗' },
+  { name: 'Education Loan Calculator', path: '/calculators/education-loan-calculator/', description: 'Education loan planning', icon: '🎓' },
+  { name: 'Loan Comparison', path: '/calculators/loan-comparison-calculator/', description: 'Compare different loan offers', icon: '⚖️' },
   { name: 'Prepayment Calculator', path: '/loan-tools/prepayment-calculator', description: 'Loan prepayment savings', icon: '📉' },
-  { name: 'Gold Loan EMI', path: '/loan-tools/gold-loan-emi-calculator', description: 'Gold loan EMI calculator', icon: '🥇' },
+  { name: 'Gold Loan EMI', path: '/calculators/gold-loan-emi-calculator/', description: 'Gold loan EMI calculator', icon: '🥇' },
 ];
 
 const allTools = LOAN_TOOLS.filter((v,i,a)=>a.findIndex((t: any)=>(t.name === v.name))===i);

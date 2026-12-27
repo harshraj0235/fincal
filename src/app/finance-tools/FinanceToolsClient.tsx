@@ -155,7 +155,7 @@ const FinanceTools: React.FC = () => {
       description: 'Compare direct vs regular mutual fund plans and their impact',
       icon: <BarChart3 className="h-6 w-6" />,
       category: 'Mutual Fund Tools',
-      path: '/finance-tools/mutual-fund-comparison-tool',
+      path: '/finance-tools/etfvs-mutual-fund-comparison/',
       isPopular: true,
       color: 'from-indigo-500 to-indigo-600',
       keywords: ['direct vs regular', 'mutual fund comparison', 'expense ratio impact'],
@@ -357,7 +357,7 @@ const FinanceTools: React.FC = () => {
       description: 'Analyze 5-year CAGR vs volatility for investment decisions',
       icon: <BarChart3 className="h-6 w-6" />,
       category: 'Investment Analysis',
-      path: '/finance-tools/5y-cagr-vs-volatility-analyzer',
+      path: '/finance-tools/five-ycagrvs-volatility-analyzer/',
       color: 'from-red-500 to-red-600',
       keywords: ['5Y CAGR', 'volatility analysis', 'risk return analysis'],
       seoDescription: 'Analyze 5-year CAGR vs volatility for investment decisions.'
@@ -415,7 +415,7 @@ const FinanceTools: React.FC = () => {
       description: 'Compare 10-year returns from gold vs equity investments',
       icon: <BarChart3 className="h-6 w-6" />,
       category: 'Advanced Investment',
-      path: '/finance-tools/gold-vs-equity-10-year-return-comparator',
+      path: '/finance-tools/gold-vs-equity-ten-year-return-comparator/',
       color: 'from-yellow-500 to-yellow-600',
       keywords: ['gold vs equity', '10 year returns', 'investment comparison'],
       seoDescription: 'Compare 10-year returns from gold vs equity investments.'

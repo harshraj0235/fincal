@@ -247,7 +247,7 @@ const TermsOfService: React.FC = () => {
               <div>Website: <strong>moneycal.in</strong></div>
             </div>
             <motion.a
-              href="/contact"
+              href="/contact-us/"
               whileHover={{ scale: 1.05 }}
               className="inline-block px-8 py-4 bg-white text-purple-600 rounded-full font-bold hover:shadow-2xl transition-all"
             >

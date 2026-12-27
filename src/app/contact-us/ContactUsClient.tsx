@@ -224,7 +224,7 @@ const ContactUs: React.FC = () => {
                     <h4 className="font-bold text-gray-900">Help Center</h4>
                     <p className="text-sm text-gray-600">Find answers to common questions</p>
                   </a>
-                  <a href="/about" className="block p-4 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors">
+                  <a href="/about-us/" className="block p-4 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors">
                     <h4 className="font-bold text-gray-900">About Us</h4>
                     <p className="text-sm text-gray-600">Learn more about MoneyCal</p>
                   </a>

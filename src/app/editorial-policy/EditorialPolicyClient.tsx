@@ -306,7 +306,7 @@ const EditorialPolicy: React.FC = () => {
                 editorial@moneycal.in
               </a>
               <a
-                href="/contact"
+                href="/contact-us/"
                 className="px-6 py-3 bg-white/20 backdrop-blur-sm text-white rounded-xl font-bold hover:bg-white/30 transition-all"
               >
                 Contact Us
