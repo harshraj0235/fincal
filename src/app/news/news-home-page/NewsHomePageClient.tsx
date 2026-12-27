@@ -453,11 +453,11 @@ const NewsHomePage: React.FC = () => {
               </h2>
               <div className="space-y-6">
                 <p className="text-slate-600 font-medium leading-relaxed">
-                  MoneyCal articles are reviewed by our team of financial enthusiasts and experts to ensure clarity, accuracy, and depth.
+                  MoneyCal articles are written and reviewed by Harsh Raj, founder-editor of MoneyCal, and checked against official sources for clarity and accuracy.
                 </p>
                 <div className="flex flex-wrap gap-4 pt-4 border-t border-slate-50">
                   <Link href="/editorial-policy" className="text-xs font-black text-slate-400 uppercase tracking-widest hover:text-blue-600 transition-colors italic border-b border-transparent hover:border-blue-600">Editorial Policy</Link>
-                  <Link href="/about-us" className="text-xs font-black text-slate-400 uppercase tracking-widest hover:text-blue-600 transition-colors italic border-b border-transparent hover:border-blue-600">Our Experts</Link>
+                  <Link href="/about-us" className="text-xs font-black text-slate-400 uppercase tracking-widest hover:text-blue-600 transition-colors italic border-b border-transparent hover:border-blue-600">About MoneyCal</Link>
                 </div>
               </div>
             </div>

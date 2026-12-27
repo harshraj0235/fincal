@@ -158,12 +158,10 @@ export const GovernmentSchemes: React.FC = () => {
     fetchData();
   }, []);
 
-  const reviewedDate = '2026-06-30';
-  const editorialTeam = teamProfiles.length > 0
-    ? teamProfiles.slice(0, 3).map(({ id, name, role }) => ({ id, name, role }))
-    : [
-      { id: 'editorial-desk', name: 'MoneyCal Editorial Desk', role: 'Content Review' }
-    ];
+  const reviewedDate = '27 December 2026';
+  const editorialTeam = teamProfiles
+    .filter((profile) => profile.id === 'harsh-raj')
+    .map(({ id, name, role }) => ({ id, name, role }));
 
   useEffect(() => {
     if (categoryFromUrl && categories.some(c => c.name === categoryFromUrl)) {
@@ -774,7 +772,7 @@ export const GovernmentSchemes: React.FC = () => {
                   Editorial Desk
                 </h2>
                 <p className="text-sm text-slate-600">
-                  Scheme coverage reviewed by the MoneyCal editorial team. Last reviewed: {reviewedDate}.
+                  Scheme coverage reviewed by Harsh Raj, founder-editor of MoneyCal, against official sources. Last reviewed: {reviewedDate}.
                 </p>
                 <div className="mt-3 flex flex-wrap gap-3 text-sm">
                   <Link href="/editorial-policy" className="text-blue-600 hover:text-blue-800 font-medium transition-colors">Editorial policy</Link>
@@ -784,10 +782,10 @@ export const GovernmentSchemes: React.FC = () => {
               </div>
               <div className="flex flex-wrap gap-3">
                 {editorialTeam.map((member) => (
-                  <div key={member.id} className="bg-slate-50 border border-slate-200 rounded-xl px-4 py-3">
+                  <Link key={member.id} href="/author/harsh-raj/" className="bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 hover:border-blue-300 transition-colors">
                     <p className="text-sm font-semibold text-slate-900">{member.name}</p>
                     <p className="text-xs text-slate-500">{member.role}</p>
-                  </div>
+                  </Link>
                 ))}
               </div>
             </div>
