@@ -32,7 +32,8 @@ import {
   DollarSign,
   Building,
   Sun,
-  Moon
+  Moon,
+  MessageCircle
 } from 'lucide-react';
 import { SearchBar } from './SearchBar';
 import { LanguageSwitcher } from './LanguageSwitcher';
@@ -182,7 +183,7 @@ export const Header: React.FC<HeaderProps> = () => {
         }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 gap-6">
+        <div className="flex items-center justify-between h-16 gap-2 sm:gap-6">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2 flex-shrink-0" aria-label="MoneyCal.in Home">
             <img src="/logo.svg" alt="MoneyCal logo" width={36} height={36} className="w-9 h-9 rounded-xl shadow-sm" />
@@ -260,6 +261,18 @@ export const Header: React.FC<HeaderProps> = () => {
 
           {/* Right Side */}
           <div className="flex items-center space-x-2 flex-shrink-0">
+            <a
+              href="https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="MoneyCal WhatsApp Channel join karo"
+              className="flex items-center gap-1.5 rounded-full bg-[#25D366] px-3 py-2 text-sm font-black text-slate-950 shadow-sm transition hover:bg-[#1ebe5b] sm:px-4"
+            >
+              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              <span className="hidden min-[420px]:inline">WhatsApp</span>
+              <span>Join</span>
+            </a>
+
             <button
               onClick={() => setIsDarkMode(!isDarkMode)}
               className="p-2 text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400 transition-colors rounded-full hover:bg-gray-50 dark:hover:bg-gray-800"
