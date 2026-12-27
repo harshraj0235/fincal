@@ -21,7 +21,7 @@ export function buildPagesRedirects() {
     } else if (/[:*]/.test(r.source)) {
       patterns.push([slash(r.source), r.destination.includes('*') || r.destination.includes(':') ? r.destination : slash(r.destination)]);
     } else {
-      exact.push([slash(r.source), slash(r.destination)]);
+      exact.push([slash(r.source), slash(r.destination), r.slashOnly]);
     }
   }
   const seen = new Set();
@@ -29,7 +29,10 @@ export function buildPagesRedirects() {
   for (const [s, d] of exact) if (!seen.has(s)) { seen.add(s); lines.push(`${s} ${d} 301`); }
   // Cloudflare matches a source only as written, so /old/ does not catch /old (Google has many old URLs without the
   // slash). Add the slashless form of every exact rule; /hi/* already catches the Hindi ones with or without it.
-  for (const [s, d] of exact) {
+  for (const [s, d, slashOnly] of exact) {
+    // slashOnly rules (pruned programmatic variants, canonical URL had the
+    // slash) skip the bare form to stay under Cloudflare's 2,000 static cap.
+    if (slashOnly) continue;
     const bare = s.replace(/\/$/, '');
     if (!bare || s.startsWith('/hi/') || seen.has(bare)) continue;
     seen.add(bare);
