@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     return { title: 'Not Found' };
   }
 
-  const title = calculator.seoTitle || calculator.hinglishTitle || `${calculator.name} India - Free Online Calculator`;
+  const title = (calculator.seoTitle || calculator.hinglishTitle || `${calculator.name} India - Free Online Calculator`).replace(/\s*\|\s*MoneyCal(\.in)?\s*$/i, '');
   const description = calculator.description;
   const keywords = calculator.keywords?.join(', ');
   // Topic thumbnail (1200x675) when the tool ships one in public/images/calculators/.
@@ -76,7 +76,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
       description,
       url: `https://moneycal.in/calculators/${resolvedParams.id}/`,
       siteName: 'MoneyCal India',
-      locale: 'en_IN',
+      locale: 'hi_IN',
       type: 'website',
       images,
     },

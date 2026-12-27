@@ -56,7 +56,7 @@ export default function CalculatorsHubClient() {
     return calculatorCategories.flatMap((cat) =>
       cat.calculators
         .filter((calc) => {
-          if (seen.has(calc.id)) return false;
+          if (seen.has(calc.id) || calc.id === 'take-home-salary-calculator') return false; // 301 -> ctc-calculator, don't link redirected URL
           seen.add(calc.id);
           return true;
         })

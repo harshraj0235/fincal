@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import ClientComponent from './SchemesFinderClient';
 
 export const metadata: Metadata = {
-  title: 'Mere Liye Sarkari Yojana Kaunsi Hai? Schemes Finder | MoneyCal',
+  title: 'Mere Liye Sarkari Yojana Kaunsi Hai? Schemes Finder',
   description: 'Umar, kaam, aay aur parivaar ke hisaab se apne liye sahi sarkari yojana dhundho — PM-Kisan, Ayushman Bharat, Sukanya Samriddhi, Atal Pension aur aur bhi, official apply link ke saath.',
   alternates: { canonical: 'https://moneycal.in/schemes-finder/' },
   keywords: 'sarkari yojana finder, mere liye yojana, government scheme eligibility check, PM Kisan Ayushman Sukanya',

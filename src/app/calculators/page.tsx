@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     canonical: 'https://moneycal.in/calculators/'
   },
   openGraph: {
-    title: 'Finance Calculators — EMI, SIP, Tax, Salary, PPF | MoneyCal',
+    title: 'Finance Calculators — EMI, SIP, Tax, Salary, PPF',
     description: '160+ free finance calculators ek hi jagah. Search karein, turant hisaab payein.',
     url: 'https://moneycal.in/calculators/',
     siteName: 'MoneyCal',

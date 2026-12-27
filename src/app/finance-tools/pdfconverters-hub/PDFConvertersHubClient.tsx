@@ -885,7 +885,7 @@ const PDFConvertersHub: React.FC = () => {
             <section className="bg-indigo-600 rounded-[3rem] p-12 md:p-20 text-center text-white relative overflow-hidden">
               <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
               <div className="relative z-10 max-w-3xl mx-auto">
-                <h2 className="text-3xl md:text-5xl font-extrabold mb-8 tracking-tight italic uppercase">Join 1M+ Secure Users</h2>
+                <h2 className="text-3xl md:text-5xl font-extrabold mb-8 tracking-tight italic uppercase">Free PDF Tools — Bina Login</h2>
                 <p className="text-lg md:text-xl text-indigo-100 mb-12 font-medium opacity-90 leading-relaxed">
                   Stop gambling with your financial privacy. Experience the world's safest PDF conversion suite and take control of your data today.
                 </p>

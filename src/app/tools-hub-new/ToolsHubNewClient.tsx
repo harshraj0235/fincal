@@ -154,8 +154,8 @@ const ToolsHubNew: React.FC = () => {
                 <div className="text-gray-600">Financial Tools</div>
               </div>
               <div>
-                <div className="text-4xl font-bold text-primary-600 mb-2">1M+</div>
-                <div className="text-gray-600">Users Served</div>
+                <div className="text-4xl font-bold text-primary-600 mb-2">Hindi</div>
+                <div className="text-gray-600">Aasan Bhasha</div>
               </div>
               <div>
                 <div className="text-4xl font-bold text-primary-600 mb-2">100%</div>

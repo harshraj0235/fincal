@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { governmentSchemes, schemeCategories } from '@/data/governmentSchemesData';
 
 export const metadata: Metadata = {
-  title: 'Sarkari Yojana 2026 — Govt Schemes, Eligibility, Apply Kaise Karein | MoneyCal',
+  title: 'Sarkari Yojana 2026 — Govt Schemes, Eligibility, Apply Kaise Karein',
   description: 'PM-Kisan, Ayushman Bharat, Sukanya Samriddhi, Ladli Behna aur sabhi badi sarkari yojanaon ki jaankari Hindi me — eligibility, benefits, documents aur official apply link ke saath.',
   alternates: { canonical: 'https://moneycal.in/schemes/' },
   keywords: 'sarkari yojana, government schemes 2026, PM Kisan, Ayushman Bharat, सरकारी योजना, yojana eligibility, sarkari yojana apply kaise karein',

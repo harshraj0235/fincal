@@ -12,8 +12,8 @@ import {
 import { Metadata } from 'next';
 import { guides } from '@/data/guides';
 
-const PAGE_TITLE = 'MoneyCal — Free SIP Calculator, EMI Calculator, Income Tax Calculator FY 2026-27 | 200+ Financial Tools';
-const PAGE_DESCRIPTION = 'Free financial calculators for India: SIP calculator, EMI calculator, income tax calculator (FY 2026-27), gold rate today, IPO GMP, mutual fund returns, PPF, NPS, FD calculator & 200+ tools. Free forever, no login required.';
+const PAGE_TITLE = 'SIP, EMI, Income Tax Calculator FY 2026-27 — Free';
+const PAGE_DESCRIPTION = 'SIP, EMI, income tax, PPF, NPS, FD, GST — 160+ free calculators bina login. Roz Hindi finance khabar, sarkari naukri, yojana aur sone ke bhav.';
 const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2026-27, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2026, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2026, financial literacy India, AI financial assistant, sarkari naukri, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
 
 export const metadata: Metadata = {
@@ -24,11 +24,11 @@ export const metadata: Metadata = {
 };
 
 const FAQ_ITEMS = [
-  { question: 'MoneyCal क्या है?', answer: 'MoneyCal भारत के लिए एक free financial calculator platform है। यहाँ 200+ calculators (SIP, EMI, Income Tax, PPF, NPS, FD, etc.), daily Hindi finance guides, sarkari jobs, government schemes और AI assistant — सब कुछ एक ही जगह मिलता है। पूरी तरह free, no login required।' },
+  { question: 'MoneyCal क्या है?', answer: 'MoneyCal भारत के लिए एक free financial calculator platform है। यहाँ 160+ calculators (SIP, EMI, Income Tax, PPF, NPS, FD, etc.), daily Hindi finance guides, sarkari jobs, government schemes और AI assistant — सब कुछ एक ही जगह मिलता है। पूरी तरह free, no login required।' },
   { question: 'SIP Calculator कैसे use करें?', answer: 'Monthly investment amount, expected return rate और investment period डालें। Calculator total invested amount, estimated returns और final corpus दिखाएगा। Step-up SIP option भी available है।' },
   { question: 'EMI Calculator से Home Loan की EMI कैसे calculate करें?', answer: 'Loan Amount, Interest Rate (annual) और Loan Tenure enter करें। Calculator instantly monthly EMI, total interest payable और total payment दिखाएगा। Home, Car, Personal — किसी भी loan के लिए काम करता है।' },
   { question: 'Income Tax Calculator 2026-27 कैसे काम करता है?', answer: 'Annual salary, HRA, other income और deductions enter करें। Calculator Old vs New Tax Regime दोनों compare करके बताएगा कौन सा regime बेहतर है। FY 2026-27 slabs के according updated है।' },
-  { question: 'क्या MoneyCal पूरी तरह free है?', answer: 'हाँ, MoneyCal 100% free है! सभी 200+ calculators, guides, jobs, schemes और AI assistant बिना registration या payment के use कर सकते हैं।' },
+  { question: 'क्या MoneyCal पूरी तरह free है?', answer: 'हाँ, MoneyCal 100% free है! सभी 160+ calculators, guides, jobs और schemes बिना registration या payment के use कर सकते हैं।' },
   { question: 'Gold Rate Today कैसे check करें?', answer: 'Gold Rate page पर 22K और 24K rates, major cities के rates, historical charts और gold investment calculator मिलेगा। Silver rates भी available हैं।' },
   { question: 'Sarkari Jobs की जानकारी कहाँ मिलेगी?', answer: 'MoneyCal Jobs section में SSC, Banking, Railway, UPSC जैसी भर्तियों की eligibility, last date, salary और official apply link मिलेगा — salary calculator के साथ।' },
   { question: 'Government Schemes 2026 की जानकारी कहाँ मिलेगी?', answer: 'Schemes section में PM Kisan, Ayushman Bharat, Sukanya Samriddhi, Atal Pension, Mudra Loan समेत 50+ schemes की eligibility, application process और benefits मिलेंगे।' },
@@ -50,7 +50,7 @@ const POPULAR_CALCULATORS = [
 ];
 
 const SECTIONS = [
-  { name: 'Calculators', hindi: 'हिसाब-किताब', desc: 'SIP, EMI, tax, PPF, salary — 200+ free tools, seconds में जवाब', href: '/calculators/', icon: Calculator, accent: 'bg-blue-700' },
+  { name: 'Calculators', hindi: 'हिसाब-किताब', desc: 'SIP, EMI, tax, PPF, salary — 160+ free tools, seconds में जवाब', href: '/calculators/', icon: Calculator, accent: 'bg-blue-700' },
   { name: 'Guides', hindi: 'पैसा ख़बर', desc: 'रोज़ Hindi finance news — sources के साथ, बिना jargon', href: '/guides/', icon: Newspaper, accent: 'bg-blue-600' },
   { name: 'Sarkari Jobs', hindi: 'नौकरी', desc: 'SSC, Banking, Railway भर्तियाँ + salary calculator', href: '/jobs/', icon: Briefcase, accent: 'bg-emerald-700' },
   { name: 'Schemes', hindi: 'सरकारी योजना', desc: 'PM-Kisan, Ayushman, Ladli Behna — eligibility check', href: '/schemes/', icon: ScrollText, accent: 'bg-amber-600' },
@@ -88,7 +88,7 @@ const ORG_SCHEMA = {
   url: 'https://moneycal.in',
   logo: 'https://moneycal.in/apple-icon',
   description: 'Free financial calculators, Hindi finance news, sarkari jobs and schemes for India',
-  sameAs: ['https://t.me/moneycalx'],
+  sameAs: ['https://t.me/moneycalx','https://x.com/moneycalindia','https://www.youtube.com/@moneycalindia','https://in.pinterest.com/moneycalin/','https://moneycal.quora.com/','https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j'],
   contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', url: 'https://moneycal.in/contact-us' },
 };
 
