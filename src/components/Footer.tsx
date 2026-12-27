@@ -93,6 +93,7 @@ export const Footer: React.FC = () => {
         { name: 'Privacy Policy', href: '/privacy-policy' },
         { name: 'Terms of Service', href: '/terms-of-service' },
         { name: 'Editorial Policy', href: '/editorial-policy' },
+        { name: 'Corrections Policy', href: '/corrections-policy' },
         { name: 'Author — Harsh Raj', href: '/author/harsh-raj' },
         { name: 'Disclaimer', href: '/disclaimer' },
         { name: 'Cookie Policy', href: '/cookie-policy' },

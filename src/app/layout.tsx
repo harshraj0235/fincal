@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Geist, Geist_Mono, Noto_Sans_Devanagari } from "next/font/google";
 import "./globals.css";
@@ -14,7 +14,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+export const viewport: Viewport = { themeColor: "#1d4ed8", width: "device-width", initialScale: 1 };
+
 export const metadata: Metadata = {
+  category: "finance",
+  referrer: "origin-when-cross-origin",
   title: {
     default: 'MoneyCal.in - Free Financial Calculators & Tools India',
     template: '%s | MoneyCal.in'

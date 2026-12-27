@@ -45,7 +45,7 @@ const BASE_URL = 'https://moneycal.in';
 
 // Date the tool and hub pages were last reviewed. Update when a tool's formula or content changes,
 // rather than stamping every URL with the build time (Google ignores lastmod that always changes).
-const SITE_REVIEWED = new Date('2026-12-25');
+const SITE_REVIEWED = new Date('2026-12-27');
 
 /** Absolute URL with the trailing slash that next.config (trailingSlash: true) serves. */
 function abs(path: string): string {
@@ -74,7 +74,7 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
   [
     '', '/calculators', '/tools', '/finance-tools', '/tax-tools', '/gst-tools', '/loan-tools', '/bank-tools',
     '/insurance-tools', '/gold-tools', '/ipo', '/gold-rate', '/silver-rate', '/learn',
-    '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/about-us', '/contact-us', '/editorial-policy', '/disclaimer', '/author/harsh-raj', '/privacy-policy', '/terms-of-service', '/cookie-policy', '/contact-us',
+    '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/about-us', '/contact-us', '/editorial-policy', '/corrections-policy', '/disclaimer', '/author/harsh-raj', '/privacy-policy', '/terms-of-service', '/cookie-policy', '/contact-us',
   ].forEach((p) => add(p, SITE_REVIEWED, 'daily', p === '' ? 1 : 0.8));
 
   // Calculators and tools
