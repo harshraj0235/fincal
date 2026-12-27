@@ -72,3 +72,11 @@
 | 2026-12-26T23:05:12.000Z | /guides/sebi-sme-ipo-new-framework-profit-3-crore-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-26T23:05:12.000Z | /guides/cash-cheque-rules-1-january-2027-viral-claim-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-26T23:05:12.000Z | /guides/itr-helpline-24x7-28-31-december-ais-check-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T03:49:12.000Z | /guides/stock-market-nifty-sensex-final-week-2026-expiry-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T03:49:12.000Z | /guides/petrol-diesel-price-27-december-2026-nayara-cut-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T03:49:12.000Z | /guides/bank-holiday-january-2027-state-wise-list-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T03:49:12.000Z | /guides/sagar-defence-ipo-allotment-28-december-listing-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T03:49:12.000Z | /guides/stock-dividend-ex-date-can-fin-ioc-29-30-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T03:49:12.000Z | /guides/india-forex-reserves-700-billion-rbi-gold-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T03:49:12.000Z | /guides/idbi-bank-fairfax-sale-52878-crore-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T03:49:12.000Z | /guides/rbi-ombudsman-complaint-digital-payment-credit-card-hindi-guide/ | Harsh Raj | editor-approval | pass |
