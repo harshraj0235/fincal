@@ -9,5 +9,5 @@ export async function generateStaticParams() {
 }
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  return renderDiscoverImage(slug, 'Sarkari Naukri');
+  return renderDiscoverImage(slug, 'Sarkari Naukri', jobs.find((j: any) => j.slug === slug)?.title);
 }

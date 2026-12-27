@@ -10,5 +10,5 @@ export async function generateStaticParams() {
 }
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  return renderDiscoverImage(slug, 'Sarkari Yojana');
+  return renderDiscoverImage(slug, 'Sarkari Yojana', governmentSchemes.find((s: any) => s.slug === slug)?.title || governmentSchemes.find((s: any) => s.slug === slug)?.name);
 }
