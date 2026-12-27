@@ -27,3 +27,6 @@
 /apple-icon
   Content-Type: image/png
   Cache-Control: public, max-age=86400
+/calculators/*/opengraph-image
+  Content-Type: image/png
+  Cache-Control: public, max-age=86400
