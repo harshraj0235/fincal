@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     keywords: guide.primary_keyword ? [guide.primary_keyword] : undefined,
     alternates: { canonical: url },
     openGraph: {
-      title: guide.title,
+      title: guide.og_title || guide.title,
       description: guide.meta_description,
       url,
       type: 'article',
@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: 'summary_large_image',
-      title: guide.title,
+      title: guide.og_title || guide.title,
       description: guide.meta_description,
       images: [{ url: image, alt: imageAlt }],
     },
@@ -119,6 +119,17 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <div className="guide-body mt-8 space-y-4 leading-relaxed [&_a]:text-blue-700 [&_a]:underline [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_li]:ml-6 [&_ol]:list-decimal [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:bg-slate-100 [&_th]:p-2 [&_ul]:list-disc">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{guide.body_markdown}</ReactMarkdown>
       </div>
+      <section className="mt-12">
+        <h2 className="text-2xl font-semibold text-slate-900">आम सवाल</h2>
+        <div className="mt-4 space-y-3">
+          {faqs.map((f) => (
+            <details key={f.q} className="rounded-2xl border bg-white p-4">
+              <summary className="cursor-pointer font-semibold text-slate-900">{f.q}</summary>
+              <p className="mt-2 text-slate-700">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
       <section className="mt-12 rounded-2xl bg-slate-50 p-5">
         <h2 className="font-semibold">Related calculators — apne numbers khud check karo</h2>
         <ul className="mt-3 grid gap-2 text-sm sm:grid-cols-3">
@@ -129,9 +140,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <p className="mt-3 text-sm"><Link className="text-blue-700 underline" href="/calculators/">All calculators</Link> · <Link className="text-blue-700 underline" href="/guides/">Sab guides</Link> · <Link className="text-blue-700 underline" href="/about-us/">About MoneyCal</Link></p>
       </section>
       <section className="mt-12">
-        <h2 className="text-2xl font-semibold text-slate-900">ताज़ा finance ख़बरें — और पढ़ें</h2>
+        <h2 className="text-2xl font-semibold text-slate-900">इस topic पर और पढ़ें — संबंधित guides</h2>
         <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-          {[...guides].sort((a,b)=>+new Date(b.published_at)-+new Date(a.published_at)).filter((g) => g.slug !== guide.slug).slice(0, 4).map((g) => (
+          {[...guides].filter((g) => g.slug !== guide.slug).map((g)=>({g,score:g.slug.split('-').filter(t=>t.length>3 && guide.slug.includes(t)).length})).sort((a,b)=>b.score-a.score || +new Date(b.g.published_at)-+new Date(a.g.published_at)).slice(0,4).map(({g}) => (
             <li key={g.slug}><Link href={`/guides/${g.slug}/`} className="block rounded-2xl border bg-white p-4 hover:shadow">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={`https://moneycal.in/guides/${g.slug}/opengraph-image`} alt={g.image_alt || g.title} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full rounded-xl object-cover" />
