@@ -62,11 +62,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const description = calculator.description;
   const keywords = calculator.keywords?.join(', ');
   // Topic thumbnail (1200x675) when the tool ships one in public/images/calculators/.
-  const fs = await import('fs');
-  const path = await import('path');
-  const thumb = `/images/calculators/${resolvedParams.id}.svg`;
-  const hasThumb = fs.existsSync(path.join(process.cwd(), 'public', thumb));
-  const images = hasThumb ? [{ url: `https://moneycal.in${thumb}`, width: 1200, height: 675, alt: calculator.hinglishTitle || calculator.name }] : undefined;
+  const images = [{ url: `https://moneycal.in/calculators/${resolvedParams.id}/opengraph-image`, width: 1200, height: 675, alt: calculator.hinglishTitle || calculator.name }];
 
   return {
     title,

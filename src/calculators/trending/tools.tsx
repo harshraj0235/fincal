@@ -413,3 +413,371 @@ export const ItrLateFee234fCalculator = () => <GenericTool config={itr234f} />;
 export const HomeLoanPrepaymentVsSipCalculator = () => <GenericTool config={prepayVsSip} />;
 export const PmSuryaGharSubsidyCalculator = () => <GenericTool config={suryaGhar} />;
 export const EducationLoanTax80eCalculator = () => <GenericTool config={edu80e} />;
+
+
+// ---- 27 Dec 2026 trending tools (rules checked 27 Dec 2026; estimates only) ----
+const labourGratuity: ToolConfig = {
+  accent: '#15803d',
+  fields: [
+    { key: 'wage', label: 'मासिक वेतन (Basic+DA, नए कोड में कुल वेतन का कम से कम 50%)', min: 10000, max: 500000, step: 1000, default: 60000, suffix: '₹' },
+    { key: 'years', label: 'सेवा वर्ष', min: 1, max: 40, step: 1, default: 7, suffix: 'वर्ष' },
+    { key: 'type', label: 'कर्मचारी प्रकार', min: 0, max: 1, step: 1, default: 0, type: 'select', options: [
+      { label: 'स्थायी कर्मचारी (5 वर्ष बाद पात्र)', value: 0 },
+      { label: 'Fixed-term अनुबंध (1 वर्ष से pro-rata)', value: 1 },
+    ] },
+  ],
+  compute: (v) => {
+    const eligible = v.type === 1 ? v.years >= 1 : v.years >= 5;
+    const amount = (15 / 26) * v.wage * v.years;
+    return {
+      stats: [
+        { label: 'अनुमानित ग्रेच्युटी', value: eligible ? inr(amount) : 'अभी पात्र नहीं', tone: '#15803d' },
+        { label: 'प्रति वर्ष ग्रेच्युटी', value: inr((15 / 26) * v.wage) },
+        { label: 'Tax-free सीमा (private)', value: inr(Math.min(amount, 2000000)) },
+        { label: 'Taxable हिस्सा (₹20 लाख से ऊपर)', value: inr(Math.max(0, amount - 2000000)) },
+        { label: 'पात्रता', value: eligible ? 'पात्र' : (v.type === 1 ? '1 वर्ष पूरे करें' : '5 वर्ष पूरे करें') },
+      ],
+      note: 'फॉर्मूला: (15/26) × अंतिम वेतन (Basic+DA) × सेवा वर्ष। 21 Nov 2025 से लागू नए लेबर कोड में fixed-term कर्मचारियों को 1 वर्ष से pro-rata ग्रेच्युटी मिलती है; स्थायी कर्मचारियों के लिए 5 वर्ष का नियम जारी है। वेतन की परिभाषा में allowances कुल CTC के 50% से ज्यादा नहीं हो सकते, जिससे Basic बढ़ने पर ग्रेच्युटी भी बढ़ती है। अंतिम राशि कंपनी/राज्य नियमों से तय होगी।',
+    };
+  },
+  explainer: { heading: 'नए लेबर कोड में क्या बदला?', paragraphs: [
+    'सबसे बड़ा बदलाव fixed-term कर्मचारियों के लिए है — अब 1 साल के अनुबंध पर भी pro-rata ग्रेच्युटी मिलेगी, पहले 5 साल पूरे करना जरूरी था। स्थायी कर्मचारियों के लिए 5 साल का नियम नहीं बदला है।',
+    'दूसरा बदलाव वेतन की परिभाषा है: Basic+DA कुल वेतन का कम से कम 50% होगा। जिनकी CTC में allowances ज्यादा थे, उनका Basic बढ़ेगा और ग्रेच्युटी व PF दोनों का आधार बढ़ जाएगा — ऊपर अपना वेतन डालकर असर देखें।',
+  ] },
+  compare: [
+    { label: 'Gratuity Calculator', href: '/calculators/gratuity-calculator/' },
+    { label: 'EPF Calculator', href: '/calculators/epf-calculator/' },
+    { label: 'EPF/EPS Pension Guide (Learn)', href: '/learn/epf-eps-pension-complete-guide-hindi-2026/' },
+  ],
+};
+
+const propertyLtcg: ToolConfig = {
+  accent: '#b45309',
+  fields: [
+    { key: 'sale', label: 'बिक्री मूल्य', min: 500000, max: 200000000, step: 100000, default: 12000000, suffix: '₹' },
+    { key: 'cost', label: 'खरीद लागत', min: 100000, max: 100000000, step: 100000, default: 4000000, suffix: '₹' },
+    { key: 'ciiBuy', label: 'खरीद वर्ष का CII', min: 100, max: 400, step: 1, default: 200, help: 'FY 2026-27 का CII 384 है; खरीद वर्ष का index डालें।' },
+    { key: 'expenses', label: 'बिक्री खर्च (brokerage आदि)', min: 0, max: 2000000, step: 10000, default: 100000, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const gainNew = Math.max(0, v.sale - v.cost - v.expenses);
+    const indexed = (v.cost * 384) / Math.max(1, v.ciiBuy);
+    const gainOld = Math.max(0, v.sale - indexed - v.expenses);
+    const taxNew = gainNew * 0.125, taxOld = gainOld * 0.2;
+    return {
+      stats: [
+        { label: 'नया नियम: 12.5% बिना indexation — tax', value: inr(taxNew), tone: '#b45309' },
+        { label: 'पुराना नियम: 20% indexation के साथ — tax', value: inr(taxOld) },
+        { label: 'Indexed लागत', value: inr(indexed) },
+        { label: 'सस्ता विकल्प', value: taxNew <= taxOld ? '12.5% बिना indexation' : '20% indexation सहित' },
+        { label: 'बचत (सस्ते विकल्प से)', value: inr(Math.abs(taxNew - taxOld)) },
+      ],
+      note: 'दोनों विकल्पों का चुनाव (grandfathering) सिर्फ resident individual/HUF को मिलता है, वह भी 23 जुलाई 2024 से पहले खरीदी property पर; उसके बाद की खरीद पर सिर्फ 12.5% बिना indexation लागू है। ऊपर cess/surcharge शामिल नहीं है। CII FY 2026-27 = 384।',
+    };
+  },
+  explainer: { heading: 'कौन सा विकल्प सस्ता पड़ेगा?', paragraphs: [
+    'जितनी पुरानी खरीद और जितनी ज्यादा महंगाई (indexation), उतना पुराना 20% वाला विकल्प फायदेमंद हो सकता है। हाल की खरीद पर आमतौर पर 12.5% बिना indexation सस्ता पड़ता है क्योंकि दर काफी कम है।',
+    'ऊपर दोनों tax साथ-साथ दिखते हैं — ITR भरते समय वही विकल्प चुनें जो कम tax दे, बशर्ते आप grandfathering के पात्र हों। Section 54/54EC की छूट अलग से लागू हो सकती है।',
+  ] },
+  compare: [
+    { label: 'Capital Gains Tax Calculator', href: '/calculators/capital-gains-tax-calculator/' },
+    { label: 'Income Tax Calculator', href: '/calculators/income-tax-calculator/' },
+    { label: 'Stamp Duty Calculator', href: '/calculators/stamp-duty-calculator/' },
+  ],
+};
+
+const equityTax: ToolConfig = {
+  accent: '#0f766e',
+  fields: [
+    { key: 'gain', label: 'कुल gain (लाभ)', min: 0, max: 50000000, step: 10000, default: 500000, suffix: '₹' },
+    { key: 'type', label: 'Holding अवधि', min: 0, max: 1, step: 1, default: 1, type: 'select', options: [
+      { label: '12 महीने से कम (STCG 20%)', value: 0 },
+      { label: '12 महीने या ज्यादा (LTCG 12.5%)', value: 1 },
+    ] },
+    { key: 'usedExemption', label: 'इस साल पहले से इस्तेमाल LTCG छूट (₹1.25 लाख तक)', min: 0, max: 125000, step: 5000, default: 0, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const exempt = v.type === 1 ? Math.min(v.gain, Math.max(0, 125000 - v.usedExemption)) : 0;
+    const taxable = Math.max(0, v.gain - exempt);
+    const rate = v.type === 1 ? 0.125 : 0.2;
+    const tax = taxable * rate, cess = tax * 0.04;
+    return {
+      stats: [
+        { label: 'कुल tax (4% cess सहित)', value: inr(tax + cess), tone: '#0f766e' },
+        { label: 'Taxable gain', value: inr(taxable) },
+        { label: 'छूट वाला हिस्सा', value: inr(exempt) },
+        { label: 'लागू दर', value: v.type === 1 ? '12.5%' : '20%' },
+        { label: 'Tax के बाद बचा gain', value: inr(v.gain - tax - cess) },
+      ],
+      note: 'Listed equity/equity mutual fund पर STCG 20% और LTCG 12.5% (सालाना ₹1.25 लाख छूट के ऊपर) लागू है; surcharge अलग से लग सकता है। हर साल ₹1.25 लाख तक LTCG book करके (tax harvesting) छूट का फायदा लिया जा सकता है — लेकिन exit load और STT का खर्च भी गिनें।',
+    };
+  },
+  explainer: { heading: '₹1.25 लाख छूट का सही इस्तेमाल', paragraphs: [
+    'LTCG छूट हर वित्तीय वर्ष मिलती है, इसलिए बड़े gain को दो सालों में बांटने से दो बार छूट मिल सकती है। ऊपर "पहले से इस्तेमाल छूट" डालकर देखें कि इस साल कितनी छूट बची है।',
+    'STCG पर कोई छूट नहीं है और दर 20% है — 12 महीने पूरे होने से कुछ दिन पहले बेचना महंगा पड़ सकता है, इसलिए holding अवधि जरूर जांचें।',
+  ] },
+  compare: [
+    { label: 'Capital Gains Calculator', href: '/calculators/capital-gains-tax-calculator/' },
+    { label: 'SIP Calculator', href: '/calculators/sip-calculator/' },
+    { label: 'Mutual Fund Returns Calculator', href: '/calculators/mutual-fund-returns-calculator/' },
+  ],
+};
+
+const gstSlab: ToolConfig = {
+  accent: '#c2410c',
+  fields: [
+    { key: 'price', label: 'पुरानी GST सहित कीमत', min: 100, max: 10000000, step: 100, default: 41300, suffix: '₹' },
+    { key: 'oldRate', label: 'पुराना GST slab', min: 0, max: 4, step: 1, default: 3, type: 'select', options: [
+      { label: '5%', value: 0 }, { label: '12%', value: 1 }, { label: '18%', value: 2 }, { label: '28%', value: 3 }, { label: '28% + cess (लगभग 43%)', value: 4 },
+    ] },
+    { key: 'newRate', label: 'नया GST 2.0 slab', min: 0, max: 3, step: 1, default: 2, type: 'select', options: [
+      { label: 'Nil (0%)', value: 0 }, { label: '5%', value: 1 }, { label: '18%', value: 2 }, { label: '40%', value: 3 },
+    ] },
+  ],
+  compute: (v) => {
+    const oldRates = [5, 12, 18, 28, 43], newRates = [0, 5, 18, 40];
+    const base = v.price / (1 + oldRates[v.oldRate] / 100);
+    const newPrice = base * (1 + newRates[v.newRate] / 100);
+    return {
+      stats: [
+        { label: 'नई कीमत (GST 2.0)', value: inr(newPrice), tone: '#c2410c' },
+        { label: 'बचत / अतिरिक्त', value: (v.price - newPrice >= 0 ? 'बचत ' : 'अतिरिक्त ') + inr(Math.abs(v.price - newPrice)) },
+        { label: 'Base कीमत (GST बिना)', value: inr(base) },
+        { label: 'पुराना GST', value: inr(v.price - base) },
+        { label: 'नया GST', value: inr(newPrice - base) },
+      ],
+      note: '22 सितंबर 2025 से GST के मुख्य slab 5%, 18% और 40% (sin/luxury) हैं; individual health/life insurance premium पर GST Nil है। असली कीमत HSN, मूल्य सीमा और कंपनी के price revision पर निर्भर करती है — बिल पर नया slab जांचें।',
+    };
+  },
+  explainer: { heading: 'GST 2.0 में आपकी बचत कैसे गिनें?', paragraphs: [
+    'पहले पुरानी कीमत से base price निकालें, फिर उस पर नया slab लगाएं — यही हिसाब ऊपर का calculator करता है। AC, cement, छोटी कार जैसी चीजें 28% से 18% पर आईं, इसलिए बड़ी बचत दिखती है।',
+    'ध्यान दें: कुछ चीजें महंगी भी हुई हैं, जैसे ₹2,500 से ऊपर के कपड़े 5% से 18% पर गए। खरीद से पहले बिल में GST दर जरूर देखें।',
+  ] },
+  compare: [
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+    { label: 'GST 2.0 Complete Guide (Learn)', href: '/learn/gst-2-0-complete-guide-hindi-2026/' },
+    { label: 'Car Loan Calculator', href: '/calculators/car-loan-calculator/' },
+  ],
+};
+
+const kccSubvention: ToolConfig = {
+  accent: '#65a30d',
+  fields: [
+    { key: 'loan', label: 'KCC ऋण राशि', min: 10000, max: 1000000, step: 10000, default: 300000, suffix: '₹' },
+    { key: 'months', label: 'ऋण अवधि', min: 1, max: 12, step: 1, default: 12, suffix: 'माह' },
+    { key: 'prompt', label: 'समय पर चुकौती (prompt repayment)', min: 0, max: 1, step: 1, default: 1, type: 'select', options: [
+      { label: 'हां — 3% अतिरिक्त छूट मिलेगी', value: 1 },
+      { label: 'नहीं', value: 0 },
+    ] },
+  ],
+  compute: (v) => {
+    const eligibleAmt = Math.min(v.loan, 300000);
+    const excess = Math.max(0, v.loan - 300000);
+    const effRate = v.prompt === 1 ? 4 : 7;
+    const interestEligible = (eligibleAmt * effRate * v.months) / 1200;
+    const interestExcess = (excess * 9 * v.months) / 1200;
+    const withoutSubvention = (v.loan * 9 * v.months) / 1200;
+    return {
+      stats: [
+        { label: 'कुल ब्याज (subvention के साथ)', value: inr(interestEligible + interestExcess), tone: '#65a30d' },
+        { label: 'प्रभावी दर (₹3 लाख तक)', value: `${effRate}% सालाना` },
+        { label: 'बिना योजना ब्याज (9% मानकर)', value: inr(withoutSubvention) },
+        { label: 'अनुमानित बचत', value: inr(Math.max(0, withoutSubvention - interestEligible - interestExcess)) },
+        { label: 'कुल चुकौती राशि', value: inr(v.loan + interestEligible + interestExcess) },
+      ],
+      note: 'Modified Interest Subvention Scheme में ₹3 लाख तक के crop loan पर बैंक 7% पर देता है और समय पर चुकाने पर 3% अतिरिक्त छूट से प्रभावी दर 4% रह जाती है। Budget 2025-26 में सीमा ₹5 लाख करने की घोषणा हुई, लेकिन RBI के FY2025-26 circular में रियायती दर ₹3 लाख तक दिखी — ₹3 लाख से ऊपर बैंक से पुष्टि करें। ऊपर ₹3 लाख से ऊपर 9% माना गया है।',
+    };
+  },
+  explainer: { heading: '4% ब्याज का फायदा कैसे मिलेगा?', paragraphs: [
+    'शर्त सिर्फ समय पर चुकौती है: देय तारीख तक पूरा ऋण चुकाने पर 3% prompt repayment incentive मिलता है, वरना दर 7% रहती है। देरी होने पर छूट भी जाती है और credit history भी बिगड़ती है।',
+    'KCC में फसल ऋण के साथ पशुपालन/मछली पालन के लिए भी सीमा मिल सकती है। अपनी land holding और scale of finance के हिसाब से बैंक सीमा तय करता है।',
+  ] },
+  compare: [
+    { label: 'Loan Calculator', href: '/calculators/loan-calculator/' },
+    { label: 'EMI Calculator', href: '/calculators/emi-calculator/' },
+    { label: 'PM-Kisan Status Guide', href: '/government-schemes/pm-kisan-status-check-2026-by-aadhaar/' },
+  ],
+};
+
+const senior80ttb: ToolConfig = {
+  accent: '#7c3aed',
+  fields: [
+    { key: 'interest', label: 'सालाना ब्याज आय (FD/RD/बचत खाता)', min: 0, max: 2000000, step: 5000, default: 180000, suffix: '₹' },
+    { key: 'slab', label: 'आपका tax slab (old regime)', min: 0, max: 30, step: 5, default: 20, suffix: '%' },
+  ],
+  compute: (v) => {
+    const deduction = Math.min(v.interest, 50000);
+    return {
+      stats: [
+        { label: '80TTB कटौती', value: inr(deduction), tone: '#7c3aed' },
+        { label: 'अनुमानित tax बचत (cess सहित)', value: inr((deduction * v.slab * 1.04) / 100) },
+        { label: 'Taxable ब्याज आय', value: inr(Math.max(0, v.interest - deduction)) },
+        { label: 'Advance tax', value: 'Business आय न हो तो छूट' },
+      ],
+      note: '60 वर्ष या उससे अधिक उम्र के निवासियों को धारा 80TTB में ब्याज आय पर ₹50,000 तक कटौती मिलती है — सिर्फ old regime में। New regime में यह कटौती नहीं है, इसलिए regime चुनने से पहले दोनों का tax तुलना करें। ₹1 लाख तक बढ़ाने की चर्चा की पुष्टि enacted कानून से नहीं हुई है (27 Dec 2026)।',
+    };
+  },
+  explainer: { heading: 'Senior citizen के लिए regime कैसे चुनें?', paragraphs: [
+    'अगर आपकी ब्याज आय ज्यादा है और 80C/80D जैसी कटौतियां भी हैं, तो old regime फायदेमंद हो सकता है। सिर्फ pension और थोड़ा ब्याज है तो new regime का कम slab अक्सर बेहतर रहता है।',
+    'एक और फायदा: business/profession आय न हो तो senior citizen को advance tax भरने से छूट है — tax सीधे ITR के समय self-assessment से भरा जा सकता है, ब्याज जुर्माने के बिना।',
+  ] },
+  compare: [
+    { label: 'Regime Comparison Calculator', href: '/calculators/income-tax-regime-comparison-calculator/' },
+    { label: 'SCSS Calculator', href: '/calculators/scss-calculator/' },
+    { label: 'Senior Citizen FD Rates', href: '/rates/senior-citizen-fd-rates-december-2026-hindi/' },
+  ],
+};
+
+const health80d: ToolConfig = {
+  accent: '#dc2626',
+  fields: [
+    { key: 'selfPremium', label: 'अपना/परिवार का health premium (सालाना)', min: 0, max: 200000, step: 1000, default: 30000, suffix: '₹' },
+    { key: 'parentsPremium', label: 'माता-पिता का health premium', min: 0, max: 200000, step: 1000, default: 45000, suffix: '₹' },
+    { key: 'parentsSenior', label: 'माता-पिता senior citizen हैं?', min: 0, max: 1, step: 1, default: 1, type: 'select', options: [
+      { label: 'हां — सीमा ₹50,000', value: 1 }, { label: 'नहीं — सीमा ₹25,000', value: 0 },
+    ] },
+    { key: 'slab', label: 'आपका tax slab (old regime)', min: 0, max: 30, step: 5, default: 20, suffix: '%' },
+  ],
+  compute: (v) => {
+    const selfDed = Math.min(v.selfPremium, 25000);
+    const parentsDed = Math.min(v.parentsPremium, v.parentsSenior === 1 ? 50000 : 25000);
+    const total = selfDed + parentsDed;
+    return {
+      stats: [
+        { label: 'कुल 80D कटौती (old regime)', value: inr(total), tone: '#dc2626' },
+        { label: 'अपने premium पर कटौती', value: inr(selfDed) },
+        { label: 'माता-पिता premium पर कटौती', value: inr(parentsDed) },
+        { label: 'अनुमानित tax बचत (cess सहित)', value: inr((total * v.slab * 1.04) / 100) },
+        { label: 'New regime में 80D', value: '₹0 (कटौती नहीं)' },
+      ],
+      note: '80D कटौती सिर्फ old regime में मिलती है: अपने परिवार के लिए ₹25,000 (खुद senior हों तो ₹50,000) और माता-पिता के लिए अलग से ₹25,000/₹50,000। Preventive health check-up पर ₹5,000 इसी सीमा के अंदर शामिल है। GST 2.0 के बाद individual health premium पर GST Nil है, इसलिए premium खुद भी घटा है।',
+    };
+  },
+  explainer: { heading: '80D के लिए old regime चुनें या नहीं?', paragraphs: [
+    'सिर्फ 80D के लिए old regime चुनना तभी फायदेमंद है जब कुल कटौतियां (80C + 80D + HRA आदि) new regime के कम slab का फायदा पार कर जाएं। ऊपर tax बचत देखकर regime comparison calculator से दोनों का कुल tax मिलाएं।',
+    'Premium हमेशा बैंक/online माध्यम से भरें — cash premium पर कटौती नहीं मिलती (health check-up अपवाद है)। माता-पिता का premium आप भरें तभी आपकी कटौती बनेगी।',
+  ] },
+  compare: [
+    { label: 'Section 80D Calculator', href: '/calculators/section-80d-calculator/' },
+    { label: 'Regime Comparison Calculator', href: '/calculators/income-tax-regime-comparison-calculator/' },
+    { label: 'Health Insurance Calculator', href: '/calculators/health-insurance-calculator/' },
+  ],
+};
+
+const endowmentIrr: ToolConfig = {
+  accent: '#0369a1',
+  fields: [
+    { key: 'premium', label: 'सालाना premium', min: 5000, max: 1000000, step: 1000, default: 50000, suffix: '₹' },
+    { key: 'years', label: 'Premium भरने के वर्ष', min: 1, max: 40, step: 1, default: 20, suffix: 'वर्ष' },
+    { key: 'maturity', label: 'Maturity पर मिलने वाली राशि', min: 10000, max: 50000000, step: 10000, default: 1600000, suffix: '₹' },
+    { key: 'maturityYear', label: 'Maturity वर्ष (शुरुआत से)', min: 1, max: 50, step: 1, default: 20, suffix: 'वर्ष' },
+  ],
+  compute: (v) => {
+    const cash = (r: number) => {
+      let npv = 0;
+      for (let t = 0; t < v.years; t++) npv -= v.premium / Math.pow(1 + r, t);
+      npv += v.maturity / Math.pow(1 + r, v.maturityYear);
+      return npv;
+    };
+    let lo = -0.5, hi = 1;
+    for (let i = 0; i < 80; i++) { const mid = (lo + hi) / 2; if (cash(mid) > 0) lo = mid; else hi = mid; }
+    const irr = ((lo + hi) / 2) * 100;
+    const paid = v.premium * v.years;
+    return {
+      stats: [
+        { label: 'Policy का IRR (सालाना return)', value: `${irr.toFixed(2)}%`, tone: '#0369a1' },
+        { label: 'कुल premium भरा', value: inr(paid) },
+        { label: 'Maturity राशि', value: inr(v.maturity) },
+        { label: 'कुल लाभ', value: inr(v.maturity - paid) },
+        { label: 'PPF (7.1%) से तुलना', value: irr >= 7.1 ? 'PPF से बेहतर' : 'PPF से कम' },
+      ],
+      note: 'Endowment/money-back policy का IRR आमतौर पर 4–5.5% रहता है; bonus और final additional bonus guaranteed नहीं होते। IRDAI के Oct 2024 नियमों के बाद 1 वर्ष premium भरने पर भी special surrender value मिल सकती है — surrender से पहले IRR और बचे वर्षों का हिसाब जरूर देखें।',
+    };
+  },
+  explainer: { heading: 'IRR से policy की असली तस्वीर', paragraphs: [
+    'Maturity राशि बड़ी लगती है, लेकिन 20 साल में भरा premium और महंगाई गिनने पर return अक्सर FD/PPF से भी कम निकलता है। IRR वही एक संख्या है जो हर साल के premium को सही समय पर रखकर असली return बताती है।',
+    'Insurance और investment अलग रखें: सुरक्षा के लिए term plan और निवेश के लिए PPF/index fund का संयोजन आमतौर पर endowment से आगे रहता है। पुरानी policy बंद करने से पहले surrender value और tax असर जांचें।',
+  ] },
+  compare: [
+    { label: 'Life Insurance Calculator', href: '/calculators/life-insurance-calculator/' },
+    { label: 'PPF Calculator', href: '/calculators/ppf-calculator/' },
+    { label: 'Term Insurance Calculator', href: '/calculators/term-insurance-calculator/' },
+  ],
+};
+
+const goldLoanLtv: ToolConfig = {
+  accent: '#a16207',
+  fields: [
+    { key: 'grams', label: 'सोने का वजन (22K)', min: 1, max: 1000, step: 1, default: 50, suffix: 'gram' },
+    { key: 'rate', label: 'सोने का भाव (प्रति gram, 22K)', min: 3000, max: 30000, step: 100, default: 11500, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const value = v.grams * v.rate;
+    const tier = (loan: number) => (loan <= 250000 ? 0.85 : loan <= 500000 ? 0.8 : 0.75);
+    let loan = value * 0.75;
+    for (let i = 0; i < 20; i++) loan = value * tier(loan);
+    const ltv = tier(loan);
+    return {
+      stats: [
+        { label: 'अधिकतम gold loan', value: inr(loan), tone: '#a16207' },
+        { label: 'सोने का मूल्य', value: inr(value) },
+        { label: 'लागू LTV', value: `${Math.round(ltv * 100)}%` },
+        { label: 'LTV tier', value: ltv === 0.85 ? '₹2.5 लाख तक — 85%' : ltv === 0.8 ? '₹2.5–5 लाख — 80%' : '₹5 लाख से ऊपर — 75%' },
+      ],
+      note: 'RBI के 6 जून 2025 के directions (1 अप्रैल 2026 तक compliance) के तहत consumption gold loan पर LTV tier हैं: ₹2.5 लाख तक 85%, ₹2.5–5 लाख 80%, उससे ऊपर 75%। बैंक सोने की शुद्धता और हाल के भाव के औसत से मूल्य तय करता है, इसलिए असली राशि थोड़ी अलग हो सकती है।',
+    };
+  },
+  explainer: { heading: 'छोटे loan पर ज्यादा LTV क्यों?', paragraphs: [
+    'नए tiered LTV से छोटे ऋण लेने वालों को सोने के मूल्य का बड़ा हिस्सा मिलता है — ₹2.5 लाख तक 85%। बड़े loan पर 75% की सीमा बैंक और ग्राहक दोनों का जोखिम सीमित रखती है।',
+    'Loan लेते समय ब्याज दर, processing fee और नीलामी की शर्तें जरूर पढ़ें। समय पर ब्याज भरते रहने से सोना सुरक्षित रहता है और credit score भी बनता है।',
+  ] },
+  compare: [
+    { label: 'Gold Loan EMI Calculator', href: '/calculators/gold-loan-emi-calculator/' },
+    { label: 'Aaj ka Gold Rate', href: '/rates/gold-rate-27-december-2026-hindi/' },
+    { label: 'Personal Loan Calculator', href: '/calculators/personal-loan-calculator/' },
+  ],
+};
+
+const rewardPoints: ToolConfig = {
+  accent: '#be185d',
+  fields: [
+    { key: 'points', label: 'Reward points', min: 0, max: 1000000, step: 100, default: 20000 },
+    { key: 'valuePerPoint', label: 'प्रति point मूल्य (₹)', min: 0.05, max: 2, step: 0.05, default: 0.25, suffix: '₹' },
+    { key: 'spend', label: 'Points कमाने के लिए किया खर्च', min: 1000, max: 10000000, step: 1000, default: 400000, suffix: '₹' },
+    { key: 'annualFee', label: 'Card की सालाना fee (GST सहित)', min: 0, max: 50000, step: 100, default: 1180, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const worth = v.points * v.valuePerPoint;
+    const effReturn = v.spend > 0 ? (worth / v.spend) * 100 : 0;
+    const breakEven = effReturn > 0 ? v.annualFee / (effReturn / 100) : 0;
+    return {
+      stats: [
+        { label: 'Points का कुल मूल्य', value: inr(worth), tone: '#be185d' },
+        { label: 'खर्च पर प्रभावी return', value: `${effReturn.toFixed(2)}%` },
+        { label: 'Fee निकालने के लिए जरूरी खर्च', value: breakEven ? inr(breakEven) : '—' },
+        { label: 'Fee के बाद शुद्ध फायदा', value: inr(worth - v.annualFee) },
+      ],
+      note: 'Point का मूल्य redemption तरीके से बदलता है — statement credit पर अक्सर सबसे कम, flight/hotel transfer पर सबसे ज्यादा। बैंक कभी भी point value घटा (devalue) सकता है और points expire भी होते हैं, इसलिए जमा करने के बजाय समय पर इस्तेमाल करें।',
+    };
+  },
+  explainer: { heading: 'Points का असली मूल्य कैसे पहचानें?', paragraphs: [
+    'Card कंपनियां "10x points" जैसे बड़े अंक दिखाती हैं, लेकिन असली सवाल प्रति point रुपया मूल्य है। ऊपर दोनों डालकर प्रभावी return निकालें — 1% से नीचे return वाला card आमतौर पर साधारण cashback card से हार जाता है।',
+    'सालाना fee तभी वसूल है जब rewards का मूल्य fee से साफ ज्यादा हो। Fee waiver की खर्च सीमा पूरी करने के लिए बेवजह खर्च करना उल्टा पड़ता है।',
+  ] },
+  compare: [
+    { label: 'Credit Card EMI Calculator', href: '/calculators/credit-card-emi-calculator/' },
+    { label: 'Credit Card Finder', href: '/calculators/credit-card-finder/' },
+    { label: 'Budget Calculator', href: '/calculators/budget-calculator/' },
+  ],
+};
+
+export const NewLabourCodeGratuityCalculator = () => <GenericTool config={labourGratuity} />;
+export const LtcgPropertyIndexationCalculator = () => <GenericTool config={propertyLtcg} />;
+export const StcgLtcgEquityTaxCalculator = () => <GenericTool config={equityTax} />;
+export const Gst20SlabSavingsCalculator = () => <GenericTool config={gstSlab} />;
+export const KisanCreditCardSubventionCalculator = () => <GenericTool config={kccSubvention} />;
+export const SeniorCitizen80ttbCalculator = () => <GenericTool config={senior80ttb} />;
+export const HealthInsurance80dCalculator = () => <GenericTool config={health80d} />;
+export const EndowmentPolicyIrrCalculator = () => <GenericTool config={endowmentIrr} />;
+export const GoldLoanLtv2026Calculator = () => <GenericTool config={goldLoanLtv} />;
+export const CreditCardRewardPointsCalculator = () => <GenericTool config={rewardPoints} />;

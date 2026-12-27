@@ -143,6 +143,17 @@ const TermInsuranceCalculator = dynamic(() => import('@/calculators/TermInsuranc
 const UpiFailureTroubleshooter = dynamic(() => import('@/calculators/UpiFailureTroubleshooter'));
 const VirtualCardIssuer = dynamic(() => import('@/calculators/VirtualCardIssuer'));
 const XirrTracker = dynamic(() => import('@/calculators/XirrTracker'));
+// 27 Dec 2026 trending tools
+const NewLabourCodeGratuityCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.NewLabourCodeGratuityCalculator));
+const LtcgPropertyIndexationCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.LtcgPropertyIndexationCalculator));
+const StcgLtcgEquityTaxCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.StcgLtcgEquityTaxCalculator));
+const Gst20SlabSavingsCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.Gst20SlabSavingsCalculator));
+const KisanCreditCardSubventionCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.KisanCreditCardSubventionCalculator));
+const SeniorCitizen80ttbCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.SeniorCitizen80ttbCalculator));
+const HealthInsurance80dCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.HealthInsurance80dCalculator));
+const EndowmentPolicyIrrCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.EndowmentPolicyIrrCalculator));
+const GoldLoanLtv2026Calculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldLoanLtv2026Calculator));
+const CreditCardRewardPointsCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.CreditCardRewardPointsCalculator));
 // Dec 2026 trending tools (shared engine, own formulas)
 const Nps80WithdrawalCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.Nps80WithdrawalCalculator));
 const PensionCommutationCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.PensionCommutationCalculator));
@@ -308,6 +319,16 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'home-loan-prepayment-vs-sip-calculator': return <HomeLoanPrepaymentVsSipCalculator />;
       case 'pm-surya-ghar-subsidy-calculator': return <PmSuryaGharSubsidyCalculator />;
       case 'education-loan-tax-80e-calculator': return <EducationLoanTax80eCalculator />;
+      case 'new-labour-code-gratuity-calculator': return <NewLabourCodeGratuityCalculator />;
+      case 'ltcg-property-indexation-calculator': return <LtcgPropertyIndexationCalculator />;
+      case 'stcg-ltcg-equity-tax-calculator': return <StcgLtcgEquityTaxCalculator />;
+      case 'gst-2-0-slab-savings-calculator': return <Gst20SlabSavingsCalculator />;
+      case 'kisan-credit-card-interest-subvention-calculator': return <KisanCreditCardSubventionCalculator />;
+      case 'senior-citizen-tax-saving-80ttb-calculator': return <SeniorCitizen80ttbCalculator />;
+      case 'health-insurance-premium-80d-vs-new-regime-calculator': return <HealthInsurance80dCalculator />;
+      case 'endowment-policy-irr-calculator': return <EndowmentPolicyIrrCalculator />;
+      case 'gold-loan-ltv-2026-calculator': return <GoldLoanLtv2026Calculator />;
+      case 'credit-card-reward-points-value-calculator': return <CreditCardRewardPointsCalculator />;
       default:
         return <div className="p-8 text-center text-red-500 font-bold">Calculator component mapping not found for {calculatorId}</div>;
     }
