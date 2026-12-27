@@ -12,7 +12,7 @@ function getScheme(slug: string) {
   const base: any = governmentSchemes.find((s: any) => s.slug === slug);
   if (!base) return null;
   const upd = schemeGuideUpdates[slug] || {};
-  return { ...base, ...upd, coverImage: `/images/schemes/${slug}.svg` };
+  return { ...base, ...upd, coverImage: `https://moneycal.in/government-schemes/${slug}/opengraph-image` };
 }
 
 export async function generateStaticParams() {
@@ -46,7 +46,7 @@ export default async function GovernmentSchemePostPage({ params }: { params: Pro
   const related = governmentSchemes
     .filter((s: any) => s.slug !== scheme.slug && s.category === scheme.category)
     .slice(0, 3)
-    .map((s: any) => ({ ...s, coverImage: `/images/schemes/${s.slug}.svg` }));
+    .map((s: any) => ({ ...s, coverImage: `https://moneycal.in/government-schemes/${s.slug}/opengraph-image` }));
   const url = `${BASE}/government-schemes/${scheme.slug}/`;
   const faqs = scheme.faqSchema?.length ? scheme.faqSchema : [
     { question: `${clean(scheme.titleHindi || scheme.title)} का लाभ किसे मिलेगा?`, answer: (scheme.eligibility || []).slice(0, 3).join(' ') || 'पात्रता की पूरी जानकारी ऊपर guide में दी गई है, अंतिम पुष्टि official portal पर करें।' },
@@ -54,7 +54,7 @@ export default async function GovernmentSchemePostPage({ params }: { params: Pro
     { question: 'कौन से दस्तावेज़ लगेंगे?', answer: (scheme.documents || []).slice(0, 5).join(', ') || 'Aadhaar और bank details आमतौर पर ज़रूरी होते हैं।' },
   ];
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clean(scheme.titleHindi || scheme.title), description: clean(scheme.excerptHindi || scheme.excerpt || ''), image: [`${url}opengraph-image`], datePublished: scheme.launchDate || scheme.lastUpdated, dateModified: scheme.lastUpdated || '2026-12-25', author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE}/about-us/` }, publisher: { '@type': 'Organization', name: 'MoneyCal India', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/apple-icon` } }, mainEntityOfPage: url, articleSection: scheme.categoryHindi || scheme.category, inLanguage: 'hi-IN' },
+    { '@context': 'https://schema.org', '@type': 'Article', headline: clean(scheme.titleHindi || scheme.title), description: clean(scheme.excerptHindi || scheme.excerpt || ''), image: [`${url}opengraph-image`], datePublished: scheme.launchDate || scheme.lastUpdated, dateModified: scheme.lastUpdated || '2026-12-25', author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] }, publisher: { '@type': 'Organization', name: 'MoneyCal India', url: BASE, logo: { '@type': 'ImageObject', url: `${BASE}/apple-icon` } }, mainEntityOfPage: url, articleSection: scheme.categoryHindi || scheme.category, inLanguage: 'hi-IN' },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f: any) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: BASE + '/' },

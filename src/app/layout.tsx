@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Noto_Sans_Devanagari } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -8,6 +8,7 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
+const notoDevanagari = Noto_Sans_Devanagari({ variable: "--font-devanagari", subsets: ["devanagari"], display: "swap" });
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
@@ -24,12 +25,14 @@ export const metadata: Metadata = {
   alternates: { types: { 'application/rss+xml': 'https://moneycal.in/feed.xml' } },
   openGraph: {
     siteName: 'MoneyCal.in',
-    locale: 'en_IN',
+    locale: 'hi_IN',
     type: 'website',
   },
   manifest: '/manifest.webmanifest',
   icons: {
     icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/apple-icon', type: 'image/png', sizes: '180x180' },
       { url: '/logo.svg', type: 'image/svg+xml' },
     ],
     apple: [{ url: '/apple-icon', sizes: '180x180', type: 'image/png' }],
@@ -57,15 +60,15 @@ import { AutoBreadcrumbs } from "@/components/Breadcrumbs";
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="hi-IN"
+      className={`${geistSans.variable} ${geistMono.variable} ${notoDevanagari.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
         <Script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6815277662449747"
           crossOrigin="anonymous"
-          strategy="beforeInteractive"
+          strategy="lazyOnload"
         />
         <I18nProvider>
           <Header />

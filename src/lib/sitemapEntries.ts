@@ -74,7 +74,7 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
   [
     '', '/calculators', '/tools', '/finance-tools', '/tax-tools', '/gst-tools', '/loan-tools', '/bank-tools',
     '/insurance-tools', '/gold-tools', '/ipo', '/gold-rate', '/silver-rate', '/learn',
-    '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/about-us', '/contact-us', '/editorial-policy', '/disclaimer',
+    '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/about-us', '/contact-us', '/editorial-policy', '/disclaimer', '/author/harsh-raj', '/privacy-policy', '/terms-of-service', '/cookie-policy', '/contact-us',
   ].forEach((p) => add(p, SITE_REVIEWED, 'daily', p === '' ? 1 : 0.8));
 
   // Calculators and tools

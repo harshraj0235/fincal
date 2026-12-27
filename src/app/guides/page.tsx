@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { guides } from '@/data/guides';
 
-const TITLE = 'पैसा ख़बर Hindi में: RBI, Tax, SIP, Bank नियम | MoneyCal Guides';
+const TITLE = 'पैसा ख़बर Hindi में: RBI, Tax, SIP, Bank नियम';
 const DESCRIPTION = 'रोज़ की finance ख़बर simple Hindi में — 1 जनवरी 2027 से bank, UPI, credit card और tax नियम, 31 दिसंबर की आखिरी तारीखें, SIP, PPF, EMI और sarkari yojana guides, official sources और free calculator के साथ।';
 
 export const metadata: Metadata = {

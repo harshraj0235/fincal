@@ -93,6 +93,7 @@ export const Footer: React.FC = () => {
         { name: 'Privacy Policy', href: '/privacy-policy' },
         { name: 'Terms of Service', href: '/terms-of-service' },
         { name: 'Editorial Policy', href: '/editorial-policy' },
+        { name: 'Author — Harsh Raj', href: '/author/harsh-raj' },
         { name: 'Disclaimer', href: '/disclaimer' },
         { name: 'Cookie Policy', href: '/cookie-policy' },
         { name: 'Help Center', href: '/help-center' },
@@ -102,23 +103,19 @@ export const Footer: React.FC = () => {
     }
   ];
 
-  // City-specific SEO links for local search
   const cityLinks = [
-    { name: 'Gold Rate Mumbai', href: '/gold-rate' },
-    { name: 'Gold Rate Delhi', href: '/gold-rate' },
-    { name: 'Gold Rate Bangalore', href: '/gold-rate' },
-    { name: 'Gold Rate Chennai', href: '/gold-rate' },
-    { name: 'Gold Rate Hyderabad', href: '/gold-rate' },
-    { name: 'Stamp Duty Maharashtra', href: '/calculators/stamp-duty-calculator' },
-    { name: 'Stamp Duty Delhi', href: '/calculators/stamp-duty-calculator' },
-    { name: 'SBI Home Loan Rate', href: '/calculators/home-loan-calculator' },
-    { name: 'HDFC Home Loan EMI', href: '/calculators/emi-calculator' },
-    { name: 'ICICI Personal Loan', href: '/calculators/personal-loan-calculator' },
+    { name: 'Gold Rate Today', href: '/gold-rate' },
+    { name: 'Silver Rate Today', href: '/silver-rate' },
+    { name: 'SIP Calculator', href: '/calculators/sip-calculator' },
+    { name: 'EMI Calculator', href: '/calculators/emi-calculator' },
+    { name: 'Income Tax Calculator', href: '/calculators/income-tax-calculator' },
+    { name: 'Sarkari Naukri', href: '/jobs' },
+    { name: 'Sarkari Yojana', href: '/schemes' },
+    { name: 'Daily Finance Khabar', href: '/guides' },
   ];
 
   const socialLinks = [
-    { name: 'Globe / X', icon: Globe, href: 'https://twitter.com/MoneyCalIN' },
-    { name: 'LinkedIn', icon: Globe, href: 'https://linkedin.com/company/moneycal' },
+    { name: 'Telegram', icon: Globe, href: 'https://t.me/moneycalx' },
   ];
 
   const trustBadges = [

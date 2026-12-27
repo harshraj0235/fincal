@@ -88,28 +88,9 @@ export const AutoBreadcrumbs: React.FC = () => {
   // Don't render on home page
   if (crumbs.length === 0) return null;
 
-  // JSON-LD structured data for Google
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    'itemListElement': [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://moneycal.in/' },
-      ...crumbs.map((crumb, i) => ({
-        '@type': 'ListItem',
-        position: i + 2,
-        name: crumb.label,
-        item: `https://moneycal.in${crumb.href}`,
-      })),
-    ],
-  };
 
   return (
     <>
-      {/* JSON-LD for Google */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
 
       {/* Visible breadcrumb bar */}
       <nav className="breadcrumb-bar" aria-label="Breadcrumb">

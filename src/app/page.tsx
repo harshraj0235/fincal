@@ -86,9 +86,9 @@ const ORG_SCHEMA = {
   '@type': 'Organization',
   name: 'MoneyCal',
   url: 'https://moneycal.in',
-  logo: 'https://moneycal.in/logo.svg',
+  logo: 'https://moneycal.in/apple-icon',
   description: 'Free financial calculators, Hindi finance news, sarkari jobs and schemes for India',
-  sameAs: ['https://twitter.com/moneycal_in'],
+  sameAs: ['https://t.me/moneycalx'],
   contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', url: 'https://moneycal.in/contact-us' },
 };
 
@@ -111,11 +111,12 @@ function SectionHead({ kicker, title, href, linkLabel }: { kicker: string; title
 }
 
 export default function Home() {
-  const lead = guides[0];
-  const sideStories = guides.slice(1, 5);
-  const mostRead = guides.slice(11, 16);
-  const latest = guides.slice(5, 11);
-  const tickerItems = guides.slice(0, 8);
+  const sortedGuides = [...guides].sort((a,b)=>+new Date(b.published_at)-+new Date(a.published_at));
+  const lead = sortedGuides[0];
+  const sideStories = sortedGuides.slice(1, 5);
+  const mostRead = sortedGuides.slice(11, 16);
+  const latest = sortedGuides.slice(5, 11);
+  const tickerItems = sortedGuides.slice(0, 8);
 
   return (
     <div className="min-h-screen overflow-x-hidden bg-[#f4f8ff] font-sans text-slate-900 antialiased selection:bg-blue-200">
@@ -374,7 +375,7 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-4 text-xs text-slate-400">
-            Rates checked 26 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (22 Sep 2025 से), RBI repo 6.00%.
+            Rates checked 27 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (22 Sep 2025 से), RBI repo 6.00%.
             Calculator results estimates हैं, financial advice नहीं।
           </p>
         </div>

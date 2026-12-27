@@ -49,7 +49,7 @@ export default async function RatePostPage({ params }: { params: Promise<{ slug:
         '@type': 'Article', image: [image], inLanguage: 'hi-IN', headline: post.title,
         description: post.meta_description, datePublished: post.published_at,
         dateModified: post.updated_at, mainEntityOfPage: url,
-        author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/about-us/` }, publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
+        author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] }, publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
         citation: post.sources.map((s) => s.url),
       },
       {
@@ -73,9 +73,9 @@ export default async function RatePostPage({ params }: { params: Promise<{ slug:
         <Link href="/" className="hover:underline">Home</Link> / <Link href="/rates/" className="hover:underline">Rates</Link>
       </nav>
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{post.title}</h1>
-      <p className="mt-3 text-sm text-slate-500">Rates as of {formatDate(post.as_of)} · Updated {formatDate(post.updated_at)}</p>
+      <p className="mt-3 text-sm text-slate-500">प्रकाशित {formatDate(post.published_at)} · Rates as of {formatDate(post.as_of)} · Updated {formatDate(post.updated_at)} · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link></p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={post.image} alt={post.image_alt} width={1200} height={675} fetchPriority="high" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
+      <img src={image} alt={post.image_alt} width={1200} height={675} fetchPriority="high" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
       <p className="mt-6 rounded-lg border-l-4 border-blue-600 bg-blue-50 p-4 text-base">{post.summary_answer}</p>
       <div className="mt-8 space-y-4 leading-relaxed [&_a]:text-blue-700 [&_a]:underline [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_li]:ml-6 [&_ol]:list-decimal [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:bg-slate-100 [&_th]:p-2 [&_ul]:list-disc">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{post.body_markdown}</ReactMarkdown>

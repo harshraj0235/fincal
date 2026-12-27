@@ -82,7 +82,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         dateModified: guide.updated_at,
         mainEntityOfPage: url,
         publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
-        ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by, url: `${BASE_URL}/about-us/` } } : {}),
+        ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by, url: `${BASE_URL}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] } } : { author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/` } }),
+        articleSection: 'Finance', isAccessibleForFree: true,
         citation: guide.sources.map((s) => s.url),
       },
       {
@@ -108,11 +109,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </nav>
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{guide.title}</h1>
       <p className="mt-3 text-sm text-slate-500">
-        Facts as of {formatDate(guide.as_of)} · Updated {formatDate(guide.updated_at)}
-        {guide.reviewed_by ? <> · Reviewed by <Link href="/about-us/" className="underline">{guide.reviewed_by}</Link></> : null}
+        प्रकाशित {formatDate(guide.published_at)} · Facts as of {formatDate(guide.as_of)} · Updated {formatDate(guide.updated_at)}
+        {guide.reviewed_by ? <> · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link></> : null}
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={guide.image || '/images/blog-default.jpg'} alt={imageAlt} width={1200} height={675} fetchPriority="high" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
+      <img src={image} alt={imageAlt} width={1200} height={675} fetchPriority="high" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
       <p className="mt-6 rounded-lg border-l-4 border-blue-600 bg-blue-50 p-4 text-base">{guide.summary_answer}</p>
       <div className="guide-body mt-8 space-y-4 leading-relaxed [&_a]:text-blue-700 [&_a]:underline [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_li]:ml-6 [&_ol]:list-decimal [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:bg-slate-100 [&_th]:p-2 [&_ul]:list-disc">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{guide.body_markdown}</ReactMarkdown>
@@ -125,6 +126,19 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           ))}
         </ul>
         <p className="mt-3 text-sm"><Link className="text-blue-700 underline" href="/calculators/">All calculators</Link> · <Link className="text-blue-700 underline" href="/guides/">Sab guides</Link> · <Link className="text-blue-700 underline" href="/about-us/">About MoneyCal</Link></p>
+      </section>
+      <section className="mt-12">
+        <h2 className="text-2xl font-semibold text-slate-900">ताज़ा finance ख़बरें — और पढ़ें</h2>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          {[...guides].sort((a,b)=>+new Date(b.published_at)-+new Date(a.published_at)).filter((g) => g.slug !== guide.slug).slice(0, 4).map((g) => (
+            <li key={g.slug}><Link href={`/guides/${g.slug}/`} className="block rounded-2xl border bg-white p-4 hover:shadow">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={`https://moneycal.in/guides/${g.slug}/opengraph-image`} alt={g.image_alt || g.title} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full rounded-xl object-cover" />
+              <span className="mt-3 block font-semibold leading-snug text-slate-900">{g.title}</span>
+              <span className="mt-1 block text-xs text-slate-500">{formatDate(g.published_at)}</span>
+            </Link></li>
+          ))}
+        </ul>
       </section>
       <section className="mt-12 border-t pt-6 text-sm text-slate-600">
         <h2 className="mb-2 font-semibold text-slate-800">Sources checked</h2>

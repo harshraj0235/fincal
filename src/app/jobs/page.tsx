@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { jobs } from '@/data/jobs';
 
 export const metadata: Metadata = {
-  title: 'Sarkari Naukri 2026 — Latest Govt Jobs, Last Date, Eligibility | MoneyCal Jobs',
+  title: 'Sarkari Naukri 2026 — Latest Govt Jobs, Last Date, Eligibility',
   description: 'Daily sarkari job updates: SSC, Banking, Railway, UPSC, Defence aur State PSC vacancies — total posts, eligibility, age limit, salary, application fee, last date aur official apply link, Hindi me simple language me.',
   alternates: { canonical: 'https://moneycal.in/jobs/' },
   keywords: 'sarkari naukri, sarkari result, latest govt jobs 2026, SSC vacancy, banking jobs, railway bharti, सरकारी नौकरी',

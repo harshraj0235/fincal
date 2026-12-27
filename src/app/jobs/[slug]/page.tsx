@@ -70,7 +70,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
     title: job.title, description: job.meta_description,
     datePosted: job.published_at,
     ...(job.valid_through ? { validThrough: job.valid_through } : {}),
-    hiringOrganization: { '@type': 'Organization', name: job.organisation },
+    hiringOrganization: { '@type': 'Organization', name: job.organisation, sameAs: job.apply_url }, directApply: false, identifier: { '@type': 'PropertyValue', name: job.organisation, value: job.slug }, applicantLocationRequirements: { '@type': 'Country', name: 'India' },
     employmentType: 'FULL_TIME',
     jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressCountry: 'IN' } },
     qualifications: job.qualification,
@@ -93,10 +93,11 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       <nav className="text-sm text-slate-500"><Link href="/jobs/" className="underline">Sarkari Naukri</Link> / {job.category}</nav>
       <h1 className="mt-3 text-3xl font-black leading-tight text-slate-900">{job.title}</h1>
+      <p className="mt-3 text-sm text-slate-500">प्रकाशित {new Date(job.published_at).toLocaleDateString('hi-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'})} · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link> · स्रोत: {job.organisation} official notification</p>
       <p className="mt-3 leading-relaxed text-slate-600">{job.meta_description}</p>
       {job.image && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={job.image} alt={job.image_alt || job.title} width={1200} height={675} className="mt-6 aspect-[16/9] w-full rounded-3xl object-cover" />
+        <img src={`https://moneycal.in/jobs/${job.slug}/opengraph-image`} alt={job.image_alt || job.title} width={1200} height={675} className="mt-6 aspect-[16/9] w-full rounded-3xl object-cover" />
       )}
 
       <section aria-label="Job summary" className="mt-8 overflow-hidden rounded-3xl border bg-white">

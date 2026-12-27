@@ -1062,3 +1062,5 @@ input[type="radio"] {
 .mc-ticker { animation: mc-ticker-scroll 60s linear infinite; }
 .mc-ticker:hover { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .mc-ticker { animation: none; } }
+
+body{font-family:var(--font-geist-sans),var(--font-devanagari),system-ui,sans-serif}

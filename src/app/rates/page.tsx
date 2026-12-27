@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ratePosts } from '@/data/rates';
 
 export const metadata: Metadata = {
-  title: 'Aaj ke Rates — Gold Rate, Silver Rate, FD Rates, PPF Interest | MoneyCal Rates',
+  title: 'Aaj ke Rates — Gold Rate, Silver Rate, FD Rates, PPF Interest',
   description: 'Roz ke important rates ek jagah: gold rate today, silver rate today, bank FD rates, PPF/SSY/NSC interest rates, home loan rates aur IPO GMP — Hindi me, calculator ke saath.',
   alternates: { canonical: 'https://moneycal.in/rates/' },
   keywords: 'gold rate today, silver rate today, FD rates, PPF interest rate, aaj ka sona bhav, सोने का भाव',
