@@ -781,3 +781,434 @@ export const HealthInsurance80dCalculator = () => <GenericTool config={health80d
 export const EndowmentPolicyIrrCalculator = () => <GenericTool config={endowmentIrr} />;
 export const GoldLoanLtv2026Calculator = () => <GenericTool config={goldLoanLtv} />;
 export const CreditCardRewardPointsCalculator = () => <GenericTool config={rewardPoints} />;
+
+// 28 Dec 2026 batch
+// MoneyCal trending tools batch 28 Dec 2026. Paste into src/calculators/trending/tools.tsx
+// (imports of GenericTool, inr, num, ToolConfig already exist there).
+// Rules checked 28 Dec 2026; estimates only.
+
+const ltcgHarvesting: ToolConfig = {
+  accent: '#15803d',
+  fields: [
+    { key: 'value', label: 'फंड/शेयर की मौजूदा वैल्यू', min: 10000, max: 100000000, step: 10000, default: 2000000, suffix: '₹' },
+    { key: 'cost', label: 'कुल खरीद लागत', min: 0, max: 100000000, step: 10000, default: 1400000, suffix: '₹' },
+    { key: 'booked', label: 'इस साल पहले बुक किया LTCG', min: 0, max: 125000, step: 1000, default: 0, suffix: '₹', help: '₹1.25 लाख छूट सभी शेयरों व इक्विटी फंडों पर मिलाकर है।' },
+  ],
+  compute: (v) => {
+    const gain = Math.max(0, v.value - v.cost);
+    const gainRatio = v.value > 0 ? gain / v.value : 0;
+    const remaining = Math.max(0, 125000 - v.booked);
+    const bookable = Math.min(remaining, gain);
+    const sellValue = gainRatio > 0 ? Math.min(v.value, bookable / gainRatio) : 0;
+    const taxSaved = bookable * 0.125 * 1.04;
+    const taxIfSellAll = Math.max(0, gain - remaining) * 0.125 * 1.04;
+    return {
+      stats: [
+        { label: 'बेचने की रकम (छूट भरने के लिए)', value: inr(sellValue), tone: '#15803d' },
+        { label: 'टैक्स-फ्री बुक होगा गेन', value: inr(bookable) },
+        { label: 'बची हुई छूट', value: inr(remaining) },
+        { label: 'भविष्य का टैक्स बचेगा (सेस सहित)', value: inr(taxSaved) },
+        { label: 'कुल अनरियलाइज्ड गेन', value: inr(gain) },
+        { label: 'पूरा बेचने पर आज टैक्स', value: inr(taxIfSellAll) },
+      ],
+      note: 'सिर्फ 12 महीने से पुरानी यूनिट बेचें, वरना गेन शॉर्ट-टर्म होकर 20% पर टैक्सेबल होगा। एग्जिट लोड और ब्रोकरेज बचत से ज्यादा हो तो हार्वेस्टिंग का फायदा घट जाता है। बेचकर दोबारा खरीदने पर नई होल्डिंग अवधि शुरू होती है।',
+    };
+  },
+  explainer: { heading: 'हर साल छूट क्यों इस्तेमाल करें?', paragraphs: [
+    '₹1.25 लाख की LTCG छूट आगे नहीं बढ़ती — जिस साल यूनिट नहीं बेचीं, उस साल की छूट खत्म। उतनी यूनिट बेचकर दोबारा खरीदने से लागत ऊंची दर्ज होती है और भविष्य का टैक्सेबल गेन घट जाता है।',
+    'भारत में वॉश-सेल नियम नहीं है, इसलिए दोबारा खरीद कानूनी है। दिसंबर-जनवरी में हिसाब लगाकर 31 मार्च से पहले बिक्री पूरी करना सुरक्षित रहता है।',
+  ] },
+  compare: [
+    { label: 'STCG/LTCG Equity Tax Calculator', href: '/calculators/stcg-ltcg-equity-tax-calculator/' },
+    { label: 'Capital Gains Tax Calculator', href: '/calculators/capital-gains-tax-calculator/' },
+    { label: 'Mutual Fund Returns Calculator', href: '/calculators/mutual-fund-returns-calculator/' },
+  ],
+};
+
+const jointHomeLoan: ToolConfig = {
+  accent: '#b45309',
+  fields: [
+    { key: 'interest', label: 'साल भर का कुल ब्याज', min: 0, max: 5000000, step: 5000, default: 460000, suffix: '₹' },
+    { key: 'principal', label: 'साल भर का मूलधन भुगतान', min: 0, max: 3000000, step: 5000, default: 180000, suffix: '₹' },
+    { key: 'shareA', label: 'पहले सह-मालिक का हिस्सा', min: 0, max: 100, step: 5, default: 50, suffix: '%' },
+    { key: 'slabA', label: 'पहले का टैक्स स्लैब', min: 0, max: 42, step: 1, default: 30, suffix: '%' },
+    { key: 'slabB', label: 'दूसरे का टैक्स स्लैब', min: 0, max: 42, step: 1, default: 20, suffix: '%' },
+    { key: 'otherA', label: 'पहले का अन्य 80C निवेश', min: 0, max: 150000, step: 5000, default: 60000, suffix: '₹' },
+    { key: 'otherB', label: 'दूसरे का अन्य 80C निवेश', min: 0, max: 150000, step: 5000, default: 60000, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const claim = (share: number, other: number) => ({
+      interest: Math.min((v.interest * share) / 100, 200000),
+      principal: Math.min((v.principal * share) / 100, Math.max(0, 150000 - other)),
+    });
+    const a = claim(v.shareA, v.otherA);
+    const b = claim(100 - v.shareA, v.otherB);
+    const saveA = (a.interest + a.principal) * (v.slabA / 100) * 1.04;
+    const saveB = (b.interest + b.principal) * (v.slabB / 100) * 1.04;
+    const solo = claim(100, v.otherA);
+    const soloSave = (solo.interest + solo.principal) * (v.slabA / 100) * 1.04;
+    return {
+      stats: [
+        { label: 'दोनों की कुल टैक्स बचत', value: inr(saveA + saveB), tone: '#b45309' },
+        { label: 'पहले सह-मालिक की बचत', value: inr(saveA) },
+        { label: 'दूसरे सह-मालिक की बचत', value: inr(saveB) },
+        { label: 'कुल ब्याज छूट (दोनों)', value: inr(a.interest + b.interest) },
+        { label: 'कुल मूलधन छूट (दोनों)', value: inr(a.principal + b.principal) },
+        { label: 'अकेले नाम से अतिरिक्त फायदा', value: inr(saveA + saveB - soloSave) },
+      ],
+      note: 'केवल पुरानी व्यवस्था और स्वयं-निवास घर के लिए। दोनों का सह-मालिक व सह-उधारकर्ता होना और EMI में अपने पैसे से योगदान जरूरी है। नई व्यवस्था में यह छूट नहीं मिलती।',
+    };
+  },
+  explainer: { heading: 'छूट दोगुनी कैसे होती है?', paragraphs: [
+    'ब्याज पर ₹2 लाख और 80C में ₹1.5 लाख की सीमा हर व्यक्ति की अलग है, इसलिए दो सह-मालिक मिलकर ₹7 लाख तक कटौती का दावा कर सकते हैं। हिस्सा, लोन और EMI भुगतान का अनुपात एक जैसा रखें।',
+    '80C सीमा EPF-PPF के साथ साझा है, इसलिए मूलधन का पूरा हिस्सा हमेशा नहीं समाता — ऊपर अन्य निवेश घटाकर ही हिसाब लगाया गया है।',
+  ] },
+  compare: [
+    { label: 'Home Loan Calculator', href: '/calculators/home-loan-calculator/' },
+    { label: 'Section 80C Calculator', href: '/calculators/section-80c-calculator/' },
+    { label: 'Home loan rates — December 2026', href: '/rates/home-loan-interest-rates-december-2026/' },
+  ],
+};
+
+const epfVpf: ToolConfig = {
+  accent: '#a16207',
+  fields: [
+    { key: 'basicDa', label: 'मासिक Basic + DA', min: 5000, max: 500000, step: 1000, default: 80000, suffix: '₹' },
+    { key: 'vpf', label: 'मासिक VPF (extra)', min: 0, max: 200000, step: 1000, default: 10000, suffix: '₹' },
+    { key: 'balance', label: 'मौजूदा PF बैलेंस', min: 0, max: 50000000, step: 10000, default: 600000, suffix: '₹' },
+    { key: 'years', label: 'कितने साल योगदान जारी रहेगा', min: 1, max: 40, step: 1, default: 15, suffix: 'वर्ष' },
+    { key: 'rate', label: 'EPF ब्याज दर (अनुमान)', min: 5, max: 12, step: 0.05, default: 8.25, suffix: '%', help: 'FY 2025-26 के लिए 8.25% घोषित; आगे की दर बदल सकती है।' },
+    { key: 'slab', label: 'आपका टैक्स स्लैब', min: 0, max: 42, step: 1, default: 30, suffix: '%' },
+  ],
+  compute: (v) => {
+    const mandatory = v.basicDa * 0.12 * 12;
+    const vpfAnnual = v.vpf * 12;
+    const ownTotal = mandatory + vpfAnnual;
+    const excess = Math.max(0, ownTotal - 250000);
+    const taxableInterest = excess * (v.rate / 100);
+    const headroomMonthly = Math.max(0, (250000 - mandatory) / 12);
+    const r = v.rate / 100;
+    const annualTotal = mandatory * 2 + vpfAnnual;
+    const corpus = v.balance * Math.pow(1 + r, v.years) + annualTotal * ((Math.pow(1 + r, v.years) - 1) / r);
+    const vpfCorpus = vpfAnnual * ((Math.pow(1 + r, v.years) - 1) / r);
+    return {
+      stats: [
+        { label: 'अनुमानित कुल PF कॉर्पस', value: inr(corpus), tone: '#a16207' },
+        { label: 'सिर्फ VPF से बना हिस्सा', value: inr(vpfCorpus) },
+        { label: 'टैक्स-फ्री सीमा तक मासिक हेडरूम', value: inr(headroomMonthly) },
+        { label: 'आपका सालाना योगदान (EPF+VPF)', value: inr(ownTotal) },
+        { label: '₹2.5 लाख से ऊपर का हिस्सा', value: inr(excess) },
+        { label: 'उस पर टैक्स (अनुमानित, सेस सहित)', value: inr(taxableInterest * (v.slab / 100) * 1.04) },
+      ],
+      note: 'सीमा पार होने पर सिर्फ अतिरिक्त हिस्से का ब्याज टैक्सेबल होता है, मूलधन नहीं। नियोक्ता VPF पर मैचिंग योगदान नहीं देता। आपातकालीन फंड अलग रखें — PF निकासी नियमों से बंधी है।',
+    };
+  },
+  explainer: { heading: 'VPF किसके लिए सही है?', paragraphs: [
+    'EPF दर आमतौर पर बैंक FD से ऊंची होती है, इसलिए कर्ज-मुक्त नौकरीपेशा के लिए VPF मजबूत डेट विकल्प है। ₹2.5 लाख सीमा के अंदर ब्याज पूरी तरह टैक्स-फ्री रहता है।',
+    'दर हर साल घोषित होती है और आगे बदल सकती है, इसलिए लंबे अनुमान को गारंटी न समझें। VPF प्रतिशत बदलने की समय-सीमा HR से पूछ लें।',
+  ] },
+  compare: [
+    { label: 'EPF Calculator', href: '/calculators/epf-calculator/' },
+    { label: 'EPF interest rate 8.25%', href: '/rates/epf-interest-rate-8-25-percent-2026/' },
+    { label: 'EPF-EPS pension guide', href: '/learn/epf-eps-pension-complete-guide-hindi-2026/' },
+  ],
+};
+
+const fdLadder: ToolConfig = {
+  accent: '#047857',
+  fields: [
+    { key: 'total', label: 'कुल रकम', min: 10000, max: 50000000, step: 10000, default: 500000, suffix: '₹' },
+    { key: 'rungs', label: 'हिस्सों की संख्या (साल)', min: 2, max: 7, step: 1, default: 5, suffix: 'हिस्से' },
+    { key: 'rate', label: 'औसत FD दर', min: 3, max: 12, step: 0.05, default: 6.5, suffix: '%', help: 'अपने बैंक की मौजूदा कार्ड दर डालें; दरें बदलती रहती हैं।' },
+    { key: 'slab', label: 'आपका टैक्स स्लैब', min: 0, max: 42, step: 1, default: 20, suffix: '%' },
+  ],
+  compute: (v) => {
+    const rungs = Math.round(v.rungs);
+    const each = v.total / rungs;
+    const maturities = Array.from({ length: rungs }, (_, i) => each * Math.pow(1 + v.rate / 400, 4 * (i + 1)));
+    const totalMaturity = maturities.reduce((s, x) => s + x, 0);
+    const interest = totalMaturity - v.total;
+    const singleInterest = v.total * Math.pow(1 + v.rate / 400, 4 * rungs) - v.total;
+    return {
+      stats: [
+        { label: 'हर हिस्से की रकम', value: inr(each), tone: '#047857' },
+        { label: 'पहले साल maturity', value: inr(maturities[0]) },
+        { label: `आखिरी (${rungs}वें) साल maturity`, value: inr(maturities[rungs - 1]) },
+        { label: 'कुल ब्याज (सभी हिस्से)', value: inr(interest) },
+        { label: 'टैक्स के बाद ब्याज (अनुमानित)', value: inr(interest * (1 - (v.slab / 100) * 1.04)) },
+        { label: 'एक बड़ी FD से ब्याज अंतर', value: inr(singleInterest - interest) },
+      ],
+      note: 'एक बड़ी FD का ब्याज ज्यादा दिखेगा, लेकिन बीच में पैसा नहीं मिलेगा और तोड़ने पर पेनल्टी लगेगी। Mature हिस्से को सबसे लंबी अवधि में दोबारा लगाते रहने से ladder का असली फायदा मिलता है। FD ब्याज हर साल स्लैब पर टैक्सेबल है।',
+    };
+  },
+  explainer: { heading: 'Ladder क्यों बनाएं?', paragraphs: [
+    'हर साल एक हिस्सा mature होने से जरूरत पर पेनल्टी के बिना पैसा मिलता है और दरें बढ़ने पर दोबारा निवेश ऊंची दर पर होता है। दिसंबर 2026 में रेपो दर 6.00% हुई है, इसलिए यह लचीलापन खास काम का है।',
+    'बड़ी रकम अलग-अलग बैंकों में रखने से DICGC की प्रति बैंक ₹5 लाख बीमा सीमा का बेहतर उपयोग होता है।',
+  ] },
+  compare: [
+    { label: 'FD Calculator', href: '/calculators/fd-calculator/' },
+    { label: 'SBI FD rates — December 2026', href: '/rates/sbi-fd-rates-december-2026-hindi/' },
+    { label: 'Bank FD rates — December 2026', href: '/rates/bank-fd-interest-rates-december-2026/' },
+  ],
+};
+
+const rentalYield: ToolConfig = {
+  accent: '#1d4ed8',
+  fields: [
+    { key: 'price', label: 'प्रॉपर्टी की कुल लागत', min: 500000, max: 200000000, step: 100000, default: 8000000, suffix: '₹', help: 'स्टाम्प ड्यूटी व रजिस्ट्रेशन समेत।' },
+    { key: 'rent', label: 'मासिक किराया', min: 1000, max: 1000000, step: 500, default: 25000, suffix: '₹' },
+    { key: 'vacancy', label: 'साल में खाली महीने', min: 0, max: 6, step: 0.5, default: 1, suffix: 'माह' },
+    { key: 'costs', label: 'सालाना खर्च (maintenance, टैक्स आदि)', min: 0, max: 2000000, step: 5000, default: 60000, suffix: '₹' },
+    { key: 'appreciation', label: 'अपेक्षित कीमत-वृद्धि', min: 0, max: 20, step: 0.5, default: 6, suffix: '%' },
+  ],
+  compute: (v) => {
+    const grossYield = (v.rent * 12 * 100) / v.price;
+    const netIncome = v.rent * (12 - v.vacancy) - v.costs;
+    const netYield = (netIncome * 100) / v.price;
+    const payback = netIncome > 0 ? v.price / netIncome : 0;
+    const rentFor4 = (v.price * 0.04 + v.costs) / Math.max(1, 12 - v.vacancy);
+    return {
+      stats: [
+        { label: 'Net rental yield', value: `${netYield.toFixed(2)}%`, tone: '#1d4ed8' },
+        { label: 'Gross rental yield', value: `${grossYield.toFixed(2)}%` },
+        { label: 'सालाना शुद्ध किराया आय', value: inr(netIncome) },
+        { label: 'Payback अवधि (सिर्फ किराए से)', value: payback ? `${payback.toFixed(1)} वर्ष` : '—' },
+        { label: 'कुल रिटर्न (yield + कीमत-वृद्धि)', value: `${(netYield + v.appreciation).toFixed(2)}%` },
+        { label: '4% net yield के लिए जरूरी किराया', value: inr(rentFor4) },
+      ],
+      note: 'टैक्स शामिल नहीं है — किराए पर 30% standard deduction के बाद स्लैब टैक्स लगता है। होम लोन ब्याज yield को और नीचे ले जाता है। बड़े शहरों में net yield आमतौर पर 2.5–3% रहती है।',
+    };
+  },
+  explainer: { heading: 'Gross नहीं, net yield देखें', paragraphs: [
+    'विज्ञापन में दिखने वाली gross yield खर्च और खाली महीने नहीं गिनती। Maintenance, प्रॉपर्टी टैक्स और एक खाली महीना मिलकर yield को एक प्रतिशत से ज्यादा घटा सकते हैं।',
+    'कुल रिटर्न = net yield + कीमत-वृद्धि। दोनों कम हों तो वही पैसा वित्तीय निवेश में लगाना गणित में आगे निकल सकता है।',
+  ] },
+  compare: [
+    { label: 'Property Investment Calculator', href: '/calculators/property-investment-calculator/' },
+    { label: 'Rent vs Buy Calculator', href: '/calculators/rent-vs-buy-calculator/' },
+    { label: 'Stamp Duty Calculator', href: '/calculators/stamp-duty-calculator/' },
+  ],
+};
+
+const homeLoanReset: ToolConfig = {
+  accent: '#be185d',
+  fields: [
+    { key: 'outstanding', label: 'बकाया मूलधन', min: 100000, max: 100000000, step: 50000, default: 3200000, suffix: '₹' },
+    { key: 'oldRate', label: 'पुरानी दर', min: 5, max: 20, step: 0.05, default: 8, suffix: '%' },
+    { key: 'newRate', label: 'Reset के बाद नई दर', min: 5, max: 20, step: 0.05, default: 8.75, suffix: '%' },
+    { key: 'months', label: 'बचे हुए महीने (मूल योजना)', min: 6, max: 360, step: 1, default: 168, suffix: 'माह' },
+  ],
+  compute: (v) => {
+    const emi = (p: number, annual: number, n: number) => {
+      const r = annual / 1200;
+      return (p * r) / (1 - Math.pow(1 + r, -n));
+    };
+    const oldEmi = emi(v.outstanding, v.oldRate, v.months);
+    const newEmi = emi(v.outstanding, v.newRate, v.months);
+    const rNew = v.newRate / 1200;
+    const canKeep = oldEmi > v.outstanding * rNew;
+    const newTenure = canKeep ? -Math.log(1 - (v.outstanding * rNew) / oldEmi) / Math.log(1 + rNew) : 0;
+    const extraInterestTenure = canKeep ? oldEmi * newTenure - newEmi * v.months : 0;
+    const pvOldEmi = oldEmi * ((1 - Math.pow(1 + rNew, -v.months)) / rNew);
+    const prepay = Math.max(0, v.outstanding - pvOldEmi);
+    return {
+      stats: [
+        { label: 'नई EMI (tenure वही)', value: inr(newEmi), tone: '#be185d' },
+        { label: 'EMI में मासिक वृद्धि', value: inr(newEmi - oldEmi) },
+        { label: 'EMI वही रखने पर extra tenure', value: canKeep ? `${Math.max(0, newTenure - v.months).toFixed(0)} माह` : 'संभव नहीं' },
+        { label: 'Tenure बढ़ाने की extra ब्याज लागत', value: canKeep ? inr(extraInterestTenure) : '—' },
+        { label: 'EMI व tenure स्थिर रखने को prepay', value: inr(prepay) },
+        { label: 'मौजूदा EMI', value: inr(oldEmi) },
+      ],
+      note: 'RBI नियमों में चुनाव आपका है — EMI बढ़ाएं, tenure बढ़ाएं या दोनों का मेल। बैंक को चुनाव लिखित में भेजकर पुष्टि लें। दर आगे स्थिर मानी गई है; अगले reset पर हिसाब फिर बदलेगा।',
+    };
+  },
+  explainer: { heading: 'Tenure बढ़ाना महंगा क्यों है?', paragraphs: [
+    'EMI वही रखने से ब्याज ज्यादा महीनों तक लगता है, इसलिए कुल लागत EMI बढ़ाने के मुकाबले कई गुना हो जाती है। बजट में जगह हो तो EMI बढ़ाना सबसे सस्ता रास्ता है।',
+    'एकमुश्त रकम हो तो prepayment मूलधन घटाकर हर आगे के महीने का ब्याज कम करता है। नई समाप्ति तिथि सेवानिवृत्ति के बाद न जाए, यह भी जांच लें।',
+  ] },
+  compare: [
+    { label: 'Home Loan Calculator', href: '/calculators/home-loan-calculator/' },
+    { label: 'Loan Prepayment Calculator', href: '/calculators/loan-prepayment-calculator/' },
+    { label: 'Repo rate December 2026 — EMI असर', href: '/rates/rbi-repo-rate-december-2026-emi-asar-hindi/' },
+  ],
+};
+
+const sgbVsEtf: ToolConfig = {
+  accent: '#b45309',
+  fields: [
+    { key: 'amount', label: 'निवेश राशि', min: 10000, max: 50000000, step: 10000, default: 500000, suffix: '₹' },
+    { key: 'years', label: 'अवधि', min: 1, max: 15, step: 1, default: 8, suffix: 'वर्ष' },
+    { key: 'growth', label: 'सोने की सालाना वृद्धि (अनुमान)', min: 0, max: 25, step: 0.5, default: 10, suffix: '%' },
+    { key: 'expense', label: 'Gold ETF expense ratio', min: 0, max: 2, step: 0.05, default: 0.5, suffix: '%' },
+    { key: 'slab', label: 'आपका टैक्स स्लैब', min: 0, max: 42, step: 1, default: 30, suffix: '%' },
+    { key: 'sgbType', label: 'SGB खरीद का तरीका', min: 0, max: 1, step: 1, default: 0, type: 'select', options: [
+      { label: 'मूल निर्गम से खरीदा था', value: 0 },
+      { label: 'शेयर बाजार से खरीदा', value: 1 },
+    ] },
+  ],
+  compute: (v) => {
+    const goldValue = v.amount * Math.pow(1 + v.growth / 100, v.years);
+    const gain = goldValue - v.amount;
+    const interestNet = v.amount * 0.025 * v.years * (1 - (v.slab / 100) * 1.04);
+    const sgbTaxFree = v.sgbType === 0 && v.years >= 8;
+    const sgbTax = sgbTaxFree ? 0 : Math.max(0, gain) * 0.125 * 1.04;
+    const sgbNet = goldValue - sgbTax + interestNet;
+    const etfValue = v.amount * Math.pow(1 + (v.growth - v.expense) / 100, v.years);
+    const etfTax = Math.max(0, etfValue - v.amount) * 0.125 * 1.04;
+    const etfNet = etfValue - etfTax;
+    return {
+      stats: [
+        { label: 'SGB शुद्ध मूल्य (टैक्स बाद)', value: inr(sgbNet), tone: '#b45309' },
+        { label: 'Gold ETF शुद्ध मूल्य (टैक्स बाद)', value: inr(etfNet) },
+        { label: 'अंतर', value: inr(Math.abs(sgbNet - etfNet)) },
+        { label: 'SGB ब्याज (टैक्स बाद, कुल)', value: inr(interestNet) },
+        { label: 'SGB गेन पर टैक्स', value: sgbTaxFree ? 'शून्य (maturity छूट)' : inr(sgbTax) },
+        { label: 'ETF गेन पर टैक्स', value: inr(etfTax) },
+      ],
+      note: 'फरवरी 2024 के बाद कोई नई SGB किश्त नहीं आई है; बाजार से खरीदे SGB का गेन maturity पर भी टैक्सेबल है। SGB ब्याज निर्गम कीमत पर मिलता है — यहां निर्गम कीमत निवेश राशि मानी गई है। सोने की वृद्धि अनुमान है, गारंटी नहीं।',
+    };
+  },
+  explainer: { heading: 'अप्रैल 2026 से टैक्स बदला', paragraphs: [
+    'SGB maturity छूट अब सिर्फ मूल निर्गम से खरीदकर आठ साल रखने वालों को है। बाजार से खरीदा बॉन्ड टैक्स के मामले में Gold ETF जैसा ही है, ऊपर से तरलता पतली है।',
+    'Gold ETF हर ट्रेडिंग दिन बिकता है लेकिन expense ratio हर साल कटता है। तरलता चाहिए तो ETF, और पुराना मूल-निर्गम SGB हो तो maturity तक रखना आमतौर पर फायदेमंद है।',
+  ] },
+  compare: [
+    { label: 'Gold ETF vs Physical Calculator', href: '/calculators/gold-etf-vs-physical-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Gold rate 27 December 2026', href: '/rates/gold-rate-27-december-2026-hindi/' },
+  ],
+};
+
+const ulipVsTermMf: ToolConfig = {
+  accent: '#4338ca',
+  fields: [
+    { key: 'budget', label: 'सालाना बजट (बीमा + निवेश)', min: 10000, max: 2000000, step: 5000, default: 100000, suffix: '₹' },
+    { key: 'years', label: 'अवधि', min: 5, max: 40, step: 1, default: 15, suffix: 'वर्ष' },
+    { key: 'ret', label: 'बाजार रिटर्न (खर्च-पूर्व अनुमान)', min: 0, max: 20, step: 0.5, default: 12, suffix: '%' },
+    { key: 'ulipDrag', label: 'ULIP कुल खर्च-भार', min: 0, max: 5, step: 0.05, default: 1.85, suffix: '%', help: 'Benefit illustration से असली खर्च निकालकर डालें।' },
+    { key: 'mfExpense', label: 'Mutual fund expense ratio', min: 0, max: 2.5, step: 0.05, default: 0.2, suffix: '%' },
+    { key: 'termPremium', label: 'Term plan सालाना premium', min: 0, max: 200000, step: 1000, default: 12000, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const fvAnnuity = (pmt: number, r: number, n: number) => (r === 0 ? pmt * n : pmt * ((Math.pow(1 + r, n) - 1) / r));
+    const ulipValue = fvAnnuity(v.budget, (v.ret - v.ulipDrag) / 100, v.years);
+    const ulipGain = ulipValue - v.budget * v.years;
+    const ulipTax = v.budget > 250000 ? Math.max(0, ulipGain - 125000) * 0.125 * 1.04 : 0;
+    const mfInvest = Math.max(0, v.budget - v.termPremium);
+    const mfValue = fvAnnuity(mfInvest, (v.ret - v.mfExpense) / 100, v.years);
+    const mfGain = mfValue - mfInvest * v.years;
+    const mfTax = Math.max(0, mfGain - 125000) * 0.125 * 1.04;
+    return {
+      stats: [
+        { label: 'ULIP शुद्ध मूल्य (टैक्स बाद)', value: inr(ulipValue - ulipTax), tone: '#4338ca' },
+        { label: 'Term + MF शुद्ध मूल्य (टैक्स बाद)', value: inr(mfValue - mfTax) },
+        { label: 'कुल जमा (दोनों में)', value: inr(v.budget * v.years) },
+        { label: 'ULIP पर टैक्स', value: ulipTax === 0 ? 'शून्य (₹2.5 लाख सीमा के अंदर)' : inr(ulipTax) },
+        { label: 'MF पर LTCG टैक्स (एक साथ बेचने पर)', value: inr(mfTax) },
+        { label: 'ULIP कवर (लगभग 10 गुना premium)', value: inr(v.budget * 10) },
+      ],
+      note: 'कवर का अंतर सबसे बड़ा है — term plan में उसी बजट के हिस्से से कहीं ज्यादा कवर मिलता है। MF टैक्स हर साल ₹1.25 लाख गेन हार्वेस्ट करके घटाया जा सकता है। ULIP में 5 साल lock-in है।',
+    };
+  },
+  explainer: { heading: 'सिर्फ अंतिम रकम न देखें', paragraphs: [
+    'कम-खर्च ULIP टैक्स-फ्री maturity की वजह से पैसों में आगे निकल सकता है, लेकिन कवर premium का लगभग 10 गुना ही रहता है। परिवार की आय-सुरक्षा के लिए term कवर का कोई विकल्प नहीं है।',
+    'पुराने या ऑफलाइन ULIP का खर्च इस उदाहरण से काफी ज्यादा हो सकता है — अपने benefit illustration के आंकड़े डालकर ही तुलना करें।',
+  ] },
+  compare: [
+    { label: 'Term Insurance Calculator', href: '/calculators/term-insurance-calculator/' },
+    { label: 'Endowment Policy IRR Calculator', href: '/calculators/endowment-policy-irr-calculator/' },
+    { label: 'SIP Calculator', href: '/calculators/sip-calculator/' },
+  ],
+};
+
+const arrears89: ToolConfig = {
+  accent: '#0f766e',
+  fields: [
+    { key: 'arrears', label: 'मिले हुए कुल arrears', min: 0, max: 10000000, step: 5000, default: 100000, suffix: '₹' },
+    { key: 'taxCurrWith', label: 'इस साल टैक्स (arrears समेत)', min: 0, max: 10000000, step: 100, default: 113100, suffix: '₹' },
+    { key: 'taxCurrWithout', label: 'इस साल टैक्स (arrears बिना)', min: 0, max: 10000000, step: 100, default: 97500, suffix: '₹' },
+    { key: 'taxPriorWith', label: 'पिछले वर्षों का टैक्स (arrears जुड़ने पर)', min: 0, max: 10000000, step: 100, default: 50400, suffix: '₹', help: 'सभी संबंधित वर्षों का कुल, सेस समेत।' },
+    { key: 'taxPriorWithout', label: 'पिछले वर्षों का टैक्स (arrears बिना)', min: 0, max: 10000000, step: 100, default: 40000, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const extraCurrent = Math.max(0, v.taxCurrWith - v.taxCurrWithout);
+    const extraPrior = Math.max(0, v.taxPriorWith - v.taxPriorWithout);
+    const relief = Math.max(0, extraCurrent - extraPrior);
+    const effectiveTax = extraCurrent - relief;
+    return {
+      stats: [
+        { label: 'धारा 89(1) राहत', value: inr(relief), tone: '#0f766e' },
+        { label: 'इस साल arrears पर अतिरिक्त टैक्स', value: inr(extraCurrent) },
+        { label: 'समय पर मिलता तो टैक्स', value: inr(extraPrior) },
+        { label: 'राहत के बाद प्रभावी टैक्स', value: inr(effectiveTax) },
+        { label: 'Arrears पर प्रभावी टैक्स दर', value: v.arrears > 0 ? `${((effectiveTax / v.arrears) * 100).toFixed(1)}%` : '—' },
+      ],
+      note: 'ITR से पहले ई-फाइलिंग पोर्टल पर Form 10E (Annexure I) भरना अनिवार्य है, वरना राहत अस्वीकार हो सकती है। पिछले वर्षों के आंकड़े उस समय के स्लैब और चुनी व्यवस्था के अनुसार रखें; अंतिम गणना Form 10E utility से मिलाएं।',
+    };
+  },
+  explainer: { heading: 'राहत का सिद्धांत', paragraphs: [
+    'Arrears मिलने वाले साल की आय माने जाते हैं, इसलिए कई वर्षों की रकम एक साथ ऊंचे स्लैब में धकेल सकती है। धारा 89(1) वही अतिरिक्त टैक्स वापस करती है जो समय पर भुगतान मिलने पर न लगता।',
+    'राहत एकतरफा है — पिछले वर्षों में टैक्स ज्यादा बनता हो तो राहत शून्य होगी, अतिरिक्त टैक्स नहीं देना पड़ेगा। नियोक्ता से वर्षवार विभाजन लिखित में ले लें।',
+  ] },
+  compare: [
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: 'Income Tax Calculator', href: '/calculators/income-tax-calculator/' },
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+  ],
+};
+
+const nps80ccd1b: ToolConfig = {
+  accent: '#1d4ed8',
+  fields: [
+    { key: 'contrib', label: 'NPS Tier 1 में अपना योगदान', min: 0, max: 500000, step: 5000, default: 50000, suffix: '₹' },
+    { key: 'other80c', label: 'अन्य 80C निवेश (EPF, PPF आदि)', min: 0, max: 150000, step: 5000, default: 150000, suffix: '₹' },
+    { key: 'slab', label: 'आपका टैक्स स्लैब', min: 0, max: 42, step: 1, default: 30, suffix: '%' },
+    { key: 'regime', label: 'टैक्स व्यवस्था', min: 0, max: 1, step: 1, default: 0, type: 'select', options: [
+      { label: 'पुरानी व्यवस्था', value: 0 },
+      { label: 'नई व्यवस्था', value: 1 },
+    ] },
+    { key: 'employer', label: 'नियोक्ता का NPS योगदान (सालाना)', min: 0, max: 2000000, step: 5000, default: 0, suffix: '₹' },
+    { key: 'basicDa', label: 'सालाना Basic + DA', min: 0, max: 10000000, step: 50000, default: 960000, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const space80c = Math.max(0, 150000 - v.other80c);
+    const totalDeduction = v.regime === 0 ? Math.min(v.contrib, space80c + 50000) : 0;
+    const in80c = Math.min(totalDeduction, space80c);
+    const extra1b = totalDeduction - in80c;
+    const taxSaved = totalDeduction * (v.slab / 100) * 1.04;
+    const employerCap = v.basicDa * (v.regime === 1 ? 0.14 : 0.10);
+    const employerDeduction = Math.min(v.employer, employerCap);
+    return {
+      stats: [
+        { label: 'कुल टैक्स बचत (अपने योगदान पर)', value: inr(taxSaved), tone: '#1d4ed8' },
+        { label: 'कुल कटौती योग्य NPS', value: inr(totalDeduction) },
+        { label: '80C सीमा के अंदर हिस्सा', value: inr(in80c) },
+        { label: '80CCD(1B) अतिरिक्त हिस्सा', value: inr(extra1b) },
+        { label: 'नियोक्ता योगदान की कटौती', value: inr(employerDeduction) },
+        { label: 'नियोक्ता कटौती की सीमा', value: inr(employerCap) },
+      ],
+      note: '80CCD(1B) सिर्फ पुरानी व्यवस्था में है; नई व्यवस्था में अपने योगदान पर कटौती नहीं, सिर्फ नियोक्ता योगदान Basic+DA के 14% तक कटौती योग्य है। NPS लंबी अवधि का निवेश है — सिर्फ टैक्स के लिए न डालें।',
+    };
+  },
+  explainer: { heading: 'Extra ₹50,000 क्यों खास है?', paragraphs: [
+    'यह कटौती 80C की ₹1.5 लाख सीमा के ऊपर मिलती है, इसलिए EPF से सीमा भर जाने पर भी NPS में ₹50,000 डालकर ऊंचे स्लैब में ₹15,600 तक बचाया जा सकता है।',
+    'लेकिन व्यवस्था का चुनाव पहले करें — नई व्यवस्था में यह बचत शून्य है और पैसा NPS की शर्तों में बंद रहेगा। योगदान वित्त वर्ष के अंदर Tier 1 खाते में पहुंचना चाहिए।',
+  ] },
+  compare: [
+    { label: 'NPS Calculator', href: '/calculators/nps-calculator/' },
+    { label: 'NPS नए नियम — Learn guide', href: '/learn/nps-new-rules-2026-complete-guide-hindi/' },
+    { label: 'NPS annuity rates — December 2026', href: '/rates/nps-annuity-rates-december-2026-hindi/' },
+  ],
+};
+
+export const LtcgTaxHarvesting125LakhCalculator = () => <GenericTool config={ltcgHarvesting} />;
+export const JointHomeLoanTaxBenefitCalculator = () => <GenericTool config={jointHomeLoan} />;
+export const EpfVpfExtraContributionCalculator = () => <GenericTool config={epfVpf} />;
+export const FdLadderCalculator = () => <GenericTool config={fdLadder} />;
+export const RentalYieldPropertyCalculator = () => <GenericTool config={rentalYield} />;
+export const HomeLoanRateResetEmiCalculator = () => <GenericTool config={homeLoanReset} />;
+export const SovereignGoldBondVsGoldEtfCalculator = () => <GenericTool config={sgbVsEtf} />;
+export const UlipVsTermPlusMutualFundCalculator = () => <GenericTool config={ulipVsTermMf} />;
+export const SalaryArrearsTaxRelief89Calculator = () => <GenericTool config={arrears89} />;
+export const Nps80ccd1bExtra50000TaxSavingCalculator = () => <GenericTool config={nps80ccd1b} />;

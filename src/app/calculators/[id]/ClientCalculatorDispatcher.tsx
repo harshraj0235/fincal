@@ -154,6 +154,16 @@ const HealthInsurance80dCalculator = dynamic(() => import('@/calculators/trendin
 const EndowmentPolicyIrrCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.EndowmentPolicyIrrCalculator));
 const GoldLoanLtv2026Calculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldLoanLtv2026Calculator));
 const CreditCardRewardPointsCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.CreditCardRewardPointsCalculator));
+const LtcgTaxHarvesting125LakhCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.LtcgTaxHarvesting125LakhCalculator));
+const JointHomeLoanTaxBenefitCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.JointHomeLoanTaxBenefitCalculator));
+const EpfVpfExtraContributionCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.EpfVpfExtraContributionCalculator));
+const FdLadderCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.FdLadderCalculator));
+const RentalYieldPropertyCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.RentalYieldPropertyCalculator));
+const HomeLoanRateResetEmiCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.HomeLoanRateResetEmiCalculator));
+const SovereignGoldBondVsGoldEtfCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.SovereignGoldBondVsGoldEtfCalculator));
+const UlipVsTermPlusMutualFundCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.UlipVsTermPlusMutualFundCalculator));
+const SalaryArrearsTaxRelief89Calculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.SalaryArrearsTaxRelief89Calculator));
+const Nps80ccd1bExtra50000TaxSavingCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.Nps80ccd1bExtra50000TaxSavingCalculator));
 // Dec 2026 trending tools (shared engine, own formulas)
 const Nps80WithdrawalCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.Nps80WithdrawalCalculator));
 const PensionCommutationCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.PensionCommutationCalculator));
@@ -329,6 +339,16 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'endowment-policy-irr-calculator': return <EndowmentPolicyIrrCalculator />;
       case 'gold-loan-ltv-2026-calculator': return <GoldLoanLtv2026Calculator />;
       case 'credit-card-reward-points-value-calculator': return <CreditCardRewardPointsCalculator />;
+      case 'ltcg-tax-harvesting-125-lakh-calculator': return <LtcgTaxHarvesting125LakhCalculator />;
+      case 'joint-home-loan-tax-benefit-calculator': return <JointHomeLoanTaxBenefitCalculator />;
+      case 'epf-vpf-extra-contribution-calculator': return <EpfVpfExtraContributionCalculator />;
+      case 'fd-ladder-calculator': return <FdLadderCalculator />;
+      case 'rental-yield-property-calculator': return <RentalYieldPropertyCalculator />;
+      case 'home-loan-rate-reset-emi-calculator': return <HomeLoanRateResetEmiCalculator />;
+      case 'sovereign-gold-bond-vs-gold-etf-calculator': return <SovereignGoldBondVsGoldEtfCalculator />;
+      case 'ulip-vs-term-plus-mutual-fund-calculator': return <UlipVsTermPlusMutualFundCalculator />;
+      case 'salary-arrears-tax-relief-89-calculator': return <SalaryArrearsTaxRelief89Calculator />;
+      case 'nps-80ccd-1b-extra-50000-tax-saving-calculator': return <Nps80ccd1bExtra50000TaxSavingCalculator />;
       default:
         return <div className="p-8 text-center text-red-500 font-bold">Calculator component mapping not found for {calculatorId}</div>;
     }
