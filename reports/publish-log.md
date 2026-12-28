@@ -102,3 +102,11 @@
 | 2026-12-27T23:03:45.000Z | /guides/india-ipo-market-1-78-lakh-crore-2026-record-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-27T23:03:45.000Z | /guides/quest-global-ipo-10766-crore-drhp-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-27T23:03:45.000Z | /guides/tata-sons-ipo-rbi-roadmap-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T03:50:57.000Z | /guides/apar-advertisers-ipo-listing-28-december-10-times-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T03:50:57.000Z | /guides/eco-fuel-systems-ipo-refund-demat-28-december-listing-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T03:50:57.000Z | /guides/gold-rate-28-december-2026-24k-125720-silver-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T03:50:57.000Z | /guides/maharaja-polyfab-ipo-allotment-28-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T03:50:57.000Z | /guides/ndr-invit-trust-ipo-allotment-28-december-750-crore-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T03:50:57.000Z | /guides/olectra-700-electric-bus-800-crore-bmtc-order-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T03:50:57.000Z | /guides/stock-market-28-december-2026-nifty-25280-gift-nifty-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T03:50:57.000Z | /guides/yes-bank-smfg-51-percent-stake-open-offer-hindi-guide/ | Harsh Raj | editor-approval | pass |
