@@ -110,3 +110,10 @@
 | 2026-12-28T03:50:57.000Z | /guides/olectra-700-electric-bus-800-crore-bmtc-order-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-28T03:50:57.000Z | /guides/stock-market-28-december-2026-nifty-25280-gift-nifty-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-28T03:50:57.000Z | /guides/yes-bank-smfg-51-percent-stake-open-offer-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T09:52:22.000Z | /guides/anjali-labtech-listing-807-rupee-lot-profit-28-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T09:52:22.000Z | /guides/apar-advertisers-listing-80-rupee-gmp-zero-lesson-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T09:52:22.000Z | /guides/axis-bank-cyber-incident-bank-of-india-transfer-paused-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T09:52:22.000Z | /guides/cyient-dlm-20-percent-lower-circuit-guidance-cut-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T09:52:22.000Z | /guides/irctc-6-rupee-dividend-record-date-1-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T09:52:22.000Z | /guides/neptune-holidays-ipo-listing-29-december-retail-weak-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T09:52:22.000Z | /guides/teen-mainboard-ipo-day1-shriram-transline-oswal-28-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
