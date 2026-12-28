@@ -117,3 +117,10 @@
 | 2026-12-28T09:52:22.000Z | /guides/irctc-6-rupee-dividend-record-date-1-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-28T09:52:22.000Z | /guides/neptune-holidays-ipo-listing-29-december-retail-weak-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-28T09:52:22.000Z | /guides/teen-mainboard-ipo-day1-shriram-transline-oswal-28-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T17:22:39.000Z | /guides/22-carat-gahne-banwane-me-kul-kharch-kitna-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T17:22:39.000Z | /guides/chandi-aaj-kitni-giri-28-december-146864-band-bhav-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T17:22:39.000Z | /guides/da-68-percent-3-mahine-arrear-kitna-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T17:22:39.000Z | /guides/pensioners-dr-68-percent-pension-kitni-badhegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T17:22:39.000Z | /guides/pm-kisan-25vi-kist-kab-aayegi-tarikh-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T17:22:39.000Z | /guides/pm-kisan-status-kaise-check-karein-2000-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T17:22:39.000Z | /guides/sona-aaj-sham-kitna-gira-28-december-band-bhav-hindi-guide/ | Harsh Raj | editor-approval | pass |
