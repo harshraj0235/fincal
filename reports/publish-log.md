@@ -94,3 +94,11 @@
 | 2026-12-27T17:22:37.000Z | /guides/nri-oci-corporate-bond-rbi-new-rule-december-2026-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-27T17:22:37.000Z | /guides/supreet-chemicals-ipo-allotment-28-december-45-times-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-27T17:22:37.000Z | /guides/trai-network-outage-compensation-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T23:03:45.000Z | /guides/acko-ipo-3000-crore-drhp-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T23:03:45.000Z | /guides/bosch-stock-split-bonus-price-adjustment-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T23:03:45.000Z | /guides/fpi-outflow-1-98-lakh-crore-2026-sip-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T23:03:45.000Z | /guides/gold-loan-auction-halt-iifl-rbi-relief-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T23:03:45.000Z | /guides/gold-price-30-percent-down-2027-kharidein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T23:03:45.000Z | /guides/india-ipo-market-1-78-lakh-crore-2026-record-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T23:03:45.000Z | /guides/quest-global-ipo-10766-crore-drhp-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-27T23:03:45.000Z | /guides/tata-sons-ipo-rbi-roadmap-hindi-guide/ | Harsh Raj | editor-approval | pass |

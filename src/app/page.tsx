@@ -375,7 +375,7 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-4 text-xs text-slate-400">
-            Rates checked 27 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (22 Sep 2025 से), RBI repo 6.00%.
+            Rates checked 28 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (22 Sep 2025 से), RBI repo 6.00%.
             Calculator results estimates हैं, financial advice नहीं।
           </p>
         </div>
