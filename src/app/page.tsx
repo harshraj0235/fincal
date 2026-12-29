@@ -200,6 +200,26 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── MERA MONEYCAL ── */}
+      <section className="px-4 pt-6" aria-label="Mera MoneyCal">
+        <div className="mx-auto max-w-7xl">
+          <Link href="/mera-moneycal/" className="group block rounded-3xl bg-gradient-to-r from-[#0a2540] via-blue-900 to-blue-700 p-6 shadow-md transition hover:shadow-xl sm:p-8">
+            <p className="text-[11px] font-black uppercase tracking-[0.3em] text-blue-200">Naya · Bina Login</p>
+            <p className="mt-2 text-2xl font-black leading-tight text-white sm:text-3xl">
+              मेरा MoneyCal — आपका DA, आपके शहर का सोना, आपकी भर्ती
+            </p>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-blue-100 sm:text-base">
+              Basic pay aur shahar ek baar save karein — har baar aapka hisaab taiyaar milega.
+              Saath me <span className="font-bold text-white underline decoration-blue-300">DA Tracker</span> aur{' '}
+              <span className="font-bold text-white underline decoration-blue-300">PM Kisan Status Hub</span> bhi.
+            </p>
+            <span className="mt-4 inline-block rounded-full bg-white px-5 py-2.5 text-sm font-black text-blue-800 transition group-hover:bg-blue-50">
+              Mera Page Banayein →
+            </span>
+          </Link>
+        </div>
+      </section>
+
       {/* ── LEAD STORY GRID ── */}
       <section className="px-4 py-8 sm:py-10" aria-label="Top stories">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-12">

@@ -111,6 +111,14 @@ export const Header: React.FC<HeaderProps> = () => {
   // ── Desktop Navigation Items ──
   const mainNavItems = [
     {
+      name: 'Mera MoneyCal', href: '/mera-moneycal', color: 'text-blue-700', hoverBg: 'hover:bg-blue-50', submenu: [
+        { name: 'Mera MoneyCal (Apna Page)', href: '/mera-moneycal' },
+        { name: 'DA Tracker', href: '/da-tracker' },
+        { name: 'PM Kisan Status Hub', href: '/pm-kisan-status' },
+        { name: 'Gold Rate Today', href: '/gold-rate' }
+      ]
+    },
+    {
       name: t('nav.calculators', 'Calculators'), href: '/calculators', color: 'text-blue-600', hoverBg: 'hover:bg-blue-50', submenu: [
         { name: 'EMI Calculator', href: '/calculators/emi-calculator' },
         { name: 'SIP Calculator', href: '/calculators/sip-calculator' },
@@ -396,6 +404,9 @@ export const Header: React.FC<HeaderProps> = () => {
                   <p className="px-3 pt-2 pb-1 text-xs font-bold uppercase tracking-wide text-gray-400">Sections</p>
                   <div className="grid grid-cols-2 gap-1 px-1 pb-2">
                     {[
+                      { name: 'Mera MoneyCal', href: '/mera-moneycal/' },
+                      { name: 'DA Tracker', href: '/da-tracker/' },
+                      { name: 'PM Kisan Status', href: '/pm-kisan-status/' },
                       { name: 'Calculators', href: '/calculators/' },
                       { name: 'Guides / Khabar', href: '/guides/' },
                       { name: 'Sarkari Jobs', href: '/jobs/' },
