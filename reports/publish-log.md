@@ -132,3 +132,6 @@
 | 2026-12-28T23:11:15.000Z | /guides/pm-kisan-beneficiary-list-naam-kaise-dekhein-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-28T23:11:15.000Z | /guides/pm-kisan-ekyc-kaise-karein-25vi-kist-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-28T23:11:15.000Z | /guides/sona-1310-sasta-aaj-kharidein-ya-30-december-rukein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T01:30:00.000Z | /rates/gold-rate-29-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T01:30:00.000Z | /rates/silver-rate-29-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T01:30:00.000Z | /guides/pm-kisan-farmer-id-kaise-banaye-25vi-kist-hindi-guide/ | Harsh Raj | editor-approval | pass |
