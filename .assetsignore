@@ -1,13 +1,17 @@
-# Cloudflare Pages 20,000-file deployment limit fix (added 2026-12-29).
+# Cloudflare Pages 20,000-file deployment limit fix (added 2026-12-29, v2).
 # Next.js static export writes 4 React Server Component payload .txt files
 # per page (index.txt, __next._tree.txt, __next._full.txt, __next.*.__PAGE__.txt).
-# With ~3,600+ routes that alone is ~14,600 files and pushed the deployment
-# to 20,034 files, so Pages validation failed ("Pages only supports up to
-# 20,000 files"). These payloads only power client-side soft navigation;
-# excluding them makes the router fall back to normal full-page loads.
-# All HTML, JS, CSS, images, sitemaps and ads.txt are unaffected.
+# With 4,176 static pages that alone is ~16,700 files and pushed the
+# deployment over 20,000 files, so Pages asset validation failed
+# ("Pages only supports up to 20,000 files"). These payloads only power
+# client-side soft navigation; excluding them makes the router fall back
+# to normal full-page loads. All HTML, JS, CSS, images, sitemaps, OG images
+# and ads.txt are unaffected.
 # This file lives in public/ so `next build` copies it to out/.assetsignore,
-# where Cloudflare Pages / Wrangler reads it.
+# where Cloudflare Pages / Wrangler reads it. Patterns use **/ so they
+# match payload files at every directory depth, not just the root.
 .git/
+**/index.txt
 index.txt
+**/__next.*.txt
 __next.*.txt
