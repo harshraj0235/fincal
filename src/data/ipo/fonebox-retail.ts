@@ -7,7 +7,7 @@ export const foneboxRetailIpo: IpoDetails = {
     symbol: 'FONEBOX',
     type: 'SME',
     status: 'Closed',
-    featuredImage: 'https://images.unsplash.com/photo-1556656793-062ff9f02611?w=1200&h=630&fit=crop&q=80',
+    featuredImage: 'https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=1200&h=630&fit=crop&q=80',
     companyDescription: 'Fonebox Retail Limited मोबाइल फोन और इलेक्ट्रॉनिक गैजेट्स की एक प्रमुख रिटेल चेन है जिसने जनवरी 2024 में 654 गुना सब्सक्रिप्शन पाकर साल की धमाकेदार शुरुआत की।',
     aboutCompany: ['अहमदाबाद (गुजरात) स्थित यह कंपनी "Fonebook" और "Fonebox" ब्रांड्स के तहत मल्टी-ब्रांड रिटेल आउटलेट्स चलाती है।', 'कंपनी के पास गुजरात के विभिन्न शहरों में 150 से अधिक स्टोर्स का विशाल नेटवर्क है।', 'जनवरी 2024 में आए इनके ₹20.37 करोड़ के IPO को 654 गुना रिस्पॉन्स मिला।', 'यह मोबाइल रिटेल सेक्टर की सबसे तेज़ी से बढ़ती SME कंपनियों में से एक है।', 'लिस्टिंग पर इसने निवेशकों के निवेश को करीब 3 गुना करने में मदद की (200% लिस्टिंग गेन)।'],
     priceBand: '₹66 - ₹70',

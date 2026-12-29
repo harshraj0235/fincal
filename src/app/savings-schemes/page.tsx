@@ -12,8 +12,8 @@ export const metadata: Metadata = {
 };
 
 const GUIDES = [
-  { href: '/blog/how-to-open-ppf-account-online-complete-guide/', name: 'How to open a PPF account online' },
-  { href: '/blog/kisan-vikas-patra-explained/', name: 'Kisan Vikas Patra explained' },
+  { href: '/learn/insurance/ppfguide/', name: 'How to open a PPF account online' },
+  { href: '/calculators/kvp-calculator/', name: 'Kisan Vikas Patra explained' },
   { href: '/blog/elss-vs-ppf-tax-saving-comparison/', name: 'ELSS vs PPF for saving tax' },
 ];
 

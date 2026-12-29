@@ -62,7 +62,7 @@ export const KvpCalculator: React.FC = () => {
       </div>
       <section className="mt-8 prose max-w-none">
         <h2>Compare</h2>
-        <p>See every small savings scheme with its current rate and tax treatment on the <Link href="/savings-schemes/">small savings schemes page</Link>, or the <Link href="/blog/kisan-vikas-patra-explained/">KVP guide</Link>.</p>
+        <p>See every small savings scheme with its current rate and tax treatment on the <Link href="/savings-schemes/">small savings schemes page</Link>.</p>
       </section>
     </div>
   );

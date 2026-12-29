@@ -142,21 +142,19 @@ const LearnLayout: React.FC<LearnLayoutProps> = ({
                 </div>
               ))}
 
-              {/* Quiz & Certificate Links */}
-              <div className="mt-6 pt-6 border-t">
-                <Link
-                  href={`/learn/${category}/quiz`}
-                  className="flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-semibold text-purple-700 hover:bg-purple-50"
-                >
-                  🎯 Take Quiz
-                </Link>
-                <Link
-                  href={`/learn/${category}/certificate`}
-                  className="flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-semibold text-green-700 hover:bg-green-50"
-                >
-                  🎓 Get Certificate
-                </Link>
-              </div>
+              {/* Quiz & Certificate Links — only render for categories that actually
+                  have those pages. A certificate page exists only for credit-cards;
+                  no category has a quiz page (the links 404'd site-wide before). */}
+              {category === 'credit-cards' && (
+                <div className="mt-6 pt-6 border-t">
+                  <Link
+                    href={`/learn/${category}/certificate`}
+                    className="flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-semibold text-green-700 hover:bg-green-50"
+                  >
+                    🎓 Get Certificate
+                  </Link>
+                </div>
+              )}
             </nav>
           </div>
         </aside>

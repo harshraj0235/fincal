@@ -283,5 +283,401 @@
     "source": "/hi/*",
     "destination": "/:splat",
     "why": "The Hindi copy of the site was retired."
+  },
+  {
+    "source": "/author/",
+    "destination": "/author/harsh-raj/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/how-to-open-ppf-account-online-complete-guide/",
+    "destination": "/learn/insurance/ppfguide/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/kisan-vikas-patra-explained/",
+    "destination": "/calculators/kvp-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/form-16-explained-hindi/",
+    "destination": "/learn/taxation/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/freelancer-tax-filing-india/",
+    "destination": "/learn/taxation/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/home-loan-interest-tax-benefit-24b/",
+    "destination": "/calculators/joint-home-loan-tax-benefit-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/hra-exemption-calculation-hindi/",
+    "destination": "/calculators/hra-exemption-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/nps-tax-benefits-80ccd-hindi/",
+    "destination": "/calculators/nps-80ccd-1b-extra-50000-tax-saving-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/section-80d-health-insurance/",
+    "destination": "/calculators/section-80d-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/senior-citizen-tax-benefits/",
+    "destination": "/calculators/senior-citizen-tax-saving-80ttb-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/tax-on-crypto-bitcoin-india/",
+    "destination": "/calculators/crypto-tax-estimator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/budget-planner/",
+    "destination": "/tools/budget-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/compound-interest/",
+    "destination": "/tools/compound-interest-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/debt-payoff-calculator/",
+    "destination": "/tools/debt-payoff-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/emergency-fund/",
+    "destination": "/tools/emergency-fund-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/expense-tracker/",
+    "destination": "/tools/expense-tracker/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/goal-planner/",
+    "destination": "/calculators/financial-goal-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/savings-goal/",
+    "destination": "/tools/savings-goal-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/savings-calculator/",
+    "destination": "/tools/savings-goal-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/income-tax/",
+    "destination": "/tools/income-tax-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/liquid-fund-returns/",
+    "destination": "/tools/liquid-fund-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/net-worth/",
+    "destination": "/tools/net-worth-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/loan-eligibility-calculator/",
+    "destination": "/tools/home-loan-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/calculators/axis-car-loan-emi-calculator/",
+    "destination": "/calculators/car-loan-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/calculators/hdfc-home-loan-emi-calculator/",
+    "destination": "/tools/home-loan-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/calculators/sbi-home-loan-emi-calculator/",
+    "destination": "/tools/home-loan-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/calculators/home-loan-emi-calculator-in-bangalore/",
+    "destination": "/tools/home-loan-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/calculators/home-loan-emi-calculator-in-mumbai/",
+    "destination": "/tools/home-loan-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/calculators/icici-personal-loan-emi-calculator/",
+    "destination": "/tools/personal-loan-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/calculators/personal-loan-emi-calculator-in-delhi/",
+    "destination": "/tools/personal-loan-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/tools/dividend-calculator/",
+    "destination": "/calculators/dividend-yield-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/tools/margin-calculator/",
+    "destination": "/calculators/margin-trading-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/tools/nifty-50-analyzer/",
+    "destination": "/finance-tools/nifty-vs-sensex-performance-tracker/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/insurance-niche/parametric-weather-insurance-india-2026/",
+    "destination": "/insurance-tools/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/land-records/bhu-naksha-digital-land-records-verification-2026/",
+    "destination": "/government-schemes/digital-india-land-records-modernization-2025/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/macro-trends/india-demographic-dividend-investment-2026/",
+    "destination": "/stock-market/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/msme-subsidies/pmegp-margin-money-subsidy-guide-2026/",
+    "destination": "/government-schemes/pmegp-yojana-2026/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/scam-diagnostics/upi-refund-scam-protection-diagnosis-2026/",
+    "destination": "/guides/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/taxation-2026/sgb-taxation-rules-capital-gains-2026/",
+    "destination": "/learn/taxation/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/trading-terminals/algo-trading-risk-management-retail-2026/",
+    "destination": "/stock-market/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/youth-banking/gen-z-credit-score-building-strategies-2026/",
+    "destination": "/learn/credit-score/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/investing-wealth/asset-allocation-equity-debt-gold-diversification-strategy-india/",
+    "destination": "/learn/investing/asset-allocation/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/investing-wealth/direct-vs-regular-mutual-funds-save-15-lakh-direct-plans-india/",
+    "destination": "/learn/investing/direct-vs-regular/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/investing-wealth/nism-certifications-investment-advisor-mf-distributor-india/",
+    "destination": "/learn/investing/nismguide/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/investing-wealth/taxation-investments-ltcg-stcg-equity-debt-gold-tax-guide-india/",
+    "destination": "/learn/investing/tax-on-investments/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/investing-wealth/top-10-investing-mistakes-panic-selling-timing-market-overtrading/",
+    "destination": "/learn/investing/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/investing-wealth/value-vs-growth-investing-warren-buffett-strategy-india/",
+    "destination": "/learn/investing/value-vs-growth/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/savings-bank-products/fixed-deposits-fd-interest-rates-tax-laddering-strategy-india/",
+    "destination": "/learn/savings-bank/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/savings-bank-products/maximizing-bank-returns-strategies-earn-more-savings-india/",
+    "destination": "/learn/savings-bank/maximizing-returns/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/taxation-compliance/capital-gains-tax-ltcg-stcg-indexation-india-complete-guide/",
+    "destination": "/learn/investing/tax-on-investments/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/taxation-compliance/section-80c-deductions-save-tax-india/",
+    "destination": "/learn/taxation/section80cguide/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/money-management/building-good-financial-habits-daily/",
+    "destination": "/learn/money-management/financial-habits/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/money-management/cash-flow-net-worth-tracking-india/",
+    "destination": "/learn/money-management/cash-flow-net-worth/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/personal-loans/loan-case-studies/",
+    "destination": "/learn/personal-loans/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/personal-loans/loan-expert-insights/",
+    "destination": "/learn/personal-loans/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/personal-loans/loan-future-trends/",
+    "destination": "/learn/personal-loans/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/personal-loans/loan-resources/",
+    "destination": "/learn/personal-loans/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/personal-loans/loan-success-tips/",
+    "destination": "/learn/personal-loans/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/personal-loans/tax-implications/",
+    "destination": "/learn/personal-loans/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/learn/business-loans/eligibility-criteria/",
+    "destination": "/learn/business-loans/eligibility-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/business-loans/machinery-loan/",
+    "destination": "/learn/business-loans/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/learn/credit-score/cibil-impact/",
+    "destination": "/learn/credit-score/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/blog/",
+    "destination": "/guides/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/news/",
+    "destination": "/guides/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/discover/",
+    "destination": "/guides/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent.",
+    "slashOnly": true
+  },
+  {
+    "source": "/blog/*",
+    "destination": "/guides/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/news/*",
+    "destination": "/guides/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/discover/*",
+    "destination": "/guides/",
+    "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
   }
 ]

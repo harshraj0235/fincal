@@ -7,7 +7,7 @@ export const manbaFinanceIpo: IpoDetails = {
     symbol: 'MANBA',
     type: 'Mainboard',
     status: 'Closed',
-    featuredImage: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e40?w=1200&h=630&fit=crop&q=80',
+    featuredImage: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=630&fit=crop&q=80',
     companyDescription: 'Manba Finance Limited एक प्रमुख गैर-बैंकिंग वित्तीय कंपनी (NBFC) है जो मुख्य रूप से दोपहिया वाहनों (Two-wheelers) के लिए ऋण प्रदान करती है।',
     aboutCompany: ['मुंबई स्थित यह कंपनी महाराष्ट्र, गुजरात और राजस्थान जैसे राज्यों में मज़बूत पकड़ रखती है।', 'कंपनी दोपहिया, तिपहिया और इलेक्ट्रिक वाहनों के लिए आसान फाइनेंस समाधान देती है।', 'सितम्बर 2024 में इनके ₹150.84 करोड़ के IPO को 189 गुना सब्सक्राइब किया गया।', 'मेनबोर्ड IPO होने के बावजूद, इसमें निवेशकों का उत्साह किसी SME जैसा ही धमाकेदार था।', 'लिस्टिंग पर इसने 40% से अधिक का शानदार रिटर्न देकर निवेशकों को खुश कर दिया।'],
     priceBand: '₹114 - ₹120',

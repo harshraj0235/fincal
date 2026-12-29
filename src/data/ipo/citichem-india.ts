@@ -7,7 +7,7 @@ export const citichemIndiaIpo: IpoDetails = {
     symbol: 'CITICHEM',
     type: 'SME',
     status: 'Closed',
-    featuredImage: 'https://images.unsplash.com/photo-1532187863486-abf2ad86069e?w=1200&h=630&fit=crop&q=80',
+    featuredImage: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&h=630&fit=crop&q=80',
     companyDescription: "Citichem India Limited विशेष रसायनों (Speciality Chemicals) और औद्योगिक स्नेहक (Industrial Lubricants) के क्षेत्र की एक उभरती हुई कंपनी है।",
     aboutCompany: ['यह कंपनी उद्योगों के लिए कस्टमाइज्ड केमिकल सॉल्यूशन और हाई-परफॉर्मेंस लुब्रिकेंट्स तैयार करती है।', 'इनके उत्पाद ऑटोमोबाइल, टेक्सटाइल और कंस्ट्रक्शन सेक्टर में व्यापक रूप से उपयोग किए जाते हैं।', 'दिसम्बर 2024 में आया इनका IPO कंपनी के विनिर्माण विस्तार और नए अनुसंधान केंद्र के लिए लक्षित है।', "कंपनी का मुख्य फोकस 'सतत रसायन विज्ञान' (Sustainable Chemistry) और पर्यावरण अनुकूल उत्पादों पर है।", 'इनके पास एक अनुभवी आरएंडडी (R and D) टीम है जो उत्पाद नवाचार के लिए लगातार काम करती है।'],
     priceBand: '₹55 - ₹58',
