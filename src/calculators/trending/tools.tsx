@@ -1212,3 +1212,327 @@ export const SovereignGoldBondVsGoldEtfCalculator = () => <GenericTool config={s
 export const UlipVsTermPlusMutualFundCalculator = () => <GenericTool config={ulipVsTermMf} />;
 export const SalaryArrearsTaxRelief89Calculator = () => <GenericTool config={arrears89} />;
 export const Nps80ccd1bExtra50000TaxSavingCalculator = () => <GenericTool config={nps80ccd1b} />;
+
+// 29 Dec 2026 batch
+// MoneyCal trending tools batch 29 Dec 2026. Paste into src/calculators/trending/tools.tsx
+// (imports of GenericTool, inr, num, ToolConfig already exist there).
+// Rules checked 29 Dec 2026; estimates only. Cluster tools: gold/silver, DA/8th CPC, PM Kisan.
+
+const goldLoanPerGram: ToolConfig = {
+  accent: '#b45309',
+  fields: [
+    { key: 'weight', label: 'सोने का कुल वजन', min: 1, max: 1000, step: 1, default: 20, suffix: 'ग्राम' },
+    { key: 'carat', label: 'शुद्धता (कैरेट)', min: 14, max: 24, step: 1, default: 22, suffix: 'K' },
+    { key: 'rate', label: '24K भाव प्रति ग्राम', min: 5000, max: 30000, step: 10, default: 12610, suffix: '₹', help: 'डिफॉल्ट दिल्ली बोर्ड भाव 29 दिसंबर 2026 के आसपास का है।' },
+    { key: 'ltv', label: 'बैंक का LTV', min: 50, max: 75, step: 1, default: 75, suffix: '%', help: 'RBI सीमा अधिकतम 75% है।' },
+  ],
+  compute: (v) => {
+    const pure = v.weight * (v.carat / 24);
+    const value = pure * v.rate;
+    const loan = value * (v.ltv / 100);
+    return {
+      stats: [
+        { label: 'अधिकतम गोल्ड लोन', value: inr(loan), tone: '#b45309' },
+        { label: 'प्रति ग्राम लोन', value: inr(loan / v.weight) },
+        { label: 'सोने का कुल मूल्य', value: inr(value) },
+        { label: 'शुद्ध सोना', value: num(pure) + ' ग्राम' },
+      ],
+      note: 'बैंक पत्थरों का वजन घटाकर और अपनी मूल्यांकन नीति से भाव लगाते हैं, इसलिए असली रकम शाखा के मूल्यांकन पर तय होगी। ब्याज दर और प्रोसेसिंग फीस अलग से जांचें।',
+    };
+  },
+  explainer: { heading: 'प्रति ग्राम लोन क्यों बदलता है?', paragraphs: [
+    'भाव, कैरेट और LTV — तीनों बदलते ही प्रति ग्राम रकम बदल जाती है। 22 कैरेट गहनों पर लोन 24 कैरेट की तुलना में करीब 8% कम बैठता है।',
+    'RBI ने LTV की सीमा 75% तय की है। ज्यादा लोन के लालच में ऊंची ब्याज दर वाला विकल्प कुल लागत बढ़ा सकता है।',
+  ] },
+  compare: [
+    { label: 'Gold Loan LTV 2026 Calculator', href: '/calculators/gold-loan-ltv-2026-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+  ],
+};
+export const GoldLoanPerGramValueCalculator = () => <GenericTool config={goldLoanPerGram} />;
+
+const daArrearsEstimator: ToolConfig = {
+  accent: '#1d4ed8',
+  fields: [
+    { key: 'basic', label: 'Basic Pay', min: 18000, max: 250000, step: 100, default: 56100, suffix: '₹' },
+    { key: 'currentDa', label: 'मौजूदा DA', min: 0, max: 100, step: 1, default: 58, suffix: '%' },
+    { key: 'newDa', label: 'संभावित नया DA (अनुमान)', min: 0, max: 110, step: 1, default: 61, suffix: '%' },
+    { key: 'months', label: 'एरियर के महीने', min: 1, max: 12, step: 1, default: 3, suffix: 'महीने' },
+  ],
+  compute: (v) => {
+    const diff = Math.max(0, v.newDa - v.currentDa);
+    const monthly = (v.basic * diff) / 100;
+    return {
+      stats: [
+        { label: 'कुल एरियर (अनुमान)', value: inr(monthly * v.months), tone: '#1d4ed8' },
+        { label: 'मासिक DA अंतर', value: inr(monthly) },
+        { label: 'DA बढ़ोतरी', value: num(diff) + '%' },
+        { label: 'नया मासिक DA', value: inr((v.basic * v.newDa) / 100) },
+      ],
+      note: 'नया DA प्रतिशत अभी घोषित नहीं है — जनवरी 2026 का DA CPI-IW नवंबर आंकड़े (31 दिसंबर 2026) पर निर्भर है। एरियर पर टैक्स और NPS कटौती अलग से लगेगी।',
+    };
+  },
+  explainer: { heading: 'एरियर कैसे बनता है?', paragraphs: [
+    'DA पिछली तारीख से लागू होता है और भुगतान बाद में होता है; बीच के महीनों का अंतर एरियर के रूप में एक साथ मिलता है।',
+    'मासिक अंतर को महीनों से गुणा करने पर कुल एरियर निकलता है। पेंशनभोगियों पर यही हिसाब DR के रूप में लागू होता है।',
+  ] },
+  compare: [
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: 'DA Salary Increment Calculator', href: '/calculators/da-salary-increment-calculator/' },
+  ],
+};
+export const DaArrearsEstimatorCalculator = () => <GenericTool config={daArrearsEstimator} />;
+
+const eighthPayInhand: ToolConfig = {
+  accent: '#7c3aed',
+  fields: [
+    { key: 'basic', label: 'मौजूदा Basic Pay (7th CPC)', min: 18000, max: 250000, step: 100, default: 56100, suffix: '₹' },
+    { key: 'fitment', label: 'फिटमेंट फैक्टर (परिदृश्य)', min: 1.5, max: 3, step: 0.01, default: 1.83, help: '1.83 JPMorgan/Axis का विश्लेषक अनुमान है, आधिकारिक नहीं।' },
+    { key: 'da', label: 'नए Basic पर DA (परिदृश्य)', min: 0, max: 60, step: 1, default: 0, suffix: '%' },
+    { key: 'hra', label: 'HRA प्रतिशत', min: 0, max: 30, step: 1, default: 27, suffix: '%' },
+  ],
+  compute: (v) => {
+    const newBasic = v.basic * v.fitment;
+    const daAmt = (newBasic * v.da) / 100;
+    const gross = newBasic + daAmt + (newBasic * v.hra) / 100;
+    const nps = (newBasic + daAmt) * 0.10;
+    return {
+      stats: [
+        { label: 'अनुमानित इन-हैंड (टैक्स से पहले)', value: inr(gross - nps), tone: '#7c3aed' },
+        { label: 'नया Basic Pay', value: inr(newBasic) },
+        { label: 'Gross सैलरी', value: inr(gross) },
+        { label: 'NPS कटौती (10%)', value: inr(nps) },
+      ],
+      note: 'यह परिदृश्य-आधारित अनुमान है। 8th CPC की सिफारिशें और फिटमेंट फैक्टर अभी आधिकारिक रूप से घोषित नहीं हैं; आयकर इसमें घटाया नहीं गया है।',
+    };
+  },
+  explainer: { heading: 'इन-हैंड कैसे निकलता है?', paragraphs: [
+    'नया Basic बनने के बाद उस पर DA और HRA जुड़कर gross बनता है, फिर NPS अंशदान कटकर इन-हैंड का अनुमान मिलता है।',
+    'फिटमेंट फैक्टर बदलकर अलग-अलग परिदृश्य देखें — 1.83 सिर्फ विश्लेषकों का अनुमान है, वादा नहीं।',
+  ] },
+  compare: [
+    { label: '8th Pay Commission Salary Calculator', href: '/calculators/8th-pay-commission-calculator/' },
+    { label: 'DA Arrears Estimator', href: '/calculators/da-arrears-estimator-calculator/' },
+  ],
+};
+export const EighthPayCommissionInhandSalaryCalculator = () => <GenericTool config={eighthPayInhand} />;
+
+const pmKisanTracker: ToolConfig = {
+  accent: '#15803d',
+  fields: [
+    { key: 'total', label: 'कुल किस्त अवधि (जब से जुड़े)', min: 1, max: 25, step: 1, default: 15, suffix: 'किस्तें' },
+    { key: 'received', label: 'मिली हुई किस्तें', min: 0, max: 25, step: 1, default: 12, suffix: 'किस्तें' },
+  ],
+  compute: (v) => {
+    const rec = Math.min(v.received, v.total);
+    const missed = Math.max(0, v.total - rec);
+    return {
+      stats: [
+        { label: 'अब तक मिला कुल लाभ', value: inr(rec * 2000), tone: '#15803d' },
+        { label: 'छूटी किस्तों की रकम', value: inr(missed * 2000) },
+        { label: 'छूटी किस्तें', value: num(missed) },
+        { label: 'सालाना योजना लाभ', value: inr(6000) },
+      ],
+      note: '24वीं किस्त 30 अक्टूबर 2026 को जारी हुई थी। 25वीं किस्त की तारीख घोषित नहीं है; अवधि दिसंबर 2026–मार्च 2027 है। छूटी किस्त का कारण status में देखें।',
+    };
+  },
+  explainer: { heading: 'छूटी किस्त का कारण कैसे जानें?', paragraphs: [
+    'pmkisan.gov.in पर beneficiary status में eKYC, land seeding और बैंक DBT मैपिंग की स्थिति दिखती है — जो pending हो, वही किस्त रोकता है।',
+    'कारण ठीक होने पर कई मामलों में रुकी किस्तें बाद में जारी हुई हैं, पर यह सत्यापन पर निर्भर है।',
+  ] },
+  compare: [
+    { label: 'Kisan Credit Card Interest Calculator', href: '/calculators/kisan-credit-card-interest-subvention-calculator/' },
+    { label: 'PM Surya Ghar Subsidy Calculator', href: '/calculators/pm-surya-ghar-subsidy-calculator/' },
+  ],
+};
+export const PmKisanBenefitYearTrackerCalculator = () => <GenericTool config={pmKisanTracker} />;
+
+const silverWeightPrice: ToolConfig = {
+  accent: '#0284c7',
+  fields: [
+    { key: 'weight', label: 'चांदी का वजन', min: 1, max: 5000, step: 1, default: 100, suffix: 'ग्राम' },
+    { key: 'rateKg', label: 'भाव प्रति किलो (IBJA)', min: 50000, max: 400000, step: 100, default: 146864, suffix: '₹', help: 'डिफॉल्ट IBJA 28 दिसंबर 2026 बंद भाव है।' },
+  ],
+  compute: (v) => {
+    const base = (v.weight * v.rateKg) / 1000;
+    const gst = base * 0.03;
+    return {
+      stats: [
+        { label: 'कुल कीमत (GST समेत)', value: inr(base + gst), tone: '#0284c7' },
+        { label: 'मूल कीमत', value: inr(base) },
+        { label: 'GST (3%)', value: inr(gst) },
+        { label: 'प्रति ग्राम (GST समेत)', value: inr(v.rateKg / 1000 * 1.03) },
+      ],
+      note: 'गहनों पर मेकिंग चार्ज अलग जुड़ेगा और शहर का बोर्ड भाव IBJA से अलग हो सकता है। बेचते समय GST वापस नहीं मिलता।',
+    };
+  },
+  explainer: { heading: 'प्रति किलो से प्रति ग्राम कैसे?', paragraphs: [
+    'चांदी का भाव प्रति किलो बोला जाता है; उसे 1,000 से भाग देने पर प्रति ग्राम भाव मिलता है — ₹1,46,864 प्रति किलो यानी ₹146.86 प्रति ग्राम।',
+    'खुदरा खरीद में इस पर 3% GST जुड़ता है, इसलिए GST समेत प्रति ग्राम करीब ₹151.27 बैठता है।',
+  ] },
+  compare: [
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Gram to Tola Converter', href: '/calculators/gram-to-tola-converter/' },
+  ],
+};
+export const SilverWeightPriceCalculator = () => <GenericTool config={silverWeightPrice} />;
+
+const goldJewelleryBill: ToolConfig = {
+  accent: '#db2777',
+  fields: [
+    { key: 'weight', label: 'शुद्ध सोने का वजन', min: 1, max: 200, step: 0.1, default: 10, suffix: 'ग्राम' },
+    { key: 'rate', label: 'प्रति ग्राम कैरेट भाव', min: 5000, max: 20000, step: 10, default: 11559, suffix: '₹', help: 'डिफॉल्ट 22K का हिसाबी भाव (24K ₹12,610 × 22/24) है।' },
+    { key: 'making', label: 'मेकिंग चार्ज', min: 0, max: 35, step: 1, default: 14, suffix: '%' },
+    { key: 'wastage', label: 'वैस्टेज चार्ज', min: 0, max: 10, step: 0.5, default: 2, suffix: '%' },
+  ],
+  compute: (v) => {
+    const gold = v.weight * v.rate;
+    const making = (gold * v.making) / 100;
+    const wastage = (gold * v.wastage) / 100;
+    const gst = (gold + making + wastage) * 0.03;
+    return {
+      stats: [
+        { label: 'कुल बिल (GST समेत)', value: inr(gold + making + wastage + gst), tone: '#db2777' },
+        { label: 'सोने की कीमत', value: inr(gold) },
+        { label: 'मेकिंग + वैस्टेज', value: inr(making + wastage) },
+        { label: 'GST (3%)', value: inr(gst) },
+      ],
+      note: 'बिल में शुद्ध वजन, उस दिन का भाव, मेकिंग और GST अलग-अलग लिखवाएं। कुछ ज्वैलर मेकिंग फ्लैट प्रति ग्राम लगाते हैं — तरीका पहले पूछ लें।',
+    };
+  },
+  explainer: { heading: 'बिल की जांच कैसे करें?', paragraphs: [
+    'पहले सोने की कीमत (वजन × भाव), फिर मेकिंग-वैस्टेज, और अंत में कुल पर 3% GST — यही क्रम सही बिल का है।',
+    'BIS हॉलमार्क वाले गहने ही लें ताकि शुद्धता पर विवाद न हो।',
+  ] },
+  compare: [
+    { label: 'Gold Making Charges Calculator', href: '/calculators/gold-making-charges-calculator/' },
+    { label: 'Gold Loan Per Gram Calculator', href: '/calculators/gold-loan-per-gram-value-calculator/' },
+  ],
+};
+export const GoldJewelleryBillCalculator = () => <GenericTool config={goldJewelleryBill} />;
+
+const goldVsSgb: ToolConfig = {
+  accent: '#dc2626',
+  fields: [
+    { key: 'amount', label: 'निवेश रकम', min: 10000, max: 5000000, step: 10000, default: 200000, suffix: '₹' },
+    { key: 'years', label: 'अवधि', min: 1, max: 8, step: 1, default: 8, suffix: 'साल' },
+    { key: 'growth', label: 'सोने की सालाना बढ़त (अनुमान)', min: 0, max: 20, step: 0.5, default: 9, suffix: '%' },
+  ],
+  compute: (v) => {
+    const f = Math.pow(1 + v.growth / 100, v.years);
+    const sgb = v.amount * f + v.amount * 0.025 * v.years;
+    const physical = (v.amount / 1.03) * f;
+    return {
+      stats: [
+        { label: 'SGB कुल मूल्य (ब्याज समेत)', value: inr(sgb), tone: '#dc2626' },
+        { label: 'फिजिकल गोल्ड मूल्य', value: inr(physical) },
+        { label: 'SGB का अतिरिक्त फायदा', value: inr(sgb - physical) },
+        { label: 'SGB ब्याज (2.5%/साल)', value: inr(v.amount * 0.025 * v.years) },
+      ],
+      note: 'बढ़त अनुमान है, गारंटी नहीं। SGB की नई किस्त 29 दिसंबर 2026 तक घोषित नहीं है; द्वितीयक बाजार का भाव अलग हो सकता है। SGB ब्याज टैक्सेबल है।',
+    };
+  },
+  explainer: { heading: 'अंतर कहां से आता है?', paragraphs: [
+    'SGB में खरीद पर GST नहीं लगता और हर साल निवेश मूल्य पर 2.5% अतिरिक्त ब्याज मिलता है — लंबी अवधि में यही अंतर बड़ा हो जाता है।',
+    'फिजिकल सोने में GST और मेकिंग पहले दिन से लागत बढ़ाते हैं, जो बेचते समय वापस नहीं मिलते।',
+  ] },
+  compare: [
+    { label: 'SGB vs Gold ETF Calculator', href: '/calculators/sovereign-gold-bond-vs-gold-etf-calculator/' },
+    { label: 'Gold Coin Premium Calculator', href: '/calculators/gold-coin-premium-calculator/' },
+  ],
+};
+export const GoldVsSgbReturnCalculator = () => <GenericTool config={goldVsSgb} />;
+
+const daIncrement: ToolConfig = {
+  accent: '#2563eb',
+  fields: [
+    { key: 'basic', label: 'Basic Pay', min: 18000, max: 250000, step: 100, default: 44900, suffix: '₹' },
+    { key: 'currentDa', label: 'मौजूदा DA', min: 0, max: 100, step: 1, default: 58, suffix: '%' },
+    { key: 'hike', label: 'संभावित बढ़ोतरी (प्रतिशत अंक)', min: 0, max: 15, step: 1, default: 3, suffix: '%' },
+  ],
+  compute: (v) => {
+    const monthly = (v.basic * v.hike) / 100;
+    return {
+      stats: [
+        { label: 'मासिक सैलरी वृद्धि', value: inr(monthly), tone: '#2563eb' },
+        { label: 'सालाना वृद्धि', value: inr(monthly * 12) },
+        { label: 'नया कुल DA (मासिक)', value: inr((v.basic * (v.currentDa + v.hike)) / 100) },
+        { label: 'NPS में अतिरिक्त जाएगा', value: inr(monthly * 0.10) },
+      ],
+      note: 'बढ़ोतरी का प्रतिशत अभी घोषित नहीं है; यह परिदृश्य हिसाब है। DA पूरी तरह टैक्सेबल है और ट्रांसपोर्ट अलाउंस जैसी मदों पर भी असर पड़ सकता है।',
+    };
+  },
+  explainer: { heading: 'वृद्धि Basic पर ही क्यों?', paragraphs: [
+    'DA की गणना मूल वेतन पर होती है, इसलिए एक ही प्रतिशत बढ़ोतरी पर ऊंचे Basic वालों की रकम में वृद्धि ज्यादा होती है।',
+    'DA बढ़ते ही NPS अंशदान भी बढ़ता है, क्योंकि वह Basic+DA पर कटता है।',
+  ] },
+  compare: [
+    { label: 'DA Arrears Estimator', href: '/calculators/da-arrears-estimator-calculator/' },
+    { label: 'Salary Hike Calculator', href: '/calculators/salary-hike-calculator/' },
+  ],
+};
+export const DaSalaryIncrementCalculator = () => <GenericTool config={daIncrement} />;
+
+const pensionDr: ToolConfig = {
+  accent: '#65a30d',
+  fields: [
+    { key: 'pension', label: 'मूल पेंशन (Basic Pension)', min: 9000, max: 125000, step: 100, default: 28500, suffix: '₹' },
+    { key: 'currentDr', label: 'मौजूदा DR', min: 0, max: 100, step: 1, default: 58, suffix: '%' },
+    { key: 'hike', label: 'संभावित बढ़ोतरी (प्रतिशत अंक)', min: 0, max: 15, step: 1, default: 3, suffix: '%' },
+    { key: 'months', label: 'एरियर के महीने', min: 0, max: 12, step: 1, default: 3, suffix: 'महीने' },
+  ],
+  compute: (v) => {
+    const monthly = (v.pension * v.hike) / 100;
+    return {
+      stats: [
+        { label: 'मासिक पेंशन वृद्धि', value: inr(monthly), tone: '#65a30d' },
+        { label: 'सालाना वृद्धि', value: inr(monthly * 12) },
+        { label: 'एरियर (अनुमान)', value: inr(monthly * v.months) },
+        { label: 'नया कुल DR (मासिक)', value: inr((v.pension * (v.currentDr + v.hike)) / 100) },
+      ],
+      note: 'DR की दर DA के बराबर होती है और अभी 58% है। नया प्रतिशत CPI-IW नवंबर आंकड़े के बाद घोषित होगा; यह हिसाब अनुमान है।',
+    };
+  },
+  explainer: { heading: 'DR किस पर गिना जाता है?', paragraphs: [
+    'महंगाई राहत हमेशा मूल पेंशन पर गिनी जाती है, कुल पेंशन पर नहीं — इसलिए पर्ची की basic pension ही सही आधार है।',
+    '80 वर्ष की आयु पर मूल पेंशन में जुड़ने वाली अतिरिक्त राशि पर भी DR उसी दर से मिलता है।',
+  ] },
+  compare: [
+    { label: 'Pension Calculator', href: '/calculators/pension-calculator/' },
+    { label: 'DA Arrears Estimator', href: '/calculators/da-arrears-estimator-calculator/' },
+  ],
+};
+export const PensionDaDrIncreaseCalculator = () => <GenericTool config={pensionDr} />;
+
+const goldCoinPremium: ToolConfig = {
+  accent: '#ea580c',
+  fields: [
+    { key: 'weight', label: 'सिक्के का वजन', min: 1, max: 100, step: 1, default: 10, suffix: 'ग्राम' },
+    { key: 'carat', label: 'शुद्धता (कैरेट)', min: 22, max: 24, step: 1, default: 24, suffix: 'K' },
+    { key: 'rate', label: '24K भाव प्रति ग्राम', min: 5000, max: 30000, step: 10, default: 12610, suffix: '₹' },
+    { key: 'premium', label: 'मांगा गया प्रीमियम', min: 0, max: 25, step: 0.5, default: 12, suffix: '%' },
+  ],
+  compute: (v) => {
+    const melt = v.weight * (v.carat / 24) * v.rate;
+    const prem = (melt * v.premium) / 100;
+    const gst = (melt + prem) * 0.03;
+    return {
+      stats: [
+        { label: 'कुल कीमत (GST समेत)', value: inr(melt + prem + gst), tone: '#ea580c' },
+        { label: 'पिघला मूल्य (Melt Value)', value: inr(melt) },
+        { label: 'प्रीमियम रकम', value: inr(prem) },
+        { label: 'मूल्य से कुल अतिरिक्त', value: inr(prem + gst) },
+      ],
+      note: 'बायबैक आमतौर पर पिघले मूल्य पर होता है — प्रीमियम और GST वापस नहीं मिलते। निवेश के लिए कम प्रीमियम वाला विकल्प या SGB से तुलना करें।',
+    };
+  },
+  explainer: { heading: 'प्रीमियम कब ठीक है?', paragraphs: [
+    'उपहार या संग्रह के लिए ब्रांडेड सिक्के का प्रीमियम समझा जा सकता है, लेकिन शुद्ध निवेश में हर अतिरिक्त प्रतिशत सीधे रिटर्न घटाता है।',
+    'टैम्पर-प्रूफ पैक और बायबैक नीति लिखित में लेना सिक्के की दोबारा बिक्री आसान करता है।',
+  ] },
+  compare: [
+    { label: 'Gold vs SGB Return Calculator', href: '/calculators/gold-vs-sgb-return-calculator/' },
+    { label: 'Gold Jewellery Bill Calculator', href: '/calculators/gold-jewellery-bill-calculator/' },
+  ],
+};
+export const GoldCoinPremiumCalculator = () => <GenericTool config={goldCoinPremium} />;
