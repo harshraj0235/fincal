@@ -143,3 +143,10 @@
 | 2026-12-29T03:46:51.000Z | /guides/pm-kisan-25vi-kist-paisa-nahi-aaya-kya-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T03:46:51.000Z | /guides/pm-kisan-naya-registration-kaise-karein-25vi-kist-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T03:46:51.000Z | /guides/sone-ke-gahno-par-gst-kitna-lagta-hai-bill-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T09:48:11.000Z | /guides/24-carat-sona-1-gram-aaj-kitna-hai-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T09:48:11.000Z | /guides/8th-pay-lagu-hone-par-da-zero-hoga-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T09:48:11.000Z | /guides/chandi-1-tola-ka-bhav-aaj-kitna-hai-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T09:48:11.000Z | /guides/da-68-percent-hone-par-salary-kitni-badhegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T09:48:11.000Z | /guides/pm-kisan-land-seeding-no-dikhe-to-kya-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T09:48:11.000Z | /guides/pm-kisan-naam-galat-hai-kaise-sudharein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T09:48:11.000Z | /guides/purana-sona-bechne-par-aaj-kitna-paisa-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
