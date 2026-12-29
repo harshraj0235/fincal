@@ -150,3 +150,10 @@
 | 2026-12-29T09:48:11.000Z | /guides/pm-kisan-land-seeding-no-dikhe-to-kya-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T09:48:11.000Z | /guides/pm-kisan-naam-galat-hai-kaise-sudharein-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T09:48:11.000Z | /guides/purana-sona-bechne-par-aaj-kitna-paisa-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T17:24:41.000Z | /guides/18-carat-sona-aaj-kitna-hai-29-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T17:24:41.000Z | /guides/chandi-148028-ya-165000-sahi-bhav-kaun-sa-hai-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T17:24:41.000Z | /guides/da-ka-order-kab-aayega-january-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T17:24:41.000Z | /guides/fitment-2-86-hua-to-minimum-salary-kitni-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T17:24:41.000Z | /guides/pm-kisan-aadhaar-bank-seeding-no-dikhe-to-kya-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T17:24:41.000Z | /guides/pm-kisan-ek-parivar-do-logo-ko-paisa-milega-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T17:24:41.000Z | /guides/sona-sham-ko-kitna-gira-29-december-band-bhav-hindi-guide/ | Harsh Raj | editor-approval | pass |
