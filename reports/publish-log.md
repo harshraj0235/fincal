@@ -124,3 +124,11 @@
 | 2026-12-28T17:22:39.000Z | /guides/pm-kisan-25vi-kist-kab-aayegi-tarikh-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-28T17:22:39.000Z | /guides/pm-kisan-status-kaise-check-karein-2000-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-28T17:22:39.000Z | /guides/sona-aaj-sham-kitna-gira-28-december-band-bhav-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T23:11:15.000Z | /guides/31-december-cpi-aankda-da-68-ya-67-percent-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T23:11:15.000Z | /guides/8th-pay-commission-arrear-kitna-milega-fitment-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T23:11:15.000Z | /guides/aaj-chandi-ka-bhav-1-kilo-gram-war-hisab-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T23:11:15.000Z | /guides/aaj-sone-ka-bhav-29-december-shahar-war-rate-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T23:11:15.000Z | /guides/fitment-1-83-hua-to-salary-kitni-badhegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T23:11:15.000Z | /guides/pm-kisan-beneficiary-list-naam-kaise-dekhein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T23:11:15.000Z | /guides/pm-kisan-ekyc-kaise-karein-25vi-kist-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-28T23:11:15.000Z | /guides/sona-1310-sasta-aaj-kharidein-ya-30-december-rukein-hindi-guide/ | Harsh Raj | editor-approval | pass |
