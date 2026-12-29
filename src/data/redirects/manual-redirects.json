@@ -679,5 +679,55 @@
     "source": "/discover/*",
     "destination": "/guides/",
     "why": "Visitor crawl fix 29Dec2026: internal link found 404 on live site; 301 to live equivalent."
+  },
+  {
+    "source": "/calculators/gold-loan-per-gram-value/",
+    "destination": "/calculators/gold-loan-per-gram-value-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/da-arrears-estimator/",
+    "destination": "/calculators/da-arrears-estimator-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/eighth-pay-commission-inhand-salary/",
+    "destination": "/calculators/eighth-pay-commission-inhand-salary-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/pm-kisan-benefit-year-tracker/",
+    "destination": "/calculators/pm-kisan-benefit-year-tracker-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/silver-weight-price/",
+    "destination": "/calculators/silver-weight-price-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/gold-jewellery-bill/",
+    "destination": "/calculators/gold-jewellery-bill-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/gold-vs-sgb-return/",
+    "destination": "/calculators/gold-vs-sgb-return-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/da-salary-increment/",
+    "destination": "/calculators/da-salary-increment-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/pension-da-dr-increase/",
+    "destination": "/calculators/pension-da-dr-increase-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
+  },
+  {
+    "source": "/calculators/gold-coin-premium/",
+    "destination": "/calculators/gold-coin-premium-calculator/",
+    "why": "Visitor crawl fix 29Dec2026: new calculator tools live only at -calculator suffixed URL; 301 from the shared non-suffixed URL."
   }
 ]
