@@ -17,16 +17,18 @@ const allAstroBlogs = [
   astroBlog1, astroBlog2, astroBlog3, astroBlog4, astroBlog5, astroBlog6
 ];
 
-export async function generateStaticParams() {
-  const posts = await loadAllBlogData();
-  const slugs = posts.filter(p => p && p.slug).map(p => ({ slug: p.slug }));
-  
-  // Add astro blogs
-  allAstroBlogs.forEach(b => {
-    if (b && b.slug) slugs.push({ slug: b.slug });
-  });
+// DEPLOY FIX 2026-12-29: legacy /blog articles are noindex and were removed
+// from the sitemap on 2026-12-27. Generating ~833 static pages here cost
+// ~4,165 files (5 per page) and pushed Cloudflare Pages over its 20,000-file
+// deployment limit, blocking ALL deploys. Static generation is disabled:
+// these legacy URLs now return the site 404 instead of a static page.
+// Quality sections (guides/jobs/schemes/rates/calculators/learn) unaffected.
+export const dynamicParams = false;
 
-  return slugs;
+export async function generateStaticParams() {
+  // output:'export' forbids an empty array, so generate exactly one slug;
+  // it matches no post, so the page renders notFound() (the site 404).
+  return [{ slug: 'legacy-archive' }];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
