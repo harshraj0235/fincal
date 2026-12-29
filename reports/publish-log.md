@@ -135,3 +135,11 @@
 | 2026-12-29T01:30:00.000Z | /rates/gold-rate-29-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T01:30:00.000Z | /rates/silver-rate-29-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T01:30:00.000Z | /guides/pm-kisan-farmer-id-kaise-banaye-25vi-kist-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T03:46:51.000Z | /guides/22-carat-sone-ka-bhav-aaj-kitna-hai-29-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T03:46:51.000Z | /guides/8th-pay-commission-kab-lagu-hoga-tarikh-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T03:46:51.000Z | /guides/8th-pay-me-nimnatam-salary-kitni-hogi-18000-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T03:46:51.000Z | /guides/chandi-100-gram-ka-bhav-aaj-kitna-hai-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T03:46:51.000Z | /guides/da-68-percent-hone-par-hra-kitna-badhega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T03:46:51.000Z | /guides/pm-kisan-25vi-kist-paisa-nahi-aaya-kya-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T03:46:51.000Z | /guides/pm-kisan-naya-registration-kaise-karein-25vi-kist-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T03:46:51.000Z | /guides/sone-ke-gahno-par-gst-kitna-lagta-hai-bill-hindi-guide/ | Harsh Raj | editor-approval | pass |
