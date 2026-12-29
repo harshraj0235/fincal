@@ -227,10 +227,18 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'debt-equity-calculator': return <DebtEquityCalculator />;
       case 'digital-wealth-robo-advisor': return <DigitalWealthRoboAdvisor />;
       case 'dividend-yield-calculator': return <DividendYieldCalculator />;
+      case '8th-pay-commission-calculator':
       case 'eighth-pay-commission-calculator': return <EighthPayCommissionCalculator />;
       case 'emergency-fund-calculator': return <EmergencyFundCalculator />;
       case 'emi-calculator': return <EmiCalculator />;
       case 'epf-calculator': return <EpfCalculator />;
+      case 'sbi-fd-calculator':
+      case 'hdfc-fd-calculator':
+      case 'icici-fd-calculator':
+      case 'axis-fd-calculator':
+      case 'kotak-fd-calculator':
+      case 'yes-bank-fd-calculator':
+      case 'post-office-fd-calculator':
       case 'fd-calculator': return <FdCalculator />;
       case 'financial-goal-calculator': return <FinancialGoalCalculator />;
       case 'forex-margin-calculator': return <ForexMarginCalculator />;
@@ -287,14 +295,17 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'nsc-calculator': return <NscCalculator />;
       case 'p2-p-lending-calculator': return <P2PLendingCalculator />;
       case 'pension-calculator': return <PensionCalculator />;
+      case 'p2p-lending-calculator': return <P2PLendingCalculator />;
       case 'personal-loan-calculator': return <PersonalLoanCalculator />;
       case 'personal-loan-emi-calculator': return <PersonalLoanEmiCalculator />;
+      case 'post-office-schemes-calculator':
       case 'post-office-calculator': return <PostOfficeCalculator />;
       case 'post-office-mis-calculator': return <PostOfficeMisCalculator />;
       case 'ppf-calculator': return <PpfCalculator />;
       case 'profit-margin-calculator': return <ProfitMarginCalculator />;
       case 'property-calculator': return <PropertyCalculator />;
       case 'property-investment-calculator': return <PropertyInvestmentCalculator />;
+      case 'property-registration-charges-calculator':
       case 'property-registration-calculator': return <PropertyRegistrationCalculator />;
       case 'r-c-m-applicability-checker': return <RCMApplicabilityChecker />;
       case 'rd-calculator': return <RdCalculator />;
@@ -312,7 +323,9 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'salary-slip-generator': return <SalarySlipGenerator />;
       case 'savings-account-calculator': return <SavingsAccountCalculator />;
       case 'scss-calculator': return <ScssCalculator />;
+      case 'section-80c-calculator':
       case 'section80-c-calculator': return <Section80CCalculator />;
+      case 'section-80d-calculator':
       case 'section80-d-calculator': return <Section80DCalculator />;
       case 'senior-citizen-savings-planner': return <SeniorCitizenSavingsPlanner />;
       case 'simple-interest-calculator': return <SimpleInterestCalculator />;
@@ -322,6 +335,7 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'step-down-sip-calculator': return <StepDownSipCalculator />;
       case 'step-up-sip-calculator': return <StepUpSipCalculator />;
       case 'sukanya-samriddhi-calculator': return <SukanyaSamriddhiCalculator />;
+      case 'tax-strategy-wizard':
       case 'tax-saver-wizard': return <TaxSaverWizard />;
       case 'tax-saving-investment-calculator': return <TaxSavingInvestmentCalculator />;
       case 'tds-calculator': return <TdsCalculator />;
