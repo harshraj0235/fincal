@@ -168,3 +168,11 @@
 | 2026-12-30T01:30:00.000Z | /rates/gold-rate-30-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
 | 2026-12-30T01:30:00.000Z | /rates/silver-rate-30-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
 | 2026-12-30T01:30:00.000Z | /guides/pm-kisan-25vi-kist-2000-ya-3000-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T03:40:00.000Z | /guides/delhi-me-sona-mumbai-se-150-mehnga-kyun-hai-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T03:40:00.000Z | /guides/chandi-2-din-me-5100-mehngi-ab-kharidein-ya-rukein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T03:40:00.000Z | /guides/ek-din-me-sone-ke-4-bhav-kyun-dikhte-hain-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T03:40:00.000Z | /guides/da-har-3-mahine-badhega-kya-sarkar-ne-kya-kaha-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T03:40:00.000Z | /guides/8th-pay-report-may-2027-se-pehle-kyun-nahi-aayegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T03:40:00.000Z | /guides/state-karmchariyon-ko-8th-pay-milega-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T03:40:00.000Z | /guides/pm-kisan-2031-tak-chalega-315-lakh-crore-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T03:40:00.000Z | /guides/pm-kisan-paisa-roka-gaya-physical-verification-hindi-guide/ | Harsh Raj | editor-approval | pass |
