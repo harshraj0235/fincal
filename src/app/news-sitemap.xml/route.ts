@@ -1,5 +1,6 @@
 import { guides } from '@/data/guides';
 import { ratePosts } from '@/data/rates';
+import { ipoPosts } from '@/data/ipo-posts';
 export const dynamic = 'force-static';
 // Google News sitemap: only genuine news articles from the last 2 days, per
 // Google spec. Job-apply pages are excluded — they are JobPosting content,
@@ -10,6 +11,7 @@ export function GET() {
   const items = [
     ...guides.filter(g => g.kind === 'news-explainer').map(g => ({ url: `https://moneycal.in/guides/${g.slug}/`, title: g.title, date: g.published_at })),
     ...ratePosts.map(p => ({ url: `https://moneycal.in/rates/${p.slug}/`, title: p.title, date: p.published_at })),
+    ...ipoPosts.map(p => ({ url: `https://moneycal.in/ipo/${p.slug}/`, title: p.title, date: p.published_at })),
   ].filter(i => { const d = new Date(i.date).getTime(); return d >= cutoff && d <= Date.now(); })
    .sort((a,b) => +new Date(b.date) - +new Date(a.date)).slice(0, 1000);
   const body = items.map(i => `  <url><loc>${i.url}</loc><news:news><news:publication><news:name>MoneyCal</news:name><news:language>hi</news:language></news:publication><news:publication_date>${new Date(i.date).toISOString()}</news:publication_date><news:title>${esc(i.title)}</news:title></news:news><image:image><image:loc>${i.url}opengraph-image</image:loc><image:title>${esc(i.title)}</image:title></image:image></url>`).join('\n');

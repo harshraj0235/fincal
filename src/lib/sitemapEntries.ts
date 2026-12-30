@@ -34,6 +34,7 @@ import { learnArticles } from '@/data/learnArticles';
 import { jobs } from '@/data/jobs';
 import { governmentSchemes } from '@/data/governmentSchemesData';
 import { allIpoData } from '@/services/ipoApi';
+import { ipoPosts } from '@/data/ipo-posts';
 import { SCENARIO_LAKHS, scenarioSlug } from '@/lib/tax/salaryScenarios';
 import { CTC_LAKHS, ctcSlug } from '@/lib/salary/ctcScenarios';
 import { allSavingsPages } from '@/lib/finance/savingsScenarios';
@@ -138,6 +139,7 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
 
   // IPOs
   allIpoData.forEach((ipo) => ipo?.slug && add(`/ipo/${ipo.slug}`, SITE_REVIEWED, 'weekly', 0.6));
+  ipoPosts.forEach((p) => add(`/ipo/${p.slug}`, toDate(p.updated_at), 'daily', 0.8));
 
 
 
