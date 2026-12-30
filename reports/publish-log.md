@@ -157,3 +157,11 @@
 | 2026-12-29T17:24:41.000Z | /guides/pm-kisan-aadhaar-bank-seeding-no-dikhe-to-kya-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T17:24:41.000Z | /guides/pm-kisan-ek-parivar-do-logo-ko-paisa-milega-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T17:24:41.000Z | /guides/sona-sham-ko-kitna-gira-29-december-band-bhav-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T23:05:00.000Z | /guides/aaj-sone-ka-bhav-30-december-shahar-war-rate-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T23:05:00.000Z | /guides/aaj-chandi-ka-bhav-30-december-1-kilo-rate-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T23:05:00.000Z | /guides/fed-minutes-aaj-raat-sona-girega-ya-badhega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T23:05:00.000Z | /guides/kal-cpi-aankda-da-68-percent-kitna-chahiye-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T23:05:00.000Z | /guides/8th-pay-commission-andaman-visit-2-february-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T23:05:00.000Z | /guides/pensioners-ko-8th-pay-ka-labh-milega-ya-nahi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T23:05:00.000Z | /guides/pm-kisan-registration-number-bhool-gaye-kaise-pata-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-29T23:05:00.000Z | /guides/pm-kisan-mobile-number-kaise-badlein-hindi-guide/ | Harsh Raj | editor-approval | pass |
