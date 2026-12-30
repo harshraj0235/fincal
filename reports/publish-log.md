@@ -176,3 +176,10 @@
 | 2026-12-30T03:40:00.000Z | /guides/state-karmchariyon-ko-8th-pay-milega-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-30T03:40:00.000Z | /guides/pm-kisan-2031-tak-chalega-315-lakh-crore-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-30T03:40:00.000Z | /guides/pm-kisan-paisa-roka-gaya-physical-verification-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T09:39:00.000Z | /guides/sona-aaj-739-gira-shahar-war-bhav-30-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T09:39:00.000Z | /guides/chandi-aaj-2168-giri-1-kilo-kitne-ki-padi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T09:39:00.000Z | /guides/10-gram-sone-ka-sikka-gst-samet-kitna-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T09:39:00.000Z | /guides/da-68-percent-nps-katouti-in-hand-salary-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T09:39:00.000Z | /guides/8th-pay-hra-40-percent-mang-salary-kitni-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T09:39:00.000Z | /guides/pm-kisan-31-december-se-pehle-4-kaam-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T09:39:00.000Z | /guides/ladki-bahin-november-december-3000-kab-aayenge-hindi-guide/ | Harsh Raj | editor-approval | pass |
