@@ -1536,3 +1536,385 @@ const goldCoinPremium: ToolConfig = {
   ],
 };
 export const GoldCoinPremiumCalculator = () => <GenericTool config={goldCoinPremium} />;
+
+// 30 Dec 2026 batch
+// 30 Dec 2026 batch — calculators. Rules/figures checked 30 Dec 2026 morning;
+// estimates only. Cluster tools: gold/silver, DA/8th CPC, PM Kisan.
+
+const goldCityCompare: ToolConfig = {
+  accent: '#b45309',
+  fields: [
+    { key: 'rateA', label: 'पहले शहर का 24K भाव (प्रति 10 ग्राम)', min: 50000, max: 300000, step: 10, default: 124540, suffix: '₹', help: 'डिफॉल्ट दिल्ली बोर्ड भाव 30 दिसंबर 2026 सुबह का है।' },
+    { key: 'rateB', label: 'दूसरे शहर का 24K भाव (प्रति 10 ग्राम)', min: 50000, max: 300000, step: 10, default: 125110, suffix: '₹', help: 'डिफॉल्ट चेन्नई बोर्ड भाव है; मुंबई ₹1,24,750, कोलकाता ₹1,24,590 था।' },
+    { key: 'grams', label: 'खरीद का वजन', min: 1, max: 1000, step: 1, default: 50, suffix: 'ग्राम' },
+    { key: 'travel', label: 'यात्रा का कुल खर्च', min: 0, max: 100000, step: 100, default: 2000, suffix: '₹' },
+  ],
+  compute: (v) => {
+    const diff10 = Math.abs(v.rateA - v.rateB);
+    const saving = (diff10 * v.grams) / 10;
+    const costA = (v.rateA * v.grams) / 10;
+    const costB = (v.rateB * v.grams) / 10;
+    return {
+      stats: [
+        { label: 'शुद्ध बचत (यात्रा खर्च घटाकर)', value: inr(saving - v.travel), tone: '#b45309' },
+        { label: 'प्रति 10 ग्राम अंतर', value: inr(diff10) },
+        { label: 'कुल बचत (यात्रा से पहले)', value: inr(saving) },
+        { label: 'पहले शहर में कुल कीमत', value: inr(costA) },
+        { label: 'दूसरे शहर में कुल कीमत', value: inr(costB) },
+        { label: 'सस्ता शहर', value: v.rateA <= v.rateB ? 'पहला शहर' : 'दूसरा शहर' },
+      ],
+      note: 'बोर्ड भाव दिन में बदल सकता है और मेकिंग चार्ज हर ज्वेलर पर अलग होता है — सस्ता भाव ऊंचे मेकिंग से कट सकता है। GST दोनों शहरों में 3% ही है। मेकिंग और GST इस हिसाब में शामिल नहीं हैं।',
+    };
+  },
+  explainer: { heading: 'दूसरे शहर जाना कब फायदेमंद है?', paragraphs: [
+    '30 दिसंबर 2026 सुबह दिल्ली (₹1,24,540) और चेन्नई (₹1,25,110) के बीच अंतर ₹570 प्रति 10 ग्राम था। 50 ग्राम पर बचत ₹2,850 बनती है, लेकिन ₹2,000 यात्रा खर्च घटाने पर शुद्ध बचत सिर्फ ₹850 रह जाती है।',
+    'वजन छोटा हो तो यात्रा खर्च बचत को खा जाता है। फैसला लेने से पहले मेकिंग चार्ज की भी तुलना करें, क्योंकि असली अंतर वहीं से बनता या बिगड़ता है।',
+  ] },
+  compare: [
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Gram to Tola Converter', href: '/calculators/gram-to-tola-converter/' },
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+  ],
+};
+export const GoldRateCityCompareCalculator = () => <GenericTool config={goldCityCompare} />;
+
+const silverCoinVsBar: ToolConfig = {
+  accent: '#475569',
+  fields: [
+    { key: 'weight', label: 'चांदी का वजन', min: 1, max: 5000, step: 1, default: 100, suffix: 'ग्राम' },
+    { key: 'rateKg', label: 'भाव प्रति किलो (IBJA)', min: 50000, max: 400000, step: 100, default: 148028, suffix: '₹', help: 'डिफॉल्ट IBJA 29 दिसंबर 2026 शाम का 999 भाव है।' },
+    { key: 'coinPremium', label: 'सिक्के का प्रीमियम', min: 0, max: 30, step: 0.5, default: 8, suffix: '%' },
+    { key: 'barPremium', label: 'बार का प्रीमियम', min: 0, max: 30, step: 0.5, default: 2, suffix: '%' },
+  ],
+  compute: (v) => {
+    const base = (v.weight * v.rateKg) / 1000;
+    const coin = base * (1 + v.coinPremium / 100) * 1.03;
+    const bar = base * (1 + v.barPremium / 100) * 1.03;
+    return {
+      stats: [
+        { label: 'सिक्का महंगा पड़ेगा (कुल अंतर)', value: inr(coin - bar), tone: '#475569' },
+        { label: 'सिक्के की कुल कीमत (GST समेत)', value: inr(coin) },
+        { label: 'बार की कुल कीमत (GST समेत)', value: inr(bar) },
+        { label: 'धातु की मूल कीमत', value: inr(base) },
+        { label: 'प्रति ग्राम अंतर', value: inr((coin - bar) / v.weight) },
+        { label: 'सस्ता विकल्प', value: coin <= bar ? 'सिक्का' : 'बार' },
+      ],
+      note: 'बायबैक आमतौर पर धातु मूल्य पर होता है — प्रीमियम और 3% GST वापस नहीं मिलते। उपहार या संग्रह के लिए सिक्का ठीक है, शुद्ध निवेश में कम प्रीमियम वाला विकल्प बेहतर बैठता है।',
+    };
+  },
+  explainer: { heading: 'प्रीमियम ही असली अंतर है', paragraphs: [
+    'दोनों में चांदी वही होती है; सिक्के पर ढलाई, डिज़ाइन और पैकेजिंग का प्रीमियम जुड़ता है, इसलिए वह बार से महंगा पड़ता है। 100 ग्राम पर 8% बनाम 2% प्रीमियम का अंतर GST समेत करीब ₹915 बनता है।',
+    'बड़ा वजन लेने पर प्रति ग्राम प्रीमियम घटता है। खरीद से पहले दोनों का प्रीमियम प्रतिशत पूछकर यहां डालें और अंतर देखकर फैसला करें।',
+  ] },
+  compare: [
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Gram to Tola Converter', href: '/calculators/gram-to-tola-converter/' },
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+  ],
+};
+export const SilverCoinVsBarCalculator = () => <GenericTool config={silverCoinVsBar} />;
+
+const transportAllowanceDa: ToolConfig = {
+  accent: '#1d4ed8',
+  fields: [
+    { key: 'baseTa', label: 'Transport Allowance की मूल दर', min: 100, max: 20000, step: 50, default: 3600, suffix: '₹', help: 'सैलरी स्लिप में दर्ज मूल दर डालें; शहर श्रेणी और पे लेवल से तय होती है।' },
+    { key: 'currentDa', label: 'मौजूदा DA', min: 0, max: 100, step: 1, default: 63, suffix: '%', help: 'जुलाई 2026 से DA 63% लागू है।' },
+    { key: 'newDa', label: 'संभावित नया DA (अनुमान)', min: 0, max: 110, step: 1, default: 68, suffix: '%', help: '68% सिर्फ परिदृश्य है; असली प्रतिशत नवंबर CPI-IW (31 दिसंबर 2026) के बाद घोषित होगा।' },
+  ],
+  compute: (v) => {
+    const current = v.baseTa * (1 + v.currentDa / 100);
+    const next = v.baseTa * (1 + v.newDa / 100);
+    const monthly = next - current;
+    return {
+      stats: [
+        { label: 'नया कुल Transport Allowance (अनुमान)', value: inr(next), tone: '#1d4ed8' },
+        { label: 'मौजूदा कुल TA', value: inr(current) },
+        { label: 'मासिक वृद्धि', value: inr(monthly) },
+        { label: 'सालाना वृद्धि', value: inr(monthly * 12) },
+        { label: 'TA पर DA हिस्सा (नया)', value: inr((v.baseTa * v.newDa) / 100) },
+      ],
+      note: 'यह अनुमानित हिसाब है: TA की मूल दर पर लागू DA दर से भत्ता जुड़ता है। असली भुगतान सरकार के DA आदेश और कार्यालय की गणना से तय होगा। दिव्यांग कर्मचारियों की मूल दर दोगुनी होती है।',
+    };
+  },
+  explainer: { heading: 'DA बढ़ते ही TA क्यों बढ़ता है?', paragraphs: [
+    'Transport Allowance DA से जुड़ा है — मूल दर पर उसी दर से महंगाई भत्ता मिलता है जो उस समय लागू हो। इसलिए DA संशोधन के साथ TA अपने आप बढ़ जाता है, जिसे कई कर्मचारी हिसाब में छोड़ देते हैं।',
+    'मूल दर ₹3,600 हो तो 63% DA पर TA ₹5,868 और 68% के परिदृश्य में ₹6,048 होगा — हर महीने ₹180 अतिरिक्त। अंतिम आंकड़ा DA आदेश के बाद ही पक्का होगा।',
+  ] },
+  compare: [
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: 'CTC Calculator', href: '/calculators/ctc-calculator/' },
+  ],
+};
+export const TransportAllowanceDaCalculator = () => <GenericTool config={transportAllowanceDa} />;
+
+const eighthPayFitmentScenario: ToolConfig = {
+  accent: '#7c3aed',
+  fields: [
+    { key: 'basic', label: 'मौजूदा Basic Pay (7th CPC)', min: 18000, max: 250000, step: 100, default: 56100, suffix: '₹' },
+    { key: 'currentDa', label: 'मौजूदा DA', min: 0, max: 100, step: 1, default: 63, suffix: '%', help: 'जुलाई 2026 से DA 63% लागू है; असली बढ़ोतरी Basic+DA से नापी जाती है।' },
+  ],
+  compute: (v) => {
+    const basicDa = v.basic * (1 + v.currentDa / 100);
+    const f183 = v.basic * 1.83;
+    const f228 = v.basic * 2.28;
+    const f286 = v.basic * 2.86;
+    return {
+      stats: [
+        { label: 'मौजूदा Basic + DA', value: inr(basicDa), tone: '#7c3aed' },
+        { label: 'Fitment 1.83 पर नई Basic', value: inr(f183) },
+        { label: '1.83 पर असली बढ़ोतरी', value: inr(f183 - basicDa) },
+        { label: 'Fitment 2.28 पर नई Basic', value: inr(f228) },
+        { label: '2.28 पर असली बढ़ोतरी', value: inr(f228 - basicDa) },
+        { label: 'Fitment 2.86 पर नई Basic', value: inr(f286) },
+      ],
+      note: 'कोई भी फिटमेंट आधिकारिक नहीं है: 1.83 Axis/JPMorgan का विश्लेषक अनुमान, 2.28/2.86 MOFSL के परिदृश्य और NC-JCM की मांग 3.83 है। नई Basic में DA समा जाता है और DA फिर शून्य से शुरू होता है।',
+    };
+  },
+  explainer: { heading: 'असली बढ़ोतरी Basic+DA से नापें', paragraphs: [
+    'सिर्फ फिटमेंट से गुणा करने पर बढ़ोतरी जरूरत से ज्यादा दिखती है, क्योंकि नई Basic में मौजूदा DA समा जाता है। Basic ₹56,100 और DA 63% पर Basic+DA ₹91,443 है; 1.83 पर नई Basic ₹1,02,663 यानी असली बढ़ोतरी करीब ₹11,220 होगी।',
+    'HRA, TA और NPS कटौती नई Basic पर नए नियमों से तय होंगे। आयोग की सिफारिशें और सरकार का फैसला आने तक हर आंकड़ा परिदृश्य ही है।',
+  ] },
+  compare: [
+    { label: '8th Pay Commission Calculator', href: '/calculators/8th-pay-commission-calculator/' },
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: 'CTC Calculator', href: '/calculators/ctc-calculator/' },
+  ],
+};
+export const EighthPayFitmentScenarioCalculator = () => <GenericTool config={eighthPayFitmentScenario} />;
+
+const pmKisan25viKist: ToolConfig = {
+  accent: '#15803d',
+  fields: [
+    { key: 'received', label: 'अब तक मिली किस्तें', min: 0, max: 24, step: 1, default: 24, suffix: 'किस्तें' },
+    { key: 'perKist', label: 'प्रति किस्त रकम', min: 500, max: 5000, step: 100, default: 2000, suffix: '₹', help: 'मौजूदा रकम ₹2,000 है; 24वीं किस्त 30 अक्टूबर 2026 को जारी हुई थी।' },
+    { key: 'scenario', label: 'संभावित बढ़ी किस्त (परिदृश्य)', min: 500, max: 10000, step: 100, default: 3000, suffix: '₹', help: '₹3,000 सिर्फ चर्चा/परिदृश्य है, आधिकारिक घोषणा नहीं हुई है।' },
+  ],
+  compute: (v) => {
+    const totalReceived = v.received * v.perKist;
+    return {
+      stats: [
+        { label: '25वीं किस्त में मिलेगा', value: inr(v.perKist), tone: '#15803d' },
+        { label: 'अब तक मिला कुल', value: inr(totalReceived) },
+        { label: '25वीं किस्त समेत कुल', value: inr(totalReceived + v.perKist) },
+        { label: 'सालाना लाभ (मौजूदा)', value: inr(v.perKist * 3) },
+        { label: 'सालाना लाभ (परिदृश्य रकम पर)', value: inr(v.scenario * 3) },
+        { label: '25वीं किस्त की तारीख', value: 'घोषित नहीं' },
+      ],
+      note: '25वीं किस्त की तारीख घोषित नहीं है; अवधि दिसंबर 2026–मार्च 2027 है। किस्त के लिए eKYC, land seeding और बैंक DBT मैपिंग सही होना जरूरी है — स्थिति pmkisan.gov.in पर जांचें।',
+    };
+  },
+  explainer: { heading: 'कुल लाभ का हिसाब', paragraphs: [
+    'PM Kisan में साल में ₹2,000 की तीन किस्तों से कुल ₹6,000 मिलते हैं। 24 किस्तें मिल चुकी हों तो कुल ₹48,000 हुआ और 25वीं किस्त जुड़ने पर ₹50,000 हो जाएगा।',
+    'किस्त बढ़कर ₹3,000 होने की चर्चा है, लेकिन 30 दिसंबर 2026 तक कोई आधिकारिक घोषणा नहीं हुई। परिदृश्य वाला आंकड़ा सिर्फ संभावित हिसाब देखने के लिए है।',
+  ] },
+  compare: [
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: 'EPF Calculator', href: '/calculators/epf-calculator/' },
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+  ],
+};
+export const PmKisan25viKistAmountCalculator = () => <GenericTool config={pmKisan25viKist} />;
+
+const goldPurityValue: ToolConfig = {
+  accent: '#db2777',
+  fields: [
+    { key: 'weight', label: 'कुल वजन', min: 0.1, max: 1000, step: 0.1, default: 10, suffix: 'ग्राम' },
+    { key: 'purity', label: 'शुद्धता (हॉलमार्क अंक)', min: 585, max: 999, step: 1, default: 916, type: 'select', options: [
+      { label: '999 — 24K (99.9% शुद्ध)', value: 999 },
+      { label: '995 — 24K (99.5% शुद्ध)', value: 995 },
+      { label: '916 — 22K (91.6% शुद्ध)', value: 916 },
+      { label: '750 — 18K (75% शुद्ध)', value: 750 },
+      { label: '585 — 14K (58.5% शुद्ध)', value: 585 },
+    ] },
+    { key: 'rate', label: '24K भाव प्रति ग्राम', min: 5000, max: 30000, step: 1, default: 12451, suffix: '₹', help: 'डिफॉल्ट IBJA 29 दिसंबर 2026 शाम के 999 भाव ₹1,24,505/10g से लिया है।' },
+  ],
+  compute: (v) => {
+    const pure = (v.weight * v.purity) / 1000;
+    const value = pure * v.rate;
+    return {
+      stats: [
+        { label: 'शुद्ध सोना', value: `${pure.toFixed(2)} ग्राम`, tone: '#db2777' },
+        { label: 'धातु का कुल मूल्य', value: inr(value) },
+        { label: 'अन्य धातु का वजन', value: `${(v.weight - pure).toFixed(2)} ग्राम` },
+        { label: 'प्रति ग्राम प्रभावी भाव', value: inr((v.rate * v.purity) / 1000) },
+        { label: 'शुद्धता प्रतिशत', value: `${(v.purity / 10).toFixed(1)}%` },
+      ],
+      note: 'मूल्य सिर्फ शुद्ध सोने के ग्राम पर बनता है; मेकिंग चार्ज और 3% GST इसके ऊपर अलग से जुड़ते हैं। खरीद पर BIS हॉलमार्क अंक और बिल की शुद्धता जरूर मिलाएं।',
+    };
+  },
+  explainer: { heading: '916 और 750 का मतलब', paragraphs: [
+    '916 का मतलब 91.6% शुद्ध सोना यानी 22 कैरेट और 750 का मतलब 75% यानी 18 कैरेट है। 10 ग्राम के 916 गहने में शुद्ध सोना 9.16 ग्राम होता है, जिसका मूल्य ₹12,451 प्रति ग्राम पर करीब ₹1,14,050 बनता है।',
+    'बाकी हिस्सा मजबूती के लिए मिलाई गई धातु है, जिसकी कीमत सोने के भाव से नहीं गिनी जाती। बेचते या exchange करते समय भी हिसाब शुद्ध ग्राम पर ही होता है।',
+  ] },
+  compare: [
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Gram to Tola Converter', href: '/calculators/gram-to-tola-converter/' },
+    { label: 'Gold Loan EMI Calculator', href: '/calculators/gold-loan-emi-calculator/' },
+  ],
+};
+export const GoldPurity916750ValueCalculator = () => <GenericTool config={goldPurityValue} />;
+
+const silverGstMaking: ToolConfig = {
+  accent: '#0284c7',
+  fields: [
+    { key: 'weight', label: 'चांदी का वजन', min: 1, max: 10000, step: 1, default: 500, suffix: 'ग्राम' },
+    { key: 'rateKg', label: 'भाव प्रति किलो (IBJA)', min: 50000, max: 400000, step: 100, default: 148028, suffix: '₹', help: 'डिफॉल्ट IBJA 29 दिसंबर 2026 शाम का 999 भाव है।' },
+    { key: 'makingPct', label: 'मेकिंग चार्ज', min: 0, max: 40, step: 0.5, default: 10, suffix: '%' },
+  ],
+  compute: (v) => {
+    const metal = (v.weight * v.rateKg) / 1000;
+    const making = (metal * v.makingPct) / 100;
+    const gst = (metal + making) * 0.03;
+    const total = metal + making + gst;
+    return {
+      stats: [
+        { label: 'कुल बिल (GST समेत)', value: inr(total), tone: '#0284c7' },
+        { label: 'धातु की कीमत', value: inr(metal) },
+        { label: 'मेकिंग चार्ज', value: inr(making) },
+        { label: 'GST (3%)', value: inr(gst) },
+        { label: 'प्रति ग्राम असली लागत', value: inr(total / v.weight) },
+        { label: 'भाव से ऊपर कुल अतिरिक्त', value: inr(making + gst) },
+      ],
+      note: 'बिल पर वजन, शुद्धता, मेकिंग और GST अलग-अलग लिखवाएं। बेचते समय मेकिंग और GST वापस नहीं मिलते, इसलिए निवेश के लिए कम मेकिंग वाला विकल्प चुनें।',
+    };
+  },
+  explainer: { heading: 'बिल का सही क्रम', paragraphs: [
+    'पहले धातु कीमत (वजन × भाव), फिर मेकिंग चार्ज, और अंत में कुल पर 3% GST — यही सही बिल का क्रम है। 500 ग्राम चांदी पर 10% मेकिंग से बिल करीब ₹83,858 बनता है।',
+    'मेकिंग 15% मांगने वाले ज्वेलर पर वही बिल करीब ₹87,671 तक जाएगा। इसलिए सिर्फ प्रति किलो भाव नहीं, मेकिंग प्रतिशत की भी तुलना करें।',
+  ] },
+  compare: [
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Gram to Tola Converter', href: '/calculators/gram-to-tola-converter/' },
+  ],
+};
+export const SilverGstMakingChargesCalculator = () => <GenericTool config={silverGstMaking} />;
+
+const pensionDrArrears: ToolConfig = {
+  accent: '#65a30d',
+  fields: [
+    { key: 'pension', label: 'मूल पेंशन (Basic Pension)', min: 9000, max: 200000, step: 100, default: 28500, suffix: '₹', help: 'PPO में दर्ज basic pension डालें, कुल पेंशन नहीं।' },
+    { key: 'oldDr', label: 'पुराना DR', min: 0, max: 100, step: 1, default: 63, suffix: '%', help: 'जुलाई 2026 से DR 63% लागू है।' },
+    { key: 'newDr', label: 'संभावित नया DR (अनुमान)', min: 0, max: 110, step: 1, default: 68, suffix: '%', help: '68% सिर्फ परिदृश्य है; असली दर नवंबर CPI-IW (31 दिसंबर 2026) के बाद घोषित होगी।' },
+    { key: 'months', label: 'एरियर के महीने', min: 0, max: 12, step: 1, default: 3, suffix: 'महीने' },
+  ],
+  compute: (v) => {
+    const monthlyDiff = (v.pension * (v.newDr - v.oldDr)) / 100;
+    return {
+      stats: [
+        { label: 'कुल एरियर (अनुमान)', value: inr(monthlyDiff * v.months), tone: '#65a30d' },
+        { label: 'मासिक DR अंतर', value: inr(monthlyDiff) },
+        { label: 'पुराना मासिक DR', value: inr((v.pension * v.oldDr) / 100) },
+        { label: 'नया मासिक DR (अनुमान)', value: inr((v.pension * v.newDr) / 100) },
+        { label: 'सालाना अतिरिक्त', value: inr(monthlyDiff * 12) },
+        { label: 'नई कुल मासिक पेंशन (अनुमान)', value: inr(v.pension * (1 + v.newDr / 100)) },
+      ],
+      note: 'DR हमेशा मूल पेंशन पर गिना जाता है। 80 वर्ष पर जुड़ने वाली अतिरिक्त राशि भी मूल पेंशन में शामिल करके डालें। असली एरियर PPO आधारित हिसाब से तय होगा और नया प्रतिशत अभी घोषित नहीं है।',
+    };
+  },
+  explainer: { heading: 'एरियर कैसे बनता है?', paragraphs: [
+    'नई DR दर पिछली तारीख से लागू होती है और भुगतान बाद में होता है; बीच के महीनों का अंतर एरियर बनता है। मूल पेंशन ₹28,500 पर 63% से 68% के परिदृश्य में मासिक अंतर ₹1,425 और तीन महीने का एरियर ₹4,275 होगा।',
+    'DR की दर DA के बराबर होती है। जनवरी 2027 के संशोधन का प्रतिशत नवंबर 2026 के CPI-IW आंकड़े पर निर्भर है, जो 31 दिसंबर 2026 को आना है।',
+  ] },
+  compare: [
+    { label: 'Pension Calculator', href: '/calculators/pension-calculator/' },
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: 'Retirement Calculator', href: '/calculators/retirement-calculator/' },
+  ],
+};
+export const PensionDrArrearsCalculator = () => <GenericTool config={pensionDrArrears} />;
+
+const daCpiThreshold: ToolConfig = {
+  accent: '#2563eb',
+  fields: [
+    { key: 'avgSoFar', label: 'अब तक का औसत CPI-IW (2016 आधार)', min: 100, max: 250, step: 0.01, default: 155, help: 'बीते महीनों का औसत सूचकांक डालें; डिफॉल्ट उदाहरण मान है।' },
+    { key: 'monthsLeft', label: 'बचे महीने', min: 1, max: 11, step: 1, default: 1, suffix: 'महीने', help: 'नवंबर 2026 का CPI 31 दिसंबर 2026 को आना है।' },
+    { key: 'targetAvg', label: 'लक्ष्य 12-महीना औसत', min: 100, max: 250, step: 0.01, default: 155.67, help: '68% DA के लिए अनुमानित सीमा औसत करीब 155.67 है।' },
+    { key: 'targetDa', label: 'लक्ष्य DA', min: 0, max: 110, step: 1, default: 68, suffix: '%', help: '68% अनुमान है, आधिकारिक घोषणा नहीं। मौजूदा DA 63% है।' },
+  ],
+  compute: (v) => {
+    const monthsDone = 12 - v.monthsLeft;
+    const requiredTotal = v.targetAvg * 12;
+    const doneTotal = v.avgSoFar * monthsDone;
+    const requiredMonthly = (requiredTotal - doneTotal) / v.monthsLeft;
+    return {
+      stats: [
+        { label: 'बचे महीनों में आवश्यक मासिक CPI', value: num(requiredMonthly), tone: '#2563eb' },
+        { label: 'लक्ष्य कुल योग (12 महीने)', value: num(requiredTotal) },
+        { label: 'बीते महीनों का योग', value: num(doneTotal) },
+        { label: 'अभी कमी (कुल योग में)', value: num(requiredTotal - doneTotal) },
+        { label: 'लक्ष्य DA (परिदृश्य)', value: `${num(v.targetDa)}%` },
+        { label: 'मौजूदा DA', value: '63%' },
+      ],
+      note: 'यह सरल सीमा-आधारित अनुमान है। असली DA सरकार CPI-IW श्रृंखला और लागू सूत्र से निकालकर आदेश जारी करती है; अंतिम प्रतिशत आदेश से ही पक्का होगा।',
+    };
+  },
+  explainer: { heading: '12 महीने का औसत ही खेल है', paragraphs: [
+    'DA किसी एक महीने के CPI से नहीं, 12 महीनों के औसत से बनता है। 68% के लिए औसत करीब 155.67 चाहिए; पहले 11 महीनों का औसत 155.0 हो तो अंतिम महीने का CPI करीब 163 आना होगा।',
+    'जनवरी 2027 के संशोधन के लिए नवंबर 2026 का आंकड़ा 31 दिसंबर 2026 को आएगा। आंकड़ा आवश्यक स्तर से कम रहा तो DA 68% से नीचे बन सकता है।',
+  ] },
+  compare: [
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: 'Inflation Calculator', href: '/calculators/inflation-calculator/' },
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+  ],
+};
+export const DaCpiThresholdCalculator = () => <GenericTool config={daCpiThreshold} />;
+
+const pmKisanEligibility: ToolConfig = {
+  accent: '#16a34a',
+  fields: [
+    { key: 'land', label: 'खेती योग्य जमीन परिवार के नाम है?', min: 0, max: 1, step: 1, default: 1, type: 'select', options: [
+      { label: 'हां, जमीन परिवार के नाम दर्ज है', value: 1 },
+      { label: 'नहीं, जमीन अपने नाम नहीं है', value: 0 },
+    ] },
+    { key: 'exclusion', label: 'बहिष्करण श्रेणी लागू है?', min: 0, max: 1, step: 1, default: 0, type: 'select', options: [
+      { label: 'नहीं, कोई बहिष्करण श्रेणी नहीं', value: 0 },
+      { label: 'हां — सरकारी नौकरी / आयकर / ₹10,000+ पेंशन / पेशेवर / संस्थागत', value: 1 },
+    ] },
+    { key: 'ekyc', label: 'eKYC पूरा है?', min: 0, max: 1, step: 1, default: 1, type: 'select', options: [
+      { label: 'हां, eKYC पूरा है', value: 1 },
+      { label: 'नहीं, eKYC pending है', value: 0 },
+    ] },
+    { key: 'seeding', label: 'Land seeding हो चुकी है?', min: 0, max: 1, step: 1, default: 1, type: 'select', options: [
+      { label: 'हां, land seeding हो चुकी है', value: 1 },
+      { label: 'नहीं, land seeding pending है', value: 0 },
+    ] },
+  ],
+  compute: (v) => {
+    const eligible = v.land === 1 && v.exclusion === 0;
+    const ready = eligible && v.ekyc === 1 && v.seeding === 1;
+    const verdict = !eligible ? 'अपात्र' : ready ? 'पात्र — किस्त के लिए तैयार' : 'पात्र, पर किस्त रुकेगी';
+    const nextStep = v.land !== 1
+      ? 'जमीन अभिलेख ठीक कराएं'
+      : v.exclusion === 1
+        ? 'बहिष्करण श्रेणी में हैं'
+        : v.ekyc !== 1
+          ? 'eKYC पूरा करें'
+          : v.seeding !== 1
+            ? 'Land seeding कराएं'
+            : 'Beneficiary status जांचें';
+    return {
+      stats: [
+        { label: 'पात्रता निष्कर्ष', value: verdict, tone: '#16a34a' },
+        { label: 'अगला कदम', value: nextStep },
+        { label: 'जमीन अपने नाम', value: v.land === 1 ? 'हां' : 'नहीं' },
+        { label: 'बहिष्करण श्रेणी', value: v.exclusion === 1 ? 'लागू है' : 'नहीं' },
+        { label: 'eKYC स्थिति', value: v.ekyc === 1 ? 'पूरा' : 'Pending' },
+        { label: 'Land seeding', value: v.seeding === 1 ? 'हो चुकी' : 'Pending' },
+      ],
+      note: 'यह प्रारंभिक जांच है, अंतिम फैसला नहीं। असली स्थिति pmkisan.gov.in पर beneficiary status और राज्य भू-अभिलेख सत्यापन से तय होती है। 25वीं किस्त की तारीख अभी घोषित नहीं है।',
+    };
+  },
+  explainer: { heading: 'पात्रता के दो स्तर', paragraphs: [
+    'पहला स्तर पात्रता है: भूमिधारी किसान परिवार होना और बहिष्करण श्रेणी — संस्थागत भूमिधारक, आयकरदाता, सरकारी कर्मचारी, ₹10,000 या अधिक मासिक पेंशन वाले और पेशेवर — में न आना।',
+    'दूसरा स्तर किस्त की तैयारी है: eKYC, land seeding और बैंक DBT मैपिंग। पात्र होते हुए भी इनमें से कुछ pending हो तो किस्त रुक जाती है, इसलिए अगला कदम वही पूरा करना है।',
+  ] },
+  compare: [
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: 'EPF Calculator', href: '/calculators/epf-calculator/' },
+    { label: 'Pension Calculator', href: '/calculators/pension-calculator/' },
+  ],
+};
+export const PmKisanEligibilityCheckerCalculator = () => <GenericTool config={pmKisanEligibility} />;
