@@ -183,3 +183,10 @@
 | 2026-12-30T09:39:00.000Z | /guides/8th-pay-hra-40-percent-mang-salary-kitni-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-30T09:39:00.000Z | /guides/pm-kisan-31-december-se-pehle-4-kaam-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-30T09:39:00.000Z | /guides/ladki-bahin-november-december-3000-kab-aayenge-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T17:15:00.000Z | /guides/sona-sham-ko-920-aur-gira-band-bhav-30-december-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T17:15:00.000Z | /guides/chandi-aaj-3798-giri-100-gram-kitne-ki-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T17:15:00.000Z | /guides/22-carat-sona-112527-band-gahna-kitne-ka-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T17:15:00.000Z | /guides/da-january-se-badha-to-arrear-kab-kitna-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T17:15:00.000Z | /guides/8th-pay-me-da-merge-hoga-ya-shunya-se-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T17:15:00.000Z | /guides/pm-kisan-satyapan-abhiyan-kal-khatm-phir-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T17:15:00.000Z | /guides/pm-kisan-25vi-kist-february-me-aayegi-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
