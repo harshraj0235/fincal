@@ -165,3 +165,6 @@
 | 2026-12-29T23:05:00.000Z | /guides/pensioners-ko-8th-pay-ka-labh-milega-ya-nahi-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T23:05:00.000Z | /guides/pm-kisan-registration-number-bhool-gaye-kaise-pata-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-29T23:05:00.000Z | /guides/pm-kisan-mobile-number-kaise-badlein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T01:30:00.000Z | /rates/gold-rate-30-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T01:30:00.000Z | /rates/silver-rate-30-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T01:30:00.000Z | /guides/pm-kisan-25vi-kist-2000-ya-3000-hindi-guide/ | Harsh Raj | editor-approval | pass |
