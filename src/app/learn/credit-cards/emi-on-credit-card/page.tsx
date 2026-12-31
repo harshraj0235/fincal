@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import ClientComponent from './EmiOnCreditCardClient';
 
 export const metadata: Metadata = {
-  title: 'EMI on Credit Card: How It Works, Paying It and Closing It Early',
-  description: "How credit card EMI works in India: no-cost vs standard EMI, a worked example, whether you can pay a loan EMI with a card, how to pay or foreclose a card EMI, and the effect on CIBIL.",
+  title: 'Credit Card EMI Kya Hai? No-Cost EMI, GST, Foreclosure Samjhein',
+  description: "Credit card EMI kaise kaam karti hai: no-cost vs standard EMI, byaaj par GST, worked example, foreclosure aur CIBIL par asar. Apni EMI nikaalne ke liye free credit card EMI calculator bhi hai.",
   alternates: {
     canonical: 'https://moneycal.in/learn/credit-cards/emi-on-credit-card/'
   }

@@ -48,6 +48,7 @@ const EmiOnCreditCard: React.FC = () => {
                 Can't pay full bill? Convert to EMI at 13-18% instead of paying 42% revolving interest! 
                 This guide shows when to use EMI, how to convert, and real savings calculations. 💰📊
           </p>
+          <p className="mt-3"><a href="/calculators/credit-card-emi-calculator/" className="inline-block px-4 py-2 rounded-full bg-blue-700 text-white font-semibold">Credit Card EMI Calculator — apni EMI turant nikaalein →</a></p>
             </div>
           </div>
         </div>

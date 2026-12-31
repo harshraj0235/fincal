@@ -12,8 +12,8 @@ import {
 import { Metadata } from 'next';
 import { guides } from '@/data/guides';
 
-const PAGE_TITLE = 'SIP, EMI, Income Tax Calculator FY 2026-27 — Free';
-const PAGE_DESCRIPTION = 'SIP, EMI, income tax, PPF, NPS, FD, GST — 160+ free calculators bina login. Roz Hindi finance khabar, sarkari naukri, yojana aur sone ke bhav.';
+const PAGE_TITLE = 'SIP, EMI, Income Tax Calculator 2027 — 200+ Free, Bina Login';
+const PAGE_DESCRIPTION = 'EMI kitni, SIP se kitna, tax kitna — 200+ free money calculators bina login, turant hisaab. Roz Hindi finance khabar, sarkari naukri 2027, yojana aur sone-chandi ke bhav.';
 const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2026-27, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2027, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2027, financial literacy India, AI financial assistant, sarkari naukri, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
 
 export const metadata: Metadata = {
