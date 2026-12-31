@@ -16526,5 +16526,474 @@
         "answer": "किस्त ₹2,000 की है। तारीख घोषित नहीं हुई है; चक्र दिसंबर 2026–मार्च 2027 का है।"
       }
     ]
+  },
+  {
+    "slug": "mcx-sona-124830-dukan-par-bhav-kitna-hindi-guide",
+    "title": "MCX में सोना ₹1,24,830, दुकान पर भाव कितना मिलेगा?",
+    "meta_description": "31 दिसंबर सुबह MCX सोना 1.11% चढ़कर ₹1,24,830 हुआ, जबकि board भाव ₹1,23,460 था। शहर-वार retail भाव और दुकान पर असली बिल का हिसाब यहां है।",
+    "summary_answer": "MCX futures और दुकान का भाव एक नहीं होता। 31 दिसंबर सुबह MCX ₹1,24,830/10 ग्राम था, board भाव ₹1,23,460 और शहरों में retail 24K ₹1,24,530–₹1,25,110 के बीच रिपोर्ट हुआ। GST और making अलग लगेगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "mcx gold price today dukan par sona bhav",
+    "as_of": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://industrywired.com/business/gold-silver-prices-today-check-city-wise-rates-on-dec-31-12968158",
+        "publisher": "IndustryWired",
+        "title": "31 Dec MCX gold Rs1,24,830 (+1.11%), silver Rs1,49,550 (+2.77%) around 9:13 AM; city retail table",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      },
+      {
+        "url": "https://newsable.asianetnews.com/business/gold-silver-rates-today-december-31-prices-fall-ahead-of-new-year-check-rates-in-your-city-articleshow-s9873tw",
+        "publisher": "Asianet Newsable",
+        "title": "31 Dec board 24K Rs1,23,460, silver Rs1,45,520/kg; city-wise 22K/24K/18K table",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "body_markdown": "साल के आखिरी दिन सोने के भाव को लेकर भ्रम स्वाभाविक है — एक जगह भाव गिरा दिख रहा है, दूसरी जगह चढ़ा। 31 दिसंबर 2026 की सुबह करीब 9:13 बजे MCX पर सोना **1.11% चढ़कर ₹1,24,830 प्रति 10 ग्राम** रिपोर्ट हुआ, जबकि सुबह का board भाव 24K **₹1,23,460** था, जो ₹580 नीचे बताया गया। दोनों आंकड़े अपने-अपने समय और बाजार के हैं: MCX futures है, board भाव bullion reference है, और दुकान का retail भाव इनसे अलग, शहर और दुकानदार के हिसाब से बनता है।\n\n## शहर-वार retail भाव, 31 दिसंबर (MoneyCal तालिका, रिपोर्ट आधारित)\n\n| शहर | 24K retail (₹/10 ग्राम) | 22K retail (₹/10 ग्राम) | Board 24K (₹/10 ग्राम) |\n|---|---:|---:|---:|\n| दिल्ली | 1,24,530 | 1,14,153 | 1,23,030 |\n| मुंबई | 1,24,600 | 1,14,217 | 1,23,240 |\n| कोलकाता | 1,24,580 | 1,14,198 | 1,23,080 |\n| बेंगलुरु | 1,24,700 | 1,14,308 | 1,23,340 |\n| हैदराबाद | 1,24,940 | 1,14,528 | 1,23,430 |\n| चेन्नई | 1,25,110 | 1,14,684 | 1,23,600 |\n\n## दुकान पर बिल कैसे बनेगा\n\nऊपर के भावों में GST और making charges शामिल नहीं हैं। गहने पर आमतौर पर सोने के मूल्य और making दोनों पर GST लगता है, इसलिए 22K का 10 ग्राम गहना सिर्फ ₹1,14,153 का नहीं पड़ेगा — making जोड़ने के बाद बिल इससे ऊपर जाएगा। खरीदने से पहले दुकानदार से तीन चीजें अलग-अलग लिखवाएं: उस समय का 22K भाव, making charges, और GST। भाव दिन में बदलता है, इसलिए सुबह का आंकड़ा शाम को वही रहे, यह जरूरी नहीं।",
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-31T15:09:00+05:30",
+    "published_at": "2026-12-31T09:45:00.000Z",
+    "updated_at": "2026-12-31T09:45:00.000Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-31"
+    },
+    "generated_by": "Muse batch3 2026-12-31",
+    "image": "/images/guides/mcx-sona-124830-dukan-par-bhav-kitna-hindi-guide.svg",
+    "og_title": "MCX सोना ₹1,24,830, दुकान भाव?",
+    "language": "hi-IN",
+    "image_alt": "MCX सोना भाव और शहर-वार दुकान रेट दिखाती तस्वीर",
+    "related": [
+      {
+        "label": "Gold Rate आज",
+        "href": "/rates/gold-rate-31-december-2026-hindi/"
+      },
+      {
+        "label": "Gold Jewellery Bill Calculator",
+        "href": "/calculators/gold-jewellery-bill-calculator/"
+      },
+      {
+        "label": "Making Charges Calculator",
+        "href": "/calculators/gold-making-charges-calculator/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "MCX भाव पर दुकान से सोना मिलेगा क्या?",
+        "answer": "नहीं, MCX futures भाव है। दुकान retail भाव देती है, जिसमें शहर का premium, GST और making जुड़ता है।"
+      },
+      {
+        "question": "31 दिसंबर को दिल्ली में 22K भाव कितना रिपोर्ट हुआ?",
+        "answer": "Retail रिपोर्ट में दिल्ली 22K ₹1,14,153/10 ग्राम और board भाव ₹1,12,778/10 ग्राम बताया गया।"
+      },
+      {
+        "question": "क्या भाव शाम तक यही रहेगा?",
+        "answer": "नहीं, सोने का भाव दिन भर बदलता है। खरीदते समय दुकान का ताजा भाव ही मान्य होगा।"
+      }
+    ]
+  },
+  {
+    "slug": "tanishq-malabar-22-carat-bhav-farak-hindi-guide",
+    "title": "Tanishq या Malabar, 22 कैरेट सोना कहाँ सस्ता है?",
+    "meta_description": "31 दिसंबर की रिपोर्ट में Tanishq 22K ₹11,600/ग्राम और Malabar/Kalyan/Joyalukkas ₹11,550/ग्राम। 5, 10 और 20 ग्राम पर GST समेत फर्क का पूरा हिसाब।",
+    "summary_answer": "रिपोर्ट के अनुसार Tanishq पर 22K ₹11,600/ग्राम और Malabar, Kalyan व Joyalukkas पर ₹11,550/ग्राम था — यानी ₹50/ग्राम का फर्क। 10 ग्राम पर GST समेत करीब ₹515 का अंतर बनता है, making अलग।",
+    "kind": "news-explainer",
+    "primary_keyword": "tanishq vs malabar gold rate 22 carat",
+    "as_of": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://dailypinnacle.com/2026/12/31/gold-rate-in-odisha-cities-today-31-december-slashes-check-gold-prices-4e5917/",
+        "publisher": "Daily Pinnacle",
+        "title": "31 Dec: Tanishq 22K Rs11,600/g; Malabar/Kalyan/Joyalukkas Rs11,550/g in major cities",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      },
+      {
+        "url": "https://newsable.asianetnews.com/business/gold-silver-rates-today-december-31-prices-fall-ahead-of-new-year-check-rates-in-your-city-articleshow-s9873tw",
+        "publisher": "Asianet Newsable",
+        "title": "31 Dec board 24K Rs1,23,460, silver Rs1,45,520/kg; city-wise 22K/24K/18K table",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "body_markdown": "एक ही दिन, एक ही शहर में दो बड़े jewellers के भाव में फर्क हो सकता है। 31 दिसंबर 2026 की रिपोर्ट के अनुसार दिल्ली, मुंबई, कोलकाता, हैदराबाद, चेन्नई और बेंगलुरु में **Tanishq पर 22K सोना ₹11,600 प्रति ग्राम** और **Malabar Gold & Diamonds, Kalyan Jewellers व Joyalukkas पर ₹11,550 प्रति ग्राम** बताया गया। यानी फर्क **₹50 प्रति ग्राम** का है। यह उस दिन की रिपोर्ट है; हर दुकान और हर दिन भाव बदल सकता है।\n\n## वजन-वार फर्क (MoneyCal गणना, making छोड़कर)\n\n| वजन | Tanishq ₹11,600/ग्राम | Malabar आदि ₹11,550/ग्राम | फर्क | GST 3% समेत फर्क |\n|---|---:|---:|---:|---:|\n| 5 ग्राम | ₹58,000 | ₹57,750 | ₹250 | करीब ₹258 |\n| 10 ग्राम | ₹1,16,000 | ₹1,15,500 | ₹500 | करीब ₹515 |\n| 20 ग्राम | ₹2,32,000 | ₹2,31,000 | ₹1,000 | करीब ₹1,030 |\n\n## सिर्फ भाव देखकर फैसला न करें\n\nअसली बिल में making charges बड़ा अंतर ला सकते हैं — एक दुकान भाव में ₹50 सस्ती हो, लेकिन making में ज्यादा ले ले, तो कुल बिल महंगा पड़ सकता है। दोनों जगह एक ही वजन और design पर लिखित estimate लें: सोने का भाव, making, GST और कुल। साथ में buyback/exchange शर्त भी पूछें। भाव रोज बदलता है, इसलिए यह तुलना 31 दिसंबर की रिपोर्ट तक सीमित है।",
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-31T15:09:00+05:30",
+    "published_at": "2026-12-31T09:45:00.000Z",
+    "updated_at": "2026-12-31T09:45:00.000Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-31"
+    },
+    "generated_by": "Muse batch3 2026-12-31",
+    "image": "/images/guides/tanishq-malabar-22-carat-bhav-farak-hindi-guide.svg",
+    "og_title": "Tanishq vs Malabar 22K फर्क",
+    "language": "hi-IN",
+    "image_alt": "Tanishq और Malabar के 22 कैरेट सोने के भाव की तुलना",
+    "related": [
+      {
+        "label": "Gold Jewellery Bill Calculator",
+        "href": "/calculators/gold-jewellery-bill-calculator/"
+      },
+      {
+        "label": "Gold Rate आज",
+        "href": "/rates/gold-rate-31-december-2026-hindi/"
+      },
+      {
+        "label": "Making Charges Calculator",
+        "href": "/calculators/gold-making-charges-calculator/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "22K भाव में कितना फर्क रिपोर्ट हुआ?",
+        "answer": "Tanishq ₹11,600/ग्राम और Malabar/Kalyan/Joyalukkas ₹11,550/ग्राम — ₹50/ग्राम का फर्क, 31 दिसंबर की रिपोर्ट में।"
+      },
+      {
+        "question": "10 ग्राम पर कितना अंतर बनेगा?",
+        "answer": "सोने के मूल्य में ₹500 और 3% GST जोड़ने पर करीब ₹515, making charges अलग।"
+      },
+      {
+        "question": "क्या सस्ता भाव मतलब सस्ता बिल है?",
+        "answer": "जरूरी नहीं। Making charges और buyback शर्तें मिलाकर कुल estimate तुलना करें।"
+      }
+    ]
+  },
+  {
+    "slug": "chandi-145520-ya-149550-kaunsa-bhav-sahi-hindi-guide",
+    "title": "चांदी ₹1,45,520 या ₹1,49,550, कौन-सा भाव सही है?",
+    "meta_description": "31 दिसंबर को चांदी का board भाव ₹1,45,520/किलो और MCX भाव ₹1,49,550/किलो रिपोर्ट हुआ। दोनों में फर्क क्यों है और शहर-वार retail भाव यहां देखें।",
+    "summary_answer": "दोनों भाव अपने-अपने बाजार के हैं: board reference ₹1,45,520/किलो, MCX futures करीब ₹1,49,550/किलो और शहरों में retail ₹1,49,050–₹1,49,740/किलो रिपोर्ट हुआ। दुकान पर retail भाव ही लगेगा।",
+    "kind": "news-explainer",
+    "primary_keyword": "chandi ka bhav aaj 1 kilo silver rate",
+    "as_of": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://industrywired.com/business/gold-silver-prices-today-check-city-wise-rates-on-dec-31-12968158",
+        "publisher": "IndustryWired",
+        "title": "31 Dec MCX gold Rs1,24,830 (+1.11%), silver Rs1,49,550 (+2.77%) around 9:13 AM; city retail table",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      },
+      {
+        "url": "https://newsable.asianetnews.com/business/gold-silver-rates-today-december-31-prices-fall-ahead-of-new-year-check-rates-in-your-city-articleshow-s9873tw",
+        "publisher": "Asianet Newsable",
+        "title": "31 Dec board 24K Rs1,23,460, silver Rs1,45,520/kg; city-wise 22K/24K/18K table",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "body_markdown": "31 दिसंबर 2026 को चांदी के दो बड़े आंकड़े सामने आए और खरीदार उलझ गए। सुबह का board/reference भाव **₹1,45,520 प्रति किलो** बताया गया, जो ₹1,880 नीचे था। वहीं करीब 9:13 बजे MCX पर चांदी **2.77% चढ़कर करीब ₹1,49,550 प्रति किलो** रिपोर्ट हुई। फर्क इसलिए है क्योंकि एक bullion reference है, दूसरा futures बाजार का भाव, और दोनों का समय भी अलग है। दुकान पर आपको retail भाव मिलेगा, जो इन दोनों से अलग हो सकता है।\n\n## शहर-वार चांदी भाव, 31 दिसंबर (MoneyCal तालिका, रिपोर्ट आधारित)\n\n| शहर | Retail 999 चांदी (₹/किलो) | 100 ग्राम का मूल्य (₹) | Board भाव (₹/किलो) |\n|---|---:|---:|---:|\n| दिल्ली | 1,49,050 | 14,905 | 1,45,520 |\n| मुंबई | 1,49,280 | 14,928 | 1,45,520 |\n| कोलकाता | 1,49,110 | 14,911 | 1,45,520 |\n| बेंगलुरु | 1,49,400 | 14,940 | 1,45,520 |\n| हैदराबाद | 1,49,550 | 14,955 | 1,45,520 |\n| चेन्नई | 1,49,740 | 14,974 | 1,45,520 |\n\n## खरीदते समय क्या देखें\n\nपायल, बर्तन या सिक्के पर making charges और GST अलग लगेगा, इसलिए किलो भाव को वजन से भाग देकर सीधा बिल न समझें। दुकानदार से शुद्धता (999/925), उस समय का भाव, making और GST अलग-अलग लिखवाएं। चांदी सोने से ज्यादा तेजी से ऊपर-नीचे होती है, इसलिए सुबह का भाव शाम को बदल सकता है।",
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-31T15:09:00+05:30",
+    "published_at": "2026-12-31T09:45:00.000Z",
+    "updated_at": "2026-12-31T09:45:00.000Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-31"
+    },
+    "generated_by": "Muse batch3 2026-12-31",
+    "image": "/images/guides/chandi-145520-ya-149550-kaunsa-bhav-sahi-hindi-guide.svg",
+    "og_title": "चांदी के दो भाव, सही कौन?",
+    "language": "hi-IN",
+    "image_alt": "चांदी के board, MCX और retail भाव की तुलना",
+    "related": [
+      {
+        "label": "Silver Rate आज",
+        "href": "/rates/silver-rate-31-december-2026-hindi/"
+      },
+      {
+        "label": "Silver Weight Price Calculator",
+        "href": "/calculators/silver-weight-price-calculator/"
+      },
+      {
+        "label": "Gold Rate आज",
+        "href": "/rates/gold-rate-31-december-2026-hindi/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "चांदी का कौन-सा भाव दुकान पर लगेगा?",
+        "answer": "दुकान का retail भाव, जो 31 दिसंबर को शहरों में ₹1,49,050–₹1,49,740/किलो रिपोर्ट हुआ।"
+      },
+      {
+        "question": "Board और MCX भाव में फर्क क्यों है?",
+        "answer": "Board bullion reference है और MCX futures; समय और बाजार अलग होने से आंकड़े अलग आते हैं।"
+      },
+      {
+        "question": "100 ग्राम चांदी कितने की पड़ेगी?",
+        "answer": "Retail भाव पर करीब ₹14,905–₹14,974, इसके ऊपर making और GST अलग लगेगा।"
+      }
+    ]
+  },
+  {
+    "slug": "8th-pay-report-december-2027-talegi-kya-hindi-guide",
+    "title": "8th Pay report दिसंबर 2027 तक टलेगी क्या?",
+    "meta_description": "NC-JCM के अनुसार 8th Pay Commission की report मई 2027 से दिसंबर 2027 तक खिसक सकती है। सरकार ने extension घोषित नहीं किया है — timeline और arrear का हिसाब।",
+    "summary_answer": "Business Today की 31 दिसंबर रिपोर्ट में NC-JCM संयोजक ने report के दिसंबर 2027 तक खिसकने की संभावना जताई, लेकिन सरकार ने कोई extension घोषित नहीं किया है। Fitment और लागू तारीख भी अभी तय नहीं हैं।",
+    "kind": "news-explainer",
+    "primary_keyword": "8th pay commission report december 2027 delay",
+    "as_of": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/amp/latest/economy/story/8th-pay-commission-report-may-slip-to-december-2027-what-employees-can-expect-in-the-meantime-576598-2026-12-31",
+        "publisher": "Business Today",
+        "title": "8th CPC report may slip May to Dec 2027 (NC-JCM); DA merger+5% interim, 3.833 fitment, 6% increment demands; no official extension",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      },
+      {
+        "url": "https://eprabandhanguru.com/8th-pay-commission-salary-hike-fitment-factor/",
+        "publisher": "ePrabandhanGuru",
+        "title": "8th CPC report due about 3 May 2027; no fitment approved; DA 63%",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "body_markdown": "केंद्रीय कर्मचारियों के लिए साल के आखिरी दिन एक चिंता वाली खबर आई। Business Today की 31 दिसंबर 2026 की रिपोर्ट के अनुसार NC-JCM संयोजक शिव गोपाल मिश्रा ने संकेत दिया कि 8th Pay Commission की अंतिम report **मई 2027 की अपेक्षित समय-सीमा से खिसककर दिसंबर 2027** तक जा सकती है, क्योंकि आयोग अध्यक्ष के पास अन्य समयबद्ध जिम्मेदारियां भी हैं। ध्यान दें — **सरकार ने timeline बढ़ाने की कोई आधिकारिक घोषणा नहीं की है**। यह कर्मचारी पक्ष की आशंका है, सरकारी फैसला नहीं।\n\n## Timeline: क्या तय है, क्या नहीं (MoneyCal तालिका)\n\n| चरण | स्थिति |\n|---|---|\n| आयोग गठन | 3 नवंबर 2025 |\n| Report की अपेक्षित समय-सीमा | करीब मई 2027 (18 महीने) |\n| दिसंबर 2027 तक खिसकने की बात | NC-JCM का संकेत, आधिकारिक नहीं |\n| Fitment factor | घोषित नहीं (मांग 3.833, अनुमान 1.83 से) |\n| लागू तारीख | घोषित नहीं (1 जनवरी 2026 से चर्चा) |\n| मौजूदा DA | 63%, 1 जुलाई 2026 से |\n\n## Arrear पर असर का एक उदाहरण\n\nअगर लागू तारीख 1 जनवरी 2026 मानी जाए और fitment 1.83 (केवल अनुमान) हो, तो न्यूनतम basic ₹18,000 से ₹32,940 होगा। DA समेत मौजूदा ₹29,340 से अंतर करीब ₹3,600/महीना बनता है — 24 महीने में करीब ₹86,400, भत्ते छोड़कर। यह सिर्फ उदाहरण है; असली fitment, तारीख और arrear भुगतान का तरीका सरकार तय करेगी। इसीलिए कर्मचारी पक्ष retrospective लागू करने और interim relief की मांग कर रहा है।",
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-31T15:09:00+05:30",
+    "published_at": "2026-12-31T09:45:00.000Z",
+    "updated_at": "2026-12-31T09:45:00.000Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-31"
+    },
+    "generated_by": "Muse batch3 2026-12-31",
+    "image": "/images/guides/8th-pay-report-december-2027-talegi-kya-hindi-guide.svg",
+    "og_title": "8th Pay report टलेगी क्या?",
+    "language": "hi-IN",
+    "image_alt": "8th Pay Commission report की timeline दिखाती तस्वीर",
+    "related": [
+      {
+        "label": "DA Tracker",
+        "href": "/da-tracker/"
+      },
+      {
+        "label": "8th Pay Calculator",
+        "href": "/calculators/8th-pay-commission-calculator/"
+      },
+      {
+        "label": "DA Arrears Calculator",
+        "href": "/calculators/da-arrears-calculator/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "क्या सरकार ने report की तारीख बढ़ा दी है?",
+        "answer": "नहीं, सरकार ने extension घोषित नहीं किया है। दिसंबर 2027 की बात NC-JCM संयोजक का संकेत है।"
+      },
+      {
+        "question": "Report कब अपेक्षित है?",
+        "answer": "आयोग को 18 महीने में report देनी है, यानी करीब मई 2027 तक।"
+      },
+      {
+        "question": "क्या arrear मिलेगा?",
+        "answer": "लागू तारीख और arrear का फैसला सरकार करेगी। कर्मचारी पक्ष 1 जनवरी 2026 से retrospective लागू करने की मांग कर रहा है।"
+      }
+    ]
+  },
+  {
+    "slug": "da-merge-5-percent-interim-relief-milega-hindi-guide",
+    "title": "DA merge और 5% interim relief मिलेगा क्या?",
+    "meta_description": "कर्मचारी संगठनों ने 63% DA basic में merge कर 5% interim relief की मांग की है। Level-वार हर महीने कितना extra मिलेगा — पूरा हिसाब, मांग और हकीकत अलग-अलग।",
+    "summary_answer": "यह अभी मांग है, फैसला नहीं। प्रस्ताव मानें तो ₹18,000 basic वाले को merged ₹29,340 पर 5% यानी ₹1,467/महीना extra मिलेगा। Level बढ़ने पर रकम भी बढ़ेगी — तालिका देखें।",
+    "kind": "news-explainer",
+    "primary_keyword": "da merger 5 percent interim relief 8th pay",
+    "as_of": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/amp/latest/economy/story/8th-pay-commission-report-may-slip-to-december-2027-what-employees-can-expect-in-the-meantime-576598-2026-12-31",
+        "publisher": "Business Today",
+        "title": "8th CPC report may slip May to Dec 2027 (NC-JCM); DA merger+5% interim, 3.833 fitment, 6% increment demands; no official extension",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      },
+      {
+        "url": "https://www.jagranjosh.com/lite/general-knowledge/dearness-allowance-da-and-dearness-relief-dr-update-2027-government-rules-out-quarterly-hikes-check-january-revision-date-and-current-rate-before-the-year-ends-1820015376-1",
+        "publisher": "Jagran Josh",
+        "title": "DA/DR 63% from 1 Jul 2026, next revision 1 Jan 2027, announcement Mar-Apr 2027 expected",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "body_markdown": "8th Pay report में देरी की आशंका के बीच कर्मचारी संगठनों ने तुरंत राहत का प्रस्ताव रखा है: मौजूदा **63% DA को basic pay में merge** किया जाए और merged रकम पर **5% interim relief** दिया जाए। Business Today की 31 दिसंबर रिपोर्ट के अनुसार ₹18,000 basic वाले कर्मचारी का merged basic ₹29,340 होगा और 5% relief से कुल ₹30,807 — यानी मौजूदा basic+DA से **₹1,467/महीना extra**। साफ समझें: **यह मांग है, सरकार ने इसे मंज़ूर नहीं किया है**। सरकार पहले DA merge का कोई प्रस्ताव न होने की बात संसद में कह चुकी है, इसलिए इसे पक्का न मानें।\n\n## Level-वार extra रकम, अगर प्रस्ताव माना जाए (MoneyCal गणना)\n\n| Level (entry basic) | Basic (₹) | DA समेत 63% (₹) | 5% interim relief extra (₹/महीना) |\n|---|---:|---:|---:|\n| Level 1 | 18,000 | 29,340 | 1,467 |\n| Level 2 | 19,900 | 32,437 | 1,622 |\n| Level 4 | 25,500 | 41,565 | 2,078 |\n| Level 6 | 35,400 | 57,702 | 2,885 |\n| Level 8 | 47,600 | 77,588 | 3,879 |\n| Level 10 | 56,100 | 91,443 | 4,572 |\n\n## तब तक क्या मिलेगा\n\nजब तक 8th Pay लागू नहीं होता, DA 7th Pay के नियमों से बढ़ता रहेगा। मौजूदा DA 63% है (1 जुलाई 2026 से), अगला संशोधन 1 जनवरी 2027 से देय है और घोषणा आमतौर पर मार्च-अप्रैल में होती है। जनवरी 2027 के लिए 67–68% का अनुमान है, घोषणा नहीं। Annual increment 3% से 6% करने की मांग भी इसी पैकेज में है, वह भी अभी मांग ही है।",
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-31T15:09:00+05:30",
+    "published_at": "2026-12-31T09:45:00.000Z",
+    "updated_at": "2026-12-31T09:45:00.000Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-31"
+    },
+    "generated_by": "Muse batch3 2026-12-31",
+    "image": "/images/guides/da-merge-5-percent-interim-relief-milega-hindi-guide.svg",
+    "og_title": "DA merge + 5% relief?",
+    "language": "hi-IN",
+    "image_alt": "DA merge और interim relief का level-वार हिसाब",
+    "related": [
+      {
+        "label": "DA Tracker",
+        "href": "/da-tracker/"
+      },
+      {
+        "label": "DA Arrears Calculator",
+        "href": "/calculators/da-arrears-calculator/"
+      },
+      {
+        "label": "Salary Calculator",
+        "href": "/calculators/salary-calculator/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "क्या DA merge और 5% relief मंज़ूर हो गया है?",
+        "answer": "नहीं, यह कर्मचारी संगठनों का प्रस्ताव है। सरकार ने इसे मंज़ूर नहीं किया है।"
+      },
+      {
+        "question": "₹18,000 basic पर कितना extra मिलेगा?",
+        "answer": "प्रस्ताव मानें तो merged ₹29,340 का 5% यानी ₹1,467/महीना extra।"
+      },
+      {
+        "question": "मौजूदा DA कितना है?",
+        "answer": "63%, 1 जुलाई 2026 से। अगला संशोधन 1 जनवरी 2027 से देय है, घोषणा बाद में होगी।"
+      }
+    ]
+  },
+  {
+    "slug": "pm-kisan-pati-patni-dono-ko-2000-milega-hindi-guide",
+    "title": "PM Kisan में पति-पत्नी दोनों को ₹2,000 मिलेगा क्या?",
+    "meta_description": "PM Kisan में एक परिवार से कितने लोगों को किस्त मिल सकती है? 25वीं किस्त से पहले eligibility की यह शर्त और status की जांचें यहां समझें।",
+    "summary_answer": "नहीं — PM-KISAN में लाभ एक eligible किसान परिवार को मिलता है, परिवार के हर सदस्य को अलग-अलग नहीं। दोनों के नाम से पैसा आ रहा है तो verification में रुक सकता है।",
+    "kind": "news-explainer",
+    "primary_keyword": "pm kisan pati patni dono ko paisa milega",
+    "as_of": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.jagranjosh.com/lite/general-knowledge/pm-kisan-25th-installment-2027-2000-payment-alert-complete-these-4-tasks-before-december-31-to-avoid-delays-1820015378-1",
+        "publisher": "Jagran Josh",
+        "title": "PM-KISAN 25th instalment Rs2,000, date not announced, verification drive 23-31 Dec, 4 tasks incl one eligible family member",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2026-12-31"
+      },
+      {
+        "url": "https://www.btin.co.in/pm-kisan-25th-instalment-complete-verification-by-31-december-125363",
+        "publisher": "BTIN",
+        "title": "PM-KISAN verification by 31 Dec: eKYC, land, Aadhaar seeding, NPCI; camps at block/panchayat/CSC; date not announced",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "body_markdown": "कई घरों में यह सवाल उठता है कि पति और पत्नी दोनों के नाम जमीन है, तो क्या दोनों को PM-KISAN की ₹2,000 किस्त अलग-अलग मिलेगी? जवाब है — **नहीं**। योजना का लाभ **एक eligible किसान परिवार** को मिलता है, परिवार के प्रत्येक सदस्य को नहीं। 31 दिसंबर तक चले विशेष सत्यापन अभियान में जिन चार कामों पर जोर दिया गया, उनमें एक यह भी था कि केवल एक eligible परिवार सदस्य ही लाभ ले रहा हो। अगर एक ही परिवार से दो लोगों के खाते में पैसा जा रहा है, तो जांच में एक का भुगतान रोका जा सकता है और वसूली की स्थिति भी बन सकती है।\n\n## 25वीं किस्त से पहले स्थिति तालिका\n\n| बात | स्थिति |\n|---|---|\n| किस्त रकम | ₹2,000 (25वीं) |\n| चक्र | दिसंबर 2026 – मार्च 2027 |\n| भुगतान तारीख | सरकार ने घोषित नहीं की |\n| पिछली किस्त | 24वीं, 30 अक्टूबर 2026, 9.34 करोड़+ किसान |\n| जरूरी जांचें | eKYC, land seeding, Aadhaar-bank seeding — तीनों YES |\n| परिवार नियम | एक परिवार = एक लाभार्थी |\n\n## क्या करें\n\npmkisan.gov.in पर Know Your Status में अपना registration number डालकर तीनों जांचें देखें। अगर घर में दो नामों से किस्त आ रही है, तो खुद CSC या ब्लॉक कृषि कार्यालय जाकर सही लाभार्थी तय कराएं — बाद में वसूली से बचना आसान रहेगा। किसी एजेंट को पैसे न दें और OTP किसी से साझा न करें।",
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-31T15:09:00+05:30",
+    "published_at": "2026-12-31T09:45:00.000Z",
+    "updated_at": "2026-12-31T09:45:00.000Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-31"
+    },
+    "generated_by": "Muse batch3 2026-12-31",
+    "image": "/images/guides/pm-kisan-pati-patni-dono-ko-2000-milega-hindi-guide.svg",
+    "og_title": "दोनों को ₹2,000 मिलेगा?",
+    "language": "hi-IN",
+    "image_alt": "PM Kisan परिवार eligibility और किस्त की जानकारी",
+    "related": [
+      {
+        "label": "PM Kisan Status",
+        "href": "/pm-kisan-status/"
+      },
+      {
+        "label": "PM Kisan Benefit Tracker",
+        "href": "/calculators/pm-kisan-benefit-year-tracker-calculator/"
+      },
+      {
+        "label": "DA Tracker",
+        "href": "/da-tracker/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "क्या पति-पत्नी दोनों को अलग किस्त मिलेगी?",
+        "answer": "नहीं, लाभ एक eligible किसान परिवार को मिलता है, हर सदस्य को अलग-अलग नहीं।"
+      },
+      {
+        "question": "25वीं किस्त कब आएगी?",
+        "answer": "तारीख घोषित नहीं हुई है। किस्त ₹2,000 की है और चक्र दिसंबर 2026–मार्च 2027 का है।"
+      },
+      {
+        "question": "दो नामों से पैसा आ रहा हो तो क्या करें?",
+        "answer": "CSC या ब्लॉक कृषि कार्यालय जाकर सही लाभार्थी तय कराएं, ताकि भुगतान रुकने या वसूली की नौबत न आए।"
+      }
+    ]
+  },
+  {
+    "slug": "pm-kisan-naam-galat-aadhaar-mismatch-sudharein-hindi-guide",
+    "title": "PM Kisan में नाम गलत है तो किस्त कैसे छूटेगी?",
+    "meta_description": "PM Kisan status में नाम की spelling या Aadhaar mismatch से किस्त अटकी है? कहाँ और कैसे सुधार होगा, कौन से दस्तावेज़ लगेंगे — पूरी जानकारी।",
+    "summary_answer": "नाम या Aadhaar mismatch हो तो पहले Know Your Status में कारण देखें, फिर CSC/ब्लॉक कृषि कार्यालय में आधार, बैंक पासबुक और भूमि रिकॉर्ड के साथ सुधार कराएं। eKYC भी पूरा होना चाहिए।",
+    "kind": "news-explainer",
+    "primary_keyword": "pm kisan naam galat aadhaar mismatch sudhar",
+    "as_of": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.btin.co.in/pm-kisan-25th-instalment-complete-verification-by-31-december-125363",
+        "publisher": "BTIN",
+        "title": "PM-KISAN verification by 31 Dec: eKYC, land, Aadhaar seeding, NPCI; camps at block/panchayat/CSC; date not announced",
+        "published_at": "2026-12-31",
+        "retrieved_at": "2026-12-31"
+      },
+      {
+        "url": "https://www.jagranjosh.com/lite/general-knowledge/pm-kisan-25th-installment-2027-2000-payment-alert-complete-these-4-tasks-before-december-31-to-avoid-delays-1820015378-1",
+        "publisher": "Jagran Josh",
+        "title": "PM-KISAN 25th instalment Rs2,000, date not announced, verification drive 23-31 Dec, 4 tasks incl one eligible family member",
+        "published_at": "2026-12-30",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "body_markdown": "PM-KISAN की किस्त अटकने की एक आम वजह रिकॉर्ड में नाम की गड़बड़ी है — आधार में एक spelling, बैंक खाते में दूसरी, और पोर्टल पर तीसरी। 25वीं किस्त ₹2,000 की है, दिसंबर 2026–मार्च 2027 चक्र में है और **सरकार ने भुगतान तारीख घोषित नहीं की है**, इसलिए सुधार के लिए अभी समय है। 31 दिसंबर तक विशेष सत्यापन शिविरों में eKYC, land seeding, Aadhaar seeding और NPCI mapping की जांच पर जोर दिया गया — नाम mismatch इन्हीं जांचों में पकड़ा जाता है।\n\n## कौन-सी गड़बड़ी कहाँ सुधरेगी (MoneyCal तालिका)\n\n| गड़बड़ी | कहाँ जाएं | क्या साथ ले जाएं |\n|---|---|---|\n| पोर्टल पर नाम की spelling गलत | CSC / ब्लॉक कृषि कार्यालय | आधार, भूमि रिकॉर्ड |\n| बैंक खाते में नाम आधार से अलग | अपनी बैंक शाखा | आधार, पासबुक |\n| Aadhaar-bank seeding NO | बैंक शाखा (DBT/NPCI mapping) | आधार, पासबुक |\n| Land seeding NO | कृषि कार्यालय / पटवारी | खतौनी/खसरा |\n| eKYC pending | पोर्टल OTP / app face / CSC biometric | आधार से जुड़ा मोबाइल |\n\n## क्रम से करें\n\nपहले pmkisan.gov.in पर Know Your Status में देखें कि कौन-सी जांच NO दिख रही है। फिर उसी के अनुसार बैंक या कृषि कार्यालय जाएं — हर जगह आधार की प्रति साथ रखें और सुधार की रसीद जरूर लें। सुधार के बाद status दोबारा जांचें कि तीनों जांचें YES हुईं या नहीं। किसी अनजान link पर आधार या OTP न दें; सुधार सिर्फ सरकारी प्रक्रिया से होता है और इसके लिए किसी एजेंट को पैसे देने की जरूरत नहीं है।",
+    "reviewed_by": "Harsh Raj",
+    "approved_at": "2026-12-31T15:09:00+05:30",
+    "published_at": "2026-12-31T09:45:00.000Z",
+    "updated_at": "2026-12-31T09:45:00.000Z",
+    "fact_check": {
+      "verdict": "pass",
+      "at": "2026-12-31"
+    },
+    "generated_by": "Muse batch3 2026-12-31",
+    "image": "/images/guides/pm-kisan-naam-galat-aadhaar-mismatch-sudharein-hindi-guide.svg",
+    "og_title": "नाम गलत, किस्त कैसे छूटेगी?",
+    "language": "hi-IN",
+    "image_alt": "PM Kisan नाम सुधार और किस्त status की जानकारी",
+    "related": [
+      {
+        "label": "PM Kisan Status",
+        "href": "/pm-kisan-status/"
+      },
+      {
+        "label": "PM Kisan Benefit Tracker",
+        "href": "/calculators/pm-kisan-benefit-year-tracker-calculator/"
+      },
+      {
+        "label": "DA Tracker",
+        "href": "/da-tracker/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "नाम गलत होने से किस्त रुक सकती है क्या?",
+        "answer": "हाँ, आधार, बैंक और पोर्टल के नाम में mismatch हो तो सत्यापन में भुगतान अटक सकता है।"
+      },
+      {
+        "question": "सुधार कहाँ होगा?",
+        "answer": "पोर्टल रिकॉर्ड के लिए CSC/ब्लॉक कृषि कार्यालय और बैंक रिकॉर्ड के लिए अपनी बैंक शाखा जाएं।"
+      },
+      {
+        "question": "कौन से दस्तावेज़ लगेंगे?",
+        "answer": "आधार, बैंक पासबुक और भूमि रिकॉर्ड (खतौनी/खसरा) साथ रखें और रसीद जरूर लें।"
+      }
+    ]
   }
 ]

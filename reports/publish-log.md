@@ -209,3 +209,10 @@
 | 2026-12-31T03:40:00.000Z | /guides/8th-pay-minimum-salary-69000-mang-kitna-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T03:40:00.000Z | /guides/pm-kisan-gaon-ki-list-me-naam-hai-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T03:40:00.000Z | /guides/pm-kisan-farmer-id-nahi-25vi-kist-rukegi-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T09:45:00.000Z | /guides/mcx-sona-124830-dukan-par-bhav-kitna-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T09:45:00.000Z | /guides/tanishq-malabar-22-carat-bhav-farak-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T09:45:00.000Z | /guides/chandi-145520-ya-149550-kaunsa-bhav-sahi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T09:45:00.000Z | /guides/8th-pay-report-december-2027-talegi-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T09:45:00.000Z | /guides/da-merge-5-percent-interim-relief-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T09:45:00.000Z | /guides/pm-kisan-pati-patni-dono-ko-2000-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T09:45:00.000Z | /guides/pm-kisan-naam-galat-aadhaar-mismatch-sudharein-hindi-guide/ | Harsh Raj | editor-approval | pass |
