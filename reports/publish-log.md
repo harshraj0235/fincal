@@ -201,3 +201,11 @@
 | 2026-12-31T01:30:00.000Z | /rates/gold-rate-31-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T01:30:00.000Z | /rates/silver-rate-31-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T01:30:00.000Z | /guides/saal-ke-aakhri-din-sona-kharidein-ya-rukein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T03:40:00.000Z | /guides/sona-aaj-580-gira-delhi-me-10-gram-kitna-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T03:40:00.000Z | /guides/chandi-ki-payal-aaj-kitne-ki-padegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T03:40:00.000Z | /guides/aaj-cpi-aankda-da-68-percent-pakka-hoga-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T03:40:00.000Z | /guides/da-badha-to-arrear-samet-salary-kab-aayegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T03:40:00.000Z | /guides/2026-se-pehle-retire-8th-pay-pension-milegi-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T03:40:00.000Z | /guides/8th-pay-minimum-salary-69000-mang-kitna-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T03:40:00.000Z | /guides/pm-kisan-gaon-ki-list-me-naam-hai-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T03:40:00.000Z | /guides/pm-kisan-farmer-id-nahi-25vi-kist-rukegi-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
