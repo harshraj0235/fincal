@@ -103,11 +103,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   };
 
   return (
-    <article className="mx-auto max-w-3xl px-4 py-10 text-slate-800" lang={guide.language || 'en-IN'}>
+    <article className="mx-auto max-w-3xl px-4 pt-3 pb-10 text-slate-800" lang={guide.language || 'en-IN'}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
-      <nav aria-label="Breadcrumb" className="mb-4 text-sm text-slate-500">
-        <Link href="/" className="hover:underline">Home</Link> / <Link href="/guides/" className="hover:underline">Guides</Link>
-      </nav>
+      {/* Breadcrumb comes from AutoBreadcrumbs in root layout; no duplicate here, keep H1 high for Discover. */}
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{guide.title}</h1>
       <p className="mt-3 text-sm text-slate-500">
         प्रकाशित {formatDate(guide.published_at)} · Facts as of {formatDate(guide.as_of)} · Updated {formatDate(guide.updated_at)}
