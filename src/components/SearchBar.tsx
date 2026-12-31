@@ -162,7 +162,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
       },
       {
         id: 'nav-ipo',
-        title: 'IPO Dashboard 2026',
+        title: 'IPO Dashboard 2027',
         description: 'Track upcoming, current, and past IPOs with GMP and allotment status.',
         category: 'Navigation',
         url: '/ipo',
@@ -222,32 +222,9 @@ export const SearchBar: React.FC<SearchBarProps> = ({
     if (searchTerm.trim().length < 2 || extraItems.length > 0) return;
     let mounted = true;
     setIsLoadingExtras(true);
-    Promise.all([
-      import('../data/allBlogData'),
-      import('../cms-content/contentRegistry'),
-      import('../data/governmentSchemesData'),
-      import('../data/discover/metadata')
-    ])
-      .then(([blogModule, newsModule, schemeModule, discoverModule]) => {
+    import('../data/governmentSchemesData')
+      .then((schemeModule) => {
         if (!mounted) return;
-        const blogItems: SearchItem[] = (blogModule.allBlogPosts || []).filter(Boolean).map((post: any) => ({
-          id: `blog-${post.slug}`,
-          title: post.title,
-          description: post.excerpt || 'Finance blog article',
-          category: post.categories?.[0] || 'Blog',
-          url: `/blog/${post.slug}`,
-          keywords: `${post.title} ${(post.categories || []).join(' ')}`,
-          type: 'blog',
-        }));
-        const newsItems: SearchItem[] = (newsModule.contentRegistry || []).filter(Boolean).map((article: any) => ({
-          id: `news-${article.slug}`,
-          title: article.title,
-          description: `Latest update in ${article.category}`,
-          category: `News · ${article.category}`,
-          url: `/news/${article.slug}`,
-          keywords: `${article.title} ${article.category}`,
-          type: 'news',
-        }));
         const schemeItems: SearchItem[] = (schemeModule.governmentSchemes || []).filter(Boolean).map((scheme: any) => ({
           id: `scheme-${scheme.slug}`,
           title: scheme.title,
@@ -257,16 +234,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           keywords: `${scheme.title} ${scheme.category}`,
           type: 'scheme',
         }));
-        const discoverItems: SearchItem[] = (discoverModule.discoverMetadata || []).filter(Boolean).map((article: any) => ({
-          id: `discover-${article.slug}`,
-          title: article.title,
-          description: article.snippet || 'Discover article',
-          category: 'Discover',
-          url: `/discover/${article.slug}`,
-          keywords: `${article.title} discover news trending`,
-          type: 'discover',
-        }));
-        setExtraItems([...blogItems, ...newsItems, ...schemeItems, ...discoverItems]);
+        setExtraItems([...schemeItems]);
       })
       .finally(() => {
         if (mounted) setIsLoadingExtras(false);

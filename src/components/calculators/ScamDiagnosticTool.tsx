@@ -37,7 +37,7 @@ const ScamDiagnosticTool: React.FC = () => {
     <div className="bg-white rounded-2xl shadow-xl border-2 border-red-50 overflow-hidden my-10">
       <div className="bg-red-600 p-5 text-white flex items-center gap-3">
         <ShieldAlert className="h-6 w-6" />
-        <h2 className="font-bold text-lg">Instant Scam Diagnostic Portal (Ver. 2026)</h2>
+        <h2 className="font-bold text-lg">Instant Scam Diagnostic Portal (Ver. 2027)</h2>
       </div>
 
       <div className="p-6 sm:p-10 min-h-[300px] flex flex-col justify-center">
@@ -73,7 +73,7 @@ const ScamDiagnosticTool: React.FC = () => {
               {riskScore > 80 ? 'CRITICAL RISK: LIKELY A SCAM' : riskScore > 40 ? 'HIGH WARNING: POTENTIAL SCAM' : 'LOW RISK DETECTED'}
             </h3>
             <p className="text-slate-600 mb-8 max-w-md mx-auto">
-              Our diagnostic engine identifies patterns matching common 2026 financial cybercrimes in India.
+              Our diagnostic engine identifies patterns matching common 2027 financial cybercrimes in India.
             </p>
 
             <div className="bg-slate-900 text-white p-6 rounded-2xl mb-8 text-left">

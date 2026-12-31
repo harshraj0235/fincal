@@ -34,7 +34,7 @@ const PMEGPMarginMoneyCalculator: React.FC = () => {
       <div className="bg-gradient-to-r from-blue-700 to-indigo-800 p-6 text-white">
         <div className="flex items-center gap-3 mb-2">
           <Calculator className="h-6 w-6" />
-          <h2 className="text-xl font-bold">PMEGP Margin Money (Subsidy) Solver 2026</h2>
+          <h2 className="text-xl font-bold">PMEGP Margin Money (Subsidy) Solver 2027</h2>
         </div>
         <p className="opacity-80 text-sm">Real-time eligibility & dynamic funding breakdown</p>
       </div>
@@ -81,7 +81,7 @@ const PMEGPMarginMoneyCalculator: React.FC = () => {
 
           <div className="bg-amber-50 rounded-xl p-4 border border-amber-100 flex gap-3 text-sm text-amber-800">
             <Info className="h-5 w-5 flex-shrink-0" />
-            <p><strong>Note:</strong> Maximum project cost allowed is ₹50 Lakhs for Manufacturing and ₹20 Lakhs for Service units under PMEGP 2026 guidelines.</p>
+            <p><strong>Note:</strong> Maximum project cost allowed is ₹50 Lakhs for Manufacturing and ₹20 Lakhs for Service units under PMEGP 2027 guidelines.</p>
           </div>
         </div>
 

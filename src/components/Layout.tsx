@@ -94,7 +94,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
       // ── Proper route-to-title mapping for SEO ──
       const routeTitleMap: Record<string, { title: string; desc: string }> = {
         '/': { title: 'MoneyCal.in - Free Financial Calculators, IPO, Market Rates & Tools for India', desc: 'India\'s #1 financial platform. 200+ free tools — EMI, SIP, Income Tax calculators, live Gold & Silver rates, IPO dashboard, Blog, Government Schemes, and more.' },
-        '/ipo': { title: 'IPO Dashboard - Latest IPO Analysis, GMP & Reviews 2026', desc: 'Track upcoming, ongoing & listed IPOs in India. Get detailed GMP, subscription status, allotment dates, and expert analysis for all IPOs.' },
+        '/ipo': { title: 'IPO Dashboard - Latest IPO Analysis, GMP & Reviews 2027', desc: 'Track upcoming, ongoing & listed IPOs in India. Get detailed GMP, subscription status, allotment dates, and expert analysis for all IPOs.' },
         '/gold-rate': { title: 'Gold Rate Today - Live 22K & 24K Gold Prices in India', desc: 'Check today\'s gold rate in India. Live 22K and 24K gold prices for all major cities including Mumbai, Delhi, Chennai, Bangalore.' },
         '/silver-rate': { title: 'Silver Rate Today - Live Silver Prices in India', desc: 'Check today\'s silver rate in India. Live silver prices per kg and per gram for all major cities.' },
         '/blog': { title: 'Financial Blog - Expert Articles on Personal Finance & Investments', desc: 'Read expert articles on personal finance, investments, tax planning, mutual funds, and more. In-depth guides for Indian investors.' },
@@ -102,7 +102,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
         '/learn': { title: 'Learn Finance - Financial Education Hub for India', desc: 'Learn personal finance, investing, loans, credit scores, and more with comprehensive educational guides tailored for India.' },
         '/calculators': { title: 'Financial Calculators - 100+ Free Online Calculators India', desc: 'Use 100+ free financial calculators: EMI, SIP, Income Tax, PPF, FD, NPS, Home Loan, Mutual Fund, and more. Built for India.' },
         '/tools': { title: 'Financial Tools - 200+ Free Tools for India', desc: 'Access 200+ free financial tools for loans, investments, tax planning, insurance, and more. Complete financial toolkit for India.' },
-        '/schemes-finder': { title: 'Government Schemes India - PM Schemes & Benefits 2026', desc: 'Explore India\'s top government schemes including PM Kisan, Ayushman Bharat, PM Awas Yojana, and more. Check eligibility and benefits.' },
+        '/schemes-finder': { title: 'Government Schemes India - PM Schemes & Benefits 2027', desc: 'Explore India\'s top government schemes including PM Kisan, Ayushman Bharat, PM Awas Yojana, and more. Check eligibility and benefits.' },
         '/crypto': { title: 'Crypto Market - Live Bitcoin, Ethereum & Altcoin Prices', desc: 'Track live cryptocurrency prices including Bitcoin, Ethereum, and all major altcoins. Real-time crypto market data for Indian investors.' },
         '/stock-market': { title: 'Stock Market India - Learn Trading & Investment Strategies', desc: 'Learn stock market basics, technical analysis, fundamental analysis, and advanced trading strategies. Free stock market education hub.' },
         '/astro-finance': { title: 'Astro Finance - Vedic Financial Guidance & Insights', desc: 'Explore finance through Vedic astrology. Get personalized financial insights based on your zodiac sign and planetary positions.' },

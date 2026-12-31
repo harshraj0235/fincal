@@ -33,7 +33,7 @@ const SGBLTCGCalculator: React.FC = () => {
       <div className="bg-emerald-700 p-5 text-white flex items-center justify-between">
         <div className="flex items-center gap-3">
           <TrendingUp className="h-6 w-6" />
-          <h2 className="font-bold text-lg">SGB secondary Market Tax Solver (2026)</h2>
+          <h2 className="font-bold text-lg">SGB secondary Market Tax Solver (2027)</h2>
         </div>
         <div className="bg-white/20 px-3 py-1 rounded-full text-xs font-bold uppercase">
           AI-Proof Logic

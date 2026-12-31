@@ -14,7 +14,7 @@ import { guides } from '@/data/guides';
 
 const PAGE_TITLE = 'SIP, EMI, Income Tax Calculator FY 2026-27 — Free';
 const PAGE_DESCRIPTION = 'SIP, EMI, income tax, PPF, NPS, FD, GST — 160+ free calculators bina login. Roz Hindi finance khabar, sarkari naukri, yojana aur sone ke bhav.';
-const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2026-27, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2026, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2026, financial literacy India, AI financial assistant, sarkari naukri, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
+const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2026-27, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2027, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2027, financial literacy India, AI financial assistant, sarkari naukri, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -31,7 +31,7 @@ const FAQ_ITEMS = [
   { question: 'क्या MoneyCal पूरी तरह free है?', answer: 'हाँ, MoneyCal 100% free है! सभी 160+ calculators, guides, jobs और schemes बिना registration या payment के use कर सकते हैं।' },
   { question: 'Gold Rate Today कैसे check करें?', answer: 'Gold Rate page पर 22K और 24K rates, major cities के rates, historical charts और gold investment calculator मिलेगा। Silver rates भी available हैं।' },
   { question: 'Sarkari Jobs की जानकारी कहाँ मिलेगी?', answer: 'MoneyCal Jobs section में SSC, Banking, Railway, UPSC जैसी भर्तियों की eligibility, last date, salary और official apply link मिलेगा — salary calculator के साथ।' },
-  { question: 'Government Schemes 2026 की जानकारी कहाँ मिलेगी?', answer: 'Schemes section में PM Kisan, Ayushman Bharat, Sukanya Samriddhi, Atal Pension, Mudra Loan समेत 50+ schemes की eligibility, application process और benefits मिलेंगे।' },
+  { question: 'Government Schemes 2027 की जानकारी कहाँ मिलेगी?', answer: 'Schemes section में PM Kisan, Ayushman Bharat, Sukanya Samriddhi, Atal Pension, Mudra Loan समेत 50+ schemes की eligibility, application process और benefits मिलेंगे।' },
 ];
 
 const POPULAR_CALCULATORS = [
