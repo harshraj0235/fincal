@@ -216,3 +216,10 @@
 | 2026-12-31T09:45:00.000Z | /guides/da-merge-5-percent-interim-relief-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T09:45:00.000Z | /guides/pm-kisan-pati-patni-dono-ko-2000-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T09:45:00.000Z | /guides/pm-kisan-naam-galat-aadhaar-mismatch-sudharein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T17:15:00.000Z | /guides/delhi-sona-127600-band-1-january-bhav-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T17:15:00.000Z | /guides/chandi-146462-band-peak-se-61-percent-neeche-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T17:15:00.000Z | /guides/sona-2026-me-kitna-gira-peak-se-sasta-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T17:15:00.000Z | /guides/cpi-november-157-5-da-68-percent-pakka-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T17:15:00.000Z | /guides/ops-wapas-aayegi-kya-sarkar-ne-kya-kaha-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T17:15:00.000Z | /guides/pm-kisan-25vi-kist-february-me-kyun-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T17:15:00.000Z | /guides/pm-kisan-npci-mapping-check-kaise-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
