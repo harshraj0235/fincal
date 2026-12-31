@@ -190,3 +190,14 @@
 | 2026-12-30T17:15:00.000Z | /guides/8th-pay-me-da-merge-hoga-ya-shunya-se-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-30T17:15:00.000Z | /guides/pm-kisan-satyapan-abhiyan-kal-khatm-phir-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-30T17:15:00.000Z | /guides/pm-kisan-25vi-kist-february-me-aayegi-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T23:05:00.000Z | /guides/aaj-sone-ka-bhav-31-december-shahar-war-rate-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T23:05:00.000Z | /guides/fed-minutes-ke-baad-sona-3520-aaj-bhav-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T23:05:00.000Z | /guides/chandi-saal-ke-aakhri-din-144230-1-kilo-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T23:05:00.000Z | /guides/january-salary-me-da-63-percent-hi-kyun-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T23:05:00.000Z | /guides/8th-pay-memo-id-nahi-hai-andaman-baithak-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T23:05:00.000Z | /guides/fitment-1-83-asli-badhottari-8-9-percent-kyun-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T23:05:00.000Z | /guides/pm-kisan-ekyc-aaj-nahi-hua-25vi-kist-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-30T23:05:00.000Z | /guides/pm-kisan-24vi-kist-nahi-aayi-shikayat-kahan-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T01:30:00.000Z | /rates/gold-rate-31-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T01:30:00.000Z | /rates/silver-rate-31-december-2026-hindi/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T01:30:00.000Z | /guides/saal-ke-aakhri-din-sona-kharidein-ya-rukein-hindi-guide/ | Harsh Raj | editor-approval | pass |
