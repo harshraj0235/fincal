@@ -20,9 +20,22 @@ const RATES = [
   { name: 'EPF Interest Rate', hindi: 'PF byaaj dar', href: '/calculators/epf-calculator/', desc: 'EPF 8.25% FY2025-26, balance hisaab' },
 ];
 
+
+const HUB_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'CollectionPage', name: 'Aaj ke Rates — Gold, Silver, FD, PPF', url: 'https://moneycal.in/rates/', inLanguage: 'hi-IN', isPartOf: { '@type': 'WebSite', name: 'MoneyCal', url: 'https://moneycal.in/' } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://moneycal.in/' },
+      { '@type': 'ListItem', position: 2, name: 'Rates', item: 'https://moneycal.in/rates/' },
+    ] },
+  ],
+};
+
 export default function RatesPage() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-10">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(HUB_SCHEMA) }} />
       <p className="text-xs font-black uppercase tracking-widest text-red-600">MoneyCal Rates · Roz ke bhav</p>
       <h1 className="mt-2 text-3xl font-black text-slate-900 sm:text-4xl">Aaj ke Rates — Gold, Silver, FD, PPF</h1>
       <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">

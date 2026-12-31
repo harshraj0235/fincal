@@ -25,7 +25,9 @@ export const metadata: Metadata = {
     url: 'https://moneycal.in/da-tracker/',
     type: 'website',
     locale: 'hi_IN',
+    images: [{ url: 'https://moneycal.in/opengraph-image', width: 1200, height: 675, alt: 'MoneyCal' }],
   },
+  twitter: { card: 'summary_large_image', images: ['https://moneycal.in/opengraph-image'] },
 };
 
 const FAQ = [

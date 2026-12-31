@@ -9,10 +9,23 @@ export const metadata: Metadata = {
   keywords: 'ipo today, aaj ka ipo, ipo gmp, ipo allotment status, upcoming ipo hindi',
 };
 
+
+const HUB_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'CollectionPage', name: 'IPO Khabar Hindi Me — Aaj ke IPO, GMP, Allotment', url: 'https://moneycal.in/ipo/', inLanguage: 'hi-IN', isPartOf: { '@type': 'WebSite', name: 'MoneyCal', url: 'https://moneycal.in/' } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://moneycal.in/' },
+      { '@type': 'ListItem', position: 2, name: 'IPO', item: 'https://moneycal.in/ipo/' },
+    ] },
+  ],
+};
+
 export default function IpoHubPage() {
   const posts = [...ipoPosts].sort((a, b) => +new Date(b.published_at) - +new Date(a.published_at));
   return (
     <main className="mx-auto max-w-6xl px-4 py-10" lang="hi-IN">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(HUB_SCHEMA) }} />
       <p className="text-xs font-black uppercase tracking-widest text-blue-700">MoneyCal IPO · Roz ki IPO khabar</p>
       <h1 className="mt-2 text-3xl font-black text-slate-900 sm:text-4xl">IPO — आज के IPO, GMP और Allotment</h1>
       <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
