@@ -1918,3 +1918,393 @@ const pmKisanEligibility: ToolConfig = {
   ],
 };
 export const PmKisanEligibilityCheckerCalculator = () => <GenericTool config={pmKisanEligibility} />;
+
+// 31 Dec 2026 batch
+// 31 Dec 2026 batch — calculators. Figures: IBJA 30 Dec 2026 PM close
+// (24K ₹1,22,846/10g, 22K ₹1,12,527/10g, 18K ₹92,135/10g, silver ₹1,44,230/kg);
+// 31 Dec AM rate not out at writing (~12:30 PM). DA 63% since 1 Jul 2026;
+// Jan 2027 67/68% estimate only. 8th CPC fitment not announced, report ~May 2027.
+// PM Kisan 24th installment 30 Oct 2026, 25th date not announced, ₹2,000.
+
+const goldOldExchange: ToolConfig = {
+  accent: '#b45309',
+  fields: [
+    { key: 'oldWeight', label: 'पुराने सोने का वजन', min: 0.1, max: 1000, step: 0.1, default: 10, suffix: 'ग्राम' },
+    { key: 'oldRate', label: 'पुराने सोने का भाव प्रति 10 ग्राम (22K)', min: 50000, max: 300000, step: 1, default: 112527, suffix: '₹', help: 'डिफॉल्ट IBJA 30 दिसंबर 2026 शाम का 22K बंद भाव है; 31 दिसंबर सुबह का भाव दोपहर करीब 12:30 बजे आएगा।' },
+    { key: 'deduction', label: 'ज्वेलर की कटौती', min: 0, max: 30, step: 0.5, default: 2, suffix: '%', help: '2% सिर्फ assumption है, हर दुकान पर अलग होती है।' },
+    { key: 'newWeight', label: 'नए गहने का वजन', min: 0.1, max: 1000, step: 0.1, default: 15, suffix: 'ग्राम' },
+    { key: 'making', label: 'नए गहने का मेकिंग चार्ज', min: 0, max: 40, step: 0.5, default: 12, suffix: '%', help: '12% सिर्फ assumption है, डिज़ाइन के हिसाब से बदलता है।' },
+  ],
+  compute: (v) => {
+    const oldValue = ((v.oldWeight * v.oldRate) / 10) * (1 - v.deduction / 100);
+    const newMetal = (v.newWeight * v.oldRate) / 10;
+    const makingAmt = (newMetal * v.making) / 100;
+    const gst = (newMetal + makingAmt) * 0.03;
+    const bill = newMetal + makingAmt + gst;
+    return {
+      stats: [
+        { label: 'जेब से देना पड़ेगा (शुद्ध देय)', value: inr(bill - oldValue), tone: '#b45309' },
+        { label: 'पुराने सोने का मूल्य (कटौती बाद)', value: inr(oldValue) },
+        { label: 'नए गहने का कुल बिल (GST समेत)', value: inr(bill) },
+        { label: 'नए गहने की धातु कीमत', value: inr(newMetal) },
+        { label: 'मेकिंग चार्ज', value: inr(makingAmt) },
+        { label: 'GST (3%)', value: inr(gst) },
+      ],
+      note: 'कटौती और मेकिंग पहले से पूछकर लिखित में लें। बिल पर पुराने सोने का वजन, शुद्धता, कटौती, मेकिंग और GST अलग-अलग दर्ज करवाएं। भाव खरीद वाले दिन का डालें।',
+    };
+  },
+  explainer: { heading: 'कटौती ही सौदा तय करती है', paragraphs: [
+    '30 दिसंबर 2026 शाम को IBJA 22K भाव ₹1,12,527 प्रति 10 ग्राम था। 10 ग्राम पुराने सोने पर 2% कटौती (assumption) से मूल्य करीब ₹1,10,276 गिना जाएगा।',
+    '15 ग्राम नया गहना 12% मेकिंग (assumption) और 3% GST के साथ करीब ₹1,94,717 का पड़ेगा, यानी जेब से करीब ₹84,440 देने होंगे। कटौती ज्यादा बताने वाले ज्वेलर से तुलना जरूर करें।',
+  ] },
+  compare: [
+    { label: 'Gold Purity Weight Converter', href: '/calculators/gold-purity-weight-converter-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+  ],
+};
+export const GoldOldExchangeNetPayableCalculator = () => <GenericTool config={goldOldExchange} />;
+
+const silverPayalPrice: ToolConfig = {
+  accent: '#475569',
+  fields: [
+    { key: 'weight', label: 'पायल का कुल वजन (जोड़ी)', min: 1, max: 2000, step: 1, default: 50, suffix: 'ग्राम' },
+    { key: 'rateKg', label: 'चांदी का भाव प्रति किलो (IBJA)', min: 50000, max: 400000, step: 10, default: 144230, suffix: '₹', help: 'डिफॉल्ट IBJA 30 दिसंबर 2026 शाम का बंद भाव है।' },
+    { key: 'making', label: 'मेकिंग चार्ज', min: 0, max: 40, step: 0.5, default: 12, suffix: '%', help: '12% सिर्फ assumption है, डिज़ाइन और दुकान से बदलता है।' },
+  ],
+  compute: (v) => {
+    const metal = (v.weight * v.rateKg) / 1000;
+    const makingAmt = (metal * v.making) / 100;
+    const gst = (metal + makingAmt) * 0.03;
+    const total = metal + makingAmt + gst;
+    return {
+      stats: [
+        { label: 'पायल की कुल कीमत (GST समेत)', value: inr(total), tone: '#475569' },
+        { label: 'धातु की कीमत', value: inr(metal) },
+        { label: 'मेकिंग चार्ज', value: inr(makingAmt) },
+        { label: 'GST (3%)', value: inr(gst) },
+        { label: 'प्रति ग्राम असली लागत', value: inr(total / v.weight) },
+        { label: 'भाव से ऊपर कुल अतिरिक्त', value: inr(makingAmt + gst) },
+      ],
+      note: 'बिल पर वजन, शुद्धता, मेकिंग और GST अलग-अलग लिखवाएं। बेचते समय मेकिंग और GST वापस नहीं मिलते, इसलिए दो-तीन दुकानों का मेकिंग प्रतिशत तुलना करें।',
+    };
+  },
+  explainer: { heading: 'बिल का सही क्रम', paragraphs: [
+    'पहले धातु कीमत (वजन × भाव), फिर मेकिंग, अंत में कुल पर 3% GST। 30 दिसंबर 2026 शाम के IBJA भाव ₹1,44,230/किलो पर 50 ग्राम पायल का बिल 12% मेकिंग (assumption) से करीब ₹8,319 बनेगा।',
+    'प्रति ग्राम असली लागत करीब ₹166 पड़ेगी। डिज़ाइन भारी हो तो मेकिंग बढ़ सकता है, इसलिए दुकान का मेकिंग प्रतिशत पूछकर यहां डालें।',
+  ] },
+  compare: [
+    { label: 'Silver Bar Breakeven Calculator', href: '/calculators/silver-bar-breakeven-rise-calculator/' },
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+    { label: 'Gram to Tola Converter', href: '/calculators/gram-to-tola-converter/' },
+  ],
+};
+export const SilverPayalPriceCalculator = () => <GenericTool config={silverPayalPrice} />;
+
+const goldMonthlySipGrams: ToolConfig = {
+  accent: '#d97706',
+  fields: [
+    { key: 'monthly', label: 'हर महीने की रकम', min: 500, max: 500000, step: 500, default: 10000, suffix: '₹' },
+    { key: 'months', label: 'अवधि', min: 1, max: 240, step: 1, default: 36, suffix: 'महीने' },
+    { key: 'rate10', label: 'आज का 24K भाव प्रति 10 ग्राम', min: 50000, max: 300000, step: 1, default: 122846, suffix: '₹', help: 'डिफॉल्ट IBJA 30 दिसंबर 2026 शाम का 24K बंद भाव है।' },
+    { key: 'rise', label: 'सालाना भाव बढ़ोतरी (परिदृश्य)', min: -10, max: 30, step: 0.5, default: 8, suffix: '%', help: '8% सिर्फ assumption परिदृश्य है, गारंटी नहीं। भाव गिर भी सकता है।' },
+  ],
+  compute: (v) => {
+    const rateGram = v.rate10 / 10;
+    let grams = 0;
+    for (let m = 0; m < v.months; m++) {
+      grams += v.monthly / (rateGram * Math.pow(1 + v.rise / 100, m / 12));
+    }
+    const invested = v.monthly * v.months;
+    const flatGrams = invested / rateGram;
+    const endRate = rateGram * Math.pow(1 + v.rise / 100, v.months / 12);
+    return {
+      stats: [
+        { label: 'कुल जमा सोना (परिदृश्य)', value: `${grams.toFixed(2)} ग्राम`, tone: '#d97706' },
+        { label: 'कुल लगाई रकम', value: inr(invested) },
+        { label: 'भाव स्थिर रहे तो जमा', value: `${flatGrams.toFixed(2)} ग्राम` },
+        { label: 'अंत में भाव (परिदृश्य, प्रति ग्राम)', value: inr(endRate) },
+        { label: 'अंत में जमा सोने का मूल्य (परिदृश्य)', value: inr(grams * endRate) },
+        { label: 'औसत खरीद भाव प्रति ग्राम', value: inr(invested / grams) },
+      ],
+      note: 'बढ़ोतरी सिर्फ assumption परिदृश्य है, भविष्यवाणी नहीं। डिजिटल गोल्ड, ETF या फिजिकल माध्यम की लागत (शुल्क, GST, मेकिंग) इसमें शामिल नहीं है।',
+    };
+  },
+  explainer: { heading: 'भाव बढ़े तो ग्राम घटते हैं', paragraphs: [
+    '30 दिसंबर 2026 शाम को IBJA 24K भाव ₹1,22,846 प्रति 10 ग्राम था। हर महीने ₹10,000 से 36 महीनों में भाव स्थिर रहे तो करीब 29.30 ग्राम जमा होगा।',
+    'सालाना 8% बढ़ोतरी के assumption परिदृश्य में जमा करीब 26.25 ग्राम रहेगा, लेकिन अंत मूल्य करीब ₹4,06,251 हो सकता है क्योंकि शुरुआती खरीद सस्ती मिली थी।',
+  ] },
+  compare: [
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Silver ETF Vs Coin Calculator', href: '/calculators/silver-etf-vs-coin-cost-calculator/' },
+    { label: 'SIP Calculator', href: '/calculators/sip-calculator/' },
+  ],
+};
+export const GoldMonthlySipGramsCalculator = () => <GenericTool config={goldMonthlySipGrams} />;
+
+const silverEtfVsCoin: ToolConfig = {
+  accent: '#1e40af',
+  fields: [
+    { key: 'amount', label: 'निवेश रकम', min: 1000, max: 10000000, step: 1000, default: 100000, suffix: '₹' },
+    { key: 'years', label: 'अवधि', min: 1, max: 30, step: 1, default: 5, suffix: 'साल' },
+    { key: 'expense', label: 'Silver ETF expense ratio', min: 0, max: 3, step: 0.05, default: 0.5, suffix: '%', help: '0.5% सिर्फ assumption है, असली दर फंड दस्तावेज में देखें।' },
+    { key: 'premium', label: 'सिक्के का प्रीमियम', min: 0, max: 30, step: 0.5, default: 8, suffix: '%', help: '8% सिर्फ assumption है; सिक्के पर इसके ऊपर 3% GST भी लगेगा।' },
+    { key: 'rise', label: 'सालाना भाव बढ़ोतरी (परिदृश्य)', min: -10, max: 30, step: 0.5, default: 8, suffix: '%', help: '8% सिर्फ assumption परिदृश्य है, गारंटी नहीं।' },
+  ],
+  compute: (v) => {
+    const growth = Math.pow(1 + v.rise / 100, v.years);
+    const etf = v.amount * growth * Math.pow(1 - v.expense / 100, v.years);
+    const metal = v.amount / ((1 + v.premium / 100) * 1.03);
+    const coin = metal * growth;
+    return {
+      stats: [
+        { label: 'लागत बाद आगे कौन', value: etf >= coin ? 'Silver ETF' : 'चांदी का सिक्का', tone: '#1e40af' },
+        { label: 'ETF का अंत मूल्य (परिदृश्य)', value: inr(etf) },
+        { label: 'सिक्के का बायबैक मूल्य (परिदृश्य)', value: inr(coin) },
+        { label: 'दोनों का अंतर', value: inr(Math.abs(etf - coin)) },
+        { label: 'सिक्के में मिली धातु कीमत', value: inr(metal) },
+        { label: 'ETF लागत बाद बची रकम (बढ़ोतरी बिना)', value: inr(v.amount * Math.pow(1 - v.expense / 100, v.years)) },
+      ],
+      note: 'बायबैक आमतौर पर धातु मूल्य पर होता है — प्रीमियम और 3% GST वापस नहीं मिलते। ETF में ब्रोकरेज और बाजार भाव का अंतर अलग से हो सकता है। बढ़ोतरी assumption परिदृश्य है।',
+    };
+  },
+  explainer: { heading: 'लागत का ढांचा ही अंतर है', paragraphs: [
+    '30 दिसंबर 2026 शाम को IBJA चांदी भाव ₹1,44,230 प्रति किलो था। ₹1,00,000 में 8% प्रीमियम (assumption) और 3% GST के बाद सिक्के में सिर्फ करीब ₹89,896 की धातु मिलेगी।',
+    'पांच साल में सालाना 8% बढ़ोतरी के assumption परिदृश्य में ETF करीब ₹1,43,296 और सिक्का करीब ₹1,32,086 रह सकता है — अंतर लागत के ढांचे से आता है, भाव दोनों में एक जैसा मिलता है।',
+  ] },
+  compare: [
+    { label: 'Silver Bar Breakeven Calculator', href: '/calculators/silver-bar-breakeven-rise-calculator/' },
+    { label: 'Gold Monthly SIP Grams Calculator', href: '/calculators/gold-monthly-sip-grams-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+  ],
+};
+export const SilverEtfVsCoinCostCalculator = () => <GenericTool config={silverEtfVsCoin} />;
+
+const daJanuary2027Gain: ToolConfig = {
+  accent: '#2563eb',
+  fields: [
+    { key: 'basic', label: 'Basic Pay', min: 18000, max: 250000, step: 100, default: 56100, suffix: '₹' },
+    { key: 'newDa', label: 'संभावित नया DA (estimate)', min: 63, max: 75, step: 1, default: 68, suffix: '%', help: '67/68% सिर्फ estimate है, घोषित नहीं। नवंबर CPI-IW आज 31 दिसंबर 2026 को, दिसंबर का 29 जनवरी 2027 को आएगा।' },
+    { key: 'months', label: 'एरियर के महीने', min: 0, max: 12, step: 1, default: 3, suffix: 'महीने' },
+  ],
+  compute: (v) => {
+    const gain = (v.basic * (v.newDa - 63)) / 100;
+    const gain67 = (v.basic * 4) / 100;
+    return {
+      stats: [
+        { label: 'मासिक सैलरी बढ़ोतरी (estimate)', value: inr(gain), tone: '#2563eb' },
+        { label: 'कुल एरियर (estimate)', value: inr(gain * v.months) },
+        { label: 'मौजूदा मासिक DA (63%)', value: inr((v.basic * 63) / 100) },
+        { label: 'नया मासिक DA (estimate)', value: inr((v.basic * v.newDa) / 100) },
+        { label: 'DA 67% बने तो मासिक बढ़ोतरी', value: inr(gain67) },
+        { label: 'सालाना बढ़ोतरी (estimate)', value: inr(gain * 12) },
+      ],
+      note: 'मौजूदा DA 63% है (1 जुलाई 2026 से)। नया प्रतिशत घोषित नहीं है — असली आंकड़ा सरकार के आदेश से ही पक्का होगा। DA से जुड़े भत्ते और NPS कटौती भी बदल सकते हैं।',
+    };
+  },
+  explainer: { heading: 'हर 1% DA का मतलब', paragraphs: [
+    'DA Basic Pay पर गिना जाता है, इसलिए Basic ₹56,100 पर हर 1% का मतलब ₹561 मासिक है। 63% से 68% के estimate परिदृश्य में बढ़ोतरी ₹2,805 महीना और तीन महीने का एरियर ₹8,415 बनेगा।',
+    'DA 67% ही बने तो बढ़ोतरी ₹2,244 महीना रहेगी। नवंबर CPI-IW आज 31 दिसंबर 2026 को आना है, घोषणा उसके और दिसंबर आंकड़े के बाद होगी।',
+  ] },
+  compare: [
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: '8th Pay Arrears Calculator', href: '/calculators/eighth-pay-arrears-months-calculator/' },
+  ],
+};
+export const DaJanuary2027SalaryGainCalculator = () => <GenericTool config={daJanuary2027Gain} />;
+
+const eighthPayArrearsMonths: ToolConfig = {
+  accent: '#7c3aed',
+  fields: [
+    { key: 'basic', label: 'मौजूदा Basic Pay (7th CPC)', min: 18000, max: 250000, step: 100, default: 56100, suffix: '₹' },
+    { key: 'fitment', label: 'Fitment factor (परिदृश्य)', min: 1, max: 4, step: 0.01, default: 1.83, help: '1.83 सिर्फ चर्चित assumption है, घोषित नहीं। आयोग की रिपोर्ट करीब मई 2027 तक अपेक्षित है।' },
+    { key: 'months', label: 'देरी के महीने (परिदृश्य)', min: 0, max: 60, step: 1, default: 18, suffix: 'महीने', help: 'लागू तारीख से भुगतान तक के संभावित महीने; यह भी तय नहीं है।' },
+  ],
+  compute: (v) => {
+    const newBasic = v.basic * v.fitment;
+    const current = v.basic * 1.63;
+    const monthly = newBasic - current;
+    return {
+      stats: [
+        { label: 'कुल एरियर (estimate)', value: inr(monthly * v.months), tone: '#7c3aed' },
+        { label: 'मासिक अंतर (estimate)', value: inr(monthly) },
+        { label: 'नई Basic (परिदृश्य)', value: inr(newBasic) },
+        { label: 'मौजूदा Basic + DA (63%)', value: inr(current) },
+        { label: 'सालाना अंतर (estimate)', value: inr(monthly * 12) },
+      ],
+      note: 'यह पूरा हिसाब estimate है: fitment घोषित नहीं है और लागू तारीख भी तय नहीं। HRA, TA और NPS नए नियमों से तय होंगे, इसलिए असली एरियर अलग हो सकता है।',
+    };
+  },
+  explainer: { heading: 'एरियर = मासिक अंतर × महीने', paragraphs: [
+    'Basic ₹56,100 और DA 63% (1 जुलाई 2026 से लागू) पर मौजूदा Basic+DA ₹91,443 है। Fitment 1.83 के assumption परिदृश्य में नई Basic करीब ₹1,02,663 और मासिक अंतर करीब ₹11,220 होगा।',
+    '18 महीने देरी के परिदृश्य में एरियर करीब ₹2,01,960 बन सकता है। नई Basic में DA समा जाता है और DA शून्य से शुरू होता है, इसलिए तुलना Basic+DA से ही करें।',
+  ] },
+  compare: [
+    { label: '8th Pay Commission Calculator', href: '/calculators/8th-pay-commission-calculator/' },
+    { label: 'DA January 2027 Calculator', href: '/calculators/da-january-2027-salary-gain-calculator/' },
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+  ],
+};
+export const EighthPayArrearsMonthsCalculator = () => <GenericTool config={eighthPayArrearsMonths} />;
+
+const pensionDrJanuary2027: ToolConfig = {
+  accent: '#65a30d',
+  fields: [
+    { key: 'pension', label: 'मूल पेंशन (Basic Pension)', min: 9000, max: 200000, step: 100, default: 40000, suffix: '₹', help: 'PPO में दर्ज basic pension डालें, कुल पेंशन नहीं।' },
+    { key: 'newDr', label: 'संभावित नया DR (estimate)', min: 63, max: 75, step: 1, default: 68, suffix: '%', help: '68% सिर्फ estimate है, घोषित नहीं। नवंबर CPI-IW आज 31 दिसंबर 2026 को आएगा।' },
+    { key: 'months', label: 'एरियर के महीने', min: 0, max: 12, step: 1, default: 3, suffix: 'महीने' },
+  ],
+  compute: (v) => {
+    const gain = (v.pension * (v.newDr - 63)) / 100;
+    return {
+      stats: [
+        { label: 'मासिक पेंशन बढ़ोतरी (estimate)', value: inr(gain), tone: '#65a30d' },
+        { label: 'कुल एरियर (estimate)', value: inr(gain * v.months) },
+        { label: 'मौजूदा कुल पेंशन (DR 63%)', value: inr(v.pension * 1.63) },
+        { label: 'नई कुल पेंशन (estimate)', value: inr(v.pension * (1 + v.newDr / 100)) },
+        { label: 'मौजूदा मासिक DR', value: inr((v.pension * 63) / 100) },
+        { label: 'सालाना बढ़ोतरी (estimate)', value: inr(gain * 12) },
+      ],
+      note: 'मौजूदा DR 63% है (1 जुलाई 2026 से), नया प्रतिशत घोषित नहीं है। DR मूल पेंशन पर गिना जाता है; 80 वर्ष की अतिरिक्त राशि भी मूल पेंशन में जोड़कर डालें।',
+    };
+  },
+  explainer: { heading: 'DR मूल पेंशन पर गिना जाता है', paragraphs: [
+    'मूल पेंशन ₹40,000 पर DR 63% से कुल पेंशन ₹65,200 बनती है। 68% के estimate परिदृश्य में यह ₹67,200 हो जाएगी — हर महीने ₹2,000 अतिरिक्त और तीन महीने का एरियर ₹6,000।',
+    'DR की दर DA के बराबर होती है। असली प्रतिशत CPI-IW आंकड़ों के बाद सरकार घोषित करेगी, तब तक यह estimate ही है।',
+  ] },
+  compare: [
+    { label: 'Pension Calculator', href: '/calculators/pension-calculator/' },
+    { label: 'DA January 2027 Calculator', href: '/calculators/da-january-2027-salary-gain-calculator/' },
+    { label: 'Retirement Calculator', href: '/calculators/retirement-calculator/' },
+  ],
+};
+export const PensionDrJanuary2027GainCalculator = () => <GenericTool config={pensionDrJanuary2027} />;
+
+const pmKisanMissedInstallments: ToolConfig = {
+  accent: '#15803d',
+  fields: [
+    { key: 'missed', label: 'छूटी हुई किस्तें', min: 0, max: 24, step: 1, default: 2, suffix: 'किस्तें', help: 'हर किस्त ₹2,000 की है; 24वीं किस्त 30 अक्टूबर 2026 को जारी हुई थी।' },
+    { key: 'ekyc', label: 'eKYC पूरा है?', min: 0, max: 1, step: 1, default: 0, type: 'select', options: [
+      { label: 'नहीं, eKYC pending है', value: 0 },
+      { label: 'हां, eKYC पूरा है', value: 1 },
+    ] },
+    { key: 'seeding', label: 'Land seeding हो चुकी है?', min: 0, max: 1, step: 1, default: 1, type: 'select', options: [
+      { label: 'हां, land seeding हो चुकी है', value: 1 },
+      { label: 'नहीं, land seeding pending है', value: 0 },
+    ] },
+    { key: 'dbt', label: 'बैंक DBT मैपिंग सही है?', min: 0, max: 1, step: 1, default: 1, type: 'select', options: [
+      { label: 'हां, DBT मैपिंग सही है', value: 1 },
+      { label: 'नहीं / पता नहीं', value: 0 },
+    ] },
+  ],
+  compute: (v) => {
+    const amount = v.missed * 2000;
+    const ready = v.ekyc === 1 && v.seeding === 1 && v.dbt === 1;
+    const nextStep = v.ekyc !== 1
+      ? 'पहले eKYC पूरा करें'
+      : v.seeding !== 1
+        ? 'Land seeding कराएं'
+        : v.dbt !== 1
+          ? 'बैंक में DBT मैपिंग ठीक कराएं'
+          : 'Beneficiary status जांचें';
+    return {
+      stats: [
+        { label: 'अटकी हुई कुल रकम', value: inr(amount), tone: '#15803d' },
+        { label: 'सबसे पहला कदम', value: nextStep },
+        { label: 'तैयारी स्थिति', value: ready ? 'तीनों जांच पूरी' : 'कुछ pending है' },
+        { label: 'eKYC स्थिति', value: v.ekyc === 1 ? 'पूरा' : 'Pending' },
+        { label: 'Land seeding', value: v.seeding === 1 ? 'हो चुकी' : 'Pending' },
+        { label: '25वीं किस्त की तारीख', value: 'घोषित नहीं' },
+      ],
+      note: 'अटकी रकम का भुगतान वजह ठीक होने और सत्यापन के बाद सरकार के नियमों से होता है, गारंटी नहीं है। असली कारण pmkisan.gov.in पर beneficiary status में देखें, किसी बिचौलिए को पैसे न दें।',
+    };
+  },
+  explainer: { heading: 'रकम से पहले वजह ठीक करें', paragraphs: [
+    'हर किस्त ₹2,000 की है, इसलिए दो छूटी किस्तों का मतलब ₹4,000 अटका हुआ है। 24वीं किस्त 30 अक्टूबर 2026 को जारी हुई थी और 25वीं की तारीख घोषित नहीं है।',
+    'किस्त रुकने की आम वजहें eKYC pending, land seeding न होना और DBT मैपिंग की गड़बड़ी हैं। जो pending दिखे, वही पहले ठीक करवाएं।',
+  ] },
+  compare: [
+    { label: 'PM Kisan Eligibility Checker', href: '/calculators/pm-kisan-eligibility-checker-calculator/' },
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: 'EPF Calculator', href: '/calculators/epf-calculator/' },
+  ],
+};
+export const PmKisanMissedInstallmentsCalculator = () => <GenericTool config={pmKisanMissedInstallments} />;
+
+const goldPurityWeightConverter: ToolConfig = {
+  accent: '#db2777',
+  fields: [
+    { key: 'weight', label: 'गहने का कुल वजन', min: 0.1, max: 1000, step: 0.1, default: 10, suffix: 'ग्राम' },
+    { key: 'purity', label: 'शुद्धता (हॉलमार्क अंक)', min: 585, max: 999, step: 1, default: 916, type: 'select', options: [
+      { label: '916 — 22K (91.6% शुद्ध)', value: 916 },
+      { label: '750 — 18K (75% शुद्ध)', value: 750 },
+      { label: '999 — 24K (99.9% शुद्ध)', value: 999 },
+      { label: '585 — 14K (58.5% शुद्ध)', value: 585 },
+    ] },
+    { key: 'rate10', label: '24K भाव प्रति 10 ग्राम', min: 50000, max: 300000, step: 1, default: 122846, suffix: '₹', help: 'डिफॉल्ट IBJA 30 दिसंबर 2026 शाम का 24K बंद भाव है; 22K ₹1,12,527 और 18K ₹92,135 था।' },
+  ],
+  compute: (v) => {
+    const pure = (v.weight * v.purity) / 1000;
+    const value = (pure * v.rate10) / 10;
+    const reverse = v.weight / (v.purity / 1000);
+    return {
+      stats: [
+        { label: 'शुद्ध 24K सोना', value: `${pure.toFixed(2)} ग्राम`, tone: '#db2777' },
+        { label: 'शुद्ध सोने का मूल्य', value: inr(value) },
+        { label: 'अन्य धातु का वजन', value: `${(v.weight - pure).toFixed(2)} ग्राम` },
+        { label: 'इतना शुद्ध सोना पाने को गहना चाहिए', value: `${reverse.toFixed(2)} ग्राम` },
+        { label: 'शुद्धता प्रतिशत', value: `${(v.purity / 10).toFixed(1)}%` },
+        { label: 'प्रति ग्राम प्रभावी भाव', value: inr((v.rate10 / 10) * (v.purity / 1000)) },
+      ],
+      note: 'मूल्य सिर्फ शुद्ध ग्राम पर बनता है; मेकिंग और 3% GST ऊपर से जुड़ते हैं। खरीद पर BIS हॉलमार्क अंक और बिल की शुद्धता मिलाएं।',
+    };
+  },
+  explainer: { heading: '916 मतलब 9.16 ग्राम शुद्ध', paragraphs: [
+    '30 दिसंबर 2026 शाम को IBJA 24K भाव ₹1,22,846, 22K ₹1,12,527 और 18K ₹92,135 प्रति 10 ग्राम था। 10 ग्राम के 916 गहने में शुद्ध सोना 9.16 ग्राम होता है, मूल्य करीब ₹1,12,527।',
+    'उल्टा हिसाब भी देखें: 10 ग्राम शुद्ध सोना चाहिए तो 22K में करीब 10.92 ग्राम का गहना लेना पड़ेगा। बेचते या exchange करते समय हिसाब शुद्ध ग्राम पर ही होता है।',
+  ] },
+  compare: [
+    { label: 'Gold Old Exchange Calculator', href: '/calculators/gold-old-exchange-net-payable-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Gram to Tola Converter', href: '/calculators/gram-to-tola-converter/' },
+  ],
+};
+export const GoldPurityWeightConverterCalculator = () => <GenericTool config={goldPurityWeightConverter} />;
+
+const silverBarBreakeven: ToolConfig = {
+  accent: '#334155',
+  fields: [
+    { key: 'weight', label: 'बार का वजन', min: 10, max: 30000, step: 10, default: 1000, suffix: 'ग्राम' },
+    { key: 'rateKg', label: 'आज का भाव प्रति किलो (IBJA)', min: 50000, max: 400000, step: 10, default: 144230, suffix: '₹', help: 'डिफॉल्ट IBJA 30 दिसंबर 2026 शाम का बंद भाव है।' },
+    { key: 'premium', label: 'बार का प्रीमियम', min: 0, max: 30, step: 0.5, default: 2, suffix: '%', help: '2% सिर्फ assumption है, ब्रांड और वजन से बदलता है।' },
+    { key: 'buybackCut', label: 'बायबैक कटौती (assumption)', min: 0, max: 10, step: 0.5, default: 1, suffix: '%', help: '1% सिर्फ assumption है; बेचने की शर्त पहले पूछ लें।' },
+  ],
+  compute: (v) => {
+    const metal = (v.weight * v.rateKg) / 1000;
+    const buyPrice = metal * (1 + v.premium / 100) * 1.03;
+    const riseNeeded = ((1 + v.premium / 100) * 1.03) / (1 - v.buybackCut / 100) - 1;
+    const breakevenRate = v.rateKg * (1 + riseNeeded);
+    return {
+      stats: [
+        { label: 'मुनाफे के लिए जरूरी बढ़ोतरी', value: `${(riseNeeded * 100).toFixed(2)}%`, tone: '#334155' },
+        { label: 'Breakeven भाव प्रति किलो', value: inr(breakevenRate) },
+        { label: 'खरीद कीमत (प्रीमियम+GST समेत)', value: inr(buyPrice) },
+        { label: 'धातु की मूल कीमत', value: inr(metal) },
+        { label: 'शुरुआती अतिरिक्त लागत', value: inr(buyPrice - metal) },
+        { label: 'आज बेचने पर अनुमानित बायबैक', value: inr(metal * (1 - v.buybackCut / 100)) },
+      ],
+      note: 'प्रीमियम और 3% GST बायबैक में वापस नहीं मिलते, इसलिए भाव को पहले यह लागत पार करनी पड़ती है। भाव बढ़ोतरी की कोई गारंटी नहीं है।',
+    };
+  },
+  explainer: { heading: 'पहले लागत, फिर मुनाफा', paragraphs: [
+    '30 दिसंबर 2026 शाम को IBJA चांदी भाव ₹1,44,230 प्रति किलो था। एक किलो बार पर 2% प्रीमियम (assumption) और 3% GST से खरीद कीमत करीब ₹1,51,528 बनेगी, यानी भाव से 5.06% ऊपर।',
+    'बायबैक में 1% कटौती का assumption भी हो तो मुनाफे के लिए भाव करीब 6.12% बढ़कर ₹1,53,059 प्रति किलो पहुंचना होगा। छोटा बार लेने पर प्रति ग्राम प्रीमियम आमतौर पर ज्यादा पड़ता है।',
+  ] },
+  compare: [
+    { label: 'Silver ETF Vs Coin Calculator', href: '/calculators/silver-etf-vs-coin-cost-calculator/' },
+    { label: 'Silver Payal Price Calculator', href: '/calculators/silver-payal-price-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+  ],
+};
+export const SilverBarBreakevenRiseCalculator = () => <GenericTool config={silverBarBreakeven} />;
