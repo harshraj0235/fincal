@@ -59,6 +59,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { I18nProvider } from "@/components/I18nProvider";
 import NavControls from "@/components/NavControls";
+import NewYearPopup from "@/components/NewYearPopup";
 import { AutoBreadcrumbs } from "@/components/Breadcrumbs";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -82,6 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </main>
           <Footer />
           <NavControls />
+          <NewYearPopup />
         </I18nProvider>
       </body>
     </html>
