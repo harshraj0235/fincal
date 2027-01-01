@@ -977,5 +977,404 @@
   "summary_answer": "अगर 31 दिसंबर के allotment में shares नहीं मिले तो blocked रकम का refund/UPI mandate release 1 जनवरी 2027 को अपेक्षित है। यह चारों IPO — Oswal Cables, Transline, Shriram Food और Conceptia — पर लागू timetable है, registrar/exchange confirmation के अधीन।",
   "title": "IPO allotment नहीं मिला तो refund/UPI unblock कब होगा?",
   "updated_at": "2026-12-31"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "नया साल शुरू हो गया, पर IPO calendar में आज आवेदन का कोई मौका नहीं है। उल्टा आज उन लोगों के लिए ज़रूरी दिन है जिन्होंने 28–30 दिसंबर वाले चार IPO में apply किया था — allotment मिले तो shares demat में, न मिले तो blocked पैसा release होने की बारी आज है।\n\nएक और ग़लतफ़हमी दूर कर लें: 1 जनवरी को भारतीय शेयर बाज़ार बंद नहीं है। NSE और BSE आज सामान्य समय पर खुले हैं; 2027 की पहली trading holiday 26 जनवरी (गणतंत्र दिवस) है। यानी demat में आए shares आज दिख सकते हैं, पर उनकी trading listing वाले दिन 4 जनवरी से ही शुरू होगी।\n\n## आज की IPO स्थिति एक नज़र में\n\n| IPO | Price band | Lot / minimum | Final subscription | Allotment | आज 1 जनवरी | Listing |\n|---|---|---|---|---|---|---|\n| Oswal Cables (mainboard) | ₹100–₹106 | 141 / ₹14,946 | 5.89x | 31 दिसंबर | Refund + demat credit अपेक्षित | 4 जनवरी |\n| Transline Technologies (mainboard) | ₹252–₹265 | 56 / ₹14,840 | 12.20x | 31 दिसंबर | Refund + demat credit अपेक्षित | 4 जनवरी |\n| Shriram Food Industry (mainboard) | ₹52–₹57 | 260 / ₹14,820 | 12.53x | 31 दिसंबर | Refund + demat credit अपेक्षित | 4 जनवरी |\n| Conceptia Technologies (SME) | ₹77–₹81 | 1,600 / ₹2,59,200 (2 lot) | 1,037.57x | 31 दिसंबर | Refund + demat credit अपेक्षित | 4 जनवरी, NSE SME |\n\n## आज आपको क्या check करना है?\n\n1. **Allotment मिला था?** Demat holdings में shares का credit देखें। Credit दिखना और trading शुरू होना दो अलग बातें हैं — बेचना-खरीदना 4 जनवरी की listing के बाद ही होगा।\n2. **Allotment नहीं मिला?** Bank account में अलग से पैसा आने का इंतज़ार न करें; UPI/ASBA में blocked रकम पर से hold हटता है। Available balance बढ़ा दिखेगा, credit entry ज़रूरी नहीं।\n3. **दोनों में से कुछ नहीं दिखा?** पहले registrar पर status confirm करें — Oswal/Shriram के लिए MUFG Intime India, Transline के लिए Bigshare Services, Conceptia के लिए Integrated Registry। फिर broker/bank से mandate reference के साथ पूछें।\n\nअगला dated IPO Nexa Defence (SME) है, जो 7 जनवरी को खुलेगा — [उसकी price band और minimum रकम](/ipo/nexa-defence-ipo-7-january-price-band-lot-size/) पहले से तय है। चारों listing की तुलना [4 जनवरी वाली post](/ipo/4-january-2027-4-ipo-listing-subscription-comparison/) में है, और refund की पूरी प्रक्रिया [यहाँ समझाई है](/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/)। Blocked रकम वापस मिले तो उसकी आगे की योजना [SIP कैलकुलेटर](/calculators/sip-calculator/) से परख सकते हैं।\n\n> **Disclaimer:** यह सामान्य जानकारी है, निवेश सलाह नहीं। IPO में निवेश बाज़ार जोखिम के अधीन है। आवेदन से पहले कंपनी का RHP (Red Herring Prospectus) पढ़ें और अपने वित्तीय सलाहकार से राय लें। GMP (grey market premium) अनौपचारिक grey-market चर्चा है, listing gain का वादा नहीं।\n",
+  "faqs": [
+   {
+    "q": "आज 1 जनवरी 2027 को कोई IPO open है क्या?",
+    "a": "नहीं, आज कोई IPO bidding के लिए open नहीं है। अगला dated IPO Nexa Defence है, 7 जनवरी से।"
+   },
+   {
+    "q": "आज 4 IPO में क्या होगा?",
+    "a": "Oswal, Transline, Shriram Food और Conceptia का refund/UPI release और demat credit आज अपेक्षित है।"
+   },
+   {
+    "q": "क्या आज शेयर बाज़ार बंद है?",
+    "a": "नहीं, NSE/BSE आज खुले हैं। 2027 की पहली trading holiday 26 जनवरी है।"
+   },
+   {
+    "q": "Listing कब है?",
+    "a": "चारों IPO की listing सोमवार 4 जनवरी 2027 को अपेक्षित है।"
+   }
+  ],
+  "image": "/ipo/aaj-1-january-2027-ipo-open-nahi-4-refund-demat-credit/opengraph-image",
+  "image_alt": "आज 1 जनवरी IPO open नहीं, 4 IPO refund demat credit",
+  "meta_description": "1 जनवरी 2027 को कोई IPO bidding के लिए open नहीं है, पर Oswal, Transline, Shriram और Conceptia का refund/demat credit आज अपेक्षित है। Listing 4 जनवरी को होगी, बाज़ार आज खुला है।",
+  "primary_keyword": "aaj ipo open hai kya 1 january 2027 refund demat credit",
+  "published_at": "2027-01-01",
+  "related": [
+   {
+    "label": "4 जनवरी की 4 listing तुलना",
+    "href": "/ipo/4-january-2027-4-ipo-listing-subscription-comparison/"
+   },
+   {
+    "label": "Refund/UPI unblock कब होगा",
+    "href": "/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "aaj-1-january-2027-ipo-open-nahi-4-refund-demat-credit",
+  "sources": [
+   {
+    "publisher": "NSE",
+    "title": "NSE IPO and trading calendar",
+    "url": "https://www.nseindia.com"
+   },
+   {
+    "publisher": "Moneycontrol",
+    "title": "Stock market holidays 2027: BSE, NSE open on January 1",
+    "url": "https://www.moneycontrol.com/news/business/markets/stock-market-holidays-2027-are-bse-nse-open-or-closed-today-on-january-1-new-year-s-day-14114660.html"
+   }
+  ],
+  "summary_answer": "आज 1 जनवरी 2027 को कोई IPO open नहीं है और कोई allotment या listing भी नहीं है। लेकिन 31 दिसंबर को allotment वाले 4 IPO का refund/UPI release और demat credit आज अपेक्षित है; चारों की listing सोमवार 4 जनवरी को है।",
+  "title": "आज 1 जनवरी: IPO open नहीं, 4 IPO का refund/demat credit?",
+  "updated_at": "2027-01-01"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "Oswal Cables में apply करने वालों का इंतज़ार ख़त्म हुआ — basis of allotment 31 दिसंबर को final हो गया। अब सवाल सिर्फ़ इतना है कि आपके नाम shares आए या blocked पैसा वापस होगा। दोनों का जवाब आज, 1 जनवरी, demat और bank में दिखना चाहिए।\n\n## पहले आंकड़े, फिर status\n\n| बात | जानकारी |\n|---|---|\n| Price band | ₹100–₹106 प्रति share |\n| Lot size / minimum | 141 shares / ₹14,946 (ऊपरी band पर) |\n| Issue size | ₹435 करोड़ (₹300 करोड़ fresh issue + ₹135 करोड़ OFS) |\n| Final subscription | 5.89x — QIB 1.44x, NII 14.01x, retail 4.89x |\n| Allotment | 31 दिसंबर 2026, final |\n| Refund / demat credit | 1 जनवरी 2027 अपेक्षित |\n| Listing | 4 जनवरी 2027, NSE और BSE |\n| Registrar | MUFG Intime India |\n\nएक ज़रूरी नोट: कुछ trackers पर 6.09x दिख सकता है। वह आखिरी दिन शाम 5 बजे का snapshot था; exchange data के final आंकड़े 5.89x हैं। दोनों में अंतर समय का है, allotment पर इसका कोई असर नहीं।\n\n## Status कहाँ और कैसे देखें?\n\n- **Registrar:** MUFG Intime India की public issues page पर 'Oswal Cables Ltd' चुनकर PAN, DP/client ID या application number डालें।\n- **NSE:** IPO bid verification page पर symbol OSWALCABLE चुनें।\n- **BSE:** Application status page पर issue चुनकर PAN डालें।\n\nRetail में करीब 4.54 लाख applications आईं और allotments करीब 1.02 लाख के आसपास रहे — यानी मोटे तौर पर हर 4–5 applications में से 1 को lot मिलने का अनुपात रहा। यह सिर्फ़ अनुपात है, आपके result का फ़ैसला registrar का draw ही करेगा।\n\nGMP को लेकर 1 जनवरी की unofficial grey-market चर्चा में करीब +₹3 (ऊपरी band ₹106 पर करीब +2.8%) बताया गया है। यह अनौपचारिक चर्चा है, listing भाव का वादा बिल्कुल नहीं — [GMP क्या होता है](/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/) ज़रूर पढ़ें। साथ list होने वाले बाकी IPO [यहाँ तुलना में हैं](/ipo/4-january-2027-4-ipo-listing-subscription-comparison/)। Allotment न मिला हो तो [refund/UPI release की प्रक्रिया](/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/) देखें, और रकम की आगे की योजना [SIP कैलकुलेटर](/calculators/sip-calculator/) से बना सकते हैं।\n\n> **Disclaimer:** यह सामान्य जानकारी है, निवेश सलाह नहीं। IPO में निवेश बाज़ार जोखिम के अधीन है। आवेदन से पहले कंपनी का RHP (Red Herring Prospectus) पढ़ें और अपने वित्तीय सलाहकार से राय लें। GMP (grey market premium) अनौपचारिक grey-market चर्चा है, listing gain का वादा नहीं।\n",
+  "faqs": [
+   {
+    "q": "Oswal Cables IPO allotment कब final हुआ?",
+    "a": "31 दिसंबर 2026 को basis of allotment final हुआ।"
+   },
+   {
+    "q": "Status कहाँ check करें?",
+    "a": "Registrar MUFG Intime India, NSE (symbol OSWALCABLE) या BSE पर PAN/application number से।"
+   },
+   {
+    "q": "Subscription कितना रहा?",
+    "a": "Final 5.89 गुना — QIB 1.44x, NII 14.01x, retail 4.89x।"
+   },
+   {
+    "q": "Listing कब है?",
+    "a": "4 जनवरी 2027 को NSE और BSE पर अपेक्षित है।"
+   }
+  ],
+  "image": "/ipo/oswal-cables-ipo-allotment-status-check-mufg-1-january/opengraph-image",
+  "image_alt": "Oswal Cables IPO allotment MUFG check 5.89 गुना",
+  "meta_description": "Oswal Cables IPO allotment 31 दिसंबर को final हुआ, subscription 5.89 गुना रहा। MUFG Intime, NSE और BSE पर status check करने के steps, refund/demat credit 1 जनवरी, listing 4 जनवरी।",
+  "primary_keyword": "oswal cables ipo allotment status check mufg intime",
+  "published_at": "2027-01-01",
+  "related": [
+   {
+    "label": "4 जनवरी की 4 listing तुलना",
+    "href": "/ipo/4-january-2027-4-ipo-listing-subscription-comparison/"
+   },
+   {
+    "label": "GMP क्या होता है?",
+    "href": "/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "oswal-cables-ipo-allotment-status-check-mufg-1-january",
+  "sources": [
+   {
+    "publisher": "MUFG Intime India",
+    "title": "Registrar allotment status page",
+    "url": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+   },
+   {
+    "publisher": "Upstox",
+    "title": "Oswal Cables IPO allotment finalised, 1 Jan 2027",
+    "url": "https://upstox.com/news/market-news/ipo/oswal-cables-ipo-allotment-how-to-check-status-online-on-nse-bse-mufg-intime-india-listing-date-time-revealed/article-205860/"
+   }
+  ],
+  "summary_answer": "Oswal Cables IPO का allotment 31 दिसंबर 2026 को final हो चुका है। Status registrar MUFG Intime India, NSE या BSE पर PAN/application number से check करें। Refund/demat credit 1 जनवरी और listing 4 जनवरी अपेक्षित है।",
+  "title": "Oswal Cables IPO allotment मिला? MUFG पर ऐसे check करें",
+  "updated_at": "2027-01-01"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "Transline के applicants के लिए आज दो में से एक चीज़ दिखनी चाहिए — demat में 56 shares का lot, या bank में blocked रकम का release। Allotment 31 दिसंबर को final हो चुका है, इसलिए अब अंदाज़े की जगह सीधे status देखना ही सही रास्ता है।\n\n## Issue की पहचान: पूरा पैसा पुराने shareholders को\n\nयह IPO बाकी तीन से अलग था — इसमें fresh issue बिल्कुल नहीं था। ₹429.07 करोड़ का पूरा issue offer for sale (OFS) था, यानी जुटाया गया पैसा कंपनी के खाते में नहीं, shares बेचने वाले मौजूदा shareholders को गया। कंपनी को विस्तार के लिए नया पैसा इस issue से नहीं मिला — यह बात RHP पढ़ते समय सबसे पहले नोट करने वाली होती है।\n\n| बात | जानकारी |\n|---|---|\n| Price band | ₹252–₹265 प्रति share |\n| Lot size / minimum | 56 shares / ₹14,840 |\n| Issue size | ₹429.07 करोड़, पूरा OFS |\n| Final subscription | 12.20x — QIB 1.64x, NII 36.42x, retail 7.85x |\n| Allotment | 31 दिसंबर 2026, final |\n| Refund / demat credit | 1 जनवरी 2027 अपेक्षित |\n| Listing | 4 जनवरी 2027, BSE और NSE |\n| Registrar | Bigshare Services |\n\nध्यान दें, माँग का असली ज़ोर NII category में था (36.42x), जबकि QIB सिर्फ़ 1.64x रहा। Subscription का कुल आंकड़ा अकेला पूरी कहानी नहीं बताता — category-wise तस्वीर ज़्यादा ईमानदार होती है।\n\n## Status ऐसे check करें\n\n1. Bigshare Services की IPO allotment page खोलें और Transline Technologies चुनें।\n2. PAN या application number डालकर submit करें।\n3. चाहें तो NSE/BSE की allotment page पर भी वही जानकारी मिलेगी — दोनों जगह result एक ही होगा।\n\nUnofficial grey-market चर्चा में 1 जनवरी को GMP करीब +₹2 (₹265 पर करीब +0.75%) बताया गया — यह अनौपचारिक संकेत मात्र है, listing gain का कोई वादा नहीं। [GMP की सच्चाई यहाँ पढ़ें](/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/)। बाकी तीन listing से तुलना [4 जनवरी वाली post](/ipo/4-january-2027-4-ipo-listing-subscription-comparison/) में है, refund न दिखे तो [यह प्रक्रिया](/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/) अपनाएँ, और आगे की बचत योजना [SIP कैलकुलेटर](/calculators/sip-calculator/) से परखें।\n\n> **Disclaimer:** यह सामान्य जानकारी है, निवेश सलाह नहीं। IPO में निवेश बाज़ार जोखिम के अधीन है। आवेदन से पहले कंपनी का RHP (Red Herring Prospectus) पढ़ें और अपने वित्तीय सलाहकार से राय लें। GMP (grey market premium) अनौपचारिक grey-market चर्चा है, listing gain का वादा नहीं।\n",
+  "faqs": [
+   {
+    "q": "Transline IPO allotment कब final हुआ?",
+    "a": "31 दिसंबर 2026 को।"
+   },
+   {
+    "q": "Status कहाँ देखें?",
+    "a": "Registrar Bigshare Services की allotment page पर, या NSE/BSE पर PAN से।"
+   },
+   {
+    "q": "Issue में fresh issue था क्या?",
+    "a": "नहीं, ₹429.07 करोड़ का पूरा issue OFS था — पैसा बेचने वाले shareholders को गया।"
+   },
+   {
+    "q": "Subscription कितना रहा?",
+    "a": "कुल 12.20 गुना — QIB 1.64x, NII 36.42x, retail 7.85x।"
+   }
+  ],
+  "image": "/ipo/transline-technologies-ipo-allotment-check-bigshare/opengraph-image",
+  "image_alt": "Transline IPO allotment Bigshare check 12.20 गुना",
+  "meta_description": "Transline Technologies IPO 12.20 गुना subscribe हुआ, allotment 31 दिसंबर को final। Bigshare Services पर status check के steps, पूरा OFS issue, refund/demat 1 जनवरी, listing 4 जनवरी।",
+  "primary_keyword": "transline technologies ipo allotment status bigshare check",
+  "published_at": "2027-01-01",
+  "related": [
+   {
+    "label": "4 जनवरी की 4 listing तुलना",
+    "href": "/ipo/4-january-2027-4-ipo-listing-subscription-comparison/"
+   },
+   {
+    "label": "Refund/UPI unblock कब होगा",
+    "href": "/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "transline-technologies-ipo-allotment-check-bigshare",
+  "sources": [
+   {
+    "publisher": "Bigshare Services",
+    "title": "Registrar IPO allotment page",
+    "url": "https://www.bigshareonline.com/ipo_allotment.html"
+   },
+   {
+    "publisher": "Chittorgarh",
+    "title": "Transline Technologies IPO allotment and subscription",
+    "url": "https://www.chittorgarh.com/news-detail/ipo/ipo-allotment/transline-technologies-ipo/33675/"
+   }
+  ],
+  "summary_answer": "Transline Technologies IPO का allotment 31 दिसंबर 2026 को final हुआ। Status registrar Bigshare Services, NSE या BSE पर check करें। यह ₹429.07 करोड़ का पूरा OFS issue था और 12.20 गुना subscribe हुआ; listing 4 जनवरी को है।",
+  "title": "Transline IPO allotment मिला? Bigshare पर status देखें",
+  "updated_at": "2027-01-01"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "₹57 के ऊपरी band वाला यह छोटा-सा issue माँग में किसी से पीछे नहीं रहा — 12.53 गुना subscription के साथ बंद हुआ और allotment 31 दिसंबर को final हो गया। आज demat credit या refund release, दोनों में से एक आपके खाते में दिखना चाहिए।\n\n## एक आंकड़ा जो सबको चौंकाता है: QIB 23 गुना, पर quota सिर्फ़ 1%\n\nShriram Food के issue structure में QIB के लिए सिर्फ़ 2.63 लाख shares (करीब 1%) रखे गए थे, जबकि NII को करीब 29% और बाकी बड़ा हिस्सा retail को मिला। इसीलिए QIB subscription 23.03x दिखता है — छोटी थाली में थोड़ी-सी माँग भी बड़ा गुना बना देती है। Subscription पढ़ते समय हमेशा quota का आकार साथ देखें।\n\n| बात | जानकारी |\n|---|---|\n| Price band | ₹52–₹57 प्रति share |\n| Lot size / minimum | 260 shares / ₹14,820 |\n| Issue size | ₹150.43 करोड़ (₹120.79 करोड़ fresh + ₹29.64 करोड़ OFS) |\n| Final subscription | 12.53x — QIB 23.03x, NII 24.68x, retail 7.36x |\n| Allotment | 31 दिसंबर 2026, final |\n| Refund / demat credit | 1 जनवरी 2027 अपेक्षित |\n| Listing | 4 जनवरी 2027, BSE और NSE |\n| Registrar | MUFG Intime India |\n\nकुल करीब 4.63 लाख applications आईं। Retail 7.36x का मतलब है कि हर retail application को lot मिलना तय नहीं था — allotment draw से हुआ है, इसलिए status देखना ही एकमात्र पक्का तरीका है।\n\n## Status check के तीन रास्ते\n\n- **MUFG Intime India** की public issues page पर Shriram Food Industry चुनकर PAN/application number डालें।\n- **BSE** application status page या **NSE** bid verification page पर भी वही result मिलेगा।\n- Shares मिले हों तो आज demat holdings में credit देखें; न मिले हों तो bank में blocked रकम का release देखें।\n\nसाथ list होने वाले Oswal, Transline और Conceptia से तुलना [4 जनवरी वाली post](/ipo/4-january-2027-4-ipo-listing-subscription-comparison/) में है। Refund अटके तो [यह कदम उठाएँ](/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/), GMP की चर्चा पर भरोसा करने से पहले [यह पढ़ें](/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/), और वापस मिली रकम की योजना [SIP कैलकुलेटर](/calculators/sip-calculator/) से बनाएँ।\n\n> **Disclaimer:** यह सामान्य जानकारी है, निवेश सलाह नहीं। IPO में निवेश बाज़ार जोखिम के अधीन है। आवेदन से पहले कंपनी का RHP (Red Herring Prospectus) पढ़ें और अपने वित्तीय सलाहकार से राय लें। GMP (grey market premium) अनौपचारिक grey-market चर्चा है, listing gain का वादा नहीं।\n",
+  "faqs": [
+   {
+    "q": "Shriram Food IPO allotment कब final हुआ?",
+    "a": "31 दिसंबर 2026 को।"
+   },
+   {
+    "q": "Status कहाँ check करें?",
+    "a": "Registrar MUFG Intime India, BSE या NSE पर PAN/application number से।"
+   },
+   {
+    "q": "QIB subscription 23 गुना क्यों दिखा?",
+    "a": "QIB quota सिर्फ़ करीब 1% (2.63 लाख shares) था, इसलिए छोटी माँग भी बड़ा गुना बनी।"
+   },
+   {
+    "q": "Listing कब है?",
+    "a": "4 जनवरी 2027 को BSE और NSE पर अपेक्षित है।"
+   }
+  ],
+  "image": "/ipo/shriram-food-industry-ipo-allotment-check-mufg-status/opengraph-image",
+  "image_alt": "Shriram Food IPO allotment MUFG check 12.53 गुना",
+  "meta_description": "Shriram Food Industry IPO 12.53 गुना subscribe हुआ, allotment 31 दिसंबर को final। MUFG Intime पर status check, QIB quota सिर्फ 1% क्यों, refund/demat 1 जनवरी, listing 4 जनवरी।",
+  "primary_keyword": "shriram food industry ipo allotment status mufg check",
+  "published_at": "2027-01-01",
+  "related": [
+   {
+    "label": "4 जनवरी की 4 listing तुलना",
+    "href": "/ipo/4-january-2027-4-ipo-listing-subscription-comparison/"
+   },
+   {
+    "label": "GMP क्या होता है?",
+    "href": "/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "shriram-food-industry-ipo-allotment-check-mufg-status",
+  "sources": [
+   {
+    "publisher": "MUFG Intime India",
+    "title": "Registrar allotment status page",
+    "url": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+   },
+   {
+    "publisher": "Dhan",
+    "title": "Shriram Food Industry IPO allotment status",
+    "url": "https://dhan.co/blog/ipo/shriram-food-industry-check-ipo-allotment-status-on-nse-bse/"
+   }
+  ],
+  "summary_answer": "Shriram Food Industry IPO का allotment 31 दिसंबर 2026 को final हुआ। Status registrar MUFG Intime India, NSE या BSE पर PAN से check करें। Issue 12.53 गुना subscribe हुआ था; refund/demat credit 1 जनवरी और listing 4 जनवरी अपेक्षित है।",
+  "title": "Shriram Food IPO allotment मिला? MUFG पर status देखें",
+  "updated_at": "2027-01-01"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "1,037 गुना subscription सुनकर ही समझ आ जाता है कि इस SME IPO में allotment मिलना लॉटरी जैसा था। Allotment 31 दिसंबर को final हो चुका है — अब उम्मीद की जगह registrar पर अपना result देखना ही बाकी है।\n\n## आंकड़ों में समझें कि chance कितना छोटा था\n\n| बात | जानकारी |\n|---|---|\n| Price band | ₹77–₹81 प्रति share |\n| Lot / minimum | 1,600 shares का lot, minimum 2 lot = ₹2,59,200 |\n| Issue size | ₹21.07 करोड़, पूरा fresh issue |\n| Final subscription | 1,037.57x — QIB 239.27x, NII 1,996.78x, individual 1,077.10x |\n| Individual applications | करीब 2,91,893, allotments करीब 271 |\n| Allotment | 31 दिसंबर 2026, final |\n| Refund / demat credit | 1 जनवरी 2027 अपेक्षित |\n| Listing | 4 जनवरी 2027, NSE SME |\n| Registrar | Integrated Registry Management Services |\n\nमतलब साफ़ है: individual category में मोटे तौर पर हर 1,077 applications में से करीब 1 को lot मिला। इतनी भारी oversubscription में allotment न मिलना सामान्य है, आपकी application में कोई ग़लती होना ज़रूरी नहीं। SME IPO में minimum रकम भी बड़ी होती है — यहाँ ₹2.59 लाख block हुए थे — इसलिए refund release आज bank में ज़रूर confirm करें।\n\n## Status ऐसे देखें\n\n1. Integrated Registry की IPO status page खोलें, Conceptia Technologies चुनें।\n2. PAN या application number डालकर result देखें।\n3. NSE की bid verification page पर भी status मिल जाएगा।\n\nShares मिले हों तो demat credit आज दिखना चाहिए, पर trading 4 जनवरी की listing से शुरू होगी। साथ की तीन mainboard listing से तुलना [यहाँ है](/ipo/4-january-2027-4-ipo-listing-subscription-comparison/), refund अटके तो [यह प्रक्रिया अपनाएँ](/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/), और SME बनाम mainboard का फ़र्क़ समझने के लिए [GMP वाली post](/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/) के साथ [SIP कैलकुलेटर](/calculators/sip-calculator/) से अपनी रकम की योजना भी परखें।\n\n> **Disclaimer:** यह सामान्य जानकारी है, निवेश सलाह नहीं। IPO में निवेश बाज़ार जोखिम के अधीन है। आवेदन से पहले कंपनी का RHP (Red Herring Prospectus) पढ़ें और अपने वित्तीय सलाहकार से राय लें। GMP (grey market premium) अनौपचारिक grey-market चर्चा है, listing gain का वादा नहीं।\n",
+  "faqs": [
+   {
+    "q": "Conceptia IPO allotment कब final हुआ?",
+    "a": "31 दिसंबर 2026 को।"
+   },
+   {
+    "q": "Status कहाँ check करें?",
+    "a": "Registrar Integrated Registry की IPO status page या NSE पर PAN से।"
+   },
+   {
+    "q": "Allotment chance कितना था?",
+    "a": "Individual category में करीब 2,91,893 applications पर 271 allotments — मोटे तौर पर 1,077 में से 1।"
+   },
+   {
+    "q": "Listing कहाँ और कब है?",
+    "a": "4 जनवरी 2027 को NSE SME platform पर।"
+   }
+  ],
+  "image": "/ipo/conceptia-technologies-ipo-allotment-check-integrated/opengraph-image",
+  "image_alt": "Conceptia IPO allotment 1037 गुना Integrated check",
+  "meta_description": "Conceptia Technologies SME IPO 1,037.57 गुना subscribe हुआ। Integrated Registry पर allotment status check के steps, करीब 2.92 लाख applications में 271 allotments का अनुपात, listing 4 जनवरी NSE SME।",
+  "primary_keyword": "conceptia technologies ipo allotment status integrated registry",
+  "published_at": "2027-01-01",
+  "related": [
+   {
+    "label": "4 जनवरी की 4 listing तुलना",
+    "href": "/ipo/4-january-2027-4-ipo-listing-subscription-comparison/"
+   },
+   {
+    "label": "Refund/UPI unblock कब होगा",
+    "href": "/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "conceptia-technologies-ipo-allotment-check-integrated",
+  "sources": [
+   {
+    "publisher": "NSE",
+    "title": "NSE SME IPO bid verification",
+    "url": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids"
+   },
+   {
+    "publisher": "Moneycontrol",
+    "title": "Conceptia Technologies to list on January 4 after over 1,000x subscription, 1 Jan 2027",
+    "url": "https://www.moneycontrol.com/news/business/ipo/conceptia-technologies-shares-to-list-on-january-4-after-over-1-000x-subscription-here-s-how-to-check-allotment-status-14114861.html"
+   }
+  ],
+  "summary_answer": "Conceptia Technologies IPO का allotment 31 दिसंबर 2026 को final हुआ। Status registrar Integrated Registry या NSE पर check करें। Individual category में करीब 2,91,893 applications पर सिर्फ़ 271 allotments का अनुपात रहा; listing 4 जनवरी को NSE SME पर है।",
+  "title": "Conceptia IPO allotment मिला? 1,037 गुना में chance कितना?",
+  "updated_at": "2027-01-01"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "नए साल की सबसे बड़ी IPO ख़बर किसी एक issue की नहीं, पूरी कतार की है। रिपोर्टों के मुताबिक 2027 की pipeline 2026 में जुटाए गए करीब ₹1.97 लाख करोड़ से भी कहीं बड़ी हो सकती है। पर कतार में खड़ा होना और IPO खुलना — इन दोनों के बीच RHP, price band और date की लंबी दूरी होती है।\n\n## Pipeline के आंकड़े (नवंबर अंत तक, रिपोर्ट के मुताबिक)\n\n| बात | आंकड़ा |\n|---|---|\n| SEBI approval पा चुकी कंपनियाँ | 124, करीब ₹2.02 लाख करोड़ से ज़्यादा |\n| Approval के इंतज़ार में | 104 कंपनियाँ, करीब ₹1.54 लाख करोड़ |\n| कुल pipeline | करीब ₹3.56 लाख करोड़ |\n| Jan–Mar 2027 में approval ख़त्म होने वाली | 36 कंपनियाँ, करीब ₹49,000 करोड़ |\n| 2026 में IPO से जुटाई रकम | करीब ₹1.97 लाख करोड़ |\n\n36 कंपनियों की approval जनवरी–मार्च में ख़त्म हो रही है, इसलिए साल की पहली तिमाही में कई issue जल्दी आ सकते हैं — या approval lapse भी हो सकती है। दोनों संभावनाएँ खुली हैं।\n\n## बड़े नाम, असली स्थिति\n\n- **Tata Sons:** RBI को listing roadmap दिया गया बताया जाता है, जिसमें shareholder approval के बाद करीब 180 दिन का indicative समय है। कानूनी/shareholder अड़चनें बाकी हैं, date तय नहीं।\n- **PhonePe:** करीब $1 अरब का OFS issue फिर तैयार होने की रिपोर्ट है, संभावित समय late January–February बताया गया है — पर कंपनी ने date घोषित नहीं की। [PhonePe की अलग post यहाँ है](/ipo/phonepe-ipo-kab-aayega-date-price-band-sebi-approval/)।\n- **Zepto:** Updated draft में ₹8,010 करोड़ fresh issue और 11.35 करोड़ shares का OFS था, फिर plans hold पर गए बताए जाते हैं।\n- **MSEDCL, Inox Air Products, Inox Clean Energy:** हर एक करीब ₹10,000 करोड़ के आसपास के प्रस्ताव, अलग-अलग approval चरणों में।\n\nआम निवेशक के लिए सबक़ एक ही है: pipeline की ख़बर पर पैसा अलग रखना ठीक है, पर apply का फ़ैसला सिर्फ़ RHP और price band आने पर ही हो सकता है। जनवरी में कौन से IPO सच में dated हैं, यह [जनवरी वाली post](/ipo/january-2027-upcoming-ipo-kaun-se-aayenge/) में है। GMP की अफवाहों से बचने के लिए [यह पढ़ें](/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/) और लंबी अवधि की बचत [SIP कैलकुलेटर](/calculators/sip-calculator/) से नापें।\n\n> **Disclaimer:** यह सामान्य जानकारी है, निवेश सलाह नहीं। IPO में निवेश बाज़ार जोखिम के अधीन है। आवेदन से पहले कंपनी का RHP (Red Herring Prospectus) पढ़ें और अपने वित्तीय सलाहकार से राय लें। GMP (grey market premium) अनौपचारिक grey-market चर्चा है, listing gain का वादा नहीं।\n",
+  "faqs": [
+   {
+    "q": "2027 IPO pipeline कितनी बड़ी है?",
+    "a": "रिपोर्ट के मुताबिक करीब ₹3.56 लाख करोड़ — 124 approved और 104 approval के इंतज़ार में कंपनियाँ।"
+   },
+   {
+    "q": "क्या Tata Sons IPO की date तय है?",
+    "a": "नहीं। Roadmap की रिपोर्ट है, पर कानूनी/shareholder अड़चनें बाकी हैं और date घोषित नहीं है।"
+   },
+   {
+    "q": "PhonePe और Zepto कब आएंगे?",
+    "a": "PhonePe के लिए late Jan–Feb की रिपोर्ट है, Zepto hold पर बताया गया है — दोनों की पक्की date नहीं है।"
+   },
+   {
+    "q": "Jan–Mar में इतने IPO क्यों आ सकते हैं?",
+    "a": "36 कंपनियों की SEBI approval इस अवधि में ख़त्म हो रही है, इसलिए कई issue जल्दी आ सकते हैं या lapse हो सकते हैं।"
+   }
+  ],
+  "image": "/ipo/2027-ipo-pipeline-356-lakh-crore-tata-phonepe-zepto/opengraph-image",
+  "image_alt": "2027 IPO pipeline 3.56 लाख करोड़ Tata PhonePe Zepto",
+  "meta_description": "2027 IPO pipeline करीब ₹3.56 लाख करोड़ बताई जा रही है — 124 कंपनियों को SEBI approval, 104 इंतज़ार में। Tata Sons, PhonePe, Zepto समेत बड़े नामों की असली स्थिति और date क्यों पक्की नहीं।",
+  "primary_keyword": "2027 ipo pipeline 3.56 lakh crore tata sons phonepe zepto",
+  "published_at": "2027-01-01",
+  "related": [
+   {
+    "label": "PhonePe IPO कब आएगा?",
+    "href": "/ipo/phonepe-ipo-kab-aayega-date-price-band-sebi-approval/"
+   },
+   {
+    "label": "जनवरी 2027 upcoming IPO",
+    "href": "/ipo/january-2027-upcoming-ipo-kaun-se-aayenge/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "2027-ipo-pipeline-356-lakh-crore-tata-phonepe-zepto",
+  "sources": [
+   {
+    "publisher": "SEBI",
+    "title": "SEBI public issue filings",
+    "url": "https://www.sebi.gov.in"
+   },
+   {
+    "publisher": "Economic Times",
+    "title": "10 mega IPOs to watch in Rs 3.56 lakh crore pipeline for 2027",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/potential-tata-sons-listing-to-coca-cola-10-mega-ipos-to-watch-in-rs-3-56-lakh-crore-pipeline-for-2027/articleshow/137187062.cms"
+   }
+  ],
+  "summary_answer": "Anand Rathi Advisors के आंकड़ों के मुताबिक नवंबर अंत तक 124 कंपनियों को ₹2.02 लाख करोड़ से ज़्यादा के IPO की SEBI approval थी और 104 कंपनियाँ ₹1.54 लाख करोड़ के लिए इंतज़ार में थीं — कुल pipeline करीब ₹3.56 लाख करोड़। लेकिन Tata Sons, PhonePe या Zepto किसी की भी पक्की date या price band अभी नहीं है।",
+  "title": "2027 में ₹3.56 लाख करोड़ के IPO? Tata, PhonePe, Zepto कब?",
+  "updated_at": "2027-01-01"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "UPI इस्तेमाल करने वाला हर भारतीय PhonePe का नाम जानता है, इसलिए इसके IPO की हर ख़बर तेज़ी से फैलती है। लेकिन ख़बर और घोषणा में फ़र्क़ है — आज की तारीख़ में कंपनी ने न date बताई है, न price band। जो कुछ है, वह रिपोर्टों का अनुमान है, और अनुमान आपस में मेल भी नहीं खाते।\n\n## क्या पक्का है, क्या रिपोर्ट है?\n\n| बात | स्थिति |\n|---|---|\n| Issue structure | करीब 5.07 करोड़ shares, पूरा OFS (fresh issue नहीं) |\n| अनुमानित आकार | करीब $1 अरब (रिपोर्टों के मुताबिक) |\n| SEBI approval | जनवरी 2026 में मिली बताई जाती है |\n| पुराना plan | मार्च 2026 में कमज़ोर बाज़ार हालात में टाला गया |\n| संभावित समय | Late Jan–Feb 2027 (कुछ रिपोर्ट) से March 2027 तक (कुछ रिपोर्ट) |\n| Price band / lot size | अभी घोषित नहीं |\n| Open/close/allotment/listing date | अभी घोषित नहीं |\n\nOFS का मतलब फिर से समझ लें: आप जो पैसा लगाएंगे, वह PhonePe के खाते में नहीं जाएगा — shares बेचने वाले मौजूदा shareholders को जाएगा। कंपनी को इस issue से नया पैसा नहीं मिलेगा। यह अच्छा या बुरा नहीं है, बस structure है, और RHP में यही सबसे पहले देखना चाहिए।\n\n## Date पर भरोसा कब करें?\n\nजब कंपनी RHP file करे और उसमें price band के साथ open/close date छपे — तभी। उससे पहले 'January में आएगा' जैसी हर तारीख़ रिपोर्ट का अनुमान है। PhonePe एक बार plan टाल भी चुका है, इसलिए अनुमान बदलना कोई अचरज नहीं होगा।\n\n2027 की पूरी pipeline [यहाँ समझाई है](/ipo/2027-ipo-pipeline-356-lakh-crore-tata-phonepe-zepto/), जनवरी के dated IPO [इस post में हैं](/ipo/january-2027-upcoming-ipo-kaun-se-aayenge/), और GMP जैसी अफवाहों से बचने का तरीका [यहाँ है](/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/)। तब तक बचत की रफ़्तार [SIP कैलकुलेटर](/calculators/sip-calculator/) से जाँचते रहें।\n\n> **Disclaimer:** यह सामान्य जानकारी है, निवेश सलाह नहीं। IPO में निवेश बाज़ार जोखिम के अधीन है। आवेदन से पहले कंपनी का RHP (Red Herring Prospectus) पढ़ें और अपने वित्तीय सलाहकार से राय लें। GMP (grey market premium) अनौपचारिक grey-market चर्चा है, listing gain का वादा नहीं।\n",
+  "faqs": [
+   {
+    "q": "PhonePe IPO की date तय है क्या?",
+    "a": "नहीं, कंपनी ने कोई date घोषित नहीं की है। रिपोर्टों में late Jan–Feb से March 2027 तक के अनुमान हैं।"
+   },
+   {
+    "q": "Price band क्या होगा?",
+    "a": "अभी घोषित नहीं है। Price band RHP file होने पर ही पता चलेगा।"
+   },
+   {
+    "q": "Issue fresh है या OFS?",
+    "a": "करीब 5.07 करोड़ shares का पूरा offer for sale बताया गया है — पैसा बेचने वाले shareholders को जाएगा।"
+   },
+   {
+    "q": "SEBI approval मिली है क्या?",
+    "a": "रिपोर्टों के मुताबिक जनवरी 2026 में approval मिली थी; मार्च 2026 में plan टाला गया था।"
+   }
+  ],
+  "image": "/ipo/phonepe-ipo-kab-aayega-date-price-band-sebi-approval/opengraph-image",
+  "image_alt": "PhonePe IPO date price band तय नहीं",
+  "meta_description": "PhonePe IPO फिर तैयार होने की रिपोर्ट है — संभावित समय late January से March 2027 तक बताया जा रहा है। करीब 5.07 करोड़ shares का पूरा OFS, price band अभी नहीं, SEBI approval जनवरी 2026 से।",
+  "primary_keyword": "phonepe ipo kab aayega date price band",
+  "published_at": "2027-01-01",
+  "related": [
+   {
+    "label": "2027 IPO pipeline ₹3.56 लाख करोड़",
+    "href": "/ipo/2027-ipo-pipeline-356-lakh-crore-tata-phonepe-zepto/"
+   },
+   {
+    "label": "जनवरी 2027 upcoming IPO",
+    "href": "/ipo/january-2027-upcoming-ipo-kaun-se-aayenge/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "phonepe-ipo-kab-aayega-date-price-band-sebi-approval",
+  "sources": [
+   {
+    "publisher": "SEBI",
+    "title": "SEBI public issue filings",
+    "url": "https://www.sebi.gov.in"
+   },
+   {
+    "publisher": "Economic Times",
+    "title": "PhonePe potential listing late January or February 2027",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/potential-tata-sons-listing-to-coca-cola-10-mega-ipos-to-watch-in-rs-3-56-lakh-crore-pipeline-for-2027/articleshow/137187062.cms"
+   }
+  ],
+  "summary_answer": "PhonePe IPO की कोई पक्की date या price band अभी घोषित नहीं है। रिपोर्टों में संभावित listing late January–February 2027 से लेकर March 2027 तक बताई गई है। Issue करीब 5.07 करोड़ shares का पूरा offer for sale होगा, यानी पैसा बेचने वाले shareholders को जाएगा।",
+  "title": "PhonePe IPO कब आएगा? Date और price band तय है क्या?",
+  "updated_at": "2027-01-01"
  }
 ]
