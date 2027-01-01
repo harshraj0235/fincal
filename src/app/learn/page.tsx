@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import SectionIndexLinks from '@/components/SectionIndexLinks';
 import { learnArticles } from '@/data/learnArticles';
+import HubFilterList, { type HubCard } from '@/components/HubFilterList';
 
 // Title ≤60 chars with the layout's " | MoneyCal.in" suffix; description ≤160.
 const TITLE = 'Learn Finance Free in Hindi — Loans, SIP, Tax';
@@ -75,22 +76,28 @@ export default function LearnHubPage() {
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">Master personal finance with our comprehensive courses in Hindi & English. From loans to investing — learn everything for free.</p>
         </div>
 
-        <section className="mt-14 text-left">
-          <h2 className="text-2xl font-extrabold text-gray-900">Naye in-depth Hindi articles</h2>
-          <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2">
-            {[...learnArticles].sort((x: any, y: any) => +new Date(y.published_at || 0) - +new Date(x.published_at || 0)).slice(0, 24).map((a) => (
-              <Link key={a.slug} href={`/learn/${a.slug}/`} className="group block overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-xl">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={a.image} alt={a.image_alt} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" />
-                <span className="block p-5">
-                  <span className="text-xs font-bold uppercase tracking-widest text-violet-600">{a.category}</span>
-                  <span className="mt-1 block text-lg font-bold leading-snug text-gray-900 group-hover:text-violet-700">{a.title}</span>
-                  <span className="mt-2 block text-sm text-gray-500">{a.summary_answer}</span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
+        <div className="text-left">
+          <HubFilterList
+            heading="Naye in-depth Hindi articles — filter karo, khojo, padho"
+            placeholder="Article khojein… jaise DA, sona, tax, credit score"
+            loadLabel="Aur articles dikhao"
+            unitLabel="articles"
+            filters={[['sab', 'सब'], ['salary', 'Salary / DA'], ['sona', 'सोना/चांदी'], ['tax', 'Tax'], ['retirement', 'Retirement'], ['yojana', 'Yojana'], ['credit', 'Credit Score'], ['invest', 'Investing'], ['anya', 'अन्य']]}
+            items={[...learnArticles]
+              .sort((x: any, y: any) => +new Date(y.published_at || 0) - +new Date(x.published_at || 0))
+              .map((a: any): HubCard => {
+                const c = String(a.category || '').toLowerCase();
+                const cat = /salary|pay/.test(c) ? 'salary'
+                  : /gold|silver/.test(c) ? 'sona'
+                  : /tax/.test(c) ? 'tax'
+                  : /retire|pension/.test(c) ? 'retirement'
+                  : /scheme|yojana/.test(c) ? 'yojana'
+                  : /credit/.test(c) ? 'credit'
+                  : /invest/.test(c) ? 'invest' : 'anya';
+                return [`/learn/${a.slug}/`, a.title, a.summary_answer, a.published_at || '', cat, a.image, a.image_alt];
+              })}
+          />
+        </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {LEARN_CATEGORIES.map(cat => (
             <Link key={cat.slug} href={`/learn/${cat.slug}`} className="group block bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:border-violet-200 transition-all duration-300 p-6">

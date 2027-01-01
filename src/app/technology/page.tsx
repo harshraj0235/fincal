@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { technologyPosts } from '@/data/technology-posts';
+import HubFilterList, { type HubCard } from '@/components/HubFilterList';
 
 export const metadata: Metadata = {
   title: 'Technology Khabar Hindi Me — AI News, ChatGPT, Gemini',
@@ -32,24 +33,22 @@ export default function TechnologyHubPage() {
         taareekh aur aam aadmi ki jeb par asar saaf likha milega, taaki aap bina angrezi
         jargon ke samajh sakein ki khabar aapke kaam ki hai ya nahi.
       </p>
-      <section className="mt-10">
-        <h2 className="text-2xl font-black text-slate-900">ताज़ा Technology पोस्ट</h2>
-        <ul className="mt-5 grid gap-5 sm:grid-cols-2">
-          {posts.slice(0, 24).map((post) => (
-            <li key={post.slug} className="overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:shadow-lg">
-              <Link href={`/technology/${post.slug}/`} className="block">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={post.image} alt={post.image_alt} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" />
-                <span className="block p-5">
-                  <span className="block text-lg font-extrabold leading-snug text-slate-900">{post.title}</span>
-                  <span className="mt-2 block text-sm leading-relaxed text-slate-600">{post.summary_answer}</span>
-                  <span className="mt-3 block font-bold text-blue-700">पढ़ो →</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <HubFilterList
+        heading="ताज़ा Technology पोस्ट — filter करो, खोजो, पढ़ो"
+        placeholder="AI khabar khojein… jaise ChatGPT, Gemini, Grok, daam"
+        loadLabel="Aur technology posts dikhao"
+        unitLabel="technology posts"
+        filters={[['sab', 'सब'], ['ai', 'AI Model / Tool'], ['daam', 'Daam / Price'], ['bharat', 'Bharat / Sarkari'], ['business', 'Business / Startup'], ['phone', 'Phone / Gadget'], ['anya', 'अन्य']]}
+        items={posts.map((post): HubCard => {
+          const t = `${post.slug} ${post.title} ${post.primary_keyword}`.toLowerCase();
+          const cat = /price|daam|mahina|rate|₹|\$/.test(t) ? 'daam'
+            : /bharat|india|sarkari|meity|government/.test(t) ? 'bharat'
+            : /startup|funding|business|company|naukri|salary/.test(t) ? 'business'
+            : /phone|iphone|samsung|gadget|laptop/.test(t) ? 'phone'
+            : /chatgpt|gemini|grok|ai|model|tool/.test(t) ? 'ai' : 'anya';
+          return [`/technology/${post.slug}/`, post.title, post.summary_answer, post.published_at, cat, post.image, post.image_alt];
+        })}
+      />
       <section className="mt-10 rounded-3xl bg-slate-950 p-6 text-white sm:p-8">
         <h2 className="text-2xl font-black">Technology ke saath paisa bhi</h2>
         <p className="mt-2 max-w-2xl text-slate-300">Sona bhav, DA, PM Kisan aur sarkari naukri ki khabar bhi roz yahin milti hai.</p>

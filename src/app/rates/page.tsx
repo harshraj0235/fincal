@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ratePosts } from '@/data/rates';
+import HubFilterList, { type HubCard } from '@/components/HubFilterList';
 
 export const metadata: Metadata = {
   title: 'Aaj ke Rates — Gold Rate, Silver Rate, FD Rates, PPF Interest',
@@ -55,25 +56,25 @@ export default function RatesPage() {
         ))}
       </ul>
 
-      <section className="mt-12">
-        <h2 className="text-2xl font-black text-slate-900">Rate posts — सबसे नए पहले</h2>
-        <p className="mt-2 text-sm text-slate-600">Apne sheher ka sona bhav: <Link href="/rates/sona-bhav/" className="font-bold text-blue-700 underline">50 sheher ke rate dekho →</Link></p>
-        <ul className="mt-5 grid gap-5 sm:grid-cols-2">
-          {[...ratePosts].sort((a, b) => +new Date(b.published_at) - +new Date(a.published_at)).slice(0, 24).map((post) => (
-            <li key={post.slug} className="overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:shadow-lg">
-              <Link href={`/rates/${post.slug}/`} className="block">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={post.image} alt={post.image_alt} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" />
-                <span className="block p-5">
-                  <span className="block text-lg font-extrabold leading-snug text-slate-900">{post.title}</span>
-                  <span className="mt-2 block text-sm leading-relaxed text-slate-600">{post.summary_answer}</span>
-                  <span className="mt-3 block font-bold text-blue-700">Padho →</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <p className="mt-10 text-sm text-slate-600">Apne sheher ka sona bhav: <Link href="/rates/sona-bhav/" className="font-bold text-blue-700 underline">50 sheher ke rate dekho →</Link></p>
+      <HubFilterList
+        heading="Rate posts — filter karo, khojo, padho"
+        placeholder="Rate khojein… jaise sona, chandi, FD, PPF"
+        loadLabel="Aur rate posts dikhao"
+        unitLabel="rate posts"
+        filters={[['sab', 'सब'], ['sona', 'सोना'], ['chandi', 'चांदी'], ['bank', 'Bank / FD'], ['bachat', 'PPF / Bachat'], ['loan', 'Loan'], ['anya', 'अन्य']]}
+        items={[...ratePosts]
+          .sort((a, b) => +new Date(b.published_at) - +new Date(a.published_at))
+          .map((post): HubCard => {
+            const t = `${post.slug} ${post.title} ${post.primary_keyword}`.toLowerCase();
+            const cat = /silver|chandi|चांदी/.test(t) ? 'chandi'
+              : /gold|sona|सोना|सोने/.test(t) ? 'sona'
+              : /\bfd\b|fixed deposit|bank/.test(t) ? 'bank'
+              : /ppf|sukanya|nsc|scss|epf|bachat/.test(t) ? 'bachat'
+              : /loan|emi/.test(t) ? 'loan' : 'anya';
+            return [`/rates/${post.slug}/`, post.title, post.summary_answer, post.published_at, cat, post.image, post.image_alt];
+          })}
+      />
       <section className="mt-10 rounded-3xl bg-slate-950 p-6 text-white sm:p-8">
         <h2 className="text-2xl font-black">Rate ke saath khabar bhi</h2>
         <p className="mt-2 max-w-2xl text-slate-300">Gold-Silver ETF, FD rate changes aur RBI decisions par daily Hindi guides padho.</p>

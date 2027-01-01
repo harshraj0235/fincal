@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ipoPosts } from '@/data/ipo-posts';
+import HubFilterList, { type HubCard } from '@/components/HubFilterList';
 
 export const metadata: Metadata = {
   title: 'IPO Khabar Hindi Me — Aaj ke IPO, GMP, Allotment Status',
@@ -34,24 +35,23 @@ export default function IpoHubPage() {
         buy/sell की सलाह नहीं देते — फैसला आपका, जानकारी हमारी।
       </p>
 
-      <section className="mt-10">
-        <h2 className="text-2xl font-black text-slate-900">ताज़ा IPO पोस्ट</h2>
-        <ul className="mt-5 grid gap-5 sm:grid-cols-2">
-          {posts.slice(0, 24).map((post) => (
-            <li key={post.slug} className="overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:shadow-lg">
-              <Link href={`/ipo/${post.slug}/`} className="block">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={post.image} alt={post.image_alt} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" />
-                <span className="block p-5">
-                  <span className="block text-lg font-extrabold leading-snug text-slate-900">{post.title}</span>
-                  <span className="mt-2 block text-sm leading-relaxed text-slate-600">{post.summary_answer}</span>
-                  <span className="mt-3 block font-bold text-blue-700">पढ़ो →</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <HubFilterList
+        heading="ताज़ा IPO पोस्ट — filter करो, खोजो, पढ़ो"
+        placeholder="IPO khojein… jaise allotment, GMP, listing, company naam"
+        loadLabel="Aur IPO posts dikhao"
+        unitLabel="IPO posts"
+        filters={[['sab', 'सब'], ['allotment', 'Allotment'], ['gmp', 'GMP'], ['subscription', 'Subscription'], ['listing', 'Listing'], ['upcoming', 'Upcoming'], ['guide', 'Guide'], ['anya', 'अन्य']]}
+        items={posts.map((post): HubCard => {
+          const t = `${post.slug} ${post.title} ${post.primary_keyword}`.toLowerCase();
+          const cat = /allotment/.test(t) ? 'allotment'
+            : /gmp/.test(t) ? 'gmp'
+            : /subscription/.test(t) ? 'subscription'
+            : /listing/.test(t) ? 'listing'
+            : /upcoming|aayenge|pipeline|january-2027|february/.test(t) ? 'upcoming'
+            : /kaise|kya-hota|check-karein|refund/.test(t) ? 'guide' : 'anya';
+          return [`/ipo/${post.slug}/`, post.title, post.summary_answer, post.published_at, cat, post.image, post.image_alt];
+        })}
+      />
 
       <section className="mt-10 rounded-3xl bg-slate-950 p-6 text-white sm:p-8">
         <h2 className="text-2xl font-black">IPO के साथ हिसाब भी</h2>

@@ -25,6 +25,7 @@ export default function SchemesList({ items }: { items: SchemeCard[] }) {
   const [filter, setFilter] = useState('sab');
   const [query, setQuery] = useState('');
   const [shown, setShown] = useState(PAGE);
+  const [sort, setSort] = useState<'latest' | 'oldest' | 'az'>('latest');
 
   useEffect(() => {
     const cat = new URLSearchParams(window.location.search).get('cat');
@@ -33,18 +34,19 @@ export default function SchemesList({ items }: { items: SchemeCard[] }) {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return items.filter(
+    const list = items.filter(
       ([slug, title, desc, bucket]) =>
         (filter === 'sab' || bucket === filter) &&
         (!q || `${title} ${desc} ${slug}`.toLowerCase().includes(q)),
     );
-  }, [items, filter, query]);
+    return sort === 'az' ? [...list].sort((a, b) => a[1].localeCompare(b[1], 'hi')) : sort === 'oldest' ? [...list].reverse() : list;
+  }, [items, filter, query, sort]);
 
   const visible = filtered.slice(0, shown);
 
   return (
     <section aria-label="Latest sarkari yojanaen" className="mt-8">
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="sticky top-2 z-20 flex flex-wrap items-center gap-2 rounded-3xl border border-slate-200 bg-white/95 p-3 shadow-sm backdrop-blur">
         {FILTERS.map(([key, label]) => (
           <button
             key={key}
@@ -66,8 +68,16 @@ export default function SchemesList({ items }: { items: SchemeCard[] }) {
           onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }}
           placeholder="Yojana खोजें… जैसे PM Kisan, Ladli, pension"
           aria-label="Yojana खोजें"
-          className="min-w-[200px] flex-1 rounded-full border border-slate-300 bg-white px-4 py-1.5 text-sm text-slate-800 outline-none focus:border-blue-500"
+          className="min-h-10 min-w-[200px] flex-1 rounded-full border border-slate-300 bg-white px-4 py-1.5 text-base text-slate-800 outline-none focus:border-blue-500"
         />
+        <select value={sort} onChange={(e) => { setSort(e.target.value as typeof sort); setShown(PAGE); }} aria-label="Sort karein" className="min-h-10 rounded-full border border-slate-300 bg-white px-4 py-1.5 text-sm font-bold text-slate-700 outline-none focus:border-blue-500">
+          <option value="latest">Sabse naye pehle</option>
+          <option value="oldest">Sabse purane pehle</option>
+          <option value="az">Naam A–Z</option>
+        </select>
+        {(filter !== 'sab' || query.trim() || sort !== 'latest') && (
+          <button type="button" onClick={() => { setFilter('sab'); setQuery(''); setSort('latest'); setShown(PAGE); }} className="min-h-10 rounded-full border border-red-200 bg-red-50 px-4 py-1.5 text-sm font-bold text-red-700">Filter saaf karo</button>
+        )}
       </div>
       <p className="mt-3 text-sm text-slate-500">
         सबसे नई पहले · {filtered.length} yojana{filtered.length === 1 ? '' : 'en'} दिख रही हैं
