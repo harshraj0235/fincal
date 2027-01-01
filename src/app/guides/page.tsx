@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { guides } from '@/data/guides';
+import GuidesList, { type GuideCard } from './GuidesList';
 
 const TITLE = 'पैसा ख़बर Hindi में: RBI, Tax, SIP, Bank नियम';
 const DESCRIPTION = 'रोज़ की finance ख़बर simple Hindi में — 1 जनवरी 2027 से bank, UPI, credit card और tax नियम, 31 दिसंबर की आखिरी तारीखें, SIP, PPF, EMI और sarkari yojana guides, official sources और free calculator के साथ।';
@@ -50,6 +51,30 @@ function fmtDate(iso: string) {
   return new Date(iso).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
+
+function categorize(slug: string, title: string): string {
+  const t = `${slug} ${title}`.toLowerCase();
+  if (/pm-kisan|pmkisan|kisan|ladli|ladki-bahin|yojana/.test(t)) return 'kisan';
+  if (/8th-pay|\bda\b|da-|fitment|pension|salary|vetan|arrear|cpi/.test(t)) return 'da';
+  if (/sona|sone|chandi|gold|silver|hallmark/.test(t)) return 'sona';
+  if (/mudra|gst|dukaan|business|udyam|pmegp|export|rodtep|msme/.test(t)) return 'business';
+  if (/bank|upi|rtgs|neft|rbi|loan|emi|credit-card|fd\b|ppf|sip|tax|itr|insurance|dicgc/.test(t)) return 'bank';
+  return 'anya';
+}
+
+const sortedGuides: GuideCard[] = [...guides]
+  .sort((a, b) => +new Date(b.published_at) - +new Date(a.published_at))
+  .map((g) => ({
+    slug: g.slug,
+    title: g.title,
+    desc: g.meta_description,
+    date: g.published_at,
+    dateLabel: fmtDate(g.published_at),
+    cat: categorize(g.slug, g.title),
+    image: g.image,
+    imageAlt: g.image_alt,
+  }));
+
 export default function GuidesIndexPage() {
   const itemList = {
     '@context': 'https://schema.org',
@@ -62,7 +87,7 @@ export default function GuidesIndexPage() {
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: guides.length,
-      itemListElement: guides.slice(0, 20).map((g, i) => ({
+      itemListElement: sortedGuides.slice(0, 20).map((g, i) => ({
         '@type': 'ListItem',
         position: i + 1,
         url: `https://moneycal.in/guides/${g.slug}/`,
@@ -96,21 +121,7 @@ export default function GuidesIndexPage() {
       {guides.length === 0 ? (
         <p className="mt-8 text-slate-500">New guides are being reviewed. Meanwhile, try our <Link href="/calculators/" className="text-blue-700 underline">calculators</Link>.</p>
       ) : (
-        <ul className="mt-8 grid gap-5 md:grid-cols-2">
-          {guides.map((g, i) => (
-            <li key={g.slug} className="overflow-hidden rounded-2xl border bg-white shadow-sm">
-              <Link href={`/guides/${g.slug}/`}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={g.image || '/images/blog-default.jpg'} alt={g.image_alt || g.title} width={1200} height={675} loading={i < 2 ? 'eager' : 'lazy'} className="aspect-[16/9] w-full object-cover" />
-              </Link>
-              <div className="p-5">
-                <p className="text-[11px] font-bold uppercase tracking-widest text-slate-400">{fmtDate(g.published_at)} · Hindi guide</p>
-                <Link href={`/guides/${g.slug}/`} className="mt-1 block text-xl font-semibold leading-snug text-blue-700 hover:underline">{g.title}</Link>
-                <p className="mt-1 text-slate-600">{g.meta_description}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
+        <GuidesList items={sortedGuides} />
       )}
 
       <section aria-label="Free calculators" className="mt-10 rounded-2xl border border-blue-100 bg-blue-50 p-5">
