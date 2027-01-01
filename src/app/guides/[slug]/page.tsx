@@ -100,7 +100,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         dateModified: guide.updated_at,
         mainEntityOfPage: url,
         publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
-        ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by, url: `${BASE_URL}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] } } : { author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/`, image: `${BASE_URL}/images/author-harsh-raj-v2.svg`, jobTitle: 'Founder & Editor, MoneyCal' } }),
+        ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by, url: `${BASE_URL}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] } } : { author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/`, image: `${BASE_URL}/images/author-harsh-raj-v3.svg`, jobTitle: 'Founder & Editor, MoneyCal' } }),
         articleSection: 'Finance', isAccessibleForFree: true, thumbnailUrl: image,
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1'] },
         citation: guide.sources.map((s) => s.url),
@@ -128,7 +128,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{guide.title}</h1>
       <div className="mt-4 flex items-center gap-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/author-harsh-raj-v2.svg" alt="Harsh Raj, MoneyCal ke sansthapak aur sampadak" width={44} height={44} className="h-11 w-11 shrink-0 rounded-full object-cover" />
+        <img src="/images/author-harsh-raj-v3.svg" alt="Harsh Raj, MoneyCal ke sansthapak aur sampadak" width={44} height={44} className="h-11 w-11 shrink-0 rounded-full object-cover" />
         <p className="text-sm text-slate-500">
           लेखक <Link href="/author/harsh-raj/" rel="author" className="font-semibold text-slate-700 underline">Harsh Raj</Link> (Founder &amp; Editor)
           <span className="block">प्रकाशित {formatDateTime(guide.published_at)} · Updated {formatDateTime(guide.updated_at)} · Facts as of {formatDate(guide.as_of)}</span>
