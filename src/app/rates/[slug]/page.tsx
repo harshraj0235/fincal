@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { ratePosts, getRatePost } from '@/data/rates';
+import { ResponsiveAd } from '@/components/BannerAd';
 
 const BASE_URL = 'https://moneycal.in';
 export const dynamicParams = false;
@@ -126,6 +127,7 @@ export default async function RatePostPage({ params }: { params: Promise<{ slug:
         </ul>
         <p className="mt-3 text-sm"><Link className="text-blue-700 underline" href="/rates/">सभी rates</Link> · <Link className="text-blue-700 underline" href="/calculators/">सभी calculators</Link> · <Link className="text-blue-700 underline" href="/guides/">Daily finance khabar</Link></p>
       </section>
+      <ResponsiveAd slot="7354124908" className="mt-10" />
       <section className="mt-12 border-t pt-6 text-sm text-slate-600">
         <h2 className="mb-2 font-semibold text-slate-800">Sources checked</h2>
         <ul className="list-disc space-y-1 pl-6">

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { jobs, getJob } from '@/data/jobs';
+import { ResponsiveAd } from '@/components/BannerAd';
 
 export const dynamicParams = false;
 
@@ -193,6 +194,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
           </div>
         </section>
       )}
+      <ResponsiveAd slot="7354124908" className="mt-10" />
       <p className="mt-8 text-sm text-slate-500">Source: official notification ({job.source_url}). Apply karne se pehle official website par sab details verify karein. MoneyCal recruitment agency nahi hai aur naukri ke liye kabhi paise nahi mangta.</p>
     </main>
   );

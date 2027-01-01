@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { guides, getGuide } from '@/data/guides';
+import { ResponsiveAd } from '@/components/BannerAd';
 
 const BASE_URL = 'https://moneycal.in';
 
@@ -177,6 +178,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           ))}
         </ul>
       </section>
+      <ResponsiveAd slot="7354124908" className="mt-10" />
       <section aria-label="MoneyCal ko preferred source banayein" className="mt-12 rounded-2xl border border-blue-100 bg-blue-50 p-5">
         <h2 className="font-semibold text-slate-900">MoneyCal ki khabar Google me pehle dekhein</h2>
         <p className="mt-1 text-sm text-slate-600">Google Discover aur Search me MoneyCal ko apna preferred source chunein — sona bhav, DA aur PM Kisan ki taaza khabar sabse pehle milegi.</p>

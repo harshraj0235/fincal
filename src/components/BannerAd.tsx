@@ -111,7 +111,7 @@ export const BannerAd: React.FC<BannerAdProps> = ({
             className="adsbygoogle"
             style={{ display: 'block', minWidth: '250px', width: '100%', height: height || 'auto', minHeight: '250px' }}
             data-ad-client="ca-pub-6815277662449747"
-            data-ad-slot={slot}
+            data-ad-slot={slot && /^\d+$/.test(slot) ? slot : "7354124908"}
             data-ad-format={format}
             data-full-width-responsive="true"
           />

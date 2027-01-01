@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { Metadata } from 'next';
 import { guides } from '@/data/guides';
+import { ResponsiveAd } from '@/components/BannerAd';
 
 const PAGE_TITLE = 'SIP, EMI, Income Tax Calculator 2027 — 200+ Free, Bina Login';
 const PAGE_DESCRIPTION = 'EMI kitni, SIP se kitna, tax kitna — 200+ free money calculators bina login, turant hisaab. Roz Hindi finance khabar, sarkari naukri 2027, yojana aur sone-chandi ke bhav.';
@@ -487,6 +488,7 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="mx-auto max-w-6xl px-4"><ResponsiveAd slot="7354124908" /></div>
       {/* ── MOBILE BOTTOM NAV ── */}
       <div className="h-16 lg:hidden" aria-hidden="true" />
       <nav className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] backdrop-blur lg:hidden" aria-label="Quick sections">
