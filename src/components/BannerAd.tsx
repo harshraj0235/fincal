@@ -31,6 +31,7 @@ export const BannerAd: React.FC<BannerAdProps> = ({
   const containerRef = useRef<HTMLDivElement>(null);
   const [shouldLoad, setShouldLoad] = useState(!lazy);
   const [activated, setActivated] = useState(false);
+  const [collapsed, setCollapsed] = useState(false);
 
   // CLS Hardening: If height is not explicitly provided, reserve space based on format.
   // Responsive auto ads usually take ~250px. Fluid in-article ads take ~280px.
@@ -79,6 +80,24 @@ export const BannerAd: React.FC<BannerAdProps> = ({
       }
     }
   }, [shouldLoad, activated]);
+
+  // Collapse the reserved height when AdSense returns no ad (unfilled),
+  // so visitors never see a tall blank "Advertisement" gap.
+  useEffect(() => {
+    if (!activated || !containerRef.current) return;
+    const ins = containerRef.current.querySelector('ins.adsbygoogle') as HTMLElement | null;
+    if (!ins) return;
+    const check = () => {
+      if (ins.getAttribute('data-ad-status') === 'unfilled') setCollapsed(true);
+    };
+    check();
+    const mo = new MutationObserver(check);
+    mo.observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
+    const t = globalThis.setTimeout(check, 4000);
+    return () => { mo.disconnect(); globalThis.clearTimeout(t); };
+  }, [activated]);
+
+  if (collapsed) return null;
 
   return (
     <div

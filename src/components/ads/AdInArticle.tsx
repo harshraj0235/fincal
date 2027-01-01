@@ -24,6 +24,7 @@ const AdInArticle: React.FC<AdInArticleProps> = ({
 }) => {
   const adRef = useRef<HTMLDivElement | null>(null);
   const [activated, setActivated] = useState(false);
+  const [collapsed, setCollapsed] = useState(false);
 
   useEffect(() => {
     const node = adRef.current;
@@ -68,6 +69,23 @@ const AdInArticle: React.FC<AdInArticleProps> = ({
       return () => globalThis.clearTimeout(t);
     }
   }, [activated]);
+
+  // Collapse when AdSense returns no ad (unfilled) — no blank gap.
+  useEffect(() => {
+    if (!activated || !adRef.current) return;
+    const ins = adRef.current.querySelector('ins.adsbygoogle') as HTMLElement | null;
+    if (!ins) return;
+    const check = () => {
+      if (ins.getAttribute('data-ad-status') === 'unfilled') setCollapsed(true);
+    };
+    check();
+    const mo = new MutationObserver(check);
+    mo.observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
+    const t = globalThis.setTimeout(check, 4000);
+    return () => { mo.disconnect(); globalThis.clearTimeout(t); };
+  }, [activated]);
+
+  if (collapsed) return null;
 
   return (
     <div
