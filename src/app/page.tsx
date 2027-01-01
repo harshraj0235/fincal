@@ -7,7 +7,7 @@ import {
   Receipt, Briefcase, Heart,
   CheckCircle2, ArrowRight,
   Search, Banknote, Home as HomeIcon, Car, Coins,
-  Flame, Clock3, BadgeIndianRupee, ScrollText, LineChart
+  Flame, Clock3, BadgeIndianRupee, ScrollText, LineChart, Cpu
 } from 'lucide-react';
 import { Metadata } from 'next';
 import { guides } from '@/data/guides';
@@ -53,6 +53,7 @@ const POPULAR_CALCULATORS = [
 const SECTIONS = [
   { name: 'Calculators', hindi: 'हिसाब-किताब', desc: 'SIP, EMI, tax, PPF, salary — 160+ free tools, seconds में जवाब', href: '/calculators/', icon: Calculator, accent: 'bg-blue-700' },
   { name: 'Guides', hindi: 'पैसा ख़बर', desc: 'रोज़ Hindi finance news — sources के साथ, बिना jargon', href: '/guides/', icon: Newspaper, accent: 'bg-blue-600' },
+  { name: 'Technology / AI', hindi: 'AI ख़बर', desc: 'AI, tech business aur finance se judi technology khabar roz Hindi me', href: '/technology/', icon: Cpu, accent: 'bg-indigo-700' },
   { name: 'Sarkari Jobs', hindi: 'नौकरी', desc: 'SSC, Banking, Railway भर्तियाँ + salary calculator', href: '/jobs/', icon: Briefcase, accent: 'bg-emerald-700' },
   { name: 'Schemes', hindi: 'सरकारी योजना', desc: 'PM-Kisan, Ayushman, Ladli Behna — eligibility check', href: '/schemes/', icon: ScrollText, accent: 'bg-amber-600' },
   { name: 'Rates', hindi: 'आज के भाव', desc: 'Gold, silver, FD, PPF rates — रोज़ एक ही जगह', href: '/rates/', icon: LineChart, accent: 'bg-purple-700' },
@@ -352,7 +353,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── SIX SECTIONS ── */}
+      {/* ── SECTIONS ── */}
       <section className="px-4 py-10 sm:py-12" aria-label="MoneyCal sections">
         <div className="mx-auto max-w-7xl">
           <SectionHead kicker="Paisa + Naukri" title="जो चाहिए, यहाँ मिलेगा" href="/guides/" linkLabel="शुरू करो" />
@@ -492,10 +493,11 @@ export default function Home() {
       {/* ── MOBILE BOTTOM NAV ── */}
       <div className="h-16 lg:hidden" aria-hidden="true" />
       <nav className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] backdrop-blur lg:hidden" aria-label="Quick sections">
-        <div className="grid grid-cols-5">
+        <div className="grid grid-cols-6">
           {[
             { label: 'ख़बर', href: '/guides/', icon: Newspaper },
             { label: 'Calculator', href: '/calculators/', icon: Calculator },
+            { label: 'AI/Tech', href: '/technology/', icon: Cpu },
             { label: 'Jobs', href: '/jobs/', icon: Briefcase },
             { label: 'Yojana', href: '/schemes/', icon: ScrollText },
             { label: 'Rates', href: '/rates/', icon: LineChart },
