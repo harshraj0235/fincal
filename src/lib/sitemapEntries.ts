@@ -41,6 +41,7 @@ import { allSavingsPages } from '@/lib/finance/savingsScenarios';
 import { allRetirementPages } from '@/lib/finance/retirementScenarios';
 import { allLoanPages } from '@/lib/finance/loanScenarios';
 import { allMfPages } from '@/lib/finance/mfScenarios';
+import { CITY_RATES, RATE_UPDATED_ISO } from '@/lib/cityRates';
 
 const BASE_URL = 'https://moneycal.in';
 
@@ -126,6 +127,9 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
 
   // Rates posts and in-depth Learn articles (daily batch)
   ratePosts.forEach((p) => add(`/rates/${p.slug}`, toDate(p.updated_at), 'daily', 0.8));
+  // City-wise sona/chandi bhav (50 cities, IBJA base updated daily by rates cron)
+  add('/rates/sona-bhav', toDate(RATE_UPDATED_ISO), 'daily', 0.8);
+  CITY_RATES.forEach((c) => add(`/rates/sona-bhav/${c.slug}`, toDate(RATE_UPDATED_ISO), 'daily', 0.7));
   learnArticles.forEach((a) => add(`/learn/${a.slug}`, toDate(a.updated_at), 'monthly', 0.8));
 
   // Sarkari jobs
