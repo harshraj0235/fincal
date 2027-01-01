@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import Link from 'next/link';
-import { IndianRupee, ArrowUp, Mail, Globe, Shield, Star, Clock, MessageCircle } from "lucide-react";
+import { IndianRupee, ArrowUp, Mail, Globe, Shield, Star, Clock, MessageCircle, Camera, Play, Pin, AtSign, Send } from "lucide-react";
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -116,8 +116,13 @@ export const Footer: React.FC = () => {
   ];
 
   const socialLinks = [
-    { name: 'WhatsApp Channel', icon: MessageCircle, href: 'https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j' },
-    { name: 'Telegram', icon: Globe, href: 'https://t.me/moneycalx' },
+    { name: 'WhatsApp', icon: MessageCircle, href: 'https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j' },
+    { name: 'Instagram', icon: Camera, href: 'https://instagram.com/moneycalindia' },
+    { name: 'YouTube', icon: Play, href: 'https://youtube.com/@moneycalindia' },
+    { name: 'Pinterest', icon: Pin, href: 'https://in.pinterest.com/moneycalin/' },
+    { name: 'Quora', icon: Globe, href: 'https://moneycal.quora.com/' },
+    { name: 'X', icon: AtSign, href: 'https://x.com/moneycalindia' },
+    { name: 'Telegram', icon: Send, href: 'https://t.me/moneycalx' },
   ];
 
   const trustBadges = [
@@ -291,7 +296,7 @@ export const Footer: React.FC = () => {
             </div>
 
             {/* Social Links */}
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center justify-center gap-2">
               {socialLinks.map((social) => {
                 const Icon = social.icon;
                 return (
@@ -300,10 +305,11 @@ export const Footer: React.FC = () => {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-9 h-9 rounded-full bg-white border border-gray-100 flex items-center justify-center text-gray-400 hover:text-blue-600 hover:border-blue-100 hover:shadow-sm transition-all"
+                    className="inline-flex h-9 items-center gap-1.5 rounded-full bg-white border border-gray-100 px-3 text-xs font-bold text-gray-500 hover:text-blue-600 hover:border-blue-100 hover:shadow-sm transition-all"
                     aria-label={`Follow MoneyCal on ${social.name}`}
                   >
                     <Icon className="w-4 h-4" />
+                    {social.name}
                   </a>
                 );
               })}

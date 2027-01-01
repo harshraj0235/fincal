@@ -343,6 +343,18 @@ export const Header: React.FC<HeaderProps> = () => {
               {label}
             </Link>
           ))}
+          <span aria-hidden="true" className="mx-1 h-4 w-px shrink-0 self-center bg-gray-200 dark:bg-gray-700" />
+          {[
+            ['YouTube', 'https://youtube.com/@moneycalindia'],
+            ['Instagram', 'https://instagram.com/moneycalindia'],
+            ['Pinterest', 'https://in.pinterest.com/moneycalin/'],
+            ['Quora', 'https://moneycal.quora.com/'],
+            ['X', 'https://x.com/moneycalindia'],
+          ].map(([label, href]) => (
+            <a key={href} href={href} target="_blank" rel="noopener noreferrer" aria-label={`MoneyCal on ${label}`} className="whitespace-nowrap rounded-full bg-blue-50 px-3 py-1 text-[13px] font-bold text-blue-700 transition hover:bg-blue-100 dark:bg-gray-800 dark:text-blue-300">
+              {label} ↗
+            </a>
+          ))}
         </div>
       </nav>
 
