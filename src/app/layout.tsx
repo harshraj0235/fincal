@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { Geist, Geist_Mono, Noto_Sans_Devanagari } from "next/font/google";
 import "./globals.css";
 
@@ -68,13 +67,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang="hi-IN"
       className={`${geistSans.variable} ${geistMono.variable} ${notoDevanagari.variable} h-full antialiased`}
     >
+      <head>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6815277662449747" crossOrigin="anonymous"></script>
+      </head>
       <body className="min-h-full flex flex-col font-sans">
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6815277662449747"
-          crossOrigin="anonymous"
-          strategy="beforeInteractive"
-        />
         <I18nProvider>
           <Header />
           <AutoBreadcrumbs />
