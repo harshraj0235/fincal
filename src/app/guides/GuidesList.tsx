@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 export interface GuideCard {
   slug: string;
@@ -30,6 +30,11 @@ export default function GuidesList({ items }: { items: GuideCard[] }) {
   const [filter, setFilter] = useState('sab');
   const [query, setQuery] = useState('');
   const [shown, setShown] = useState(PAGE);
+
+  useEffect(() => {
+    const cat = new URLSearchParams(window.location.search).get('cat');
+    if (cat && FILTERS.some(([k]) => k === cat)) setFilter(cat);
+  }, []);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();

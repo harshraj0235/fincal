@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { jobs } from '@/data/jobs';
+import JobsList, { type JobCard } from './JobsList';
 
 export const metadata: Metadata = {
   title: 'Sarkari Naukri 2027 — Latest Govt Jobs, Last Date, Eligibility',
@@ -23,6 +24,16 @@ const FAQS = [
   { q: 'Government job ke liye salary kitni milti hai?', a: 'Salary post aur pay level par depend karti hai. Har job post me pay scale diya hota hai; in-hand salary estimate karne ke liye MoneyCal ka salary/CTC calculator use karein — DA, HRA aur deductions ke saath.' },
   { q: 'Kya MoneyCal par apply kar sakte hain?', a: 'Nahi. MoneyCal sirf information deta hai. Apply hamesha official website ke link se karein jo har post me diya hota hai. Koi bhi website jo naukri ke naam par paise mange, usse savdhaan rahein.' },
 ];
+
+const jobCards: JobCard[] = jobs.map((j) => ({
+  slug: j.slug,
+  title: j.title.slice(0, 110),
+  org: (j.organisation || '').slice(0, 40),
+  cat: j.category || 'Other',
+  posts: j.total_posts ? String(j.total_posts) : '',
+  qual: (j.qualification || '').slice(0, 60),
+  dateLabel: new Date(j.published_at).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
+}));
 
 export default function JobsPage() {
   const faqSchema = {
@@ -50,37 +61,15 @@ export default function JobsPage() {
         ))}
       </section>
 
-      <section aria-label="Latest jobs" className="mt-10">
-        <h2 className="text-2xl font-black text-slate-900">Latest job updates</h2>
-        {jobs.length === 0 ? (
-          <p className="mt-4 rounded-3xl border bg-amber-50 p-5 text-slate-700">
-            Daily job updates yahan publish honge — official notifications check karke. Tab tak apni
-            taiyaari ke liye <Link href="/calculators/ctc-calculator/" className="font-bold text-blue-700 underline">salary calculator</Link> aur{' '}
-            <Link href="/guides/" className="font-bold text-blue-700 underline">8th Pay Commission guide</Link> dekhein.
-          </p>
-        ) : (
-          <ul className="mt-5 grid gap-5 md:grid-cols-2">
-            {jobs.map((j) => (
-              <li key={j.slug} className="overflow-hidden rounded-3xl border bg-white shadow-sm">
-                {j.image && (
-                  <Link href={`/jobs/${j.slug}/`}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={j.image} alt={j.image_alt || j.title} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" />
-                  </Link>
-                )}
-                <div className="p-5">
-                  <p className="text-xs font-bold uppercase text-blue-700">{j.category} · {j.organisation}</p>
-                  <Link href={`/jobs/${j.slug}/`} className="mt-1 block text-xl font-extrabold leading-snug text-slate-900 hover:underline">{j.title}</Link>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{j.meta_description}</p>
-                  <p className="mt-3 text-sm font-semibold text-slate-800">
-                    {j.total_posts ? `Posts: ${j.total_posts} · ` : ''}{j.qualification}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+      {jobs.length === 0 ? (
+        <p className="mt-10 rounded-3xl border bg-amber-50 p-5 text-slate-700">
+          Daily job updates yahan publish honge — official notifications check karke. Tab tak apni
+          taiyaari ke liye <Link href="/calculators/ctc-calculator/" className="font-bold text-blue-700 underline">salary calculator</Link> aur{' '}
+          <Link href="/guides/" className="font-bold text-blue-700 underline">8th Pay Commission guide</Link> dekhein.
+        </p>
+      ) : (
+        <JobsList items={jobCards} />
+      )}
 
       <section aria-label="Salary tools" className="mt-10 rounded-3xl bg-slate-950 p-6 text-white sm:p-8">
         <h2 className="text-2xl font-black">Naukri ke saath salary bhi samjho</h2>

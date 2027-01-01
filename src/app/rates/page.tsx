@@ -56,9 +56,10 @@ export default function RatesPage() {
       </ul>
 
       <section className="mt-12">
-        <h2 className="text-2xl font-black text-slate-900">Rate posts — Hindi me poora hisaab</h2>
+        <h2 className="text-2xl font-black text-slate-900">Rate posts — सबसे नए पहले</h2>
+        <p className="mt-2 text-sm text-slate-600">Apne sheher ka sona bhav: <Link href="/rates/sona-bhav/" className="font-bold text-blue-700 underline">50 sheher ke rate dekho →</Link></p>
         <ul className="mt-5 grid gap-5 sm:grid-cols-2">
-          {ratePosts.map((post) => (
+          {[...ratePosts].sort((a, b) => +new Date(b.published_at) - +new Date(a.published_at)).slice(0, 24).map((post) => (
             <li key={post.slug} className="overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:shadow-lg">
               <Link href={`/rates/${post.slug}/`} className="block">
                 {/* eslint-disable-next-line @next/next/no-img-element */}

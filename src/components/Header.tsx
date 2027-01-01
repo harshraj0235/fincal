@@ -325,6 +325,27 @@ export const Header: React.FC<HeaderProps> = () => {
         </div>
       </div>
 
+      {/* Section strip — one-tap sections (re-architecture Phase 1) */}
+      <nav aria-label="MoneyCal sections" className="border-t border-gray-100 dark:border-gray-800">
+        <div className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-3 py-1.5 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {[
+            ['Sona-Chandi', '/rates/sona-bhav/'],
+            ['Salary-DA', '/da-tracker/'],
+            ['PM Kisan', '/pm-kisan-status/'],
+            ['Bank/Finance', '/guides/?cat=bank'],
+            ['Small Business', '/guides/?cat=business'],
+            ['Naukri', '/jobs/'],
+            ['IPO', '/ipo/'],
+            ['Calculator', '/calculators/'],
+            ['Guides', '/guides/'],
+          ].map(([label, href]) => (
+            <Link key={href + label} href={href} className="whitespace-nowrap rounded-full px-3 py-1 text-[13px] font-bold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700 dark:text-gray-200 dark:hover:bg-gray-800">
+              {label}
+            </Link>
+          ))}
+        </div>
+      </nav>
+
       {/* Search Overlay */}
       <>
         {isSearchOpen && (

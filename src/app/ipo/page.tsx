@@ -37,7 +37,7 @@ export default function IpoHubPage() {
       <section className="mt-10">
         <h2 className="text-2xl font-black text-slate-900">ताज़ा IPO पोस्ट</h2>
         <ul className="mt-5 grid gap-5 sm:grid-cols-2">
-          {posts.map((post) => (
+          {posts.slice(0, 24).map((post) => (
             <li key={post.slug} className="overflow-hidden rounded-3xl border bg-white shadow-sm transition hover:shadow-lg">
               <Link href={`/ipo/${post.slug}/`} className="block">
                 {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -125,10 +125,14 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       {/* Breadcrumb comes from AutoBreadcrumbs in root layout; no duplicate here, keep H1 high for Discover. */}
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{guide.title}</h1>
-      <p className="mt-3 text-sm text-slate-500">
-        प्रकाशित {formatDateTime(guide.published_at)} · Facts as of {formatDate(guide.as_of)} · Updated {formatDateTime(guide.updated_at)}
-        · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link> (Founder &amp; Editor)
-      </p>
+      <div className="mt-4 flex items-center gap-3">
+        {/* Author photo: drop the real photo at /images/author-harsh-raj.jpg and swap this placeholder for an <img>. */}
+        <span aria-hidden="true" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-blue-600 text-sm font-black text-white">HR</span>
+        <p className="text-sm text-slate-500">
+          लेखक <Link href="/author/harsh-raj/" rel="author" className="font-semibold text-slate-700 underline">Harsh Raj</Link> (Founder &amp; Editor)
+          <span className="block">प्रकाशित {formatDateTime(guide.published_at)} · Updated {formatDateTime(guide.updated_at)} · Facts as of {formatDate(guide.as_of)}</span>
+        </p>
+      </div>
       <section aria-label="मुख्य बातें" className="mt-5 rounded-2xl border border-blue-100 bg-blue-50 p-5">
         <h2 className="text-sm font-bold uppercase tracking-wide text-blue-800">मुख्य बातें</h2>
         <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-relaxed text-slate-800">
@@ -172,6 +176,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             </Link></li>
           ))}
         </ul>
+      </section>
+      <section aria-label="MoneyCal ko preferred source banayein" className="mt-12 rounded-2xl border border-blue-100 bg-blue-50 p-5">
+        <h2 className="font-semibold text-slate-900">MoneyCal ki khabar Google me pehle dekhein</h2>
+        <p className="mt-1 text-sm text-slate-600">Google Discover aur Search me MoneyCal ko apna preferred source chunein — sona bhav, DA aur PM Kisan ki taaza khabar sabse pehle milegi.</p>
+        <a href="https://www.google.com/preferences/source?q=moneycal.in" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block rounded-full bg-blue-600 px-5 py-2 text-sm font-bold text-white transition hover:bg-blue-700">Preferred source banayein →</a>
       </section>
       <section className="mt-12 border-t pt-6 text-sm text-slate-600">
         <h2 className="mb-2 font-semibold text-slate-800">Sources checked</h2>

@@ -40,7 +40,7 @@ export default function LearnHubPage() {
         <section className="mt-14 text-left">
           <h2 className="text-2xl font-extrabold text-gray-900">Naye in-depth Hindi articles</h2>
           <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2">
-            {learnArticles.map((a) => (
+            {[...learnArticles].sort((x: any, y: any) => +new Date(y.published_at || 0) - +new Date(x.published_at || 0)).slice(0, 24).map((a) => (
               <Link key={a.slug} href={`/learn/${a.slug}/`} className="group block overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-xl">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={a.image} alt={a.image_alt} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full object-cover" />
