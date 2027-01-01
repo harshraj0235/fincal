@@ -205,6 +205,16 @@ const ItrLateFee234fCalculator = dynamic(() => import('@/calculators/trending/to
 const HomeLoanPrepaymentVsSipCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.HomeLoanPrepaymentVsSipCalculator));
 const PmSuryaGharSubsidyCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.PmSuryaGharSubsidyCalculator));
 const EducationLoanTax80eCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.EducationLoanTax80eCalculator));
+const GoldBudgetGrams2027Calculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldBudgetGrams2027Calculator));
+const SilverCoin100GramPremiumCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.SilverCoin100GramPremiumCalculator));
+const DaArrearsJanuaryMarch2027Calculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.DaArrearsJanuaryMarch2027Calculator));
+const EighthPayLevelSalaryCompareCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.EighthPayLevelSalaryCompareCalculator));
+const PmKisanKhadBeejKharchaCoverageCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.PmKisanKhadBeejKharchaCoverageCalculator));
+const GoldLoanVsBechnaCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldLoanVsBechnaCalculator));
+const SilverJewelleryWastageMakingCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.SilverJewelleryWastageMakingCalculator));
+const FamilyPensionDrGain2027Calculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.FamilyPensionDrGain2027Calculator));
+const DaMergerBasicPayScenarioCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.DaMergerBasicPayScenarioCalculator));
+const GoldRateTargetDropCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldRateTargetDropCalculator));
 
 export default function ClientCalculatorDispatcher({ calculatorId }: { calculatorId: string }) {
   const navigate = useRouter();
@@ -423,6 +433,16 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'ulip-vs-term-plus-mutual-fund-calculator': return <UlipVsTermPlusMutualFundCalculator />;
       case 'salary-arrears-tax-relief-89-calculator': return <SalaryArrearsTaxRelief89Calculator />;
       case 'nps-80ccd-1b-extra-50000-tax-saving-calculator': return <Nps80ccd1bExtra50000TaxSavingCalculator />;
+      case 'gold-budget-grams-2027-calculator': return <GoldBudgetGrams2027Calculator />;
+      case 'silver-coin-100-gram-premium-calculator': return <SilverCoin100GramPremiumCalculator />;
+      case 'da-arrears-january-march-2027-calculator': return <DaArrearsJanuaryMarch2027Calculator />;
+      case 'eighth-pay-level-salary-compare-calculator': return <EighthPayLevelSalaryCompareCalculator />;
+      case 'pm-kisan-khad-beej-kharcha-coverage-calculator': return <PmKisanKhadBeejKharchaCoverageCalculator />;
+      case 'gold-loan-vs-bechna-calculator': return <GoldLoanVsBechnaCalculator />;
+      case 'silver-jewellery-wastage-making-calculator': return <SilverJewelleryWastageMakingCalculator />;
+      case 'family-pension-dr-gain-2027-calculator': return <FamilyPensionDrGain2027Calculator />;
+      case 'da-merger-basic-pay-scenario-calculator': return <DaMergerBasicPayScenarioCalculator />;
+      case 'gold-rate-target-drop-calculator': return <GoldRateTargetDropCalculator />;
       default:
         return <div className="p-8 text-center text-red-500 font-bold">Calculator component mapping not found for {calculatorId}</div>;
     }

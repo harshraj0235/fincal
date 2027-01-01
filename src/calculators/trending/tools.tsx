@@ -2308,3 +2308,356 @@ const silverBarBreakeven: ToolConfig = {
   ],
 };
 export const SilverBarBreakevenRiseCalculator = () => <GenericTool config={silverBarBreakeven} />;
+
+// 1 Jan 2027 batch
+// 1 Jan 2027 batch — calculators. Figures: IBJA 31 Dec 2026 PM close
+// (24K ₹1,23,272/10g, 22K ₹1,12,917/10g, silver ₹1,46,462/kg).
+// DA current 63%; Jan 2027 ~68% estimate only (Nov AICPI-IW 157.5,
+// announcement expected Mar/Apr 2027, arrears from January).
+// 8th CPC fitment not announced — scenarios only. DA merger hypothetical,
+// no announcement. PM Kisan ₹2,000/installment, 25th date not announced.
+
+const goldBudgetGrams2027: ToolConfig = {
+  accent: '#b45309',
+  fields: [
+    { key: 'budget', label: 'कुल बजट', min: 1000, max: 10000000, step: 500, default: 100000, suffix: '₹' },
+    { key: 'rate', label: '22K भाव प्रति 10 ग्राम', min: 50000, max: 300000, step: 1, default: 112917, suffix: '₹', help: 'डिफॉल्ट IBJA 31 दिसंबर 2026 शाम का 22K बंद भाव है।' },
+    { key: 'making', label: 'मेकिंग चार्ज', min: 0, max: 40, step: 0.5, default: 12, suffix: '%', help: '12% सिर्फ assumption है, हर डिज़ाइन और दुकान पर अलग होता है।' },
+  ],
+  compute: (v) => {
+    const perGram = v.rate / 10;
+    const effectivePerGram = perGram * (1 + v.making / 100) * 1.03;
+    const grams = v.budget / effectivePerGram;
+    const gramsMetalOnly = v.budget / perGram;
+    return {
+      stats: [
+        { label: 'बजट में आएगा सोना (मेकिंग + GST समेत)', value: grams.toFixed(2) + ' ग्राम', tone: '#b45309' },
+        { label: 'सिर्फ धातु कीमत पर ग्राम', value: gramsMetalOnly.toFixed(2) + ' ग्राम' },
+        { label: 'प्रति ग्राम असली लागत', value: inr(effectivePerGram) },
+        { label: 'मेकिंग + GST में गया हिस्सा', value: inr(v.budget - grams * perGram) },
+      ],
+      note: 'मेकिंग चार्ज पहले पूछकर ग्राम का अंदाज़ा घर से लगाएं। बिल पर वजन, शुद्धता, मेकिंग और GST अलग-अलग लिखवाएं। भाव खरीद वाले दिन का डालें।',
+    };
+  },
+  explainer: { heading: 'एक लाख में एक ग्राम कहां गया', paragraphs: [
+    '31 दिसंबर 2026 शाम को IBJA 22K भाव ₹1,12,917 प्रति 10 ग्राम था। सिर्फ धातु कीमत पर ₹1,00,000 में करीब 8.86 ग्राम सोना बनता है।',
+    'लेकिन 12% मेकिंग (assumption) और 3% GST जुड़ते ही वही बजट करीब 7.68 ग्राम सोना देता है। मेकिंग जितनी कम, ग्राम उतने ज़्यादा।',
+  ] },
+  compare: [
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+    { label: 'Budget Calculator', href: '/calculators/budget-calculator/' },
+  ],
+};
+export const GoldBudgetGrams2027Calculator = () => <GenericTool config={goldBudgetGrams2027} />;
+
+const silverCoin100GramPremium: ToolConfig = {
+  accent: '#475569',
+  fields: [
+    { key: 'weight', label: 'सिक्के का वजन', min: 1, max: 5000, step: 1, default: 100, suffix: 'ग्राम' },
+    { key: 'rateKg', label: 'चांदी का भाव प्रति किलो (IBJA)', min: 50000, max: 400000, step: 10, default: 146462, suffix: '₹', help: 'डिफॉल्ट IBJA 31 दिसंबर 2026 शाम का बंद भाव है।' },
+    { key: 'premium', label: 'दुकान का प्रीमियम', min: 0, max: 50, step: 0.5, default: 8, suffix: '%', help: '8% सिर्फ assumption है, हर दुकान और ब्रांड पर अलग होता है।' },
+  ],
+  compute: (v) => {
+    const metal = (v.weight * v.rateKg) / 1000;
+    const premiumAmt = (metal * v.premium) / 100;
+    const gst = (metal + premiumAmt) * 0.03;
+    const total = metal + premiumAmt + gst;
+    const breakeven = (total / metal - 1) * 100;
+    return {
+      stats: [
+        { label: 'सिक्के का कुल बिल (GST समेत)', value: inr(total), tone: '#475569' },
+        { label: 'धातु की कीमत (भाव पर)', value: inr(metal) },
+        { label: 'प्रीमियम', value: inr(premiumAmt) },
+        { label: 'GST (3%)', value: inr(gst) },
+        { label: 'भाव से ऊपर कुल अतिरिक्त', value: inr(total - metal) },
+        { label: 'पैसा बराबर करने को भाव बढ़े', value: breakeven.toFixed(2) + '%' },
+      ],
+      note: 'बेचते समय कीमत धातु के वजन पर बनती है, प्रीमियम और GST वापस नहीं मिलता। शुद्धता और वापस खरीद की शर्त बिल पर लिखवाएं।',
+    };
+  },
+  explainer: { heading: 'प्रीमियम ही मुनाफा खाता है', paragraphs: [
+    '31 दिसंबर 2026 शाम को IBJA चांदी भाव ₹1,46,462 प्रति किलो था, यानी 100 ग्राम की धातु कीमत करीब ₹14,646।',
+    '8% प्रीमियम (assumption) और 3% GST के साथ बिल करीब ₹16,292 बनता है। सिर्फ पैसा बराबर करने के लिए भाव को करीब 11.24% बढ़ना होगा।',
+  ] },
+  compare: [
+    { label: 'Gold ETF vs Physical Calculator', href: '/calculators/gold-etf-vs-physical-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+  ],
+};
+export const SilverCoin100GramPremiumCalculator = () => <GenericTool config={silverCoin100GramPremium} />;
+
+const daArrearsJanMar2027: ToolConfig = {
+  accent: '#15803d',
+  fields: [
+    { key: 'basic', label: 'महीने का बेसिक पे', min: 10000, max: 300000, step: 100, default: 56100, suffix: '₹' },
+    { key: 'oldDa', label: 'पुराना DA', min: 0, max: 100, step: 1, default: 63, suffix: '%', help: 'अभी DA 63% चल रहा है।' },
+    { key: 'newDa', label: 'नया DA (जनवरी 2027 अनुमान)', min: 0, max: 100, step: 1, default: 68, suffix: '%', help: '68% सिर्फ अनुमान है (Nov AICPI-IW 157.5), घोषणा Mar/Apr 2027 में अपेक्षित है।' },
+    { key: 'months', label: 'एरियर्स के महीने', min: 1, max: 12, step: 1, default: 3, suffix: 'महीने' },
+  ],
+  compute: (v) => {
+    const monthlyGain = (v.basic * (v.newDa - v.oldDa)) / 100;
+    const arrears = monthlyGain * v.months;
+    return {
+      stats: [
+        { label: 'कुल DA एरियर्स (अनुमान)', value: inr(arrears), tone: '#15803d' },
+        { label: 'हर महीने का फायदा', value: inr(monthlyGain) },
+        { label: 'पुराना DA (महीने का)', value: inr((v.basic * v.oldDa) / 100) },
+        { label: 'नया DA (महीने का, अनुमान)', value: inr((v.basic * v.newDa) / 100) },
+      ],
+      note: 'नया DA 68% अनुमान है, घोषणा बाकी है। बढ़ोतरी जनवरी से लागू मानी जाती है, इसलिए घोषणा तक का अंतर एरियर्स बनता है। घोषणा के बाद असली प्रतिशत डालकर हिसाब ताज़ा करें।',
+    };
+  },
+  explainer: { heading: 'घोषणा देर से, एरियर्स जनवरी से', paragraphs: [
+    'अभी DA 63% है। नवंबर 2026 AICPI-IW 157.5 के आधार पर जनवरी 2027 से करीब 68% होने का अनुमान है, घोषणा मार्च-अप्रैल में अपेक्षित है।',
+    '₹56,100 बेसिक पर 5% बढ़ोतरी से महीने का फायदा ₹2,805 और तीन महीने का एरियर्स करीब ₹8,415 बनता है।',
+  ] },
+  compare: [
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: '8th Pay Commission Calculator', href: '/calculators/8th-pay-commission-calculator/' },
+  ],
+};
+export const DaArrearsJanuaryMarch2027Calculator = () => <GenericTool config={daArrearsJanMar2027} />;
+
+const eighthPayLevelCompare: ToolConfig = {
+  accent: '#1d4ed8',
+  fields: [
+    { key: 'basic', label: 'लेवल का वर्तमान बेसिक पे', min: 10000, max: 300000, step: 100, default: 56100, suffix: '₹', help: 'डिफॉल्ट Level 10 की शुरुआती बेसिक ₹56,100 है।' },
+    { key: 'customFitment', label: 'अपना फिटमेंट scenario', min: 1, max: 4, step: 0.01, default: 2.28, suffix: 'x', help: 'फिटमेंट अभी घोषित नहीं हुआ है, ये सिर्फ scenario है।' },
+  ],
+  compute: (v) => {
+    const scenarios = [1.92, 2.28, 2.57];
+    return {
+      stats: [
+        { label: 'अपने फिटमेंट पर नई बेसिक (scenario)', value: inr(v.basic * v.customFitment), tone: '#1d4ed8' },
+        ...scenarios.map((f) => ({ label: 'फिटमेंट ' + f + ' पर नई बेसिक (scenario)', value: inr(v.basic * f) })),
+        { label: 'वर्तमान बेसिक', value: inr(v.basic) },
+      ],
+      note: 'फिटमेंट फैक्टर अभी घोषित नहीं हुआ है — ये अंक सिर्फ scenario हैं, पक्की सैलरी नहीं। DA आमतौर पर नई बेसिक में समाहित होता है, इसलिए कुल तनख्वाह की तुलना सावधानी से करें।',
+    };
+  },
+  explainer: { heading: 'फिटमेंट ही नई बेसिक तय करता है', paragraphs: [
+    'नई बेसिक = वर्तमान बेसिक × फिटमेंट फैक्टर। फिटमेंट अभी घोषित नहीं है, इसलिए यहां तीन scenario दिखाए गए हैं।',
+    'Level 10 की ₹56,100 बेसिक पर फिटमेंट 1.92 पर करीब ₹1,07,712, 2.28 पर करीब ₹1,27,908 और 2.57 पर करीब ₹1,44,177 बनता है।',
+  ] },
+  compare: [
+    { label: '8th Pay Commission Calculator', href: '/calculators/8th-pay-commission-calculator/' },
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+  ],
+};
+export const EighthPayLevelSalaryCompareCalculator = () => <GenericTool config={eighthPayLevelCompare} />;
+
+const pmKisanKhadBeejCoverage: ToolConfig = {
+  accent: '#4d7c0f',
+  fields: [
+    { key: 'beej', label: 'बीज का खर्च', min: 0, max: 500000, step: 100, default: 6000, suffix: '₹', help: 'डिफॉल्ट सिर्फ उदाहरण है, हर फसल और इलाके में खर्च अलग होता है।' },
+    { key: 'khad', label: 'खाद का खर्च', min: 0, max: 500000, step: 100, default: 4500, suffix: '₹', help: 'डिफॉल्ट सिर्फ उदाहरण है।' },
+    { key: 'anya', label: 'अन्य खर्च (कीटनाशक, मजदूरी, सिंचाई)', min: 0, max: 500000, step: 100, default: 0, suffix: '₹' },
+    { key: 'kist', label: 'PM Kisan एक किस्त', min: 0, max: 10000, step: 100, default: 2000, suffix: '₹', help: 'हर किस्त ₹2,000 की होती है, 25वीं किस्त की तारीख अभी घोषित नहीं है।' },
+  ],
+  compute: (v) => {
+    const total = v.beej + v.khad + v.anya;
+    const coverage = total > 0 ? (v.kist / total) * 100 : 0;
+    return {
+      stats: [
+        { label: 'किस्त से cover होगा खर्च', value: coverage.toFixed(1) + '%', tone: '#4d7c0f' },
+        { label: 'कुल खर्च', value: inr(total) },
+        { label: 'किस्त के बाद बाकी इंतज़ाम', value: inr(Math.max(total - v.kist, 0)) },
+        { label: 'इतना खर्च निकालने को किस्तें चाहिए', value: v.kist > 0 ? (total / v.kist).toFixed(2) : '—' },
+      ],
+      note: '25वीं किस्त की तारीख अभी घोषित नहीं है, किस्त के भरोसे बुवाई न रोकें। किस्त स्थिति और eKYC के लिए आधिकारिक PM-KISAN पोर्टल पर ही भरोसा करें।',
+    };
+  },
+  explainer: { heading: 'किस्त सहारा है, पूरा खर्च नहीं', paragraphs: [
+    'PM Kisan में हर किस्त ₹2,000 की होती है, साल में तीन किस्तें मिलती हैं। 25वीं किस्त की तारीख अभी घोषित नहीं है।',
+    'बीज ₹6,000 और खाद ₹4,500 (उदाहरण) के कुल ₹10,500 खर्च में एक किस्त करीब 19% हिस्सा cover करती है, बाकी करीब ₹8,500 का इंतज़ाम अलग से करना होगा।',
+  ] },
+  compare: [
+    { label: 'Budget Calculator', href: '/calculators/budget-calculator/' },
+    { label: 'Salary Calculator', href: '/calculators/salary-calculator/' },
+    { label: 'Loan Calculator', href: '/calculators/loan-calculator/' },
+  ],
+};
+export const PmKisanKhadBeejKharchaCoverageCalculator = () => <GenericTool config={pmKisanKhadBeejCoverage} />;
+
+const goldLoanVsBechna: ToolConfig = {
+  accent: '#c2410c',
+  fields: [
+    { key: 'weight', label: 'सोने का वजन', min: 0.1, max: 1000, step: 0.1, default: 20, suffix: 'ग्राम' },
+    { key: 'rate', label: '22K भाव प्रति 10 ग्राम', min: 50000, max: 300000, step: 1, default: 112917, suffix: '₹', help: 'डिफॉल्ट IBJA 31 दिसंबर 2026 शाम का 22K बंद भाव है।' },
+    { key: 'loanPct', label: 'कीमत का loan प्रतिशत', min: 10, max: 90, step: 1, default: 75, suffix: '%', help: '75% सिर्फ assumption है, हर संस्था पर अलग होता है।' },
+    { key: 'interest', label: 'सालाना ब्याज दर', min: 1, max: 36, step: 0.5, default: 12, suffix: '%', help: '12% सिर्फ assumption है, असली दर वही डालें जो आपको दी जा रही है।' },
+    { key: 'months', label: 'Loan की अवधि', min: 1, max: 60, step: 1, default: 12, suffix: 'महीने' },
+    { key: 'deduction', label: 'बेचने पर कटौती', min: 0, max: 30, step: 0.5, default: 2, suffix: '%', help: '2% सिर्फ assumption है, हर दुकान पर अलग होती है।' },
+  ],
+  compute: (v) => {
+    const value = (v.weight * v.rate) / 10;
+    const loan = (value * v.loanPct) / 100;
+    const interestAmt = (loan * v.interest * v.months) / 1200;
+    const sellProceeds = value * (1 - v.deduction / 100);
+    return {
+      stats: [
+        { label: 'गिरवी पर मिलेगा loan', value: inr(loan), tone: '#c2410c' },
+        { label: 'कुल चुकाना पड़ेगा (ब्याज समेत)', value: inr(loan + interestAmt) },
+        { label: 'कुल ब्याज', value: inr(interestAmt) },
+        { label: 'बेचने पर हाथ में आएगा', value: inr(sellProceeds) },
+        { label: 'सोने की धातु कीमत', value: inr(value) },
+      ],
+      note: 'गिरवी में पैसा कम मिलता है लेकिन सोना बचा रहता है, बेचने में पैसा ज़्यादा लेकिन सोना जाता है। समय पर न चुकाने पर संस्था नियमों के तहत सोना नीलाम कर सकती है — शर्तें लिखित में समझें।',
+    };
+  },
+  explainer: { heading: 'सोना बचाना है या पैसा ज़्यादा चाहिए', paragraphs: [
+    '31 दिसंबर 2026 शाम को IBJA 22K भाव ₹1,12,917 प्रति 10 ग्राम था। 20 ग्राम सोने की धातु कीमत करीब ₹2,25,834 बनती है।',
+    '75% loan (assumption) पर करीब ₹1,69,376 मिलेंगे और 12% ब्याज (assumption) पर एक साल में कुल करीब ₹1,89,701 चुकाकर सोना वापस मिलेगा। बेचने पर 2% कटौती (assumption) के बाद करीब ₹2,21,317 हाथ आएंगे, लेकिन सोना हमेशा के लिए जाएगा।',
+  ] },
+  compare: [
+    { label: 'Gold Loan EMI Calculator', href: '/calculators/gold-loan-emi-calculator/' },
+    { label: 'Loan Calculator', href: '/calculators/loan-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+  ],
+};
+export const GoldLoanVsBechnaCalculator = () => <GenericTool config={goldLoanVsBechna} />;
+
+const silverJewelleryWastageMaking: ToolConfig = {
+  accent: '#475569',
+  fields: [
+    { key: 'weight', label: 'गहने का वजन', min: 1, max: 5000, step: 1, default: 200, suffix: 'ग्राम' },
+    { key: 'rateKg', label: 'चांदी का भाव प्रति किलो (IBJA)', min: 50000, max: 400000, step: 10, default: 146462, suffix: '₹', help: 'डिफॉल्ट IBJA 31 दिसंबर 2026 शाम का बंद भाव है।' },
+    { key: 'wastage', label: 'Wastage', min: 0, max: 50, step: 0.5, default: 10, suffix: '%', help: '10% सिर्फ assumption है, हर दुकान पर अलग होता है।' },
+    { key: 'making', label: 'मेकिंग चार्ज', min: 0, max: 60, step: 0.5, default: 15, suffix: '%', help: '15% सिर्फ assumption है, डिज़ाइन से बदलता है।' },
+  ],
+  compute: (v) => {
+    const metal = (v.weight * v.rateKg) / 1000;
+    const wastageAmt = (metal * v.wastage) / 100;
+    const afterWastage = metal + wastageAmt;
+    const makingAmt = (afterWastage * v.making) / 100;
+    const gst = (afterWastage + makingAmt) * 0.03;
+    const total = afterWastage + makingAmt + gst;
+    return {
+      stats: [
+        { label: 'गहने का कुल बिल (GST समेत)', value: inr(total), tone: '#475569' },
+        { label: 'धातु की कीमत', value: inr(metal) },
+        { label: 'Wastage की रकम', value: inr(wastageAmt) },
+        { label: 'मेकिंग चार्ज', value: inr(makingAmt) },
+        { label: 'GST (3%)', value: inr(gst) },
+        { label: 'भाव से ऊपर कुल अतिरिक्त', value: inr(total - metal) },
+      ],
+      note: 'बेचते समय कीमत धातु के वजन पर बनती है, wastage, मेकिंग और GST वापस नहीं मिलता। खरीद से पहले wastage और मेकिंग लिखित में पूछकर दो दुकानों की तुलना करें।',
+    };
+  },
+  explainer: { heading: 'बिल भाव से ऊपर क्यों जाता है', paragraphs: [
+    '31 दिसंबर 2026 शाम को IBJA चांदी भाव ₹1,46,462 प्रति किलो था। 200 ग्राम गहने की धातु कीमत करीब ₹29,292 बनती है।',
+    '10% wastage और 15% मेकिंग (दोनों assumption) और 3% GST के बाद बिल करीब ₹38,167 बनता है — भाव वाली कीमत से करीब ₹8,875 ऊपर।',
+  ] },
+  compare: [
+    { label: 'GST Calculator', href: '/calculators/gst-calculator/' },
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Budget Calculator', href: '/calculators/budget-calculator/' },
+  ],
+};
+export const SilverJewelleryWastageMakingCalculator = () => <GenericTool config={silverJewelleryWastageMaking} />;
+
+const familyPensionDrGain2027: ToolConfig = {
+  accent: '#9333ea',
+  fields: [
+    { key: 'pension', label: 'मूल family pension (DR से पहले)', min: 1000, max: 200000, step: 100, default: 18000, suffix: '₹', help: 'PPO या pension slip पर दर्ज मूल pension डालें, कुल मिली रकम नहीं।' },
+    { key: 'oldDr', label: 'पुराना DR', min: 0, max: 100, step: 1, default: 63, suffix: '%', help: 'अभी DR 63% चल रहा है।' },
+    { key: 'newDr', label: 'नया DR (जनवरी 2027 अनुमान)', min: 0, max: 100, step: 1, default: 68, suffix: '%', help: '68% सिर्फ अनुमान है (Nov AICPI-IW 157.5), घोषणा Mar/Apr 2027 में अपेक्षित है।' },
+    { key: 'months', label: 'एरियर्स के महीने', min: 1, max: 12, step: 1, default: 3, suffix: 'महीने' },
+  ],
+  compute: (v) => {
+    const monthlyGain = (v.pension * (v.newDr - v.oldDr)) / 100;
+    return {
+      stats: [
+        { label: 'हर महीने का फायदा (अनुमान)', value: inr(monthlyGain), tone: '#9333ea' },
+        { label: 'साल भर का फायदा', value: inr(monthlyGain * 12) },
+        { label: 'एरियर्स (अनुमान)', value: inr(monthlyGain * v.months) },
+        { label: 'पुराना DR (महीने का)', value: inr((v.pension * v.oldDr) / 100) },
+        { label: 'नया DR (महीने का, अनुमान)', value: inr((v.pension * v.newDr) / 100) },
+      ],
+      note: 'नया DR 68% अनुमान है, घोषणा बाकी है। असली रकम bank की pension slip पर ही पक्की होगी। घोषणा के बाद असली प्रतिशत डालकर हिसाब ताज़ा करें।',
+    };
+  },
+  explainer: { heading: 'मूल pension fixed, बढ़ोतरी DR से', paragraphs: [
+    'अभी DR 63% है। नवंबर 2026 AICPI-IW 157.5 के आधार पर जनवरी 2027 से करीब 68% होने का अनुमान है, घोषणा मार्च-अप्रैल में अपेक्षित है।',
+    '₹18,000 मूल family pension पर महीने का फायदा ₹900, साल का करीब ₹10,800 और तीन महीने का एरियर्स करीब ₹2,700 बनता है।',
+  ] },
+  compare: [
+    { label: 'Pension Calculator', href: '/calculators/pension-calculator/' },
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: 'Retirement Calculator', href: '/calculators/retirement-calculator/' },
+  ],
+};
+export const FamilyPensionDrGain2027Calculator = () => <GenericTool config={familyPensionDrGain2027} />;
+
+const daMergerBasicScenario: ToolConfig = {
+  accent: '#ca8a04',
+  fields: [
+    { key: 'basic', label: 'वर्तमान बेसिक पे', min: 10000, max: 300000, step: 100, default: 44900, suffix: '₹' },
+    { key: 'da', label: 'DA प्रतिशत', min: 0, max: 100, step: 1, default: 63, suffix: '%', help: 'अभी DA 63% चल रहा है, जनवरी 2027 से करीब 68% अनुमान है।' },
+    { key: 'hra', label: 'HRA दर', min: 0, max: 50, step: 1, default: 27, suffix: '%', help: 'अपने शहर के हिसाब से HRA प्रतिशत डालें।' },
+  ],
+  compute: (v) => {
+    const daAmt = (v.basic * v.da) / 100;
+    const newBasic = v.basic + daAmt;
+    const oldHra = (v.basic * v.hra) / 100;
+    const newHra = (newBasic * v.hra) / 100;
+    return {
+      stats: [
+        { label: 'Merge के बाद काल्पनिक नई बेसिक', value: inr(newBasic), tone: '#ca8a04' },
+        { label: 'DA की रकम (बेसिक में जुड़ेगी)', value: inr(daAmt) },
+        { label: 'पुराना HRA (महीने का)', value: inr(oldHra) },
+        { label: 'नई बेसिक पर HRA (scenario)', value: inr(newHra) },
+        { label: 'HRA में संभावित अंतर', value: inr(newHra - oldHra) },
+      ],
+      note: 'DA merger की कोई आधिकारिक घोषणा नहीं हुई है — यह पूरी तरह काल्पनिक scenario है, सिर्फ समझने के लिए। असली फैसला सरकार और वेतन आयोग पर निर्भर है, अफवाह पर आर्थिक फैसला न लें।',
+    };
+  },
+  explainer: { heading: 'Merge हुआ तो बेसिक कैसे दिखेगी', paragraphs: [
+    'पहले साफ कर दें: DA merger की कोई घोषणा नहीं हुई है। यह सिर्फ काल्पनिक scenario है। अभी DA 63% है, जनवरी 2027 से करीब 68% अनुमान है।',
+    '₹44,900 बेसिक पर 63% DA करीब ₹28,287 बनता है, merge पर काल्पनिक नई बेसिक करीब ₹73,187 होगी। 27% HRA पुरानी बेसिक पर करीब ₹12,123 और नई बेसिक पर करीब ₹19,760 बनेगा, अगर नियम वैसे ही रहें।',
+  ] },
+  compare: [
+    { label: 'DA Arrears Calculator', href: '/calculators/da-arrears-calculator/' },
+    { label: '8th Pay Commission Calculator', href: '/calculators/8th-pay-commission-calculator/' },
+    { label: 'HRA Exemption Calculator', href: '/calculators/hra-exemption-calculator/' },
+  ],
+};
+export const DaMergerBasicPayScenarioCalculator = () => <GenericTool config={daMergerBasicScenario} />;
+
+const goldRateTargetDrop: ToolConfig = {
+  accent: '#b45309',
+  fields: [
+    { key: 'currentRate', label: 'वर्तमान 22K भाव प्रति 10 ग्राम', min: 50000, max: 300000, step: 1, default: 112917, suffix: '₹', help: 'डिफॉल्ट IBJA 31 दिसंबर 2026 शाम का 22K बंद भाव है।' },
+    { key: 'targetRate', label: 'आपका target भाव प्रति 10 ग्राम', min: 10000, max: 300000, step: 100, default: 100000, suffix: '₹' },
+    { key: 'weight', label: 'खरीदना है सोना', min: 0.1, max: 1000, step: 0.1, default: 20, suffix: 'ग्राम' },
+  ],
+  compute: (v) => {
+    const nowCost = (v.weight * v.currentRate) / 10;
+    const targetCost = (v.weight * v.targetRate) / 10;
+    const saving = nowCost - targetCost;
+    const dropPct = ((v.currentRate - v.targetRate) / v.currentRate) * 100;
+    return {
+      stats: [
+        { label: 'Target भाव पर बचत', value: inr(saving), tone: '#b45309' },
+        { label: 'आज के भाव पर धातु कीमत', value: inr(nowCost) },
+        { label: 'Target भाव पर धातु कीमत', value: inr(targetCost) },
+        { label: 'भाव में ज़रूरी गिरावट', value: dropPct.toFixed(2) + '%' },
+      ],
+      note: 'यह सिर्फ बचत का हिसाब है, भाव की भविष्यवाणी नहीं — भाव कब गिरेगा या बढ़ेगा, कोई पक्का नहीं बता सकता। मेकिंग और GST दोनों स्थितियों में अलग से लगेगा।',
+    };
+  },
+  explainer: { heading: 'Target तय करो, इंतज़ार का हिसाब रखो', paragraphs: [
+    '31 दिसंबर 2026 शाम को IBJA 22K भाव ₹1,12,917 प्रति 10 ग्राम था। 20 ग्राम सोने की धातु कीमत करीब ₹2,25,834 बनती है।',
+    'Target भाव ₹1,00,000 प्रति 10 ग्राम पर वही सोना करीब ₹2,00,000 का पड़ेगा, यानी करीब ₹25,834 बचत, जिसके लिए भाव को करीब 11.44% गिरना होगा।',
+  ] },
+  compare: [
+    { label: 'Gold Investment Calculator', href: '/calculators/gold-investment-calculator/' },
+    { label: 'Gold ETF vs Physical Calculator', href: '/calculators/gold-etf-vs-physical-calculator/' },
+    { label: 'Budget Calculator', href: '/calculators/budget-calculator/' },
+  ],
+};
+export const GoldRateTargetDropCalculator = () => <GenericTool config={goldRateTargetDrop} />;
