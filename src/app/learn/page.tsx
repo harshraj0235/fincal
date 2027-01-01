@@ -4,9 +4,13 @@ import Link from 'next/link';
 import SectionIndexLinks from '@/components/SectionIndexLinks';
 import { learnArticles } from '@/data/learnArticles';
 
+// Title ≤60 chars with the layout's " | MoneyCal.in" suffix; description ≤160.
+const TITLE = 'Learn Finance Free in Hindi — Loans, SIP, Tax';
+const DESCRIPTION = 'Free financial literacy courses - learn about loans, investing, taxation, credit score, insurance, mutual funds & more in Hindi & English.';
+
 export const metadata: Metadata = {
-  title: 'Learn Finance Free - Personal Finance Courses in Hindi & English',
-  description: 'Free financial literacy courses - learn about loans, investing, taxation, credit score, insurance, mutual funds & more in Hindi & English.',
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: 'learn finance free, financial literacy India, personal finance course Hindi, loan basics, investing course, tax guide India',
   alternates: { canonical: 'https://moneycal.in/learn/' }
 };
@@ -28,8 +32,42 @@ const LEARN_CATEGORIES = [
 ];
 
 export default function LearnHubPage() {
+  const hubSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: TITLE,
+        description: DESCRIPTION,
+        url: 'https://moneycal.in/learn/',
+        inLanguage: 'hi-IN',
+        isPartOf: { '@type': 'WebSite', name: 'MoneyCal', url: 'https://moneycal.in/' },
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: learnArticles.length,
+          itemListElement: [...learnArticles]
+            .sort((x: any, y: any) => +new Date(y.published_at || 0) - +new Date(x.published_at || 0))
+            .slice(0, 20)
+            .map((a: any, i: number) => ({
+              '@type': 'ListItem',
+              position: i + 1,
+              name: a.title,
+              url: `https://moneycal.in/learn/${a.slug}/`,
+            })),
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://moneycal.in/' },
+          { '@type': 'ListItem', position: 2, name: 'Learn', item: 'https://moneycal.in/learn/' },
+        ],
+      },
+    ],
+  };
   return (
     <div className="min-h-screen bg-gradient-to-b from-violet-50 to-white pt-24 pb-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubSchema) }} />
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-12">
           <span className="inline-block px-4 py-1.5 bg-violet-100 text-violet-700 text-sm font-semibold rounded-full mb-4">📚 FREE COURSES</span>

@@ -130,7 +130,6 @@ const getStatusStyle = (status: string) => {
 };
 
 const PAGE_SIZE = 15;
-const baseUrl = 'https://moneycal.in';
 
 export const GovernmentSchemes: React.FC = () => {
   const searchParams = useSearchParams();
@@ -292,35 +291,11 @@ export const GovernmentSchemes: React.FC = () => {
     );
   }
 
-  const listForSchema = paginatedSchemes.slice(0, 10).map((s, i) => ({
-    '@type': 'ListItem' as const,
-    position: i + 1,
-    name: s.title,
-    url: `${baseUrl}/government-schemes/${s.slug}`,
-  }));
-
+  // Hub CollectionPage+Breadcrumb schema lives in page.tsx (server-rendered);
+  // the old client-side copy here was stale (2026 / "200+") and duplicated it.
   return (
     <>
       <WhatsAppBanner />
-      
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'CollectionPage',
-            name: 'Government Schemes India 2026 | MoneyCal',
-            description: 'Complete list of 200+ Indian government schemes with eligibility and benefits.',
-            url: `${baseUrl}/government-schemes`,
-            mainEntity: {
-              '@type': 'ItemList',
-              numberOfItems: filteredSchemes.length,
-              itemListElement: listForSchema,
-            },
-            publisher: { '@type': 'Organization', name: 'MoneyCal India', url: baseUrl },
-          }),
-        }}
-      />
 
       <main className="min-h-screen bg-gradient-to-b from-slate-50 to-white" role="main" id="government-schemes-main">
 

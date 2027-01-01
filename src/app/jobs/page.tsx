@@ -3,9 +3,13 @@ import Link from 'next/link';
 import { jobs } from '@/data/jobs';
 import JobsList, { type JobCard } from './JobsList';
 
+// Title ≤60 chars with the layout's " | MoneyCal.in" suffix; description ≤160.
+const TITLE = 'Sarkari Naukri 2027 — Govt Jobs, Last Date';
+const DESCRIPTION = 'SSC, Banking, Railway, UPSC aur Defence vacancies — posts, eligibility, age limit, salary, fees, last date aur official apply link, Hindi me.';
+
 export const metadata: Metadata = {
-  title: 'Sarkari Naukri 2027 — Latest Govt Jobs, Last Date, Eligibility',
-  description: 'Daily sarkari job updates: SSC, Banking, Railway, UPSC, Defence aur State PSC vacancies — total posts, eligibility, age limit, salary, application fee, last date aur official apply link, Hindi me simple language me.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: 'https://moneycal.in/jobs/' },
   keywords: 'sarkari naukri, sarkari result, latest govt jobs 2027, SSC vacancy, banking jobs, railway bharti, सरकारी नौकरी',
 };
@@ -37,8 +41,38 @@ const jobCards: JobCard[] = jobs.map((j) => ({
 
 export default function JobsPage() {
   const faqSchema = {
-    '@context': 'https://schema.org', '@type': 'FAQPage',
-    mainEntity: FAQS.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: TITLE,
+        description: DESCRIPTION,
+        url: 'https://moneycal.in/jobs/',
+        inLanguage: 'hi-IN',
+        isPartOf: { '@type': 'WebSite', name: 'MoneyCal', url: 'https://moneycal.in/' },
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: jobs.length,
+          itemListElement: jobs.slice(0, 20).map((j, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: j.title,
+            url: `https://moneycal.in/jobs/${j.slug}/`,
+          })),
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://moneycal.in/' },
+          { '@type': 'ListItem', position: 2, name: 'Sarkari Naukri', item: 'https://moneycal.in/jobs/' },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: FAQS.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      },
+    ],
   };
   return (
     <main className="mx-auto max-w-6xl px-4 py-10">

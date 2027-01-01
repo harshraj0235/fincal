@@ -4,9 +4,13 @@ import Link from 'next/link';
 import ClientComponent from './GovernmentSchemesClient';
 import { governmentSchemes, schemeCategories } from '@/data/governmentSchemesData';
 
+// Title ≤60 chars with the layout's " | MoneyCal.in" suffix; description ≤160.
+const TITLE = 'Gov Schemes India: Eligibility & Apply Guide';
+const DESCRIPTION = 'Central and state government schemes in India by category, with eligibility, benefits, documents and application steps for each.';
+
 export const metadata: Metadata = {
-  title: 'Government Schemes in India: Eligibility, Benefits and How to Apply',
-  description: 'Central and state government schemes in India by category, with eligibility, benefits, documents and application steps for each.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: {
     canonical: 'https://moneycal.in/government-schemes/'
   }
@@ -19,8 +23,39 @@ export default function Page() {
     ...schemeCategories.map((c: any) => ({ c, items: governmentSchemes.filter((s: any) => known(s) === c) })),
     { c: { id: 'other', name: 'Other schemes' }, items: governmentSchemes.filter((s: any) => !known(s)) },
   ].filter((g: any) => g.items.length > 0);
+  const hubSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: TITLE,
+        description: DESCRIPTION,
+        url: 'https://moneycal.in/government-schemes/',
+        inLanguage: 'hi-IN',
+        isPartOf: { '@type': 'WebSite', name: 'MoneyCal', url: 'https://moneycal.in/' },
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: governmentSchemes.length,
+          itemListElement: governmentSchemes.slice(0, 20).map((s: any, i: number) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: s.titleHindi || s.title,
+            url: `https://moneycal.in/government-schemes/${s.slug}/`,
+          })),
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://moneycal.in/' },
+          { '@type': 'ListItem', position: 2, name: 'Government Schemes', item: 'https://moneycal.in/government-schemes/' },
+        ],
+      },
+    ],
+  };
   return (
     <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubSchema) }} />
     <div className="max-w-6xl mx-auto px-4 pt-8">
       <h1 className="text-3xl font-black text-slate-950 mb-2 sm:text-4xl">Government schemes in India: eligibility, benefits and how to apply</h1>
       <p className="text-slate-600">{governmentSchemes.length} central and state schemes — kaun apply kar sakta hai, kitna fayda milega, documents aur apply process, sab Hindi me samjhaya gaya hai.</p>

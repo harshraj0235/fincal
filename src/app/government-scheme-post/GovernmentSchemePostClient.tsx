@@ -89,6 +89,25 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
   const shareText = encodeURIComponent(title);
   const shareUrl = encodeURIComponent(url);
   const updated = scheme.lastUpdated || '2026-12-25';
+  // Discover card rule (same as guides): 3-bullet highlights under the headline,
+  // before the image — benefit, who gets it, how to apply, from the scheme's own
+  // data only; fall back to summary sentences, never invent a fact.
+  const highlights = [
+    scheme.benefits?.[0] ? `मुख्य लाभ: ${clean(scheme.benefits[0])}` : '',
+    scheme.eligibility?.[0]
+      ? `किसे मिलेगा: ${clean(scheme.eligibility[0])}`
+      : scheme.targetAudience?.length
+        ? `किसके लिए: ${scheme.targetAudience.join(', ')}`
+        : '',
+    scheme.applicationProcess?.[0]
+      ? `आवेदन: ${clean(scheme.applicationProcess[0])}`
+      : scheme.documents?.length
+        ? `दस्तावेज़: ${scheme.documents.slice(0, 4).join(', ')}`
+        : '',
+    ...summary.split(/(?<=।|\.)\s+/).filter(Boolean),
+  ]
+    .filter((h, i, a) => h && a.indexOf(h) === i)
+    .slice(0, 3);
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-10 text-slate-800" lang="hi-IN">
@@ -117,10 +136,21 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
       </div>
 
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{title}</h1>
-      <p className="mt-3 text-sm text-slate-500">
-        अपडेट {new Date(updated).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' })} · लेखक{' '}
-        <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link> · पात्रता, लाभ और आवेदन की पूरी Hindi guide
-      </p>
+      <div className="mt-4 flex items-center gap-3">
+        <span aria-hidden="true" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-blue-600 text-sm font-black text-white">HR</span>
+        <p className="text-sm text-slate-500">
+          लेखक <Link href="/author/harsh-raj/" rel="author" className="font-semibold text-slate-700 underline">Harsh Raj</Link> (Founder &amp; Editor)
+          <span className="block">अपडेट {new Date(updated).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' })} IST · पात्रता, लाभ और आवेदन की पूरी Hindi guide</span>
+        </p>
+      </div>
+      {highlights.length > 0 && (
+        <section aria-label="मुख्य बातें" className="mt-5 rounded-2xl border border-blue-100 bg-blue-50 p-5">
+          <h2 className="text-sm font-bold uppercase tracking-wide text-blue-800">मुख्य बातें</h2>
+          <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-relaxed text-slate-800">
+            {highlights.map((h) => <li key={h}>{h}</li>)}
+          </ul>
+        </section>
+      )}
 
       {/* Topic thumbnail 16:9 — same as guide hero image */}
       {/* eslint-disable-next-line @next/next/no-img-element */}

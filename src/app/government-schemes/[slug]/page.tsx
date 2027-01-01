@@ -30,8 +30,23 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   // Dec 2026 update on a page untouched since 2025 is a fake-freshness signal.
   const updated = scheme.lastUpdated || '2026-12-25';
   const updatedLabel = new Date(updated).toLocaleDateString('en-IN', { month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
-  const title = `${clean(scheme.titleHindi || scheme.title)} — पात्रता, लाभ, आवेदन कैसे करें (${updatedLabel} अपडेट)`;
-  const description = `${clean(scheme.excerptHindi || scheme.excerpt || '')} पात्रता, दस्तावेज़, आवेदन प्रक्रिया और official link के साथ पूरी Hindi guide।`.substring(0, 300);
+  // Title/meta trims (template-level only): the root layout appends
+  // " | MoneyCal.in" (14 chars), so keep the title ≤60 chars in total —
+  // the eligibility/benefit/apply suffix is added only when it fits,
+  // otherwise the scheme's own title stands alone instead of truncating
+  // mid-phrase in search results. Description capped at 160 on a word
+  // boundary; the Hindi-guide suffix is added only when it fits whole.
+  const baseTitle = clean(scheme.titleHindi || scheme.title);
+  const titleSuffix = ` — पात्रता, लाभ, आवेदन (${updatedLabel} अपडेट)`;
+  const title = baseTitle.length + titleSuffix.length + 14 <= 60 ? baseTitle + titleSuffix : baseTitle;
+  const excerpt = clean(scheme.excerptHindi || scheme.excerpt || '');
+  const descSuffix = ' पात्रता, दस्तावेज़ और official link के साथ Hindi guide।';
+  const fullDesc = excerpt + descSuffix;
+  const description = fullDesc.length <= 160
+    ? fullDesc
+    : excerpt.length <= 160
+      ? excerpt
+      : excerpt.slice(0, 160).replace(/\s+\S*$/, '');
   const url = `${BASE}/government-schemes/${scheme.slug}/`;
   const image = `${url}opengraph-image`;
   return {
