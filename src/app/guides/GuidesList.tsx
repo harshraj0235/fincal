@@ -81,7 +81,7 @@ export default function GuidesList({ items }: { items: GuideCard[] }) {
             <li key={g.slug} className="overflow-hidden rounded-2xl border bg-white shadow-sm">
               <Link href={`/guides/${g.slug}/`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={g.image || '/images/blog-default.jpg'} alt={g.imageAlt || g.title} width={1200} height={675} loading={i < 2 ? 'eager' : 'lazy'} className="aspect-[16/9] w-full object-cover" />
+                <img src={g.image || `/images/guides/${g.slug}.svg`} alt={g.imageAlt || g.title} width={1200} height={675} loading={i < 2 ? 'eager' : 'lazy'} className="aspect-[16/9] w-full object-cover" />
               </Link>
               <div className="p-5">
                 <p className="text-[11px] font-bold uppercase tracking-widest text-slate-400">{g.dateLabel} · Hindi guide</p>

@@ -67,11 +67,11 @@ const sortedGuides: GuideCard[] = [...guides]
   .map((g) => ({
     slug: g.slug,
     title: g.title,
-    desc: g.meta_description,
+    desc: g.meta_description.slice(0, 90),
     date: g.published_at,
     dateLabel: fmtDate(g.published_at),
     cat: categorize(g.slug, g.title),
-    image: g.image,
+    image: g.image === `/images/guides/${g.slug}.svg` ? undefined : g.image,
     imageAlt: g.image_alt,
   }));
 
