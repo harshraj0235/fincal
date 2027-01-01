@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="PM Awas पहली किस्त ₹40,000 जनवरी में किसे मिलेगी?">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#65a30d"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1120" cy="40" r="220" fill="#ffffff" opacity="0.10"/>
+<path d="M850 420 L990 300 L1130 420" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+<rect x="900" y="420" width="180" height="130" fill="#ffffff" opacity="0.92"/>
+<rect x="965" y="470" width="50" height="80" fill="#14532d"/>
+<text x="64" y="86" font-family="sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MoneyCal.in</text>
+<text x="64" y="300" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="60" font-weight="900" fill="#ffffff">PM Awas पहली किस्त ₹40,000</text>
+<text x="64" y="392" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="58" font-weight="900" fill="#fef08a">जनवरी में किसे मिलेगी?</text>
+<text x="64" y="472" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="31" font-weight="600" fill="#ffffff">कुल सहायता ₹1.20 लाख · DBT से</text>
+<rect x="64" y="540" width="520" height="64" rx="32" fill="#ffffff"/>
+<text x="92" y="582" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="28" font-weight="800" fill="#111827">पूरा हिसाब MoneyCal पर पढ़ें →</text>
+</svg>

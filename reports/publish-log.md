@@ -246,3 +246,10 @@
 | 2027-01-01T08:15:00.000Z | /guides/rtgs-ya-neft-2-lakh-charge-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2027-01-01T08:15:00.000Z | /guides/mudra-loan-20-lakh-dukaan-category-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2027-01-01T08:15:00.000Z | /guides/gst-registration-kab-zaroori-40-lakh-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T09:45:00.000Z | /guides/delhi-sona-260-gira-124100-1-january-dopahar-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T09:45:00.000Z | /guides/chandi-150-lakh-paar-100-gram-kitne-ki-1-january-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T09:45:00.000Z | /guides/pension-dr-68-percent-har-mahine-kitna-badhega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T09:45:00.000Z | /guides/8th-pay-hra-50-percent-mang-aaj-ka-niyam-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T09:45:00.000Z | /guides/pm-awas-gramin-pehli-kist-40000-january-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T09:45:00.000Z | /guides/sbi-fd-777-din-675-percent-2-lakh-kitna-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T09:45:00.000Z | /guides/udyam-registration-free-dukaan-category-hindi-guide/ | Harsh Raj | editor-approval | pass |
