@@ -10,6 +10,13 @@ import {
   daAmount,
   inr,
 } from '@/lib/daInfo';
+import {
+  PM_KISAN_INSTALMENT_AMOUNT,
+  PM_KISAN_LAST_INSTALMENT,
+  PM_KISAN_NEXT_INSTALMENT,
+  pmKisanInr,
+  pmKisanNextInstalmentLine,
+} from '@/lib/pmKisanInfo';
 
 export interface MiniJob {
   slug: string;
@@ -27,6 +34,17 @@ interface Profile {
 }
 
 const STORAGE_KEY = 'mera-moneycal-profile-v1';
+const ALERTS_KEY = 'mera-moneycal-alerts-v1';
+
+type AlertKey = 'sona' | 'da' | 'pmKisan' | 'naukri';
+type AlertPrefs = Record<AlertKey, boolean>;
+const EMPTY_ALERTS: AlertPrefs = { sona: false, da: false, pmKisan: false, naukri: false };
+const ALERT_OPTIONS: { key: AlertKey; title: string; detail: string }[] = [
+  { key: 'sona', title: 'Sona-Chandi Bhav', detail: 'Aapke shahar ke gold rate me bada badlav' },
+  { key: 'da', title: 'DA Badhotri', detail: 'Sarkari karmchariyon ke DA order ki khabar' },
+  { key: 'pmKisan', title: 'PM Kisan Kist', detail: 'Nayi kist ki aadhikarik tarikh / release ki khabar' },
+  { key: 'naukri', title: 'Sarkari Naukri', detail: 'Aapki ruchi ki nayi bharti' },
+];
 
 const CITIES: { name: string; slug: string }[] = [
   ['Delhi', 'gold-rate-delhi-today'], ['Mumbai', 'gold-rate-mumbai-today'],
@@ -49,11 +67,16 @@ export default function MeraMoneyCalClient({ jobs }: { jobs: MiniJob[] }) {
   const [profile, setProfile] = useState<Profile>(EMPTY);
   const [loaded, setLoaded] = useState(false);
   const [savedTick, setSavedTick] = useState(false);
+  const [alerts, setAlerts] = useState<AlertPrefs>(EMPTY_ALERTS);
+  const [pushPrep, setPushPrep] = useState<'idle' | 'checking' | 'ready' | 'unsupported' | 'error'>('idle');
+  const [pushNote, setPushNote] = useState('');
 
   useEffect(() => {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) setProfile({ ...EMPTY, ...JSON.parse(raw) });
+      const rawAlerts = localStorage.getItem(ALERTS_KEY);
+      if (rawAlerts) setAlerts({ ...EMPTY_ALERTS, ...JSON.parse(rawAlerts) });
     } catch { /* private mode etc. — page still works without saving */ }
     setLoaded(true);
   }, []);
@@ -68,6 +91,46 @@ export default function MeraMoneyCalClient({ jobs }: { jobs: MiniJob[] }) {
       } catch { /* ignore */ }
       return next;
     });
+  };
+
+  const toggleAlert = (key: AlertKey) => {
+    setAlerts((prev) => {
+      const next = { ...prev, [key]: !prev[key] };
+      try { localStorage.setItem(ALERTS_KEY, JSON.stringify(next)); } catch { /* ignore */ }
+      return next;
+    });
+  };
+
+  // Web-push PREP only: registers the service worker (guarded) so a future
+  // push launch needs no new plumbing. Deliberately does NOT ask for
+  // notification permission and does NOT subscribe — there is no push
+  // server yet, so promising alerts today would be a jhootha vaada.
+  const preparePush = async () => {
+    setPushPrep('checking');
+    setPushNote('');
+    try {
+      if (
+        typeof window === 'undefined' ||
+        !('serviceWorker' in navigator) ||
+        !('PushManager' in window) ||
+        !window.isSecureContext
+      ) {
+        setPushPrep('unsupported');
+        setPushNote('Is browser me push notification ki suvidha nahi hai. Aapki alert pasand phir bhi save rahegi.');
+        return;
+      }
+      await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+      const permission = 'Notification' in window ? Notification.permission : 'unsupported';
+      setPushPrep('ready');
+      setPushNote(
+        permission === 'denied'
+          ? 'Taiyaari ho gayi, lekin is browser me notification band (blocked) hai. Push chalu hone par browser setting se allow karna hoga.'
+          : 'Taiyaari ho gayi — service worker register ho gaya. Push abhi chalu nahi hai, isliye abhi koi notification nahi aayega; chalu hote hi aapki save pasand kaam aayegi.',
+      );
+    } catch {
+      setPushPrep('error');
+      setPushNote('Taiyaari nahi ho payi — koi baat nahi, aapki alert pasand save hai aur page normal chalega.');
+    }
   };
 
   const basic = parseInt(profile.basicPay.replace(/[^0-9]/g, ''), 10) || 0;
@@ -220,6 +283,32 @@ export default function MeraMoneyCalClient({ jobs }: { jobs: MiniJob[] }) {
         </div>
       </section>
 
+      {/* ── PM Kisan (master data: pmKisanInfo) ── */}
+      <section className="mt-6 rounded-3xl border border-emerald-200 bg-emerald-50 p-5 shadow-sm sm:p-7" aria-label="PM Kisan kist jaankari">
+        <p className="text-xs font-black uppercase tracking-widest text-emerald-700">PM Kisan Samman Nidhi</p>
+        <h2 className="mt-1 text-xl font-black text-slate-950">
+          {PM_KISAN_LAST_INSTALMENT.labelHi} jaari ({PM_KISAN_LAST_INSTALMENT.releasedOn}) ·{' '}
+          {PM_KISAN_NEXT_INSTALMENT.labelHi} ki tarikh abhi ghoshit nahi
+        </h2>
+        <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
+          Har kist {pmKisanInr(PM_KISAN_INSTALMENT_AMOUNT)} ki hoti hai. {pmKisanNextInstalmentLine()}{' '}
+          eKYC anivarya hai — bina eKYC kist ruk sakti hai.
+        </p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Link href="/pm-kisan-status/" className="rounded-full bg-emerald-600 px-4 py-2 text-sm font-black text-white transition hover:bg-emerald-700">
+            PM Kisan Status / eKYC Madad →
+          </Link>
+          <button
+            type="button"
+            onClick={() => toggleAlert('pmKisan')}
+            aria-pressed={alerts.pmKisan}
+            className="rounded-full border border-emerald-300 bg-white px-4 py-2 text-sm font-black text-emerald-800 transition hover:bg-emerald-100"
+          >
+            {alerts.pmKisan ? '✓ PM Kisan alert pasand save hai' : 'PM Kisan alert pasand save karein'}
+          </button>
+        </div>
+      </section>
+
       {/* ── Jobs for you ── */}
       <section className="mt-6 rounded-3xl border border-blue-100 bg-white p-5 shadow-sm sm:p-7" aria-label="Aapke liye sarkari bharti">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -240,13 +329,63 @@ export default function MeraMoneyCalClient({ jobs }: { jobs: MiniJob[] }) {
         </ul>
       </section>
 
+      {/* ── Alerts v2: pasand save, push abhi nahi ── */}
+      <section className="mt-6 rounded-3xl border border-blue-100 bg-white p-5 shadow-sm sm:p-7" aria-label="Alert pasand">
+        <h2 className="text-xl font-black text-slate-950">मेरे अलर्ट — पसंद चुनें</h2>
+        <p className="mt-1 text-sm leading-relaxed text-slate-600">
+          Jo khabar aapke kaam ki hai, use on kar dein. Ye pasand sirf aapke browser me save hoti hai.
+          <strong className="text-slate-800"> Sach ye hai: push notification abhi chalu nahi hai</strong> —
+          isliye abhi phone par koi alert nahi aayega. Push chalu hote hi yahi save pasand kaam aayegi,
+          dobara chunna nahi padega.
+        </p>
+        <ul className="mt-4 divide-y divide-slate-100">
+          {ALERT_OPTIONS.map((opt) => (
+            <li key={opt.key} className="flex items-center justify-between gap-4 py-3">
+              <div>
+                <p className="font-bold text-slate-900">{opt.title}</p>
+                <p className="text-sm text-slate-500">{opt.detail}</p>
+              </div>
+              <button
+                type="button"
+                role="switch"
+                aria-checked={alerts[opt.key]}
+                aria-label={`${opt.title} alert`}
+                onClick={() => toggleAlert(opt.key)}
+                className={`relative h-7 w-12 shrink-0 rounded-full transition ${alerts[opt.key] ? 'bg-blue-600' : 'bg-slate-300'}`}
+              >
+                <span
+                  className={`absolute top-0.5 h-6 w-6 rounded-full bg-white shadow transition-all ${alerts[opt.key] ? 'left-[22px]' : 'left-0.5'}`}
+                />
+              </button>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            onClick={preparePush}
+            disabled={pushPrep === 'checking'}
+            className="rounded-full border border-blue-200 bg-white px-4 py-2 text-sm font-black text-blue-800 transition hover:bg-blue-50 disabled:opacity-60"
+          >
+            {pushPrep === 'checking' ? 'Jaanch ho rahi hai…' : 'Push ki taiyaari check karein'}
+          </button>
+          <p className="text-xs leading-relaxed text-slate-500" aria-live="polite">
+            {pushNote || 'Ye button sirf browser ki taiyaari jaanchta hai — permission nahi mangta, subscribe nahi karta.'}
+          </p>
+        </div>
+      </section>
+
       <div className="mt-6 flex flex-wrap items-center gap-3">
         <button
           type="button"
           className="rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-bold text-slate-700 transition hover:bg-slate-50"
           onClick={() => {
-            try { localStorage.removeItem(STORAGE_KEY); } catch { /* ignore */ }
+            try {
+              localStorage.removeItem(STORAGE_KEY);
+              localStorage.removeItem(ALERTS_KEY);
+            } catch { /* ignore */ }
             setProfile(EMPTY);
+            setAlerts(EMPTY_ALERTS);
           }}
         >
           Meri jaankari mita dein

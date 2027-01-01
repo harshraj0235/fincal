@@ -1,1 +1,58 @@
-{"name": "MoneyCal.in — Paisa + Naukri", "short_name": "MoneyCal", "description": "Free finance calculators, Hindi finance khabar, sarkari jobs, yojana aur roz ke rates — India ke liye, bina login.", "start_url": "/", "display": "standalone", "background_color": "#0b2a5b", "theme_color": "#0b2a5b", "icons": [{"src": "/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}, {"src": "/apple-icon", "sizes": "180x180", "type": "image/png", "purpose": "any"}]}
+{
+  "name": "MoneyCal.in — Paisa + Naukri",
+  "short_name": "MoneyCal",
+  "description": "Free finance calculators, Hindi finance khabar, sarkari jobs, yojana aur roz ke rates — India ke liye, bina login.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b2a5b",
+  "theme_color": "#0b2a5b",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-icon",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "/",
+  "scope": "/",
+  "lang": "hi",
+  "dir": "ltr",
+  "categories": [
+    "finance",
+    "news",
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "Mera MoneyCal",
+      "short_name": "Mera MoneyCal",
+      "description": "Aapka DA, sona bhav, PM Kisan aur alert pasand",
+      "url": "/mera-moneycal/"
+    },
+    {
+      "name": "PM Kisan Status",
+      "short_name": "PM Kisan",
+      "description": "Kist status, eKYC aur Farmer ID madad",
+      "url": "/pm-kisan-status/"
+    },
+    {
+      "name": "Gold Rate Today",
+      "short_name": "Sona Bhav",
+      "description": "Aaj ka sone ka bhav",
+      "url": "/gold-rate/"
+    },
+    {
+      "name": "Sarkari Jobs",
+      "short_name": "Naukri",
+      "description": "Taaza sarkari bharti",
+      "url": "/jobs/"
+    }
+  ]
+}

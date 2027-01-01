@@ -5,9 +5,9 @@ import MeraMoneyCalClient, { type MiniJob } from './MeraMoneyCalClient';
 import { jobs } from '@/data/jobs';
 
 export const metadata: Metadata = {
-  title: 'Mera MoneyCal — Aapka DA, Sone ka Bhav aur Sarkari Bharti, Ek Page Par',
+  title: 'Mera MoneyCal — DA, Sona Bhav, PM Kisan aur Sarkari Bharti, Ek Page Par',
   description:
-    'Basic pay aur shahar save karein (bina login) — aapka DA hisaab, agle DA badhotri ka arrear anumaan, aapke shahar ka gold rate aur aapke liye taaza sarkari bharti, sab ek page par. Jaankari sirf aapke browser me rehti hai.',
+    'Basic pay aur shahar save karein (bina login) — aapka DA hisaab, shahar ka gold rate, PM Kisan kist ki sthiti, taaza sarkari bharti aur alert pasand (sona/DA/PM Kisan/naukri), sab ek page par. Jaankari sirf aapke browser me rehti hai.',
   keywords:
     'mera moneycal, DA calculator basic pay, dearness allowance 63 percent, sarkari karmchari salary, gold rate my city, sarkari bharti alert, मेरा मनीकैल',
   alternates: { canonical: 'https://moneycal.in/mera-moneycal/' },
@@ -40,7 +40,7 @@ export default function MeraMoneyCalPage() {
             मेरा MoneyCal
           </h1>
           <p className="mx-auto mt-3 max-w-2xl text-[15px] leading-relaxed text-slate-600 sm:text-lg">
-            Aapka DA hisaab, aapke shahar ka sone ka bhav, aur aapke liye sarkari bharti —
+            Aapka DA hisaab, shahar ka sone ka bhav, PM Kisan kist ki sthiti aur sarkari bharti —
             ek hi page par, har baar taiyaar. Jaise bank app me aapka balance, waise yahan aapka paisa.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2 text-sm font-bold">

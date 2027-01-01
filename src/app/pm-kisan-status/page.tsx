@@ -1,6 +1,19 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import {
+  PM_KISAN_ANNUAL_AMOUNT,
+  PM_KISAN_CHECKED_AS_OF_HI,
+  PM_KISAN_EKYC,
+  PM_KISAN_INSTALMENT_AMOUNT,
+  PM_KISAN_INSTALMENTS_PER_YEAR,
+  PM_KISAN_LAST_INSTALMENT,
+  PM_KISAN_NEXT_INSTALMENT,
+  PM_KISAN_OFFICIAL_URL,
+  pmKisanInr,
+  pmKisanLastInstalmentLine,
+  pmKisanNextInstalmentLine,
+} from '@/lib/pmKisanInfo';
 
 export const metadata: Metadata = {
   title: 'PM Kisan Status Hub — Kist, eKYC, Farmer ID, Sab Madad Ek Jagah',
@@ -74,11 +87,19 @@ const PROBLEMS = [
 const FAQ = [
   {
     q: 'PM Kisan me saal bhar me kitna paisa milta hai?',
-    a: 'PM Kisan Samman Nidhi me patra kisan parivaar ko saal me ₹6,000 milte hain — ₹2,000 ki teen kist me, seedha bank khate me (DBT).',
+    a: `PM Kisan Samman Nidhi me patra kisan parivaar ko saal me ${pmKisanInr(PM_KISAN_ANNUAL_AMOUNT)} milte hain — ${pmKisanInr(PM_KISAN_INSTALMENT_AMOUNT)} ki ${PM_KISAN_INSTALMENTS_PER_YEAR} kist me, seedha bank khate me (DBT).`,
   },
   {
-    q: '25vi kist kab aayegi?',
-    a: '29 December 2026 tak 25vi kist ki aadhikarik tarikh ghoshit nahi hui hai. Tarikh aate hi is page aur humari guide me update kar diya jayega. Kisi afwah wali tarikh par bharosa na karein.',
+    q: `${PM_KISAN_NEXT_INSTALMENT.labelHi} kab aayegi?`,
+    a: pmKisanNextInstalmentLine(),
+  },
+  {
+    q: `${PM_KISAN_LAST_INSTALMENT.labelHi} aa gayi kya?`,
+    a: `${pmKisanLastInstalmentLine()} Agar aapke khate me nahi aayi to status check karke wajah dekhein — aam taur par eKYC, bank-Aadhaar link ya land seeding me rukawat hoti hai.`,
+  },
+  {
+    q: 'eKYC zaroori hai kya?',
+    a: 'Haan, eKYC sabhi labharthiyon ke liye anivarya hai — bina eKYC kist ruk sakti hai. pmkisan.gov.in par Aadhaar OTP se, ya CSC par biometric se karwayein.',
   },
   {
     q: 'Status check ke liye kya-kya chahiye?',
@@ -116,25 +137,34 @@ export default function PmKisanStatusPage() {
           </p>
           <div className="mx-auto mt-6 grid max-w-2xl grid-cols-3 gap-3 text-center">
             <div className="rounded-2xl border border-emerald-100 bg-emerald-50 p-4">
-              <p className="text-2xl font-black text-emerald-700">₹6,000</p>
+              <p className="text-2xl font-black text-emerald-700">{pmKisanInr(PM_KISAN_ANNUAL_AMOUNT)}</p>
               <p className="mt-1 text-xs font-bold text-slate-600">Saal bhar kul</p>
             </div>
             <div className="rounded-2xl border border-emerald-100 bg-emerald-50 p-4">
-              <p className="text-2xl font-black text-emerald-700">₹2,000</p>
+              <p className="text-2xl font-black text-emerald-700">{pmKisanInr(PM_KISAN_INSTALMENT_AMOUNT)}</p>
               <p className="mt-1 text-xs font-bold text-slate-600">Har kist</p>
             </div>
             <div className="rounded-2xl border border-emerald-100 bg-emerald-50 p-4">
-              <p className="text-2xl font-black text-emerald-700">3 Kist</p>
+              <p className="text-2xl font-black text-emerald-700">{PM_KISAN_INSTALMENTS_PER_YEAR} Kist</p>
               <p className="mt-1 text-xs font-bold text-slate-600">Har saal, DBT se</p>
             </div>
           </div>
-          <p className="mx-auto mt-5 max-w-2xl rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-slate-700">
-            <strong>25vi kist ki tarikh:</strong> 29 December 2026 tak sarkar ne aadhikarik tarikh
-            ghoshit nahi ki hai. Tarikh aate hi yahi page update hoga — afwah par dhyaan na dein.
-          </p>
+          <div className="mx-auto mt-5 max-w-2xl space-y-3 text-left">
+            <p className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm leading-relaxed text-slate-700">
+              <strong>✓ {PM_KISAN_LAST_INSTALMENT.labelHi} jaari ho chuki hai:</strong>{' '}
+              {pmKisanLastInstalmentLine()}
+            </p>
+            <p className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-slate-700">
+              <strong>{PM_KISAN_NEXT_INSTALMENT.labelHi} ki tarikh:</strong>{' '}
+              {pmKisanNextInstalmentLine()}
+            </p>
+            <p className="text-center text-xs text-slate-500">
+              Jaankari {PM_KISAN_CHECKED_AS_OF_HI} tak pmkisan.gov.in / PIB reporting se jaanchi gayi.
+            </p>
+          </div>
           <div className="mt-5 flex flex-wrap justify-center gap-2 text-sm font-bold">
             <a
-              href="https://pmkisan.gov.in/"
+              href={PM_KISAN_OFFICIAL_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full bg-emerald-600 px-4 py-2 text-white transition hover:bg-emerald-700"
@@ -166,6 +196,32 @@ export default function PmKisanStatusPage() {
               </article>
             ))}
           </div>
+        </section>
+
+        {/* ── eKYC checklist (master data: pmKisanInfo) ── */}
+        <section className="mt-8 rounded-3xl border border-emerald-100 bg-white p-5 shadow-sm sm:p-7" aria-label="eKYC aur zaroori jaanch">
+          <h2 className="text-xl font-black text-slate-950 sm:text-2xl">
+            eKYC Anivarya Hai — {PM_KISAN_NEXT_INSTALMENT.labelHi} Se Pehle Jaanch Lein
+          </h2>
+          <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
+            Bina eKYC ke kist ruk sakti hai. Do tareeke hain:
+          </p>
+          <div className="mt-4 grid gap-4 sm:grid-cols-2">
+            {PM_KISAN_EKYC.methods.map((m) => (
+              <div key={m.name} className="rounded-2xl bg-emerald-50 p-4">
+                <h3 className="font-black text-emerald-900">{m.name}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-slate-700">{m.detail}</p>
+              </div>
+            ))}
+          </div>
+          <ul className="mt-4 space-y-1.5 text-[15px] leading-relaxed text-slate-700">
+            {PM_KISAN_EKYC.alsoRequired.map((item) => (
+              <li key={item}>✓ {item}</li>
+            ))}
+          </ul>
+          <Link href="/mera-moneycal/" className="mt-4 inline-block text-sm font-black text-blue-700 hover:underline">
+            Mera MoneyCal par PM Kisan alert pasand save karein →
+          </Link>
         </section>
 
         {/* ── Problems ── */}
