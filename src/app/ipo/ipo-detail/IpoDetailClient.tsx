@@ -28,7 +28,7 @@ const IpoDetail: React.FC<{ ipo: IpoDetails | null; related: RelatedIpo[] }> = (
 
     const isPremium = ipo.expectedGmp > 0;
     const gmpStatus = isPremium ? "पॉजिटिव (Positive)" : "नेगेटिव या फ्लैट (Negative/Flat)";
-    const recommendation = ipo.expectedGmpPercentage >= 15 ? "मजबूत लिस्टिंग गेन की संभावना (Strong Listing Gains Expected)" : "सावधानी से निवेश करें (Invest Cautiously)";
+    const recommendation = "GMP sirf unofficial sanket hai — RHP padhkar khud faisla lein, ye salah nahi hai";
 
     return (
         <>
@@ -64,7 +64,7 @@ const IpoDetail: React.FC<{ ipo: IpoDetails | null; related: RelatedIpo[] }> = (
                         </div>
 
                         <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 leading-tight mb-3" itemProp="headline">
-                            {ipo.name} IPO — GMP, Review, Allotment and Analysis in Hindi
+                            {ipo.name} IPO Hindi me: GMP, dates, allotment
                         </h1>
                         <p className="text-lg text-slate-500 mb-8 leading-relaxed max-w-3xl" itemProp="description">
                             {ipo.name} IPO ({ipo.type}) की पूरी जानकारी हिंदी में — Live Grey Market Premium (GMP), Subscription Status, Price Band, Lot Size, Allotment Date, Financial Analysis और Expert Review सब एक जगह।
@@ -106,7 +106,7 @@ const IpoDetail: React.FC<{ ipo: IpoDetails | null; related: RelatedIpo[] }> = (
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
                     <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-slate-100">
                         <FallbackImage
-                            src={ipo.featuredImage || '/images/ipo-banner-default.png'}
+                            src={ipo.featuredImage && !ipo.featuredImage.startsWith('http') ? ipo.featuredImage : `/ipo/${ipo.slug}/opengraph-image`}
                             alt={`${ipo.name} IPO Analysis and Details`}
                             className="w-full h-full object-cover"
                             fallback="/images/ipo-banner-default.png"
