@@ -46,9 +46,14 @@ function cleanCategory(name: string) {
   return name.replace(/ Calculators?$/, '').replace(' & ', ' / ');
 }
 
+const PAGE = 24;
+
 export default function CalculatorsHubClient() {
   const [search, setSearch] = useState('');
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
+  // Truncated cards (guides/jobs pattern): render 24, "aur dikhao" adds 24,
+  // so hub HTML stays <200KB instead of SSR-ing every calculator card.
+  const [shown, setShown] = useState(PAGE);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const allCalculators = useMemo(() => {
@@ -101,10 +106,16 @@ export default function CalculatorsHubClient() {
 
   const grouped = useMemo(() => {
     if (search.trim() || activeCategory) return null;
+    let remaining = shown;
     return calculatorCategories
-      .map((cat) => ({ cat, items: results.filter((c) => c.categoryId === cat.id) }))
+      .map((cat) => {
+        const all = results.filter((c) => c.categoryId === cat.id);
+        const items = all.slice(0, Math.max(0, remaining));
+        remaining -= items.length;
+        return { cat, items, total: all.length };
+      })
       .filter((g) => g.items.length > 0);
-  }, [results, search, activeCategory]);
+  }, [results, search, activeCategory, shown]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -159,14 +170,14 @@ export default function CalculatorsHubClient() {
               ref={inputRef}
               type="search"
               value={search}
-              onChange={(e) => setSearch(e.target.value)}
+              onChange={(e) => { setSearch(e.target.value); setShown(PAGE); }}
               placeholder="Search karein… jaise EMI, SIP, income tax"
               aria-label="Calculator search karein"
               className="w-full rounded-2xl border-2 border-slate-200 bg-white py-4 pl-12 pr-12 text-base text-slate-900 shadow-[0_10px_30px_-15px_rgba(15,23,42,0.35)] placeholder:text-slate-400 focus:border-blue-600 focus:outline-none"
             />
             {search ? (
               <button
-                onClick={() => setSearch('')}
+                onClick={() => { setSearch(''); setShown(PAGE); }}
                 aria-label="Search saaf karein"
                 className="absolute right-3 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-700"
               >
@@ -182,7 +193,7 @@ export default function CalculatorsHubClient() {
             {quickSearches.map((q) => (
               <button
                 key={q}
-                onClick={() => setSearch(q)}
+                onClick={() => { setSearch(q); setShown(PAGE); }}
                 className={`rounded-full border px-3 py-1 text-[13px] font-medium transition ${
                   search.toLowerCase() === q.toLowerCase()
                     ? 'border-blue-600 bg-blue-600 text-white'
@@ -225,7 +236,7 @@ export default function CalculatorsHubClient() {
             <h2 className="text-sm font-bold uppercase tracking-wide text-slate-500">Category chunein</h2>
             <nav aria-label="Calculator categories" className="mt-3 flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0">
               <button
-                onClick={() => setActiveCategory(null)}
+                onClick={() => { setActiveCategory(null); setShown(PAGE); }}
                 className={`flex shrink-0 items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-sm font-medium transition ${
                   !activeCategory ? 'bg-blue-700 text-white' : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:ring-blue-300 lg:bg-transparent lg:ring-0 lg:hover:bg-blue-50'
                 }`}
@@ -240,7 +251,7 @@ export default function CalculatorsHubClient() {
                 return (
                   <button
                     key={cat.id}
-                    onClick={() => setActiveCategory(active ? null : cat.id)}
+                    onClick={() => { setActiveCategory(active ? null : cat.id); setShown(PAGE); }}
                     className={`flex shrink-0 items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-sm font-medium transition ${
                       active ? 'bg-blue-700 text-white' : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:ring-blue-300 lg:bg-transparent lg:ring-0 lg:hover:bg-blue-50'
                     }`}
@@ -264,7 +275,7 @@ export default function CalculatorsHubClient() {
                 {results.length === 1 ? 'calculator mila' : 'calculators mile'}
                 {search.trim() && <> “<strong className="text-slate-900">{search.trim()}</strong>” ke liye</>}
                 {' · '}
-                <button onClick={() => { setSearch(''); setActiveCategory(null); }} className="font-medium text-blue-700 hover:underline">
+                <button onClick={() => { setSearch(''); setActiveCategory(null); setShown(PAGE); }} className="font-medium text-blue-700 hover:underline">
                   Sab dikhayein
                 </button>
               </p>
@@ -278,26 +289,38 @@ export default function CalculatorsHubClient() {
                   Chhota shabd try karein — jaise “EMI”, “SIP” ya “tax”. Ya category se chunein.
                 </p>
                 <button
-                  onClick={() => { setSearch(''); setActiveCategory(null); }}
+                  onClick={() => { setSearch(''); setActiveCategory(null); setShown(PAGE); }}
                   className="mt-5 rounded-xl bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-800"
                 >
                   Sab calculators dikhayein
                 </button>
               </div>
             ) : grouped ? (
-              grouped.map(({ cat, items }) => (
+              grouped.map(({ cat, items, total }) => (
                 <section key={cat.id} className="mb-10" aria-label={cat.name}>
                   <div className="mb-3 flex items-baseline justify-between gap-3">
                     <h2 className="text-lg font-bold text-slate-950">{cleanCategory(cat.name)}</h2>
-                    <button onClick={() => setActiveCategory(cat.id)} className="shrink-0 text-[13px] font-medium text-blue-700 hover:underline">
-                      Sirf ye {items.length} dikhayein
+                    <button onClick={() => { setActiveCategory(cat.id); setShown(PAGE); }} className="shrink-0 text-[13px] font-medium text-blue-700 hover:underline">
+                      Sirf ye {total} dikhayein
                     </button>
                   </div>
                   <div className="grid gap-2.5 sm:grid-cols-2">{items.map(card)}</div>
                 </section>
               ))
             ) : (
-              <div className="grid gap-2.5 sm:grid-cols-2">{results.map(card)}</div>
+              <div className="grid gap-2.5 sm:grid-cols-2">{results.slice(0, shown).map(card)}</div>
+            )}
+
+            {shown < results.length && (
+              <div className="mt-8 text-center">
+                <button
+                  type="button"
+                  onClick={() => setShown((n) => n + PAGE)}
+                  className="rounded-full bg-blue-600 px-6 py-2.5 text-sm font-bold text-white transition hover:bg-blue-700"
+                >
+                  और calculators दिखाओ ({results.length - shown} बचे)
+                </button>
+              </div>
             )}
 
             <p className="mt-12 rounded-2xl bg-white p-5 text-sm leading-relaxed text-slate-600 ring-1 ring-slate-200">

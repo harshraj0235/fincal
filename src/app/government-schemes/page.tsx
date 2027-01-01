@@ -69,11 +69,12 @@ export default function Page() {
       {groups.map(({ c, items }: any) => (
         <div key={c.id} className="mb-6">
           <h3 className="inline-block rounded-full bg-blue-50 px-4 py-1.5 text-sm font-black uppercase tracking-wide text-blue-800 mb-3">{c.name} · {items.length}</h3>
-          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1 text-sm">
-            {items.map((s: any) => (
-              <li key={s.slug}><Link href={`/government-schemes/${s.slug}/`} className="block rounded-xl px-3 py-2 font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700">{s.title}</Link></li>
+          {/* Lean link list (no per-item card markup) keeps hub HTML <200KB as schemes grow. */}
+          <p className="text-sm leading-7">
+            {items.map((s: any, i: number) => (
+              <React.Fragment key={s.slug}>{i > 0 ? ' · ' : ''}<Link href={`/government-schemes/${s.slug}/`} className="font-semibold text-slate-700 hover:text-blue-700">{s.title}</Link></React.Fragment>
             ))}
-          </ul>
+          </p>
         </div>
       ))}
     </section>

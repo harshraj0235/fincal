@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { governmentSchemes, schemeCategories } from '@/data/governmentSchemesData';
+import SchemesList, { type SchemeCard } from './SchemesList';
 
 export const metadata: Metadata = {
   title: 'Sarkari Yojana 2027 — Govt Schemes, Eligibility, Apply Kaise Karein',
@@ -37,13 +38,34 @@ const QUESTIONS = [
   'Student scholarship kaise milegi',
 ];
 
+// Filter-chip bucket from the scheme's stored category (26 raw values -> 7 chips).
+function bucket(category: string): string {
+  const c = category.toLowerCase();
+  if (/kisan|agriculture|livestock|fisheries/.test(c)) return 'kisan';
+  if (/women|girl|maternity/.test(c)) return 'mahila';
+  if (/education|youth|employment|skills/.test(c)) return 'shiksha';
+  if (/business|msme|loan/.test(c)) return 'vyapaar';
+  if (/health|housing|urban|rural/.test(c)) return 'sehat';
+  if (/pension|senior|savings|financial/.test(c)) return 'pension';
+  return 'anya';
+}
+
 export default function SchemesPage() {
   const all = governmentSchemes as Array<{
-    slug: string; title: string; titleHindi?: string; excerpt?: string; excerptHindi?: string;
-    category?: string; categoryHindi?: string; status?: string; benefits?: string[];
+    id?: string; slug: string; title: string; titleHindi?: string; excerpt?: string; excerptHindi?: string;
+    category?: string; categoryHindi?: string; status?: string; benefits?: string[]; lastUpdated?: string;
   }>;
-  const active = all.filter((s) => s.slug && s.status !== 'past');
-  const schemes = active.slice(0, 60);
+  // Latest first, lean tuples only: the client renders 24 cards + "aur dikhao",
+  // so hub HTML stays <200KB however many schemes are added (guides/jobs pattern).
+  const schemes: SchemeCard[] = all
+    .filter((s) => s.slug && s.status !== 'past')
+    .sort((a, b) => (b.lastUpdated || '').localeCompare(a.lastUpdated || '') || (Number(b.id) || 0) - (Number(a.id) || 0))
+    .map((s) => [
+      s.slug,
+      (s.titleHindi || s.title).slice(0, 80),
+      (s.excerptHindi || s.excerpt || '').slice(0, 45),
+      bucket(s.category || ''),
+    ]);
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -97,22 +119,12 @@ export default function SchemesPage() {
       </section>
 
       <div className="mx-auto max-w-6xl px-4 py-10">
-        {/* Category chips */}
-        <h2 className="text-xl font-black text-slate-950">Category chuno, yojana pao</h2>
-        <div className="mt-4 flex flex-wrap gap-2">
-          {schemeCategories.map((c) => (
-            <Link
-              key={c.id}
-              href={`/government-schemes/?category=${encodeURIComponent(c.name)}`}
-              className="rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:border-blue-600 hover:bg-blue-600 hover:text-white"
-            >
-              {c.nameHindi}
-            </Link>
-          ))}
-        </div>
+        {/* Latest-first list: filter chips + search, 24 cards + aur dikhao */}
+        <h2 className="text-2xl font-black text-slate-950">Sabse nayi yojanaen — category chuno ya search karo</h2>
+        <SchemesList items={schemes} />
 
         {/* Long-tail questions */}
-        <h2 className="mt-10 text-xl font-black text-slate-950">Log ye bhi poochte hain</h2>
+        <h2 className="mt-12 text-xl font-black text-slate-950">Log ye bhi poochte hain</h2>
         <div className="mt-4 flex flex-wrap gap-2">
           {QUESTIONS.map((q) => (
             <Link
@@ -123,44 +135,6 @@ export default function SchemesPage() {
               {q}?
             </Link>
           ))}
-        </div>
-
-        {/* Scheme cards */}
-        <h2 className="mt-12 text-2xl font-black text-slate-950">Sabse zyada dekhi jaane wali yojanaen</h2>
-        <ul className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {schemes.map((s) => (
-            <li key={s.slug} className="group flex flex-col rounded-3xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-lg">
-              <Link href={`/government-schemes/${s.slug}/`} aria-label={s.titleHindi || s.title}><img src={`/images/schemes/${s.slug}.svg`} alt={`${s.titleHindi || s.title} — पात्रता, लाभ, आवेदन`} width={1200} height={675} loading="lazy" className="mb-4 aspect-video w-full rounded-2xl object-cover" /></Link>
-              <div className="flex items-center justify-between gap-2">
-                <span className="rounded-full bg-blue-50 px-3 py-1 text-[11px] font-black uppercase tracking-wide text-blue-700">
-                  {s.categoryHindi || s.category}
-                </span>
-                {s.status === 'active' && (
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-black uppercase tracking-wide text-emerald-700">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" /> Active
-                  </span>
-                )}
-              </div>
-              <Link href={`/government-schemes/${s.slug}/`} className="mt-3 block text-lg font-extrabold leading-snug text-slate-950 group-hover:text-blue-700">
-                {s.titleHindi || s.title}
-              </Link>
-              {(s.excerptHindi || s.excerpt) && (
-                <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600">{s.excerptHindi || s.excerpt}</p>
-              )}
-              {s.benefits?.[0] && (
-                <p className="mt-3 rounded-2xl bg-sky-50 px-3 py-2 text-sm font-semibold text-sky-900">✓ {s.benefits[0]}</p>
-              )}
-              <Link href={`/government-schemes/${s.slug}/`} className="mt-4 inline-flex items-center gap-1 text-sm font-black text-blue-700 hover:gap-2">
-                Eligibility + apply process <span aria-hidden>→</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-
-        <div className="mt-10 text-center">
-          <Link href="/government-schemes/" className="inline-block rounded-full bg-blue-700 px-8 py-3 font-black text-white shadow hover:bg-blue-800">
-            Sabhi {all.length} yojanaen dekho →
-          </Link>
         </div>
 
         {/* Cross links */}

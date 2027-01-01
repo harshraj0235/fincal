@@ -129,7 +129,7 @@ const getStatusStyle = (status: string) => {
   }
 };
 
-const PAGE_SIZE = 15;
+const PAGE_SIZE = 24; // truncated cards per page, guides/jobs/schemes pattern
 
 export const GovernmentSchemes: React.FC = () => {
   const searchParams = useSearchParams();
