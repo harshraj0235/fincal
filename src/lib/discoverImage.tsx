@@ -26,7 +26,6 @@ export function discoverColors(slug: string): [string, string] {
 export async function renderDiscoverImage(slug: string, label: string, headline?: string) {
   const clean = (headline || '').replace(/\|.*$/, '').trim();
   const keyNumber = clean.match(/₹[\d,\.]+\s*(?:लाख|करोड़|हज़ार|हजार)?|\$[\d,\.]+\s*(?:Billion|billion)?|[\d,\.]+%/)?.[0];
-  const shortHeadline = clean.length > 58 ? clean.slice(0, 57).trim() + '…' : clean;
   const [from, to] = discoverColors(slug);
   const symbol = discoverSymbol(slug);
   return new ImageResponse(
@@ -39,7 +38,7 @@ export async function renderDiscoverImage(slug: string, label: string, headline?
           <div style={{ fontSize: 27, fontWeight: 700, background: 'rgba(255,255,255,0.20)', padding: '10px 24px', borderRadius: 999 }}>{label}</div>
         </div>
         <div style={{ position: 'absolute', right: 150, top: 120, width: 380, height: 380, borderRadius: 999, background: '#facc15', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 190, fontWeight: 900, color: '#713f12' }}>{symbol}</div>
-        {shortHeadline ? <div style={{ position: 'absolute', left: 64, top: 190, width: 640, display: 'flex', flexDirection: 'column', gap: 16 }}><div style={{ fontSize: 54, lineHeight: 1.15, fontWeight: 900 }}>{shortHeadline}</div>{keyNumber ? <div style={{ fontSize: 40, fontWeight: 900, color: '#fde68a' }}>{keyNumber}</div> : null}</div> : null}
+        {keyNumber ? <div style={{ position: 'absolute', left: 64, top: 260, display: 'flex', fontSize: 84, fontWeight: 900, color: '#fde68a' }}>{keyNumber}</div> : null}
         <div style={{ position: 'absolute', left: 64, bottom: 64, display: 'flex', alignItems: 'flex-end', gap: 18 }}>
           {[70, 120, 180, 260].map((h) => (
             <div key={h} style={{ width: 72, height: h, borderRadius: 14, background: 'rgba(255,255,255,0.88)', display: 'flex' }} />

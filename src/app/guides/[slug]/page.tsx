@@ -55,6 +55,23 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 const formatDate = (iso: string) =>
   new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
 
+const formatDateTime = (iso: string) =>
+  new Date(iso).toLocaleString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST';
+// Discover card rule: 3-bullet highlights under headline, before image.
+function splitHighlights(body: string, summary: string): { highlights: string[]; rest: string } {
+  const lines = body.split('\n');
+  const bullets: string[] = []; let i = 0;
+  while (i < lines.length && bullets.length < 3) {
+    const t = lines[i].trim();
+    if (!t) { i++; continue; }
+    if (t.startsWith('- ')) { bullets.push(t.slice(2)); i++; continue; }
+    break;
+  }
+  if (bullets.length === 3) return { highlights: bullets, rest: lines.slice(i).join('\n').trimStart() };
+  const sentences = summary.split(/(?<=।|\.)\s+/).filter(Boolean).slice(0, 3);
+  return { highlights: sentences.length ? sentences : [summary], rest: body };
+}
+
 export default async function GuidePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const guide = getGuide(slug);
@@ -102,20 +119,26 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     ],
   };
 
+  const { highlights, rest: bodyRest } = splitHighlights(guide.body_markdown, guide.summary_answer);
   return (
     <article className="mx-auto max-w-3xl px-4 pt-3 pb-10 text-slate-800" lang={guide.language || 'en-IN'}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       {/* Breadcrumb comes from AutoBreadcrumbs in root layout; no duplicate here, keep H1 high for Discover. */}
       <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-4xl">{guide.title}</h1>
       <p className="mt-3 text-sm text-slate-500">
-        प्रकाशित {formatDate(guide.published_at)} · Facts as of {formatDate(guide.as_of)} · Updated {formatDate(guide.updated_at)}
-        {guide.reviewed_by ? <> · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link></> : null}
+        प्रकाशित {formatDateTime(guide.published_at)} · Facts as of {formatDate(guide.as_of)} · Updated {formatDateTime(guide.updated_at)}
+        · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link> (Founder &amp; Editor)
       </p>
+      <section aria-label="मुख्य बातें" className="mt-5 rounded-2xl border border-blue-100 bg-blue-50 p-5">
+        <h2 className="text-sm font-bold uppercase tracking-wide text-blue-800">मुख्य बातें</h2>
+        <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-relaxed text-slate-800">
+          {highlights.map((h) => <li key={h}>{h}</li>)}
+        </ul>
+      </section>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={image} alt={imageAlt} width={1200} height={675} fetchPriority="high" className="mt-6 aspect-[16/9] w-full rounded-2xl object-cover" />
-      <p className="mt-6 rounded-lg border-l-4 border-blue-600 bg-blue-50 p-4 text-base">{guide.summary_answer}</p>
       <div className="guide-body mt-8 space-y-4 leading-relaxed [&_a]:text-blue-700 [&_a]:underline [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_li]:ml-6 [&_ol]:list-decimal [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:bg-slate-100 [&_th]:p-2 [&_ul]:list-disc">
-        <ReactMarkdown remarkPlugins={[remarkGfm]}>{guide.body_markdown}</ReactMarkdown>
+        <ReactMarkdown remarkPlugins={[remarkGfm]}>{bodyRest}</ReactMarkdown>
       </div>
       <section className="mt-12">
         <h2 className="text-2xl font-semibold text-slate-900">आम सवाल</h2>

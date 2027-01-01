@@ -108,8 +108,16 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       <nav className="text-sm text-slate-500"><Link href="/jobs/" className="underline">Sarkari Naukri</Link> / {job.category}</nav>
       <h1 className="mt-3 text-3xl font-black leading-tight text-slate-900">{job.title}</h1>
-      <p className="mt-3 text-sm text-slate-500">प्रकाशित {new Date(job.published_at).toLocaleDateString('hi-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'})} · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link> · स्रोत: {job.organisation} official notification</p>
+      <p className="mt-3 text-sm text-slate-500">प्रकाशित {new Date(job.published_at).toLocaleString('en-IN',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true,timeZone:'Asia/Kolkata'})} IST · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link> (Founder &amp; Editor) · स्रोत: {job.organisation} official notification</p>
       <p className="mt-3 leading-relaxed text-slate-600">{job.meta_description}</p>
+      <section aria-label="मुख्य बातें" className="mt-5 rounded-2xl border border-blue-100 bg-blue-50 p-5">
+        <h2 className="text-sm font-bold uppercase tracking-wide text-blue-800">मुख्य बातें</h2>
+        <ul className="mt-2 list-disc space-y-1.5 pl-5 leading-relaxed text-slate-800">
+          <li>{job.organisation} में कुल {job.total_posts} पदों पर भर्ती है।</li>
+          <li>{job.meta_description}</li>
+          <li>आवेदन official website से करें — नीचे official notification और apply link दिए हैं।</li>
+        </ul>
+      </section>
       {job.image && (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={`https://moneycal.in/jobs/${job.slug}/opengraph-image`} alt={job.image_alt || job.title} width={1200} height={675} className="mt-6 aspect-[16/9] w-full rounded-3xl object-cover" />
