@@ -253,3 +253,10 @@
 | 2027-01-01T09:45:00.000Z | /guides/pm-awas-gramin-pehli-kist-40000-january-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2027-01-01T09:45:00.000Z | /guides/sbi-fd-777-din-675-percent-2-lakh-kitna-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2027-01-01T09:45:00.000Z | /guides/udyam-registration-free-dukaan-category-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T17:20:00.000Z | /guides/delhi-sona-600-badha-128200-1-january-shaam-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T17:20:00.000Z | /guides/delhi-chandi-5000-uchhli-156000-1-january-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T17:20:00.000Z | /guides/da-68-percent-order-march-april-2027-kab-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T17:20:00.000Z | /guides/8th-pay-fitment-3833-vs-183-salary-farak-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T17:20:00.000Z | /guides/pm-kisan-25vi-kist-date-ghoshit-nahi-february-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T17:20:00.000Z | /guides/aadhaar-email-update-free-31-december-2027-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T17:20:00.000Z | /guides/pmegp-subsidy-35-percent-apply-band-kab-khulega-hindi-guide/ | Harsh Raj | editor-approval | pass |
