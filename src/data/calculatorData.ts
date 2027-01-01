@@ -1150,6 +1150,546 @@ const rawCalculatorCategories: CalculatorCategory[] = [
 ];
 
 
+// Tool SEO upgrades 2027-01-01 batch 1: top-10 priority tools (worked example, formula, FAQ).
+const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
+  "income-tax-calculator": {
+    "seoTitle": "Income Tax Calculator FY 2026-27 | Salary Tax Kitna? MoneyCal",
+    "hinglishTitle": "₹15 लाख salary par income tax kitna lagega?",
+    "description": "FY 2026-27 new regime mein ₹15,00,000 salary par tax ₹97,500 banta hai. Apni salary daalkar bina login slab-wise tax aur rebate turant jaanein, bilkul free.",
+    "keywords": [
+      "income tax calculator FY 2026-27",
+      "salary par tax kitna lagega",
+      "new regime tax calculator",
+      "income tax slab 2027",
+      "12 lakh tax free rebate",
+      "standard deduction 75000",
+      "tax calculator hindi"
+    ],
+    "primaryKeyword": "income tax calculator FY 2026-27",
+    "introduction": "सैलरी बढ़ते ही सबसे बड़ा सवाल होता है कि हाथ में असल में कितना आएगा और टैक्स कितना कटेगा। यह कैलकुलेटर बिना लॉगिन के वही हिसाब स्लैब के हिसाब से करके देता है, ताकि आपको अंदाज़े पर नहीं, नंबर पर भरोसा हो। फॉर्मूला सरल है: टैक्सेबल इनकम = ग्रॉस सैलरी घटा स्टैंडर्ड डिडक्शन, फिर हर स्लैब पर उसी स्लैब की दर से टैक्स, उसके बाद रिबेट यदि लागू हो, और आखिर में 4% हेल्थ एंड एजुकेशन सेस। एक उदाहरण लेते हैं। मान्यता है कि आप नई व्यवस्था में हैं, FY 2026-27 के लिए वही स्लैब ढांचा लागू है जो FY 2025-26 में था, और सैलरी के अलावा कोई अन्य आय नहीं है। ग्रॉस सैलरी ₹15,00,000 हो तो ₹75,000 स्टैंडर्ड डिडक्शन के बाद टैक्सेबल इनकम ₹14,25,000 बनती है। स्लैब टैक्स इस प्रकार है: ₹4,00,000 तक शून्य, अगले ₹4,00,000 पर 5% यानी ₹20,000, अगले ₹4,00,000 पर 10% यानी ₹40,000, और बचे ₹2,25,000 पर 15% यानी ₹33,750। कुल स्लैब टैक्स ₹93,750 हुआ, इस पर 4% सेस ₹3,750 जोड़कर कुल टैक्स ₹97,500 बनता है। जेब पर असर यह है कि साल भर में लगभग ₹8,125 महीना टैक्स के रूप में कटेगा। ध्यान दें, यदि टैक्सेबल इनकम ₹12,00,000 तक हो तो धारा 87A रिबेट से टैक्स शून्य हो सकता है, इसलिए अपनी असली सैलरी डालकर ही अंतिम नंबर देखें।",
+    "howToSteps": [
+      {
+        "step": "सैलरी डालें",
+        "description": "साल भर की ग्रॉस सैलरी रुपये में भरें, जैसे ₹15,00,000।"
+      },
+      {
+        "step": "व्यवस्था चुनें",
+        "description": "नई व्यवस्था या पुरानी व्यवस्था चुनें। उदाहरण नई व्यवस्था पर आधारित है।"
+      },
+      {
+        "step": "कटौती भरें",
+        "description": "स्टैंडर्ड डिडक्शन और लागू कटौतियां भरें, नई व्यवस्था में स्टैंडर्ड डिडक्शन ₹75,000 मान्यता है।"
+      },
+      {
+        "step": "टैक्स देखें",
+        "description": "स्लैब के हिसाब से टैक्स, रिबेट, 4% सेस और कुल टैक्स तुरंत दिखेगा, बिना लॉगिन के।"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "₹15,00,000 सैलरी पर नई व्यवस्था में टैक्स कितना लगेगा?",
+        "answer": "ऊपर वाली मान्यता पर टैक्सेबल इनकम ₹14,25,000, स्लैब टैक्स ₹93,750 और 4% सेस ₹3,750 मिलाकर कुल टैक्स ₹97,500 होगा।"
+      },
+      {
+        "question": "क्या ₹12,75,000 सैलरी पर टैक्स शून्य हो सकता है?",
+        "answer": "हां, मान्यता के हिसाब से ₹75,000 स्टैंडर्ड डिडक्शन के बाद टैक्सेबल इनकम ₹12,00,000 होगी, स्लैब टैक्स ₹60,000 बनेगा और धारा 87A रिबेट ₹60,000 तक मिलने से टैक्स शून्य हो सकता है। विशेष दर वाली आय पर रिबेट के नियम अलग हो सकते हैं।"
+      },
+      {
+        "question": "स्टैंडर्ड डिडक्शन कितना मिलता है?",
+        "answer": "उदाहरण में नई व्यवस्था के लिए ₹75,000 और पुरानी व्यवस्था के लिए आमतौर पर ₹50,000 माना गया है। अपने वित्त वर्ष के नियम जांचकर भरें।"
+      },
+      {
+        "question": "4% सेस किस पर लगता है?",
+        "answer": "सेस स्लैब टैक्स पर लगता है, पूरी सैलरी पर नहीं। उदाहरण में ₹93,750 का 4% यानी ₹3,750 सेस लगा है।"
+      },
+      {
+        "question": "क्या यह कैलकुलेटर लॉगिन मांगता है?",
+        "answer": "नहीं। सैलरी और व्यवस्था डालते ही परिणाम मिलता है। यह अनुमान है, अंतिम टैक्स आपकी असली आय, कटौतियों और उस साल के नियमों पर निर्भर करेगा।"
+      }
+    ],
+    "methodology": "टैक्सेबल इनकम = ग्रॉस सैलरी - स्टैंडर्ड डिडक्शन - लागू कटौतियां। फिर स्लैब के हिसाब से टैक्स, धारा 87A रिबेट यदि लागू हो, और उसके बाद 4% सेस। उदाहरण में नई व्यवस्था, ₹75,000 स्टैंडर्ड डिडक्शन और FY 2025-26 वाला स्लैब ढांचा FY 2026-27 के लिए मान्यता के रूप में लिया गया है।",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "gst-calculator": {
+    "seoTitle": "GST Calculator 2027 | ₹10,000 Par GST Kitna? MoneyCal",
+    "hinglishTitle": "₹10,000 par 18% GST kitna lagega?",
+    "description": "₹10,000 ki keemat par 18% GST ₹1,800 aur kul bill ₹11,800 banta hai. GST jodna ho ya bill se nikalna ho, bina login rate daalkar turant hisaab jaanein.",
+    "keywords": [
+      "gst calculator",
+      "10000 par gst kitna",
+      "gst jodna kaise hai",
+      "bill se gst kaise nikale",
+      "18 percent gst calculator",
+      "cgst sgst calculator hindi",
+      "gst inclusive price calculator"
+    ],
+    "primaryKeyword": "gst calculator",
+    "introduction": "दुकान या ऑनलाइन बिल देखते समय अक्सर उलझन होती है कि कीमत में GST कितना है और कुल देना कितना है। यह कैलकुलेटर बिना लॉगिन के दोनों हिसाब करता है: कीमत पर GST जोड़ना और GST समेत बिल से असली कीमत निकालना। फॉर्मूला याद रखना आसान है। GST जोड़ना हो तो GST राशि = कीमत गुणा GST दर भाग 100, और कुल बिल = कीमत जमा GST राशि। GST निकालना हो तो असली कीमत = कुल बिल गुणा 100 भाग (100 जमा GST दर)। एक उदाहरण लेते हैं। मान्यता है कि वस्तु पर GST दर 18% है, लेकिन असली दर वस्तु और सेवा के हिसाब से अलग हो सकती है, इसलिए बिल पर लिखा दर ही भरें। यदि कीमत ₹10,000 है तो 18% GST ₹1,800 बनेगा और कुल बिल ₹11,800 होगा। उल्टा हिसाब भी वैसा ही है: ₹11,800 के बिल को 1.18 से भाग दें तो असली कीमत ₹10,000 और GST ₹1,800 निकलता है। राज्य के अंदर की बिक्री में यह ₹1,800 आमतौर पर ₹900 CGST और ₹900 SGST में बंटता है। जेब पर असर सीधा है: दर गलत समझा तो बिल पर ₹1,800 तक का अंतर पड़ सकता है, इसलिए खरीद से पहले दर पक्का करना पैसा बचाता है।",
+    "howToSteps": [
+      {
+        "step": "कीमत डालें",
+        "description": "वस्तु की कीमत या GST समेत कुल बिल रुपये में भरें, जैसे ₹10,000।"
+      },
+      {
+        "step": "GST दर चुनें",
+        "description": "बिल पर लागू दर भरें। उदाहरण में 18% सिर्फ मान्यता है।"
+      },
+      {
+        "step": "जोड़ना या निकालना चुनें",
+        "description": "GST जोड़ना है या बिल में से GST अलग करना है, यह विकल्प चुनें।"
+      },
+      {
+        "step": "बिल देखें",
+        "description": "GST राशि, CGST-SGST बंटवारा और कुल बिल तुरंत दिखेगा।"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "₹10,000 पर 18% GST कितना होगा?",
+        "answer": "₹10,000 का 18% यानी ₹1,800 GST लगेगा और कुल बिल ₹11,800 बनेगा। यह 18% दर सिर्फ उदाहरण की मान्यता है।"
+      },
+      {
+        "question": "₹11,800 के बिल में GST कितना छिपा है?",
+        "answer": "18% दर की मान्यता पर असली कीमत ₹11,800 भाग 1.18 = ₹10,000 है, इसलिए GST ₹1,800 है। बिल से सीधा 18% घटाना गलत तरीका है।"
+      },
+      {
+        "question": "CGST और SGST कितना-कितना होगा?",
+        "answer": "राज्य के अंदर की बिक्री में ₹1,800 GST आमतौर पर ₹900 CGST और ₹900 SGST में बंटता है। दूसरे राज्य की बिक्री में IGST लग सकता है।"
+      },
+      {
+        "question": "₹2,000 पर 5% GST कितना बनेगा?",
+        "answer": "₹2,000 का 5% यानी ₹100 GST लगेगा और कुल बिल ₹2,100 होगा, यदि उस वस्तु पर 5% दर लागू हो।"
+      },
+      {
+        "question": "GST दर कैसे पता करें?",
+        "answer": "दर वस्तु या सेवा पर निर्भर करती है। बिल, दुकान या सेवा देने वाले से दर पक्का करके वही दर कैलकुलेटर में भरें, अंदाज़े वाली दर न भरें।"
+      }
+    ],
+    "methodology": "GST जोड़ना: GST = कीमत x दर/100, कुल = कीमत + GST। GST निकालना: असली कीमत = कुल बिल x 100/(100+दर)। उदाहरण में 18% दर सिर्फ मान्यता है, असली दर वस्तु के हिसाब से बदलती है।",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "emi-calculator": {
+    "seoTitle": "EMI Calculator 2027 | ₹10 Lakh Loan EMI Kitni? MoneyCal",
+    "hinglishTitle": "₹10 lakh loan ki EMI kitni banegi?",
+    "description": "₹10,00,000 loan, 10% byaj assumption aur 5 saal par EMI ₹21,247 banti hai. Loan, byaj aur samay daalkar bina login kul byaj turant jaanein, bilkul free.",
+    "keywords": [
+      "emi calculator",
+      "10 lakh loan emi kitni",
+      "loan emi calculator hindi",
+      "home loan emi",
+      "personal loan emi calculator",
+      "kul byaj kitna lagega",
+      "emi formula hindi"
+    ],
+    "primaryKeyword": "emi calculator",
+    "introduction": "ऋण लेने से पहले सिर्फ EMI नहीं, कुल ब्याज जानना भी उतना ही ज़रूरी है, क्योंकि वही असली कीमत होती है। यह कैलकुलेटर बिना लॉगिन के ऋण राशि, ब्याज दर और समय डालते ही महीने की EMI और कुल ब्याज दोनों बता देता है। फॉर्मूला है: EMI = P गुणा r गुणा (1 जमा r) की घात n, भाग ((1 जमा r) की घात n घटा 1)। यहां P ऋण राशि है, r महीने की ब्याज दर है यानी साल की दर भाग 12 भाग 100, और n कुल किस्तों की संख्या है। एक उदाहरण लेते हैं। मान्यता है कि ऋण ₹10,00,000 है, ब्याज दर 10% सालाना है और समय 5 साल यानी 60 महीने है। असली दर बैंक, क्रेडिट स्कोर और ऋण के प्रकार पर निर्भर करेगी। इन नंबरों पर EMI लगभग ₹21,247 महीना बनती है। 60 किस्तों में कुल भुगतान लगभग ₹12,74,823 होगा, यानी ऋण के ऊपर लगभग ₹2,74,823 ब्याज जाएगा। जेब पर असर यह है कि हर महीने ₹21,247 का पक्का खर्च जुड़ जाएगा, इसलिए EMI सैलरी के हिसाब से आरामदायक होनी चाहिए। समय बढ़ाने से EMI घटेगी लेकिन कुल ब्याज बढ़ जाएगा, यह संतुलन कैलकुलेटर में बदल-बदलकर देखें।",
+    "howToSteps": [
+      {
+        "step": "ऋण राशि डालें",
+        "description": "कितना ऋण लेना है वह भरें, जैसे ₹10,00,000।"
+      },
+      {
+        "step": "ब्याज दर भरें",
+        "description": "बैंक की दी हुई सालाना ब्याज दर भरें। उदाहरण में 10% सिर्फ मान्यता है।"
+      },
+      {
+        "step": "समय चुनें",
+        "description": "ऋण कितने साल के लिए है वह चुनें, जैसे 5 साल यानी 60 किस्तें।"
+      },
+      {
+        "step": "EMI और ब्याज देखें",
+        "description": "महीने की EMI, कुल भुगतान और कुल ब्याज तुरंत दिखेगा।"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "₹10,00,000 ऋण की 5 साल में EMI कितनी होगी?",
+        "answer": "10% सालाना ब्याज की मान्यता पर EMI लगभग ₹21,247 महीना होगी और 60 किस्तों में कुल भुगतान लगभग ₹12,74,823 होगा।"
+      },
+      {
+        "question": "इस ऋण पर कुल ब्याज कितना जाएगा?",
+        "answer": "कुल भुगतान ₹12,74,823 में से ऋण ₹10,00,000 घटा दें तो कुल ब्याज लगभग ₹2,74,823 बनता है।"
+      },
+      {
+        "question": "EMI का फॉर्मूला क्या है?",
+        "answer": "EMI = P x r x (1+r)^n / ((1+r)^n - 1), जहां P ऋण है, r महीने की ब्याज दर है और n कुल किस्तें हैं।"
+      },
+      {
+        "question": "समय बढ़ाने से क्या होता है?",
+        "answer": "समय बढ़ाने से महीने की EMI कम होती है, लेकिन ब्याज ज़्यादा समय तक लगता है इसलिए कुल ब्याज बढ़ जाता है। दोनों नंबर साथ देखकर फैसला लें।"
+      },
+      {
+        "question": "क्या प्रोसेसिंग फीस भी EMI में शामिल है?",
+        "answer": "नहीं। प्रोसेसिंग फीस, बीमा और अन्य खर्च अलग होते हैं। बैंक से कुल खर्च लिखित में लेकर कैलकुलेटर के ब्याज के साथ जोड़कर देखें।"
+      }
+    ],
+    "methodology": "EMI = P x r x (1+r)^n / ((1+r)^n - 1), जहां r = सालाना दर/12/100 और n = साल x 12। उदाहरण में ₹10,00,000 ऋण, 10% दर की मान्यता और 60 महीने लिए गए हैं। प्रोसेसिंग फीस और अन्य खर्च शामिल नहीं हैं।",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "sip-calculator": {
+    "seoTitle": "SIP Calculator 2027 | ₹5,000 SIP Se Kitna Banega? MoneyCal",
+    "hinglishTitle": "₹5,000 ki SIP se 10 saal mein kitna banega?",
+    "description": "₹5,000 mahina SIP, 10 saal aur 12% return assumption par lagbhag ₹11,61,695 ban sakta hai. Bina login apni SIP ka andaza turant jaanein, bilkul free mein.",
+    "keywords": [
+      "sip calculator",
+      "5000 sip 10 saal kitna banega",
+      "mutual fund sip calculator hindi",
+      "sip return calculator",
+      "mahina sip kitni karein",
+      "sip formula hindi",
+      "sip se crore kaise bane"
+    ],
+    "primaryKeyword": "sip calculator",
+    "introduction": "हर महीने थोड़ा-थोड़ा निवेश करके बड़ा लक्ष्य बनाना ही SIP का असली फायदा है, लेकिन सवाल हमेशा यह रहता है कि आखिर में कितना बनेगा। यह कैलकुलेटर बिना लॉगिन के महीने की SIP, समय और उम्मीद वाला रिटर्न डालते ही अंदाज़ा बता देता है। फॉर्मूला है: भविष्य मूल्य = P गुणा (((1 जमा i) की घात n घटा 1) भाग i) गुणा (1 जमा i)। यहां P महीने की SIP है, i महीने का रिटर्न है यानी साल का रिटर्न भाग 12 भाग 100, और n कुल किस्तों की संख्या है। एक उदाहरण लेते हैं। मान्यता है कि आप हर महीने ₹5,000 की SIP 10 साल यानी 120 महीने करते हैं और रिटर्न 12% सालाना रहता है। यह रिटर्न पक्का नहीं है, बाज़ार के हिसाब से कम या ज़्यादा हो सकता है। इन नंबरों पर कुल निवेश ₹6,00,000 होगा और अंदाज़ा मूल्य लगभग ₹11,61,695 बनेगा, यानी लगभग ₹5,61,695 का मुनाफा। जेब पर असर यह है कि हर महीने सिर्फ ₹5,000 अलग रखने से 10 साल में लगभग दुगनी राशि का अंदाज़ा बनता है। समय जितना लंबा होगा, कंपाउंडिंग का असर उतना बड़ा होगा, इसलिए जल्दी शुरू करना राशि बढ़ाने जितना ही काम करता है।",
+    "howToSteps": [
+      {
+        "step": "महीने की SIP डालें",
+        "description": "हर महीने कितना निवेश करेंगे वह भरें, जैसे ₹5,000।"
+      },
+      {
+        "step": "समय चुनें",
+        "description": "कितने साल SIP चलेगी वह चुनें, जैसे 10 साल यानी 120 किस्तें।"
+      },
+      {
+        "step": "रिटर्न की मान्यता भरें",
+        "description": "उम्मीद वाला सालाना रिटर्न भरें। उदाहरण में 12% सिर्फ मान्यता है, गारंटी नहीं।"
+      },
+      {
+        "step": "अंदाज़ा मूल्य देखें",
+        "description": "कुल निवेश, अंदाज़ा मुनाफा और कुल मूल्य तुरंत दिखेगा।"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "₹5,000 की SIP 10 साल में कितना बन सकती है?",
+        "answer": "12% सालाना रिटर्न की मान्यता पर कुल निवेश ₹6,00,000 और अंदाज़ा मूल्य लगभग ₹11,61,695 होगा, यानी लगभग ₹5,61,695 मुनाफा। रिटर्न पक्का नहीं है।"
+      },
+      {
+        "question": "यदि रिटर्न 10% ही रहा तो क्या होगा?",
+        "answer": "उसी ₹5,000 SIP और 10 साल पर 10% रिटर्न की मान्यता से अंदाज़ा मूल्य लगभग ₹10,32,760 होगा। इसलिए रिटर्न की मान्यता बदलकर भी हिसाब देखें।"
+      },
+      {
+        "question": "SIP का फॉर्मूला क्या है?",
+        "answer": "भविष्य मूल्य = P x (((1+i)^n - 1)/i) x (1+i), जहां P महीने की SIP, i महीने का रिटर्न और n कुल किस्तें हैं।"
+      },
+      {
+        "question": "क्या SIP में रिटर्न पक्का मिलता है?",
+        "answer": "नहीं। म्यूचुअल फंड बाज़ार से जुड़ा होता है, रिटर्न कम या ज़्यादा हो सकता है और निवेश पर जोखिम रहता है। कैलकुलेटर सिर्फ अंदाज़ा देता है।"
+      },
+      {
+        "question": "SIP जल्दी शुरू करना क्यों फायदेमंद है?",
+        "answer": "ज़्यादा समय मिलने पर कंपाउंडिंग ज़्यादा काम करती है, इसलिए छोटी SIP भी लंबे समय में बड़ी राशि का अंदाज़ा दे सकती है।"
+      }
+    ],
+    "methodology": "भविष्य मूल्य = P x (((1+i)^n - 1)/i) x (1+i), जहां i = सालाना रिटर्न/12/100 और n = साल x 12। उदाहरण में ₹5,000 महीना, 10 साल और 12% रिटर्न की मान्यता है। टैक्स, एग्ज़िट लोड और खर्च अनुपात शामिल नहीं हैं, रिटर्न की कोई गारंटी नहीं है।",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "fd-calculator": {
+    "seoTitle": "FD Calculator 2027 | ₹1 Lakh FD Par Kitna Milega? MoneyCal",
+    "hinglishTitle": "₹1 lakh ki FD par 5 saal mein kitna milega?",
+    "description": "₹1,00,000 ki FD, 7% byaj assumption aur 5 saal par lagbhag ₹1,41,478 mil sakta hai. Bina login apni FD ki maturity aur byaj turant jaanein, bilkul free.",
+    "keywords": [
+      "fd calculator",
+      "1 lakh fd 5 saal kitna milega",
+      "fixed deposit calculator hindi",
+      "fd maturity calculator",
+      "fd byaj calculator",
+      "bank fd return",
+      "fd par tax kitna"
+    ],
+    "primaryKeyword": "fd calculator",
+    "introduction": "FD में पैसा रखने से पहले हर कोई जानना चाहता है कि मैच्योरिटी पर हाथ में कितना आएगा। यह कैलकुलेटर बिना लॉगिन के राशि, ब्याज दर और समय डालते ही मैच्योरिटी मूल्य और कुल ब्याज बता देता है। फॉर्मूला है: मैच्योरिटी = P गुणा (1 जमा r भाग n) की घात (n गुणा t)। यहां P जमा राशि है, r सालाना ब्याज दर है, n साल में कितनी बार ब्याज जुड़ता है, और t समय सालों में है। भारत में आमतौर पर FD ब्याज हर तीन महीने यानी साल में 4 बार जुड़ता है। एक उदाहरण लेते हैं। मान्यता है कि आप ₹1,00,000 की FD 7% सालाना ब्याज पर 5 साल के लिए करते हैं और ब्याज हर तीन महीने जुड़ता है। असली दर बैंक, समय और उम्र के हिसाब से अलग होगी, इसलिए बैंक की असली दर ही भरें। इन नंबरों पर मैच्योरिटी लगभग ₹1,41,478 होगी, यानी लगभग ₹41,478 ब्याज मिलेगा। जेब पर असर यह है कि बिना बाज़ार जोखिम के राशि धीरे-धीरे बढ़ती है, लेकिन ब्याज पर आपके टैक्स स्लैब के हिसाब से टैक्स लगेगा। इसलिए मैच्योरिटी के साथ टैक्स के बाद बची राशि भी समझकर FD चुनें।",
+    "howToSteps": [
+      {
+        "step": "FD राशि डालें",
+        "description": "कितनी राशि जमा करनी है वह भरें, जैसे ₹1,00,000।"
+      },
+      {
+        "step": "ब्याज दर भरें",
+        "description": "बैंक की असली सालाना दर भरें। उदाहरण में 7% सिर्फ मान्यता है।"
+      },
+      {
+        "step": "समय चुनें",
+        "description": "FD कितने साल के लिए है वह चुनें, जैसे 5 साल।"
+      },
+      {
+        "step": "मैच्योरिटी देखें",
+        "description": "मैच्योरिटी मूल्य और कुल ब्याज तुरंत दिखेगा, टैक्स अलग से लगेगा।"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "₹1,00,000 की FD 5 साल में कितना देगी?",
+        "answer": "7% सालाना ब्याज की मान्यता और हर तीन महीने कंपाउंडिंग पर मैच्योरिटी लगभग ₹1,41,478 होगी, यानी लगभग ₹41,478 ब्याज मिलेगा।"
+      },
+      {
+        "question": "FD का फॉर्मूला क्या है?",
+        "answer": "मैच्योरिटी = P x (1 + r/n)^(n x t), जहां P राशि, r सालाना दर, n साल में कंपाउंडिंग की संख्या और t साल हैं।"
+      },
+      {
+        "question": "क्या FD ब्याज पर टैक्स लगता है?",
+        "answer": "हां। FD ब्याज आपकी आय में जुड़ता है और आपके टैक्स स्लैब के हिसाब से टैक्स लगता है। बैंक नियमों के हिसाब से TDS भी काट सकता है।"
+      },
+      {
+        "question": "समय से पहले FD तोड़ने पर क्या होगा?",
+        "answer": "आमतौर पर बैंक जुर्माना लगाता है और ब्याज कम मिल सकता है। FD करने से पहले बैंक के समय से पहले निकासी के नियम ज़रूर पढ़ें।"
+      },
+      {
+        "question": "वरिष्ठ नागरिक को ज़्यादा ब्याज मिलता है क्या?",
+        "answer": "कई बैंक वरिष्ठ नागरिक को आम दर से कुछ ज़्यादा दर देते हैं, लेकिन यह बैंक पर निर्भर है। कैलकुलेटर में वही दर भरें जो बैंक आपको दे रहा है।"
+      }
+    ],
+    "methodology": "मैच्योरिटी = P x (1 + r/n)^(n x t), जहां n=4 यानी हर तीन महीने कंपाउंडिंग। उदाहरण में ₹1,00,000, 7% दर की मान्यता और 5 साल लिए गए हैं। यह टैक्स से पहले का अंदाज़ा है, असली दर बैंक के हिसाब से अलग होगी।",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "ppf-calculator": {
+    "id": "ppf-calculator",
+    "seoTitle": "PPF Calculator 2027: 7.1% पर ₹1.5 लाख से ₹40.68 लाख",
+    "hinglishTitle": "PPF me har saal 1.5 lakh jama karne par 15 saal me kitna milega?",
+    "description": "PPF Calculator 2027: 7.1% ब्याज पर हर साल ₹1,50,000 जमा करें तो 15 साल में करीब ₹40,68,209 बन सकते हैं। मैच्योरिटी, ब्याज और टैक्स-फ्री रिटर्न तुरंत जानें।",
+    "keywords": [
+      "PPF calculator",
+      "PPF calculator 2027",
+      "PPF maturity calculator",
+      "PPF interest rate 7.1%",
+      "public provident fund calculator",
+      "PPF me kitna milega",
+      "PPF tax free return"
+    ],
+    "introduction": "PPF यानी Public Provident Fund उन लोगों के लिए है जो बिना शेयर बाजार के उतार-चढ़ाव के, सरकार समर्थित योजना में लंबी अवधि के लिए पैसा रखना चाहते हैं। जनवरी से मार्च 2027 के लिए PPF ब्याज दर 7.1% सालाना ज्ञात है, लेकिन यह दर हर तिमाही सरकार बदल सकती है, इसलिए आगे की गणना में यही दर पूरे समय स्थिर मानना केवल एक अनुमान है। खाता सामान्यतः 15 साल के लिए होता है और बाद में पांच-पांच साल के लिए बढ़ाया जा सकता है। एक साल में न्यूनतम ₹500 और अधिकतम ₹1,50,000 जमा किया जा सकता है। उदाहरण मानिए कि आप हर साल 5 अप्रैल तक ₹1,50,000 जमा करते हैं और ब्याज दर पूरे 15 साल 7.1% रहती है। तब कुल जमा ₹22,50,000 होगा और मैच्योरिटी करीब ₹40,68,209 होगी, यानी करीब ₹18,18,209 ब्याज मिलेगा। Formula है: Maturity = P × [((1 + r)^n − 1) ÷ r] × (1 + r), जहां P सालाना जमा, r दशमलव में ब्याज दर और n साल हैं। PPF में ब्याज हर महीने की 5 तारीख के बाद के सबसे कम बैलेंस पर गिना जाता है और साल के अंत में जुड़ता है, इसलिए महीने की शुरुआत में जमा करना फायदेमंद रहता है। जमा, ब्याज और मैच्योरिटी पर मौजूदा नियमों में टैक्स लाभ मिलता है, फिर भी अपना टैक्स regime और ताजा नियम जरूर जांचें।",
+    "howToSteps": [
+      "हर साल PPF में जमा करने वाली रकम डालें, जो ₹500 से ₹1,50,000 के बीच हो।",
+      "ब्याज दर जांचें; जनवरी-मार्च 2027 के लिए ज्ञात दर 7.1% सालाना है।",
+      "अवधि चुनें, सामान्यतः 15 साल या extension सहित 20 और 25 साल।",
+      "कुल जमा, अनुमानित ब्याज और मैच्योरिटी रकम देखकर जमा का समय तय करें।"
+    ],
+    "faqs": [
+      {
+        "question": "PPF की ब्याज दर 2027 में कितनी है?",
+        "answer": "जनवरी से मार्च 2027 के लिए ज्ञात दर 7.1% सालाना है। सरकार हर तिमाही दर तय करती है, इसलिए आगे की दर बदल सकती है।"
+      },
+      {
+        "question": "हर साल ₹1.5 लाख जमा करने पर 15 साल में कितना मिलेगा?",
+        "answer": "अगर हर साल 5 अप्रैल तक ₹1,50,000 जमा हो और दर पूरे समय 7.1% रहे, तो मैच्योरिटी करीब ₹40,68,209 होगी। यह अनुमान है, गारंटी नहीं।"
+      },
+      {
+        "question": "PPF में पैसा कब जमा करना सबसे अच्छा है?",
+        "answer": "महीने की 5 तारीख तक जमा करना बेहतर है, क्योंकि ब्याज 5 तारीख के बाद के सबसे कम मासिक बैलेंस पर गिना जाता है।"
+      },
+      {
+        "question": "क्या PPF का ब्याज टैक्स-फ्री होता है?",
+        "answer": "मौजूदा नियमों में PPF जमा, ब्याज और मैच्योरिटी को टैक्स लाभ मिलता है। अपना regime और उस साल के नियम जांचकर ही दावा करें।"
+      },
+      {
+        "question": "15 साल बाद PPF खाता बंद करना जरूरी है?",
+        "answer": "नहीं, खाते को पांच-पांच साल के block में बढ़ाया जा सकता है। Extension के साथ या बिना जमा के विकल्प और निकासी नियम पहले समझ लें।"
+      }
+    ],
+    "methodology": "गणना annuity-due formula से की गई है, जिसमें सालाना जमा साल की शुरुआत में माना गया है। जनवरी-मार्च 2027 की 7.1% दर को उदाहरण में पूरे समय स्थिर माना गया है; वास्तविक दर तिमाही समीक्षा से बदल सकती है। मासिक जमा पर परिणाम जमा की तारीख के अनुसार अलग होगा।",
+    "primaryKeyword": "PPF calculator",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "hra-exemption-calculator": {
+    "id": "hra-exemption-calculator",
+    "seoTitle": "HRA Exemption Calculator 2027: Tax-Free HRA जानें",
+    "hinglishTitle": "Mere HRA ka kitna hissa tax-free hoga aur kitna taxable rahega?",
+    "description": "HRA Calculator 2027: Basic ₹50,000, HRA ₹20,000 और किराया ₹18,000 हो तो metro में ₹13,000 महीना tax-free हो सकता है। तीनों limits के साथ पूरा हिसाब देखें।",
+    "keywords": [
+      "HRA exemption calculator",
+      "HRA calculator 2027",
+      "house rent allowance calculator",
+      "HRA tax exemption",
+      "metro non metro HRA",
+      "HRA kitna tax free",
+      "old tax regime HRA"
+    ],
+    "introduction": "अगर आपकी salary में HRA मिलता है और आप किराए के घर में रहते हैं, तो पुराने tax regime में HRA का एक हिस्सा tax-free हो सकता है। यह छूट पूरे HRA पर अपने आप नहीं मिलती। नियम कहता है कि तीन रकमों में से सबसे छोटी रकम ही exempt होगी। पहली रकम असली मिला हुआ HRA है। दूसरी रकम दिया गया किराया घटा Basic Salary और DA का 10% है। तीसरी रकम metro शहर में Basic और DA का 50%, जबकि non-metro शहर में 40% है। यहां salary का मतलब केवल Basic और लागू DA है, पूरा CTC नहीं। उदाहरण मानिए कि Basic ₹50,000 महीना, HRA ₹20,000 महीना और किराया ₹18,000 महीना है और शहर metro श्रेणी में आता है। तीनों limits होंगी ₹20,000, ₹18,000 − ₹5,000 = ₹13,000 और ₹50,000 का 50% = ₹25,000। सबसे छोटी रकम ₹13,000 है, इसलिए हर महीने ₹13,000 HRA tax-free और बाकी ₹7,000 taxable होगा। साल भर में exempt HRA ₹1,56,000 बनेगा। Formula है: Exempt HRA = तीनों limits में सबसे छोटी रकम। ध्यान रखें, नए tax regime में सामान्यतः HRA exemption नहीं मिलती, इसलिए regime चुनने से पहले दोनों विकल्पों का कुल tax तुलना करके देखें। किराया सच में दिया गया हो और उसके प्रमाण संभालकर रखें।",
+    "howToSteps": [
+      "Payslip से monthly Basic Salary और लागू DA डालें, पूरा CTC नहीं।",
+      "हर महीने मिलने वाला असली HRA और दिया जाने वाला किराया डालें।",
+      "अपने शहर के अनुसार metro या non-metro विकल्प चुनें और ताजा city list जांचें।",
+      "तीनों limits में सबसे छोटी रकम को tax-free HRA मानकर taxable हिस्सा देखें।"
+    ],
+    "faqs": [
+      {
+        "question": "HRA exemption किस tax regime में मिलती है?",
+        "answer": "HRA exemption सामान्यतः पुराने tax regime में मिलती है। नए regime में यह छूट उपलब्ध नहीं होती, इसलिए कुल tax की तुलना जरूरी है।"
+      },
+      {
+        "question": "HRA की गणना में salary किसे कहते हैं?",
+        "answer": "यहां salary का मतलब Basic Salary और लागू DA है। पूरा CTC, bonus या special allowance इस गणना में नहीं जोड़ा जाता।"
+      },
+      {
+        "question": "Metro और non-metro में क्या अंतर है?",
+        "answer": "तीसरी limit metro शहर में Basic और DA की 50% और non-metro शहर में 40% होती है। लागू शहर सूची ताजा नियमों से जांचें।"
+      },
+      {
+        "question": "अगर किराया Basic के 10% से कम हो तो क्या होगा?",
+        "answer": "तब किराया घटा Basic का 10% वाली limit बहुत कम या शून्य हो सकती है, इसलिए tax-free HRA भी उतना ही सीमित रहेगा।"
+      },
+      {
+        "question": "क्या माता-पिता को किराया देकर HRA claim कर सकते हैं?",
+        "answer": "अगर आप सच में उनके घर में रहते हैं और किराया देते हैं तो claim संभव हो सकता है, लेकिन भुगतान और दस्तावेज साफ रखें और tax सलाह लें।"
+      }
+    ],
+    "methodology": "Exempt HRA तीन limits का minimum है: असली HRA, किराया घटा Basic और DA का 10%, तथा metro में 50% या non-metro में 40% Basic और DA। उदाहरण monthly आंकड़ों पर है और सालाना रकम के लिए 12 से गुणा किया गया है।",
+    "primaryKeyword": "HRA exemption calculator",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "salary-calculator": {
+    "id": "salary-calculator",
+    "seoTitle": "Salary Calculator 2027: ₹12 LPA CTC से In-Hand जानें",
+    "hinglishTitle": "12 lakh CTC par har mahine bank account me kitni salary aayegi?",
+    "description": "Salary Calculator 2027: ₹12,00,000 CTC, 50% Basic और PF कटौती के बाद in-hand करीब ₹85,396 महीना हो सकता है। CTC से take-home का पूरा breakup आसानी से देखें।",
+    "keywords": [
+      "salary calculator",
+      "CTC to in hand salary calculator",
+      "salary calculator 2027",
+      "12 LPA in hand salary",
+      "take home salary calculator India",
+      "CTC breakup calculator",
+      "monthly salary kitni hogi"
+    ],
+    "introduction": "Offer letter में लिखा CTC और हर महीने bank में आने वाली salary एक जैसी नहीं होती। CTC में employer का PF, gratuity जैसी रकम और कभी-कभी variable pay भी शामिल होता है, जो हर महीने हाथ में नहीं आता। इसलिए सही तुलना के लिए CTC से gross salary और फिर in-hand salary निकालना जरूरी है। उदाहरण मानिए कि CTC ₹12,00,000 सालाना है, Basic उसका 50% यानी ₹6,00,000 है, employer और employee दोनों का PF पूरे Basic पर 12% यानी ₹72,000-₹72,000 है, gratuity provision Basic का करीब 4.81% यानी ₹28,846 है और professional tax ₹2,400 सालाना माना गया है। पहले CTC से employer PF ₹72,000 और gratuity ₹28,846 घटाने पर gross salary करीब ₹10,99,154 बनेगी। फिर employee PF ₹72,000 और professional tax ₹2,400 घटाएं। इस उदाहरण में नए tax regime में ₹75,000 standard deduction के बाद taxable income करीब ₹10,24,154 रहती है और लागू rebate के कारण income tax शून्य माना गया है। तब सालाना in-hand करीब ₹10,24,754 और monthly in-hand करीब ₹85,396 होगा। Formula है: In-hand = CTC − employer PF − gratuity − employee PF − professional tax − income tax। असली रकम आपकी salary structure, PF ceiling, variable pay, राज्य के professional tax और चुने हुए tax regime पर निर्भर करेगी, इसलिए offer letter का breakup जरूर मिलाएं।",
+    "howToSteps": [
+      "Offer letter से सालाना CTC और variable pay अलग-अलग डालें।",
+      "Basic Salary का प्रतिशत और PF पूरे Basic पर है या ceiling पर, यह चुनें।",
+      "Gratuity, professional tax और अपना tax regime डालकर deductions जांचें।",
+      "Gross salary, कुल कटौती और monthly in-hand रकम का breakup देखें।"
+    ],
+    "faqs": [
+      {
+        "question": "CTC और in-hand salary में अंतर क्यों होता है?",
+        "answer": "CTC में employer PF, gratuity और अन्य लाभ शामिल होते हैं। In-hand वह रकम है जो employee PF, tax और अन्य कटौती के बाद bank में आती है।"
+      },
+      {
+        "question": "₹12 लाख CTC पर monthly salary कितनी होगी?",
+        "answer": "50% Basic, पूरे Basic पर PF और इस पेज के उदाहरण वाली मान्यताओं पर in-hand करीब ₹85,396 महीना होगा। Structure बदलते ही रकम बदलेगी।"
+      },
+      {
+        "question": "PF salary से कितना कटता है?",
+        "answer": "सामान्यतः employee PF Basic और लागू DA का 12% होता है, लेकिन कुछ कंपनियां wage ceiling पर PF काटती हैं। Payslip या offer breakup जांचें।"
+      },
+      {
+        "question": "Gratuity हर महीने क्यों नहीं मिलती?",
+        "answer": "Gratuity CTC में provision के रूप में दिखाई जा सकती है, लेकिन भुगतान eligibility पूरी होने पर नौकरी छोड़ते समय होता है, हर महीने नहीं।"
+      },
+      {
+        "question": "Variable pay को monthly salary में जोड़ना चाहिए?",
+        "answer": "नहीं, variable pay प्रदर्शन और कंपनी नीति पर निर्भर करता है और अक्सर बाद में मिलता है। Monthly खर्च की योजना fixed in-hand पर बनाएं।"
+      }
+    ],
+    "methodology": "उदाहरण में Basic CTC का 50%, employer और employee PF पूरे Basic का 12% प्रत्येक, gratuity Basic का 15/26/12 हिस्सा और professional tax ₹2,400 सालाना माना गया है। Income tax नए regime की मान्यताओं पर शून्य लिया गया है; असली TDS structure और नियमों से बदलेगा।",
+    "primaryKeyword": "salary calculator",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "credit-card-emi-calculator": {
+    "id": "credit-card-emi-calculator",
+    "seoTitle": "Credit Card EMI Calculator 2027: GST सहित असली लागत",
+    "hinglishTitle": "Credit card ki kharid EMI par karne se kul kitna extra dena padega?",
+    "description": "Credit Card EMI Calculator 2027: ₹60,000 की खरीद 16% ब्याज पर 12 EMI में ₹5,444 महीना पड़ेगी और GST व fee सहित करीब ₹6,993 extra लगेगा। पूरा हिसाब देखें।",
+    "keywords": [
+      "credit card EMI calculator",
+      "credit card EMI calculator India",
+      "EMI calculator with GST",
+      "no cost EMI calculator",
+      "credit card interest calculator",
+      "EMI par kitna extra lagega",
+      "processing fee GST EMI"
+    ],
+    "introduction": "Credit card की बड़ी खरीद को EMI में बदलने से हर महीने का बोझ घटता है, लेकिन कुल कीमत बढ़ जाती है। केवल EMI देखकर फैसला करना गलती हो सकती है, क्योंकि ब्याज के साथ उस ब्याज पर 18% GST और processing fee पर भी GST लगता है। उदाहरण मानिए कि आप ₹60,000 की खरीद को 16% सालाना ब्याज पर 12 महीने की EMI में बदलते हैं और processing fee 1% यानी ₹600 है। Reducing balance formula से monthly EMI करीब ₹5,444 बनेगी। बारह EMI में कुल ब्याज करीब ₹5,326 होगा। इस ब्याज पर 18% GST करीब ₹959 लगेगा। Processing fee ₹600 और उस पर GST ₹108 अलग से जुड़ेगा। इस तरह खरीद की कीमत के ऊपर कुल extra लागत करीब ₹6,993 होगी और कुल भुगतान करीब ₹66,993 होगा। Formula है: EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1), जहां P खरीद की रकम, r monthly ब्याज दर और n EMI की संख्या है। No-cost EMI में भी GST और fee बच सकते हैं, इसलिए offer की शर्तें पढ़ें। अगर आप पूरी रकम समय पर चुका सकते हैं, तो EMI में बदलना आमतौर पर महंगा पड़ेगा। Foreclosure charge और देर से भुगतान के charge भी पहले पूछ लें।",
+    "howToSteps": [
+      "EMI में बदलने वाली खरीद या बकाया रकम डालें।",
+      "Bank के offer से सालाना ब्याज दर और EMI की अवधि डालें।",
+      "Processing fee डालें और GST दर 18% मानकर कुल extra लागत देखें।",
+      "No-cost EMI हो तो discount, GST और fee अलग-अलग जांचकर तुलना करें।"
+    ],
+    "faqs": [
+      {
+        "question": "Credit card EMI पर GST क्यों लगता है?",
+        "answer": "Credit card सेवा से जुड़े ब्याज और fee पर GST लगता है। उदाहरण में ब्याज और processing fee दोनों पर 18% GST माना गया है, principal पर नहीं।"
+      },
+      {
+        "question": "No-cost EMI सच में बिल्कुल free होती है?",
+        "answer": "हमेशा नहीं। ब्याज के बराबर discount मिल सकता है, फिर भी ब्याज पर GST और processing fee पर GST देना पड़ सकता है। Offer की शर्तें पढ़ें।"
+      },
+      {
+        "question": "₹60,000 की EMI 16% पर कितनी बनेगी?",
+        "answer": "12 महीने की अवधि में EMI करीब ₹5,444 महीना बनेगी। GST और 1% processing fee सहित extra लागत करीब ₹6,993 होगी।"
+      },
+      {
+        "question": "EMI पहले बंद करने पर charge लगेगा क्या?",
+        "answer": "कई bank foreclosure या prepayment charge लेते हैं और बचा ब्याज भी मांग सकते हैं। EMI शुरू करने से पहले issuer की शर्तें जरूर पढ़ें।"
+      },
+      {
+        "question": "Credit card EMI और personal loan में कौन सस्ता है?",
+        "answer": "केवल ब्याज दर नहीं, processing fee, GST और कुल भुगतान तुलना करें। छोटी अवधि और कम कुल लागत वाला विकल्प आमतौर पर बेहतर रहता है।"
+      }
+    ],
+    "methodology": "EMI reducing balance formula से निकाली गई है। हर महीने के ब्याज पर 18% GST और processing fee पर 18% GST जोड़ा गया है। उदाहरण में ₹60,000, 16% सालाना दर, 12 महीने और 1% fee मानी गई है; bank की असली दर और charge अलग हो सकते हैं।",
+    "primaryKeyword": "credit card EMI calculator",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  },
+  "gold-loan-emi-calculator": {
+    "id": "gold-loan-emi-calculator",
+    "seoTitle": "Gold Loan EMI Calculator 2027: LTV 85/80/75% हिसाब",
+    "hinglishTitle": "Mere sone par kitna gold loan milega aur EMI kitni banegi?",
+    "description": "Gold Loan EMI Calculator 2027: 20 gram 22K सोने की कीमत ₹2,38,333 मानी जाए तो 85% LTV पर करीब ₹2,02,583 तक loan संभव है। EMI और कुल ब्याज तुरंत आसानी से जानें।",
+    "keywords": [
+      "gold loan EMI calculator",
+      "gold loan calculator India",
+      "gold loan LTV 85 80 75",
+      "sone par loan kitna milega",
+      "gold loan per gram calculator",
+      "RBI gold loan rules",
+      "gold loan interest calculator"
+    ],
+    "introduction": "Gold loan में bank या NBFC आपके सोने की कीमत के एक हिस्से तक ही loan देता है। इस हिस्से को LTV यानी loan-to-value कहते हैं। RBI के tiered नियमों में व्यक्तिगत उपयोग के loan पर सीमा loan की रकम के अनुसार बदलती है: ₹2.5 लाख तक के loan पर अधिकतम 85%, ₹2.5 लाख से ऊपर और ₹5 लाख तक 80%, और ₹5 लाख से ऊपर 75% LTV लागू होता है। Lender इससे कम LTV भी दे सकता है। सोने की कीमत net weight, purity और lender द्वारा इस्तेमाल किए गए 24K भाव से निकलती है; पत्थर और making charge नहीं जुड़ते। उदाहरण केवल समझने के लिए मानिए कि 24K सोना ₹13,000 प्रति gram है और आपके पास 20 gram 22K सोना है। कीमत होगी 20 × ₹13,000 × 22 ÷ 24 = करीब ₹2,38,333। Loan ₹2.5 लाख से कम रहेगा, इसलिए 85% LTV पर अधिकतम करीब ₹2,02,583 मिल सकता है। अगर आप ₹2,00,000 का loan 11% सालाना ब्याज पर 12 महीने के लिए लेते हैं, तो EMI करीब ₹17,676 महीना और कुल ब्याज करीब ₹12,116 होगा। Formula है: EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1)। Bullet repayment में ब्याज अंत में जुड़ता है, इसलिए lender की LTV गणना अलग हो सकती है। Loan लेने से पहले ब्याज, fee, नीलामी की शर्त और समय पर भुगतान की योजना साफ समझें।",
+    "howToSteps": [
+      "पत्थर हटाकर सोने का net weight और purity जैसे 22K या 24K डालें।",
+      "Lender का इस्तेमाल किया गया 24K प्रति gram भाव डालकर सोने की कीमत देखें।",
+      "Loan रकम के अनुसार 85%, 80% या 75% LTV tier से अधिकतम loan जांचें।",
+      "ब्याज दर और अवधि डालकर EMI, कुल ब्याज और कुल भुगतान की तुलना करें।"
+    ],
+    "faqs": [
+      {
+        "question": "Gold loan पर LTV 85/80/75% का क्या मतलब है?",
+        "answer": "₹2.5 लाख तक के व्यक्तिगत loan पर अधिकतम 85%, ₹2.5 से ₹5 लाख तक 80% और ₹5 लाख से ऊपर 75% LTV सीमा है। Lender कम भी दे सकता है।"
+      },
+      {
+        "question": "20 gram 22K सोने पर कितना loan मिल सकता है?",
+        "answer": "अगर 24K भाव उदाहरण के तौर पर ₹13,000 प्रति gram मानें, तो कीमत करीब ₹2,38,333 और 85% LTV पर अधिकतम loan करीब ₹2,02,583 होगा।"
+      },
+      {
+        "question": "Gold loan की EMI कैसे निकलती है?",
+        "answer": "EMI reducing balance formula से निकलती है, जिसमें loan रकम, monthly ब्याज दर और महीनों की संख्या इस्तेमाल होती है।"
+      },
+      {
+        "question": "Bullet repayment और EMI में क्या अंतर है?",
+        "answer": "EMI में हर महीने principal और ब्याज घटता है। Bullet में रकम अंत में देनी होती है और कुल ब्याज तथा LTV गणना अलग हो सकती है।"
+      },
+      {
+        "question": "Loan न चुका पाएं तो सोने का क्या होगा?",
+        "answer": "नियमों और loan agreement के अनुसार lender नोटिस के बाद सोने की नीलामी कर सकता है। इसलिए उतना ही loan लें जितना समय पर चुका सकें।"
+      }
+    ],
+    "methodology": "सोने की कीमत net weight × 24K भाव × carat ÷ 24 से निकाली गई है। RBI LTV tier loan रकम पर लगाया गया है: ₹2.5 लाख तक 85%, ₹5 लाख तक 80% और उससे ऊपर 75%। EMI reducing balance formula से है; भाव और दर उदाहरण की मान्यताएं हैं।",
+    "primaryKeyword": "gold loan EMI calculator",
+    "authorName": "Harsh Raj",
+    "lastUpdated": "2027-01-01"
+  }
+};
+for (const cat of rawCalculatorCategories) for (const c of cat.calculators) { const o = TOOL_SEO_OVERRIDES_2027[c.id]; if (o) Object.assign(c, o); }
+
 // Dedupe by calculator id (first/best entry wins) so listings and sitemap never repeat a tool.
 const seenCalcIds = new Set<string>();
 export const calculatorCategories: CalculatorCategory[] = rawCalculatorCategories
