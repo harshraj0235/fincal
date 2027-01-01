@@ -1,6 +1,180 @@
 [
  {
   "as_of": "2027-01-01",
+  "body_markdown": "PhonePe ya Google Pay se roz UPI payment karne walon ke liye 1 January 2027 ki subah ek rahat wali khabar aayi. NPCI ne woh niyam phir taal diya hai jiske tahat koi ek UPI app kul transaction ke 30% se zyada nahi kar sakta tha. Deadline ab 31 December 2027 hai.\n\n## NPCI ne kya badla hai?\n\nNPCI ka 31 December 2026 ka circular kehta hai ki maujooda third-party UPI apps ko volume cap guidelines manne ke liye ek saal aur milega. Wajah ecosystem me hue badlav, kaam bina ruke chalna aur customer ki suvidha batayi gayi hai. NPCI samay samay par review karega aur halat dekh kar dheere dheere lagu karne ka plan batayega.\n\nYe teesri baar hai jab ye deadline tali hai. Niyam November 2020 me aaya tha, pehle December 2022, phir December 2024 aur phir December 2026 ki date thi. Har baar bade apps limit se upar hi rahe.\n\n## PhonePe aur Google Pay limit se kitne upar hain?\n\n| UPI app | November 2026 share | 30% limit se upar |\n|---|---|---|\n| PhonePe | 44.93% | 14.93 point |\n| Google Pay | 31.41% | 1.41 point |\n| Dono milkar | 76.81% | Pehle 86.45% tha |\n\nNPCI ke mutabik dono bade apps ka mila hua share pichhle dhai saal me 86.45% se ghat kar 76.81% ho gaya hai, aur is beech 25 naye third-party app providers bhi aaye hain. Matlab competition dheere dheere badh raha hai, par abhi bhi har 4 UPI payment me se lagbhag 3 inhi do apps se hote hain.\n\n## Aam aadmi ki jeb par iska kya asar hoga?\n\nTurant asar lagbhag kuch nahi hai. Aapko app badalne ki majboori nahi padegi, QR scan aur payment pehle jaisa chalega, aur is circular me koi naya charge nahi bataya gaya hai. Agar cap turant lagu hota, to bade apps ko naye user jodne rokne pad sakte the ya kuch transaction dusre app ki taraf dhakelne pad sakte the, jisse dukaan par payment fail hone jaisi pareshaani badh sakti thi.\n\nLambi race me sawal competition ka hai. Jab do apps ke paas itna bada share ho, to chhote apps ke liye user lana mushkil hota hai, aur cashback ya suvidha par dabav kam ho jata hai. Reports ke mutabik NPCI ko ummeed hai ki merchant discount rate yani MDR par faisla hone se chhote apps ki kamai behtar hogi aur woh bade apps se takkar le payenge. MDR ka matlab hai dukaan-daar se liya jaane wala chhota charge, isliye is par nazar rakhna dukaan-daar aur customer dono ke liye zaroori hai.\n\n## Dukaan-daar ko kya dhyan rakhna chahiye?\n\nEk hi app par poora bharosa na rakhein. Dusra UPI app ya bank ka apna app phone me ready rakhein, taaki kabhi ek app down ho to payment na ruke. Roz ke collection ka hisaab app ke andar hi na chhodein, bank statement se milan karte rahein. Aur kisi bhi naye charge ki khabar aaye to pehle apne bank ya app ke official notice me check karein, WhatsApp forward par bharosa na karein.\n\n## Aage kya hoga?\n\nPhonePe ka share market me listing 2027 ke pehle hisse me expected bataya ja raha hai, isliye ye rahat uske liye bhi badi hai. Asli parakh 2027 ke ant me hogi, jab NPCI ko phir faisla lena padega ki cap dheere dheere lagu kare ya ek baar phir taal de. Tab tak aapke liye seedha matlab hai, UPI pehle jaisa chalega.\n\nDisclaimer: Ye khabar jaankari ke liye hai, kisi app ya share me paisa lagane ki salah nahi hai. Niyam aur date NPCI ke circular par nirbhar hain, badlav ho to official notice hi antim mana jayega.",
+  "faqs": [
+   {
+    "a": "Nahi. NPCI ne cap ki deadline 31 December 2027 tak badha di hai, isliye dono apps pehle jaise chalte rahenge.",
+    "q": "Kya PhonePe ya Google Pay band ho jayega?"
+   },
+   {
+    "a": "Is circular me koi naya charge nahi bataya gaya hai. MDR par alag se baat chal rahi hai, uska faisla aaye to official notice check karein.",
+    "q": "Kya UPI payment par naya charge lagega?"
+   },
+   {
+    "a": "Matlab koi ek third-party UPI app kul UPI transaction volume ke 30% se zyada process na kare, taaki ek app par poora system nirbhar na ho.",
+    "q": "30% cap ka matlab kya hai?"
+   }
+  ],
+  "highlights": [
+   "NPCI ne 30% UPI market share cap ki deadline teesri baar badhai, ab nayi date 31 December 2027 hai.",
+   "November 2026 me PhonePe ka share 44.93% aur Google Pay ka 31.41% raha, dono milkar 76.81% par hain.",
+   "Aam user ke liye turant koi charge ya app band hone ki khabar nahi hai, payment pehle jaisa chalega."
+  ],
+  "image": "/technology/upi-30-percent-cap-1-saal-tala-phonepe-4493/opengraph-image",
+  "image_alt": "UPI 30 percent cap deadline 31 December 2027 tak tali PhonePe Google Pay MoneyCal technology khabar",
+  "meta_description": "NPCI ne UPI apps ke 30% market share cap ki deadline 31 December 2027 tak badha di. PhonePe 44.93% aur Google Pay 31.41% par hai. Aam user aur dukaan-daar par asar Hindi me samjhein.",
+  "primary_keyword": "upi 30 percent market share cap deadline december 2027",
+  "published_at": "2027-01-01T21:40:00+05:30",
+  "related": [
+   {
+    "href": "/technology/bank-of-india-67-khaato-se-522-crore-gayab/",
+    "label": "Bank of India cyber fraud 5.22 crore"
+   },
+   {
+    "href": "/technology/aadhaar-email-update-75-rupaye-free-2027/",
+    "label": "Aadhaar email update 75 rupaye free"
+   },
+   {
+    "href": "/technology/",
+    "label": "Technology khabrein"
+   }
+  ],
+  "slug": "upi-30-percent-cap-1-saal-tala-phonepe-4493",
+  "sources": [
+   {
+    "publisher": "Moneycontrol",
+    "title": "NPCI extends implementation of 30% market share cap on UPI apps by a year to December 2027",
+    "url": "https://www.moneycontrol.com/technology/npci-extends-30-market-share-cap-on-upi-apps-by-one-year-to-december-2027-article-14113251.html"
+   },
+   {
+    "publisher": "Business Today",
+    "title": "NPCI defers 30% UPI market share deadline cap to December 2027; relief for PhonePe, Google Pay",
+    "url": "https://www.businesstoday.in/amp/india/story/npci-defers-30-upi-market-share-deadline-cap-to-december-2027-relief-for-phonepe-google-pay-576715-2027-01-01"
+   }
+  ],
+  "summary_answer": "NPCI ne 31 December 2026 ke circular me UPI ke 30% volume cap ki compliance deadline ek saal badha kar 31 December 2027 kar di hai. Isse PhonePe aur Google Pay ko turant naye user rokne ya transaction throttel karne ka dabav nahi padega, aur aapka roz ka UPI payment pehle jaisa chalta rahega.",
+  "title": "UPI 30% cap 1 saal tala, PhonePe 44.93% par 2027 tak",
+  "updated_at": "2027-01-01T21:40:00+05:30"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "Agar aapke Aadhaar me purana email pada hai ya email juda hi nahi hai, to 2027 me ye kaam bina paisa diye ho jayega. UIDAI ne 31 December 2026 ko bataya ki Aadhaar mobile app se email update karne ki fees chhoot ek saal aur chalegi. Google Trends India me 1 January ko UIDAI aur email update ki khoj tez rahi, isliye ye khabar seedha aapke kaam ki hai.\n\n## Kitne paise bachege aur kab tak?\n\n| Kaam | Aam fees | 31 Dec 2027 tak app se |\n|---|---|---|\n| Email add ya update | ₹75 | Free |\n| Mobile number update | ₹75 | Fees lagegi |\n| Address update | ₹75 | Fees lagegi |\n| Naam, janm tithi sudhaar | ₹75 alag se | Fees lagegi |\n\nYe chhoot pehle 1 July 2026 se 31 December 2026 tak ke liye thi. Logo ka response achha mila, isliye UIDAI ne ise 1 January 2027 se 31 December 2027 tak badha diya. Dhyan dein, chhoot sirf email add ya update ke liye hai aur sirf official Aadhaar app se karne par milegi. Baaki demographic update, jaise naam ya address badalna, alag se karne par ₹75 fees ka niyam bana hua hai.\n\n## Ghar baithe email kaise badlein?\n\nPehle Google Play Store ya Apple App Store se official Aadhaar app download ya update karein. App me 6 digit PIN ya face ya fingerprint se login karein. Phir Services me jaakar Email Add/Update chunein, wahan Free ka label dikhna chahiye. Naya email daalein, us email par aaya OTP bhar kar verify karein, jaankari check karein aur face authentication poora karein. Kaam ho jane par tracking ke liye URN number milta hai, use sambhal kar rakhein.\n\n## Sahi email Aadhaar me kyun zaroori hai?\n\nBank, sarkari yojana, tax aur naukri ke kaam me Aadhaar se judi suchna email par aati hai. Purana band email pada ho to OTP, notice ya paisa aane ki khabar aap tak nahi pahunchegi. Sahi email hone se aapko ye bhi pata chalta hai ki aapka Aadhaar kahan istemal hua. Isliye ₹75 bachte hue ye chhota kaam abhi kar lena samajhdari hai, khaaskar unke liye jinhone college ya purani naukri ka email diya tha.\n\n## Dhokha-dhadi se kaise bachein?\n\nApp sirf official store se lein, kisi link se APK download na karein. OTP kisi ko na batayein, chahe phone karne wala khud ko UIDAI ya bank ka aadmi hi kyun na kahe. Koi dukaan-daar email update ke naam par paisa mange to pehle app me Free label khud check karein. Aur koi bhi dusra update karne se pehle UIDAI ki official website par us samay ki fees aur chhoot ki date dekh lein, kyunki har service ki chhoot ki date alag hoti hai.\n\nDisclaimer: Ye jaankari PIB aur UIDAI ke bayan par aadharit hai. Fees aur chhoot ki date badal sakti hai, kaam karne se pehle official Aadhaar app aur UIDAI website par antim sthiti check karein.",
+  "faqs": [
+   {
+    "a": "Haan, official Aadhaar app se email add ya update 31 December 2027 tak free hai. Aam taur par iski fees ₹75 hoti hai.",
+    "q": "Kya Aadhaar email update sach me free hai?"
+   },
+   {
+    "a": "Nahi. Chhoot sirf email ke liye hai. Mobile number aur address update par ₹75 fees ka niyam alag se lagu hai.",
+    "q": "Kya mobile number update bhi free ho gaya hai?"
+   },
+   {
+    "a": "Nahi, ye kaam Aadhaar app se ghar baithe hoga. OTP verification aur face authentication lagega.",
+    "q": "Email badalne ke liye centre jana padega kya?"
+   }
+  ],
+  "highlights": [
+   "Aadhaar app se email update ki ₹75 fees 31 December 2027 tak maaf rahegi, UIDAI ne chhoot badhai.",
+   "Kaam ghar baithe hoga: app me Services, phir Email Add/Update, OTP aur face authentication.",
+   "Chhoot sirf email ke liye hai, mobile number aur address update par ₹75 fees alag se lagegi."
+  ],
+  "image": "/technology/aadhaar-email-update-75-rupaye-free-2027/opengraph-image",
+  "image_alt": "Aadhaar email update 75 rupaye fees free 31 December 2027 tak UIDAI MoneyCal technology khabar",
+  "meta_description": "UIDAI ne Aadhaar app se email add ya update karne ki ₹75 fees ki chhoot 31 December 2027 tak badha di. Ghar baithe free me email kaise badlein, steps Hindi me padhein.",
+  "primary_keyword": "aadhaar email update free 75 rupaye december 2027",
+  "published_at": "2027-01-01T21:41:00+05:30",
+  "related": [
+   {
+    "href": "/technology/upi-30-percent-cap-1-saal-tala-phonepe-4493/",
+    "label": "UPI 30 percent cap 1 saal tala"
+   },
+   {
+    "href": "/technology/bharat-6-ai-model-sarkari-kaam-meity/",
+    "label": "Bharat ke 6 AI model sarkari kaam ke liye"
+   },
+   {
+    "href": "/technology/",
+    "label": "Technology khabrein"
+   }
+  ],
+  "slug": "aadhaar-email-update-75-rupaye-free-2027",
+  "sources": [
+   {
+    "publisher": "Press Information Bureau",
+    "title": "UIDAI extends waiver of charges for updating email addresses through Aadhaar mobile app",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357751&lang=1&reg=1"
+   },
+   {
+    "publisher": "Business Today",
+    "title": "Aadhaar update rules for 2027: What you can update for free and what will cost you money",
+    "url": "https://www.businesstoday.in/personal-finance/story/aadhaar-update-rules-for-2027-what-you-can-update-for-free-and-what-will-cost-you-money-576698-2027-01-01"
+   }
+  ],
+  "summary_answer": "UIDAI ne Aadhaar mobile app se email address add ya update karne par lagne wali ₹75 fees ki chhoot ek saal aur badha di hai. Ab 1 January 2027 se 31 December 2027 tak ye kaam app se bilkul free hoga, enrolment centre jaane ki zaroorat nahi hai.",
+  "title": "Aadhaar email update ₹75 free, 31 December 2027 tak",
+  "updated_at": "2027-01-01T21:41:00+05:30"
+ },
+ {
+  "as_of": "2027-01-01",
+  "body_markdown": "Naye saal ke pehle din bank khaata rakhne walon ke liye ye khabar chetaavni jaisi hai. Bank of India ke 67 customer khaato se lagbhag ₹5.22 crore nikalne ki shikayat par police jaanch chal rahi hai. Google Trends India me cyber attacks banks ki khoj bhi upar rahi. Ghabrane ki bajaye samjhein ki hua kya hai aur apne khaate ko kaise bachayein.\n\n## Kya hua hai, aankdon me samjhein?\n\n| Baat | Reports ke mutabik |\n|---|---|\n| Prabhavit khaate | 67 |\n| Kul rakam | Lagbhag ₹5.22 crore |\n| Kul koshish | 223 transaction |\n| Safal transaction | 175 |\n| Roke gaye | 48 |\n| Ausat nuksan prati khaata | Lagbhag ₹7.8 lakh |\n\nReports ke mutabik graahakon ne bina pehchan ke debit ki shikayat ki, tab bank ki fraud risk team ne jaanch shuru ki. Bank ne Maharashtra Nodal Cyber Police me shikayat di aur FIR darj hui. Kuch reports me kaha gaya hai ki hamlaavaron ne multi-factor authentication yani MFA ki transaction binding ko bypass kiya aur beneficiary ki jaankari badli, jahan authentication me ₹1 jaisi chhoti rakam dikhi par asal me bada amount gaya. Ye baatein jaanch ke dayre me hain, antim report aana baaki hai, isliye kisi ek wajah ko pakka sach na manein.\n\nEk baat saaf rakhein: bank ne 24 December 2026 ko apne Universal Application me ek alag sambhavit cyber incident ki jaankari share market ko di thi aur kuch samay ke liye fund transfer aur beneficiary add karna roka tha. ₹5.22 crore wala mamla usi se juda hai ya alag, ye bank ne abhi saaf nahi kiya hai.\n\n## Aam khaata-dharak ki jeb par kya asar hai?\n\nAgar aapka khaata Bank of India me hai, to sabse pehle pichhle kuch hafton ka statement check karein. Koi aisa debit dikhe jo aapne nahi kiya, to turant bank ki official helpline par call karke transaction dispute karein aur likhit shikayat bhi dein. Der karne se paisa wapas milne ke chance kam hote hain. Reports me ek naye RBI badlav ki baat bhi hai jo 1 January 2027 se hue unauthorised electronic transaction par customer ki zimmedari se juda hai, isliye shikayat ki date aur samay ka saboot sambhal kar rakhein.\n\nDusre bank ke graahak bhi befikr na hon. Ye mamla dikhata hai ki sirf OTP hona hi kaafi nahi, rakam aur paane wale ka naam screen par dhyan se padhna zaroori hai.\n\n## Apna khaata aaj hi kaise surakshit karein?\n\nBank app me transaction limit utni hi rakhein jitni roz zaroorat hai, badi limit khuli na chhodein. Har debit ka SMS aur email alert chalu rakhein, taaki galat transaction turant dikhe. Naya beneficiary add karne par bank ki taraf se aane wale message ko padhe bina aage na badhein. OTP, PIN aur password kisi ko na dein, bank kabhi ye nahi mangta. Aur mahine me ek baar statement dekhna aadat banayein, chhota anjaan debit bhi bade fraud ka pehla sanket ho sakta hai.\n\n## Paisa wapas milega kya?\n\nIs sawal ka pakka jawab abhi kisi ke paas nahi hai. Police jaanch aur bank ki aantarik jaanch ke baad hi recovery aur refund ki sthiti saaf hogi. Prabhavit graahakon ko bank se likhit me jawab mangna chahiye aur jawab na mile to RBI ke Banking Ombudsman tak shikayat badhani chahiye.\n\nDisclaimer: Ye khabar media reports aur bank ki shikayat par aadharit hai, jaanch jaari hai aur aankde badal sakte hain. Apne khaate ki sthiti ke liye sirf bank ke official channel par bharosa karein.",
+  "faqs": [
+   {
+    "a": "Reports me 67 khaate prabhavit bataye gaye hain. Apna statement check karein aur anjaan debit dikhe to turant bank ko shikayat dein.",
+    "q": "Kya Bank of India ke sab khaate khatre me hain?"
+   },
+   {
+    "a": "Abhi pakka nahi kaha ja sakta. Jaanch jaari hai, recovery aur refund par bank ne saaf jaankari nahi di hai.",
+    "q": "Paisa wapas milega kya?"
+   },
+   {
+    "a": "Reports me MFA bypass aur authentication me chhoti rakam dikhakar bada amount bhejne ki baat hai, par ye jaanch ke dayre me hai aur antim report baaki hai.",
+    "q": "OTP hote hue paisa kaise gaya?"
+   }
+  ],
+  "highlights": [
+   "67 khaato se ₹5.22 crore ke unauthorised transfer ki shikayat, Maharashtra cyber police me FIR darj.",
+   "223 koshishon me 175 transaction safal aur 48 roke gaye, ausat nuksan prati khaata lagbhag ₹7.8 lakh.",
+   "Reports me MFA bypass aur ₹1 dikhakar bada amount bhejne ki baat hai, jaanch abhi jaari hai."
+  ],
+  "image": "/technology/bank-of-india-67-khaato-se-522-crore-gayab/opengraph-image",
+  "image_alt": "Bank of India 67 khaato se 5.22 crore cyber fraud jaanch MoneyCal technology khabar",
+  "meta_description": "Bank of India ke 67 customer khaato se ₹5.22 crore ke unauthorised transfer ki shikayat par FIR darj hui. 175 transaction safal bataye gaye. Apna khaata surakshit kaise rakhein, Hindi me padhein.",
+  "primary_keyword": "bank of india cyber fraud 5.22 crore 67 accounts",
+  "published_at": "2027-01-01T21:42:00+05:30",
+  "related": [
+   {
+    "href": "/technology/upi-30-percent-cap-1-saal-tala-phonepe-4493/",
+    "label": "UPI 30 percent cap 1 saal tala"
+   },
+   {
+    "href": "/technology/aadhaar-email-update-75-rupaye-free-2027/",
+    "label": "Aadhaar email update 75 rupaye free"
+   },
+   {
+    "href": "/technology/",
+    "label": "Technology khabrein"
+   }
+  ],
+  "slug": "bank-of-india-67-khaato-se-522-crore-gayab",
+  "sources": [
+   {
+    "publisher": "Gujarat Samachar",
+    "title": "Bank of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Customer Accounts",
+    "url": "https://english.gujaratsamachar.com/news/business/bank-of-india-cyber-fraud-rs-522-crore-stolen-from-67-customer-accounts-fraudsters-allegedly-bypassed-mfa-83977837187"
+   },
+   {
+    "publisher": "NewsPatron",
+    "title": "Bank of India cyber fraud: 5 Essential Facts",
+    "url": "https://newspatron.com/bank-of-india-cyber-fraud-67-customers-2026/"
+   }
+  ],
+  "summary_answer": "Bank of India ne Maharashtra Nodal Cyber Police me shikayat di hai ki 67 customer khaato se lagbhag ₹5.22 crore unauthorised tareeke se nikale gaye. Reports ke mutabik 223 koshishon me 175 transaction safal hue aur FIR darj karke jaanch chal rahi hai. Paisa wapas mila ya nahi, is par bank ne abhi saaf jaankari nahi di hai.",
+  "title": "Bank of India 67 khaato se ₹5.22 crore gayab, jaanch jaari",
+  "updated_at": "2027-01-01T21:42:00+05:30"
+ },
+ {
+  "as_of": "2027-01-01",
   "body_markdown": "Elon Musk ki company ka naya AI model Grok 5 beta me aa gaya hai. Khabar sunkar sabse pehla sawal yahi hota hai — kya main ise abhi use kar sakta hu, aur India me iska kharcha kitna padega? Jawab seedha hai: abhi ye sabke liye khula nahi hai, aur turant access mehnga hai.\n\n## Grok 5 kab aaya aur kise mila hai?\n\nGrok 5 ka beta 31 December 2026 ko khula. Reports ke mutabik Ultra plan wale subscribers aur chune hue beta testers ko access mila hai. Baaki users beta request bhej sakte hain. Company ne abhi ye nahi bataya ki aam public ya saste plan par ye kab aayega.\n\n## India me Grok 5 ka daam kitna hai?\n\n| Rasta | Daam | Pakka access? |\n|---|---|---|\n| Ultra plan (India) | ₹22,599 mahina, tax alag | Reports ke mutabik haan |\n| Beta request | Free | Nahi, accept hona company par hai |\n| API list daam | $2 input, $6 output prati 10 lakh token | Sirf chuni hui teams ko |\n| API beta daam | $1 input, $3 output prati 10 lakh token | Sirf chuni hui teams ko |\n\nDhyan dein, ₹22,599 ke upar tax alag lagega, isliye asal bill isse zyada aayega. Sirf naya model try karne ke liye itna kharcha aam user ke liye samajhdari nahi hai.\n\n## Grok 5 khaas kyun bataya ja raha hai?\n\nCompany ise coding, engineering aur research kaam ke liye mazboot batati hai. Kuch reports me iska score dusre bade models ke kareeb bataya gaya hai. Lekin yaad rakhein, company ke apne test aur bahar ke test me fark ho sakta hai. Asli parakh tab hogi jab aam users ise roz ke kaam me istemal karenge.\n\n## Aam user ko abhi kya karna chahiye?\n\nAgar aap student, creator ya chhota business chalate hain, to abhi paisa kharch karne ki jaldi na karein. Beta request bhej dein aur intezaar karein. Roz ke kaam ke liye jo AI tools aap pehle se use kar rahe hain, wahi kaafi hain. Jab Grok 5 saste plan par aayega, tab tulna karke faisla lena sahi rahega.\n\n## Paisa kharch karne se pehle kya check karein?\n\nPehle ye dekhein ki aapko AI se asal me kaam kya hai — likhna, coding, photo ya business ka hisaab. Dusra, plan ka tax jodkar pura mahina kharcha nikalein. Teesra, ye samjhein ki beta matlab model abhi test ho raha hai, uske jawab aur limits badal sakte hain.",
   "faqs": [
    {
