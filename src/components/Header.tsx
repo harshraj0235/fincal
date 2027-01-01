@@ -336,6 +336,7 @@ export const Header: React.FC<HeaderProps> = () => {
             ['Small Business', '/guides/?cat=business'],
             ['Naukri', '/jobs/'],
             ['IPO', '/ipo/'],
+            ['Technology', '/technology/'],
             ['Calculator', '/calculators/'],
             ['Guides', '/guides/'],
           ].map(([label, href]) => (

@@ -12,7 +12,7 @@ export function sitemapSectionFor(url: string): SitemapSection {
   if (p.startsWith('/guides')) return 'guides';
   if (p.startsWith('/jobs')) return 'jobs';
   if (p.startsWith('/government-schemes') || p.startsWith('/schemes') || p.startsWith('/savings-schemes')) return 'schemes';
-  if (p.startsWith('/rates') || p.startsWith('/gold-rate') || p.startsWith('/silver-rate') || p.startsWith('/ipo')) return 'rates';
+  if (p.startsWith('/rates') || p.startsWith('/gold-rate') || p.startsWith('/silver-rate') || p.startsWith('/ipo') || p.startsWith('/technology')) return 'rates';
   if (p.startsWith('/learn')) return 'learn';
   if (/^\/(calculators|tools|finance-tools|tax-tools|gst-tools|loan-tools|bank-tools|insurance-tools|gold-tools|corporate-finance|invoicing-tools|invoice-generator-business|income-tax|salary|loans|mutual-funds|retirement)(\/|$)/.test(p)) return 'calculators';
   return 'pages';
@@ -35,6 +35,7 @@ import { jobs } from '@/data/jobs';
 import { governmentSchemes } from '@/data/governmentSchemesData';
 import { allIpoData } from '@/services/ipoApi';
 import { ipoPosts } from '@/data/ipo-posts';
+import { technologyPosts } from '@/data/technology-posts';
 import { SCENARIO_LAKHS, scenarioSlug } from '@/lib/tax/salaryScenarios';
 import { CTC_LAKHS, ctcSlug } from '@/lib/salary/ctcScenarios';
 import { allSavingsPages } from '@/lib/finance/savingsScenarios';
@@ -91,7 +92,7 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
   // Hubs
   [
     '', '/calculators', '/tools', '/finance-tools', '/tax-tools', '/gst-tools', '/loan-tools', '/bank-tools',
-    '/insurance-tools', '/gold-tools', '/ipo', '/gold-rate', '/silver-rate', '/learn',
+    '/insurance-tools', '/gold-tools', '/ipo', '/technology', '/gold-rate', '/silver-rate', '/learn',
     '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/mera-moneycal', '/da-tracker', '/pm-kisan-status', '/about-us', '/contact-us', '/editorial-policy', '/corrections-policy', '/disclaimer', '/author/harsh-raj', '/privacy-policy', '/terms-of-service', '/cookie-policy', '/contact-us',
   ].forEach((p) => add(p, SITE_REVIEWED, 'daily', p === '' ? 1 : 0.8));
 
@@ -144,6 +145,9 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
   // IPOs
   allIpoData.forEach((ipo) => ipo?.slug && add(`/ipo/${ipo.slug}`, SITE_REVIEWED, 'weekly', 0.6));
   ipoPosts.forEach((p) => add(`/ipo/${p.slug}`, toDate(p.updated_at), 'daily', 0.8));
+
+  // Technology / AI news (daily 12 posts)
+  technologyPosts.forEach((p) => add(`/technology/${p.slug}`, toDate(p.updated_at), 'daily', 0.8));
 
 
 
