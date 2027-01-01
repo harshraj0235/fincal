@@ -234,3 +234,11 @@
 | 2027-01-01T01:30:00.000Z | /rates/gold-rate-1-january-2027-hindi/ | Harsh Raj | editor-approval | pass |
 | 2027-01-01T01:30:00.000Z | /rates/silver-rate-1-january-2027-hindi/ | Harsh Raj | editor-approval | pass |
 | 2027-01-01T01:30:00.000Z | /guides/8th-pay-report-december-2027-tak-talegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T03:45:00.000Z | /guides/sona-2027-me-180000-jayega-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T03:45:00.000Z | /guides/chandi-2027-me-295000-jayegi-kya-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T03:45:00.000Z | /guides/da-68-percent-arrears-january-salary-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T03:45:00.000Z | /guides/8th-pay-andaman-meeting-2-february-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T03:45:00.000Z | /guides/pm-kisan-verification-drive-miss-january-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T03:45:00.000Z | /guides/ladli-behna-44vi-kist-2-january-1500-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T03:45:00.000Z | /guides/sona-hallmark-huid-check-kaise-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T03:45:00.000Z | /guides/gold-loan-85-percent-kitna-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
