@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="GST registration ₹40 लाख ₹20 लाख नियम दुकान">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#9333ea"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1120" cy="40" r="220" fill="#ffffff" opacity="0.10"/><circle cx="60" cy="650" r="180" fill="#ffffff" opacity="0.08"/>
+<text x="64" y="86" font-family="sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MoneyCal.in</text>
+<rect x="64" y="118" width="280" height="46" rx="23" fill="#ffffff" opacity="0.20"/>
+<text x="88" y="150" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#ffffff">SMALL BUSINESS</text>
+<text x="64" y="310" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="62" font-weight="900" fill="#ffffff">GST registration कब जरूरी?</text>
+<text x="64" y="405" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="60" font-weight="900" fill="#fef08a">₹40 लाख / ₹20 लाख नियम</text>
+<text x="64" y="590" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="30" font-weight="700" fill="#ffffff">1 जनवरी 2027 · आसान Hindi में पूरा हिसाब</text>
+</svg>

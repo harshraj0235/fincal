@@ -242,3 +242,7 @@
 | 2027-01-01T03:45:00.000Z | /guides/ladli-behna-44vi-kist-2-january-1500-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2027-01-01T03:45:00.000Z | /guides/sona-hallmark-huid-check-kaise-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2027-01-01T03:45:00.000Z | /guides/gold-loan-85-percent-kitna-milega-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T08:15:00.000Z | /guides/bank-paisa-kitna-safe-5-lakh-dicgc-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T08:15:00.000Z | /guides/rtgs-ya-neft-2-lakh-charge-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T08:15:00.000Z | /guides/mudra-loan-20-lakh-dukaan-category-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T08:15:00.000Z | /guides/gst-registration-kab-zaroori-40-lakh-hindi-guide/ | Harsh Raj | editor-approval | pass |
