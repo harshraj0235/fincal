@@ -231,3 +231,6 @@
 | 2026-12-31T23:00:00.000Z | /guides/andaman-posting-bhatta-10-16-percent-8th-pay-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T23:00:00.000Z | /guides/pm-kisan-status-3-yes-25vi-kist-2000-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T23:00:00.000Z | /guides/lpg-cylinder-339-mehnga-afwah-sach-942-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T01:30:00.000Z | /rates/gold-rate-1-january-2027-hindi/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T01:30:00.000Z | /rates/silver-rate-1-january-2027-hindi/ | Harsh Raj | editor-approval | pass |
+| 2027-01-01T01:30:00.000Z | /guides/8th-pay-report-december-2027-tak-talegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
