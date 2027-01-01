@@ -223,3 +223,11 @@
 | 2026-12-31T17:15:00.000Z | /guides/ops-wapas-aayegi-kya-sarkar-ne-kya-kaha-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T17:15:00.000Z | /guides/pm-kisan-25vi-kist-february-me-kyun-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2026-12-31T17:15:00.000Z | /guides/pm-kisan-npci-mapping-check-kaise-karein-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T23:00:00.000Z | /guides/1-january-sona-ibja-123272-dukan-126000-bill-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T23:00:00.000Z | /guides/chandi-151000-band-10-gram-sikka-100-gram-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T23:00:00.000Z | /guides/ppf-71-sukanya-82-january-march-2027-rate-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T23:00:00.000Z | /guides/december-cpi-ghata-to-bhi-da-68-percent-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T23:00:00.000Z | /guides/purani-pension-da-278-511-percent-kaise-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T23:00:00.000Z | /guides/andaman-posting-bhatta-10-16-percent-8th-pay-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T23:00:00.000Z | /guides/pm-kisan-status-3-yes-25vi-kist-2000-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2026-12-31T23:00:00.000Z | /guides/lpg-cylinder-339-mehnga-afwah-sach-942-hindi-guide/ | Harsh Raj | editor-approval | pass |

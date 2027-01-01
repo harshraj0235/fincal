@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="पुरानी पेंशन वालों का DA 278% या 511% कैसे बनता है?">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1120" cy="40" r="220" fill="#ffffff" opacity="0.10"/><circle cx="60" cy="650" r="180" fill="#ffffff" opacity="0.08"/>
+<circle cx="900" cy="400" r="42" fill="#fde68a"/><rect x="858" y="450" width="84" height="110" rx="36" fill="#ffffff" opacity="0.9"/><circle cx="1005" cy="400" r="42" fill="#fde68a"/><rect x="963" y="450" width="84" height="110" rx="36" fill="#ffffff" opacity="0.9"/><circle cx="1110" cy="400" r="42" fill="#fde68a"/><rect x="1068" y="450" width="84" height="110" rx="36" fill="#ffffff" opacity="0.9"/>
+<text x="64" y="86" font-family="sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#ffffff">MoneyCal.in</text>
+<rect x="64" y="118" width="190" height="46" rx="23" fill="#ffffff" opacity="0.20"/>
+<text x="88" y="150" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#ffffff">PENSION DA</text>
+<text x="64" y="300" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="60" font-weight="900" fill="#ffffff">DA 511% कैसे?</text>
+<text x="64" y="392" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="58" font-weight="900" fill="#fef08a">278% का सच</text>
+<text x="64" y="472" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="31" font-weight="600" fill="#ffffff">AICPI-IW 157.5 · अनुमान, घोषणा बाकी</text>
+<rect x="64" y="540" width="520" height="64" rx="32" fill="#ffffff"/>
+<text x="92" y="582" font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="28" font-weight="800" fill="#111827">पूरा हिसाब MoneyCal पर पढ़ें →</text>
+</svg>
