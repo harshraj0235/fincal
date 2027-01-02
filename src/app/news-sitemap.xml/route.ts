@@ -13,7 +13,7 @@ export function GET() {
   const cutoff = Date.now() - 2 * 24 * 60 * 60 * 1000;
   const items = [
     ...guides.filter(g => g.kind === 'news-explainer').map(g => ({ url: `https://moneycal.in/guides/${g.slug}/`, title: g.title, date: g.published_at })),
-    ...ratePosts.map(p => ({ url: `https://moneycal.in/rates/${p.slug}/`, title: p.title, date: p.published_at })),
+    ...[...ratePosts].sort((a,b)=>+new Date(b.published_at)-+new Date(a.published_at)).slice(0,3).map(p => ({ url: `https://moneycal.in/rates/${p.slug}/`, title: p.title, date: p.published_at })),
     ...ipoPosts.map(p => ({ url: `https://moneycal.in/ipo/${p.slug}/`, title: p.title, date: p.published_at })),
     ...technologyPosts.map(p => ({ url: `https://moneycal.in/technology/${p.slug}/`, title: p.title, date: p.published_at })),
     ...jobs.filter(j => /(result|admit-card|answer-key|scorecard|cut-off)/.test(j.slug)).map(j => ({ url: `https://moneycal.in/jobs/${j.slug}/`, title: j.title, date: j.published_at })),

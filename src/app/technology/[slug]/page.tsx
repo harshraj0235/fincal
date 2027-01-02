@@ -53,7 +53,7 @@ export default async function TechnologySlugPage({ params }: { params: Promise<{
         dateModified: post.updated_at, mainEntityOfPage: url,
         articleSection: 'Technology', isAccessibleForFree: true,
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1'] },
-        author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/`, image: `${BASE_URL}/images/author-harsh-raj-v3.svg`, jobTitle: 'Founder & Editor, MoneyCal', sameAs: ['https://www.linkedin.com/in/harshitpatel9', 'https://github.com/harshraj0235'] },
+        author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/`, image: `${BASE_URL}/images/author-harsh-raj.jpg`, jobTitle: 'Founder & Editor, MoneyCal', sameAs: ['https://www.linkedin.com/in/harshitpatel9', 'https://github.com/harshraj0235'] },
         publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
         citation: post.sources.map((s) => s.url),
       },

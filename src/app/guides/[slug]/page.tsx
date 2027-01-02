@@ -156,7 +156,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         dateModified: guide.updated_at,
         mainEntityOfPage: url,
         publisher: { '@type': 'Organization', name: 'MoneyCal.in', url: BASE_URL, logo: { '@type': 'ImageObject', url: `${BASE_URL}/apple-icon` } },
-        ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by, url: `${BASE_URL}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] } } : { author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/`, image: `${BASE_URL}/images/author-harsh-raj-v3.svg`, jobTitle: 'Founder & Editor, MoneyCal' } }),
+        ...(guide.reviewed_by ? { author: { '@type': 'Person', name: guide.reviewed_by, url: `${BASE_URL}/author/harsh-raj/`, sameAs: ['https://www.linkedin.com/in/harshitpatel9','https://github.com/harshraj0235'] } } : { author: { '@type': 'Person', name: 'Harsh Raj', url: `${BASE_URL}/author/harsh-raj/`, image: `${BASE_URL}/images/author-harsh-raj.jpg`, jobTitle: 'Founder & Editor, MoneyCal' } }),
         articleSection: 'Finance', isAccessibleForFree: true, thumbnailUrl: image,
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1'] },
         citation: guide.sources.map((s) => s.url),
