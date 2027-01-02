@@ -86,6 +86,9 @@ export default function DaTrackerPage() {
             ghoshna nahi. December 2026 ka CPI aankda January 2027 ke ant me aayega, tabhi dar pakki hogi.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2 text-sm font-bold">
+            <Link href="/kitna-milega/" className="rounded-full bg-amber-400 px-4 py-2 text-[#0a2540] transition hover:bg-amber-300">
+              Kitna Milega? Arrears + 8th Pay Checker →
+            </Link>
             <Link href="/mera-moneycal/" className="rounded-full bg-blue-600 px-4 py-2 text-white transition hover:bg-blue-700">
               Mera DA Hisaab (Basic Pay Dalein) →
             </Link>
