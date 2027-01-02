@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { JobKind } from '@/lib/jobKind';
 
 export interface JobCard {
@@ -14,6 +14,7 @@ export interface JobCard {
   qual: string;
   dateLabel: string;
   lastDate: string;
+  isNew?: boolean;
 }
 
 const FILTERS: [string, string][] = [
@@ -49,6 +50,13 @@ export default function JobsList({ items }: { items: JobCard[] }) {
   const [query, setQuery] = useState('');
   const [shown, setShown] = useState(PAGE);
   const [sort, setSort] = useState<'latest' | 'oldest' | 'az'>('latest');
+  const [dept, setDept] = useState('sab');
+  const [qual, setQual] = useState('sab');
+  const depts = useMemo(() => [...new Set(items.map((j) => j.org).filter(Boolean))].sort(), [items]);
+  useEffect(() => {
+    const f = new URLSearchParams(window.location.search).get('filter');
+    if (f && FILTERS.some(([k]) => k === f)) setFilter(f);
+  }, []);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -60,15 +68,17 @@ export default function JobsList({ items }: { items: JobCard[] }) {
           : filter === 'Defence'
             ? j.cat === 'Defence' || j.cat === 'Police'
             : j.cat === filter);
-      return catOk && (!q || `${j.title} ${j.org} ${j.slug}`.toLowerCase().includes(q));
+      const deptOk = dept === 'sab' || j.org === dept;
+      const qualOk = qual === 'sab' || j.qual.toLowerCase().includes(qual);
+      return catOk && deptOk && qualOk && (!q || `${j.title} ${j.org} ${j.slug}`.toLowerCase().includes(q));
     });
     return sort === 'az' ? [...list].sort((a, b) => a.title.localeCompare(b.title, 'hi')) : sort === 'oldest' ? [...list].reverse() : list;
-  }, [items, filter, query, sort]);
+  }, [items, filter, query, sort, dept, qual]);
 
   const visible = filtered.slice(0, shown);
 
   return (
-    <section aria-label="Latest jobs" className="mt-10">
+    <section id="all-updates" aria-label="Latest jobs" className="mt-10 scroll-mt-4">
       <h2 className="text-2xl font-black text-slate-900">सभी अपडेट — सबसे नए पहले</h2>
       <div className="sticky top-2 z-20 mt-4 flex flex-wrap items-center gap-2 rounded-2xl border border-slate-200 bg-white/95 p-3 shadow-sm backdrop-blur">
         {FILTERS.map(([key, label]) => (
@@ -99,8 +109,21 @@ export default function JobsList({ items }: { items: JobCard[] }) {
           <option value="oldest">Sabse purane pehle</option>
           <option value="az">Naam A–Z</option>
         </select>
-        {(filter !== 'sab' || query.trim() || sort !== 'latest') && (
-          <button type="button" onClick={() => { setFilter('sab'); setQuery(''); setSort('latest'); setShown(PAGE); }} className="min-h-10 rounded-full border border-red-200 bg-red-50 px-4 py-1.5 text-sm font-bold text-red-700">Filter saaf karo</button>
+        <select value={dept} onChange={(e) => { setDept(e.target.value); setShown(PAGE); }} aria-label="Department chunein" className="min-h-10 max-w-[220px] rounded-full border border-slate-300 bg-white px-4 py-1.5 text-sm font-bold text-slate-700 outline-none focus:border-blue-600">
+          <option value="sab">Sab Department</option>
+          {depts.map((d) => <option key={d} value={d}>{d}</option>)}
+        </select>
+        <select value={qual} onChange={(e) => { setQual(e.target.value); setShown(PAGE); }} aria-label="Qualification chunein" className="min-h-10 rounded-full border border-slate-300 bg-white px-4 py-1.5 text-sm font-bold text-slate-700 outline-none focus:border-blue-600">
+          <option value="sab">Sab Qualification</option>
+          <option value="10th">10th Pass</option>
+          <option value="12th">12th Pass</option>
+          <option value="bachelor">Graduate</option>
+          <option value="master">Post Graduate</option>
+          <option value="b.tech">B.Tech / Engineering</option>
+          <option value="diploma">Diploma</option>
+        </select>
+        {(filter !== 'sab' || query.trim() || sort !== 'latest' || dept !== 'sab' || qual !== 'sab') && (
+          <button type="button" onClick={() => { setFilter('sab'); setQuery(''); setSort('latest'); setDept('sab'); setQual('sab'); setShown(PAGE); }} className="min-h-10 rounded-full border border-red-200 bg-red-50 px-4 py-1.5 text-sm font-bold text-red-700">Filter saaf karo</button>
         )}
       </div>
       <p className="mt-3 text-sm text-slate-500">{filtered.length} updates दिख रहे हैं</p>
@@ -125,6 +148,7 @@ export default function JobsList({ items }: { items: JobCard[] }) {
                   <td className="px-3 py-2.5">
                     <span className={`mr-2 inline-block rounded px-1.5 py-0.5 text-[11px] font-black uppercase ${KIND_BADGE[j.kind]}`}>{KIND_LABEL[j.kind]}</span>
                     <Link href={`/jobs/${j.slug}/`} className="font-bold leading-snug text-blue-900 hover:underline">{j.title}</Link>
+                    {j.isNew && <span className="ml-2 rounded bg-red-600 px-1.5 py-0.5 text-[10px] font-black uppercase text-white">New</span>}
                     <span className="mt-0.5 block text-xs font-semibold text-slate-500">{j.cat}{j.org ? ` · ${j.org}` : ''}{j.lastDate ? <span className="text-red-700 md:hidden"> · Last Date: {j.lastDate}</span> : null}</span>
                   </td>
                   <td className="hidden px-3 py-2.5 text-slate-700 sm:table-cell">{j.posts ? <span className="font-bold">{j.posts} पद</span> : null}{j.posts && j.qual ? ' · ' : ''}{j.qual}</td>

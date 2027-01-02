@@ -11,8 +11,8 @@ export const JOB_KINDS: { key: JobKind; label: string; hindi: string; head: stri
 
 export function jobKind(title: string): JobKind {
   const t = title.toLowerCase();
-  if (/answer key|उत्तर कुंजी/.test(t)) return 'answer';
-  if (/admit card|hall ticket|प्रवेश पत्र|call letter/.test(t)) return 'admit';
+  if (/answer key|उत्तर कुंजी|response sheet|objection/.test(t)) return 'answer';
+  if (/admit card|hall ticket|प्रवेश पत्र|call letter|exam city|document verification|interview schedule|dv notice/.test(t)) return 'admit';
   if (/\bresult\b|score ?card|परिणाम|merit list|cut ?off/.test(t)) return 'result';
   return 'latest';
 }

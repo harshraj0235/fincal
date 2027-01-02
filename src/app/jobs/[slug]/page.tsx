@@ -5,7 +5,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { jobs, getJob } from '@/data/jobs';
 import { ResponsiveAd } from '@/components/BannerAd';
-import { jobKind } from '@/lib/jobKind';
+import { jobKind, lastDateOf } from '@/lib/jobKind';
 
 export const dynamicParams = false;
 
@@ -126,6 +126,11 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
       <h1 className="mt-3 text-3xl font-black leading-tight text-slate-900">{job.title}</h1>
       <p className="mt-3 text-sm text-slate-500">प्रकाशित {new Date(job.published_at).toLocaleString('en-IN',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true,timeZone:'Asia/Kolkata'})} IST · लेखक <Link href="/author/harsh-raj/" rel="author" className="underline">Harsh Raj</Link> (Founder &amp; Editor) · स्रोत: {job.organisation} official notification</p>
       <p className="mt-3 leading-relaxed text-slate-600">{job.meta_description}</p>
+      <div className="mt-4 flex flex-wrap gap-2" aria-label="Share karein">
+        <a href={`https://wa.me/?text=${encodeURIComponent(`${job.title} — https://moneycal.in/jobs/${job.slug}/`)}`} target="_blank" rel="noopener noreferrer" className="rounded-full bg-emerald-600 px-4 py-2 text-sm font-black text-white hover:bg-emerald-700">WhatsApp par Share</a>
+        <a href={`https://t.me/share/url?url=${encodeURIComponent(`https://moneycal.in/jobs/${job.slug}/`)}&text=${encodeURIComponent(job.title)}`} target="_blank" rel="noopener noreferrer" className="rounded-full bg-sky-600 px-4 py-2 text-sm font-black text-white hover:bg-sky-700">Telegram par Share</a>
+        <Link href={`/jobs/?filter=${kind}#all-updates`} className="rounded-full border-2 border-blue-800 px-4 py-2 text-sm font-black text-blue-900">Sab {kindLabel.split(' —')[0]} Updates</Link>
+      </div>
       <section aria-label="मुख्य बातें" className="mt-5 rounded-2xl border border-blue-100 bg-blue-50 p-5">
         <h2 className="text-sm font-bold uppercase tracking-wide text-blue-800">मुख्य बातें</h2>
         <ul className="mt-2 list-disc space-y-1.5 pl-5 leading-relaxed text-slate-800">
@@ -230,6 +235,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
               <li key={j.slug} className="px-4 py-3 odd:bg-slate-50">
                 <span className="mr-2 font-bold text-slate-500">{new Date(j.published_at).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short' })}</span>
                 <Link href={`/jobs/${j.slug}/`} className="font-bold text-blue-900 hover:underline">{j.title}</Link>
+                {lastDateOf(j.important_dates) && <span className="block text-xs font-black text-red-700">Last Date: {lastDateOf(j.important_dates)}</span>}
               </li>
             ))}
           </ul>

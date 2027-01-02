@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   keywords: 'sarkari naukri, sarkari result, latest govt jobs 2027, SSC vacancy, banking jobs, railway bharti, सरकारी नौकरी',
 };
 
-const CATEGORIES = [
-  { name: 'SSC Jobs', hindi: 'SSC भर्ती', desc: 'CGL, CHSL, MTS, GD Constable, Stenographer' },
-  { name: 'Banking Jobs', hindi: 'बैंक नौकरी', desc: 'IBPS PO/Clerk, SBI PO/Clerk, RBI Assistant' },
-  { name: 'Railway Jobs', hindi: 'रेलवे भर्ती', desc: 'RRB NTPC, Group D, ALP, Technician' },
-  { name: 'UPSC & State PSC', hindi: 'UPSC / राज्य PSC', desc: 'IAS, IPS, PCS, state civil services' },
-  { name: 'Defence Jobs', hindi: 'रक्षा भर्ती', desc: 'Army, Navy, Air Force, Agniveer, Police' },
-  { name: 'Teaching Jobs', hindi: 'शिक्षक भर्ती', desc: 'CTET, TET, KVS, NVS, assistant professor' },
+const CATEGORIES: { name: string; hindi: string; desc: string; filter: string }[] = [
+  { name: 'SSC Jobs', hindi: 'SSC भर्ती', desc: 'CGL, CHSL, MTS, GD Constable, Stenographer', filter: 'SSC' },
+  { name: 'Banking Jobs', hindi: 'बैंक नौकरी', desc: 'IBPS PO/Clerk, SBI PO/Clerk, RBI Assistant', filter: 'Banking' },
+  { name: 'Railway Jobs', hindi: 'रेलवे भर्ती', desc: 'RRB NTPC, Group D, ALP, Technician', filter: 'Railway' },
+  { name: 'UPSC & State PSC', hindi: 'UPSC / राज्य PSC', desc: 'IAS, IPS, PCS, state civil services', filter: 'UPSC' },
+  { name: 'Defence Jobs', hindi: 'रक्षा भर्ती', desc: 'Army, Navy, Air Force, Agniveer, Police', filter: 'Defence' },
+  { name: 'Teaching Jobs', hindi: 'शिक्षक भर्ती', desc: 'CTET, TET, KVS, NVS, assistant professor', filter: 'Teaching' },
 ];
 
 const FAQS = [
@@ -40,6 +40,7 @@ const jobCards: JobCard[] = jobs.map((j) => ({
   qual: (j.qualification || '').slice(0, 60),
   dateLabel: new Date(j.published_at).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short' }),
   lastDate: lastDateOf(j.important_dates),
+  isNew: Date.now() - new Date(j.published_at).getTime() < 3 * 24 * 3600 * 1000,
 }));
 
 const kindBoxes = JOB_KINDS.map((k) => ({
@@ -50,6 +51,12 @@ const kindBoxes = JOB_KINDS.map((k) => ({
 const orderedBoxes = ['result','latest','admit','answer'].map((k)=>kindBoxes.find((b)=>b.key===k)!).filter(Boolean);
 const shortcutColors = ['bg-red-700','bg-orange-600','bg-fuchsia-700','bg-green-700','bg-blue-700','bg-rose-900'];
 const shortcuts = jobCards.slice(0,6);
+const kindCounts = JOB_KINDS.map((k) => ({ ...k, count: jobCards.filter((j) => j.kind === k.key).length }));
+const closingSoon = jobCards
+  .map((j) => ({ ...j, ts: Date.parse(j.lastDate) }))
+  .filter((j) => !Number.isNaN(j.ts) && j.ts >= Date.now() - 24 * 3600 * 1000)
+  .sort((a, b) => a.ts - b.ts)
+  .slice(0, 6);
 
 export default function JobsPage() {
   const faqSchema = {
@@ -97,6 +104,28 @@ export default function JobsPage() {
         aur salary samajhne ke liye saath me calculator bhi milta hai.
       </p>
 
+      <nav aria-label="Job categories quick links" className="mt-5 flex flex-wrap items-center gap-2">
+        <span className="rounded-full bg-red-700 px-3 py-1.5 text-sm font-black text-white">{jobs.length} Updates</span>
+        {kindCounts.map((k) => (
+          <Link key={k.key} href={`/jobs/?filter=${k.key}#all-updates`} className="rounded-full border-2 border-blue-800 bg-white px-3 py-1.5 text-sm font-black text-blue-900 hover:bg-blue-50">{k.label} ({k.count})</Link>
+        ))}
+        <Link href="/schemes/" className="rounded-full border-2 border-emerald-700 bg-white px-3 py-1.5 text-sm font-black text-emerald-800 hover:bg-emerald-50">Sarkari Yojana</Link>
+      </nav>
+
+      {closingSoon.length > 0 && (
+        <section aria-label="Closing soon jobs" className="mt-5 overflow-hidden border-2 border-red-700 bg-red-50">
+          <h2 className="bg-red-700 px-4 py-2 text-center text-lg font-black text-white">⏰ Last Date Nazdeek Hai — Pehle Ye Form Bharo</h2>
+          <ul className="grid gap-x-6 gap-y-1.5 px-5 py-3 text-[15px] sm:grid-cols-2">
+            {closingSoon.map((j) => (
+              <li key={j.slug} className="leading-snug">
+                <Link href={`/jobs/${j.slug}/`} className="font-bold text-blue-900 hover:underline">{j.title}</Link>
+                <span className="block text-xs font-black text-red-700">Last Date: {j.lastDate}{j.posts ? ` · ${j.posts} Posts` : ''}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <h2 className="mt-6 text-center text-xl font-black text-blue-800 underline">MoneyCal Top Updates</h2>
       <nav aria-label="Top job updates" className="mt-3 grid grid-cols-2 gap-1.5 sm:grid-cols-3">
         {shortcuts.map((j,i)=>(
@@ -116,6 +145,7 @@ export default function JobsPage() {
                   <li key={j.slug} className="leading-snug">
                     <Link href={`/jobs/${j.slug}/`} className="font-bold text-blue-900 hover:underline">{j.title}</Link>
                     <span className="ml-1 text-xs font-bold text-slate-500">{j.dateLabel}</span>
+                    {j.isNew && <span className="ml-1 rounded bg-red-600 px-1 py-0.5 text-[10px] font-black uppercase text-white">New</span>}
                     {j.lastDate && <span className="block text-xs font-bold text-red-700">Last Date: {j.lastDate}</span>}
                   </li>
                 ))}
@@ -123,17 +153,19 @@ export default function JobsPage() {
             ) : (
               <p className="px-4 py-5 text-sm text-slate-600">अभी कोई {b.hindi} अपडेट नहीं है। Official घोषणा आते ही यहाँ सबसे पहले दिखेगा।</p>
             )}
+            <Link href={`/jobs/?filter=${b.key}#all-updates`} className="block border-t border-slate-200 bg-slate-50 px-4 py-2 text-center text-sm font-black text-blue-800 hover:underline">View All {b.label} →</Link>
           </div>
         ))}
       </section>
 
       <section aria-label="Job categories" className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CATEGORIES.map((c) => (
-          <div key={c.name} className="rounded-3xl border bg-white p-5 shadow-sm">
+          <Link key={c.name} href={`/jobs/?filter=${c.filter}#all-updates`} className="rounded-3xl border bg-white p-5 shadow-sm transition hover:border-blue-600 hover:shadow">
             <h2 className="text-lg font-extrabold text-slate-900">{c.name}</h2>
             <p className="text-sm font-semibold text-blue-700">{c.hindi}</p>
             <p className="mt-1 text-sm text-slate-600">{c.desc}</p>
-          </div>
+            <p className="mt-2 text-sm font-black text-blue-800">Updates dekho →</p>
+          </Link>
         ))}
       </section>
 
