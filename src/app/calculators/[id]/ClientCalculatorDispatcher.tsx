@@ -215,6 +215,16 @@ const SilverJewelleryWastageMakingCalculator = dynamic(() => import('@/calculato
 const FamilyPensionDrGain2027Calculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.FamilyPensionDrGain2027Calculator));
 const DaMergerBasicPayScenarioCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.DaMergerBasicPayScenarioCalculator));
 const GoldRateTargetDropCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldRateTargetDropCalculator));
+const ShaadiSonaWeightBudgetCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.ShaadiSonaWeightBudgetCalculator));
+const ChandiPayalJodi50gMakingCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.ChandiPayalJodi50gMakingCalculator));
+const Da68LevelWiseMonthlyGainCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.Da68LevelWiseMonthlyGainCalculator));
+const EighthPayPensionFitmentCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.EighthPayPensionFitmentCalculator));
+const PmKisan5SaalBenefitVsKharchaCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.PmKisan5SaalBenefitVsKharchaCalculator));
+const GoldLoanByaajVsWapasKharidnaCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldLoanByaajVsWapasKharidnaCalculator));
+const ChandiBartanExchangeMeltingLossCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.ChandiBartanExchangeMeltingLossCalculator));
+const DaArrearsTaxSlabAsarCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.DaArrearsTaxSlabAsarCalculator));
+const GoldSipTargetGramsMonthsCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.GoldSipTargetGramsMonthsCalculator));
+const PmKisanKistKccByaajBachatCalculator = dynamic(() => import('@/calculators/trending/tools').then(m => m.PmKisanKistKccByaajBachatCalculator));
 
 export default function ClientCalculatorDispatcher({ calculatorId }: { calculatorId: string }) {
   const navigate = useRouter();
@@ -443,6 +453,16 @@ export default function ClientCalculatorDispatcher({ calculatorId }: { calculato
       case 'family-pension-dr-gain-2027-calculator': return <FamilyPensionDrGain2027Calculator />;
       case 'da-merger-basic-pay-scenario-calculator': return <DaMergerBasicPayScenarioCalculator />;
       case 'gold-rate-target-drop-calculator': return <GoldRateTargetDropCalculator />;
+      case 'shaadi-sona-weight-budget-calculator': return <ShaadiSonaWeightBudgetCalculator />;
+      case 'chandi-payal-jodi-50g-making-calculator': return <ChandiPayalJodi50gMakingCalculator />;
+      case 'da-68-level-wise-monthly-gain-calculator': return <Da68LevelWiseMonthlyGainCalculator />;
+      case 'eighth-pay-pension-fitment-calculator': return <EighthPayPensionFitmentCalculator />;
+      case 'pm-kisan-5-saal-benefit-vs-kharcha-calculator': return <PmKisan5SaalBenefitVsKharchaCalculator />;
+      case 'gold-loan-byaaj-vs-wapas-kharidna-calculator': return <GoldLoanByaajVsWapasKharidnaCalculator />;
+      case 'chandi-bartan-exchange-melting-loss-calculator': return <ChandiBartanExchangeMeltingLossCalculator />;
+      case 'da-arrears-tax-slab-asar-calculator': return <DaArrearsTaxSlabAsarCalculator />;
+      case 'gold-sip-target-grams-months-calculator': return <GoldSipTargetGramsMonthsCalculator />;
+      case 'pm-kisan-kist-kcc-byaaj-bachat-calculator': return <PmKisanKistKccByaajBachatCalculator />;
       default:
         return <div className="p-8 text-center text-red-500 font-bold">Calculator component mapping not found for {calculatorId}</div>;
     }
