@@ -96,7 +96,7 @@ export async function getAllSitemapEntries(): Promise<SitemapEntry[]> {
     '', '/calculators', '/tools', '/finance-tools', '/tax-tools', '/gst-tools', '/loan-tools', '/bank-tools',
     '/insurance-tools', '/gold-tools', '/ipo', '/technology', '/gold-rate', '/silver-rate', '/learn',
     '/government-schemes', '/guides', '/jobs', '/schemes', '/rates', '/mera-moneycal', '/da-tracker', '/kitna-milega', '/pm-kisan-status', '/about-us', '/contact-us', '/editorial-policy', '/corrections-policy', '/disclaimer', '/author/harsh-raj', '/privacy-policy', '/terms-of-service', '/cookie-policy', '/browse-all', '/trending',
-  ].forEach((p) => add(p, SITE_REVIEWED, 'daily', p === '' ? 1 : 0.8));
+  ].forEach((p) => add(p, ['','/trending','/kitna-milega','/browse-all'].includes(p) ? new Date('2027-01-03') : SITE_REVIEWED, 'daily', p === '' ? 1 : 0.8));
 
   // Calculators and tools
   calculatorCategories.forEach((cat) =>

@@ -6,9 +6,11 @@ import { getAllSitemapEntries, sectionEntries, SITEMAP_SECTIONS } from '@/lib/si
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Browse All Pages | MoneyCal',
+  title: 'Browse All Pages — Guides, Calculators, Jobs',
   description: 'MoneyCal ke saare guides, calculators, rates, jobs, schemes aur tools ek jagah.',
   alternates: { canonical: 'https://moneycal.in/browse-all/' },
+  openGraph: { title: 'Browse All Pages — MoneyCal', description: 'MoneyCal ke saare guides, calculators, rates, jobs, schemes aur tools ek jagah.', url: 'https://moneycal.in/browse-all/', type: 'website', locale: 'hi_IN', images: [{ url: 'https://moneycal.in/opengraph-image', width: 1200, height: 675, alt: 'MoneyCal Browse All Pages' }] },
+  twitter: { card: 'summary_large_image', images: ['https://moneycal.in/opengraph-image'] },
 };
 
 const LABELS: Record<string, string> = {

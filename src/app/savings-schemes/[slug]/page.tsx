@@ -178,7 +178,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!p) return {};
   const v = view(p.kind, p.lakh);
   const url = `${SITE}/savings-schemes/${slug}/`;
-  return { title: v.title, description: v.description, alternates: { canonical: url }, openGraph: { title: v.title, description: v.description, url, type: 'article' } };
+  return { title: v.title, description: v.description, alternates: { canonical: url }, openGraph: { title: v.title, description: v.description, url, type: 'article', locale: 'hi_IN', images: [{ url: 'https://moneycal.in/opengraph-image', width: 1200, height: 675, alt: v.title }] }, twitter: { card: 'summary_large_image', images: ['https://moneycal.in/opengraph-image'] } };
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

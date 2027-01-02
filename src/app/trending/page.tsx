@@ -6,7 +6,7 @@ import { guides } from '@/data/guides';
 import { TRENDING_PICKS, TRENDING_UPDATED } from '@/lib/trendingPicks';
 
 export const metadata: Metadata = {
-  title: 'Aaj Trending — Sona Bhav, DA, PM Kisan, Salary Checker | MoneyCal',
+  title: 'Aaj Trending: Sona Bhav, DA, PM Kisan — 3 Jan 2027',
   description:
     'Aaj India me paisa se judi sabse trending cheezein ek jagah — Kitna Milega DA/8th Pay checker, aaj ka sona-chandi bhav, DA tracker, PM Kisan status aur taaza Hindi finance khabar. Roz update.',
   keywords:
@@ -18,7 +18,9 @@ export const metadata: Metadata = {
     url: 'https://moneycal.in/trending/',
     type: 'website',
     locale: 'hi_IN',
+    images: [{ url: 'https://moneycal.in/opengraph-image', width: 1200, height: 675, alt: 'MoneyCal Aaj Trending — sona bhav, DA, PM Kisan' }],
   },
+  twitter: { card: 'summary_large_image', images: ['https://moneycal.in/opengraph-image'] },
 };
 
 const ITEM_LIST_SCHEMA = {

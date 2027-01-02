@@ -5,7 +5,7 @@ import KitnaMilegaClient from './KitnaMilegaClient';
 import { CURRENT_DA_PERCENT, ESTIMATE_DA_PERCENT, PAY_LEVELS, daAmount, inr } from '@/lib/daInfo';
 
 export const metadata: Metadata = {
-  title: 'Kitna Milega? DA Arrears + 8th Pay Salary Checker — 3 Jan 2027',
+  title: 'Kitna Milega? DA Arrears, 8th Pay Checker — 3 Jan',
   description: `Pay level aur basic pay dalein — DA ${CURRENT_DA_PERCENT}% se ${ESTIMATE_DA_PERCENT}% anumaan par mahine kitna zyada, arrears kitna, aur 8th Pay fitment par nayi basic kitni ho sakti hai. Share card ke saath, bina login, bina APK.`,
   keywords: 'kitna milega, DA arrears calculator, 8th pay commission salary calculator, DA 68 percent salary, fitment factor calculator, sarkari karmchari salary badhotri',
   alternates: { canonical: 'https://moneycal.in/kitna-milega/' },
@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     title: 'Kitna Milega? DA Arrears + 8th Pay Salary Checker',
     description: 'Apna level aur basic dalein, badhotri aur arrears ka hisaab share card ke saath dekhein.',
     url: 'https://moneycal.in/kitna-milega/', type: 'website', locale: 'hi_IN',
-    images: [{ url: 'https://moneycal.in/images/kitna-milega/kitna-milega-og.svg', width: 1200, height: 675, alt: 'Kitna Milega DA 8th Pay checker' }],
+    images: [{ url: 'https://moneycal.in/opengraph-image', width: 1200, height: 675, alt: 'Kitna Milega DA 8th Pay checker' }],
   },
-  twitter: { card: 'summary_large_image', images: ['https://moneycal.in/images/kitna-milega/kitna-milega-og.svg'] },
+  twitter: { card: 'summary_large_image', images: ['https://moneycal.in/opengraph-image'] },
 };
 
 const FAQ = [
