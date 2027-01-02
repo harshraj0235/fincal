@@ -171,7 +171,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           {[...guides].filter((g) => g.slug !== guide.slug).map((g)=>({g,score:g.slug.split('-').filter(t=>t.length>3 && guide.slug.includes(t)).length})).sort((a,b)=>b.score-a.score || +new Date(b.g.published_at)-+new Date(a.g.published_at)).slice(0,4).map(({g}) => (
             <li key={g.slug}><Link href={`/guides/${g.slug}/`} className="block rounded-2xl border bg-white p-4 hover:shadow">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`https://moneycal.in/guides/${g.slug}/opengraph-image`} alt={g.image_alt || g.title} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full rounded-xl object-cover" />
+              <img src={`/images/guides/${g.slug}.svg`} alt={g.image_alt || g.title} width={1200} height={675} loading="lazy" decoding="async" className="aspect-[16/9] w-full rounded-xl object-cover" />
               <span className="mt-3 block font-semibold leading-snug text-slate-900">{g.title}</span>
               <span className="mt-1 block text-xs text-slate-500">{formatDate(g.published_at)}</span>
             </Link></li>

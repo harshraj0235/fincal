@@ -1,18 +1,15 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Noto_Sans_Devanagari } from "next/font/google";
+import { Geist, Noto_Sans_Devanagari } from "next/font/google";
+import dynamic from "next/dynamic";
 import "./globals.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  display: "swap",
 });
 
 const notoDevanagari = Noto_Sans_Devanagari({ variable: "--font-devanagari", subsets: ["devanagari"], display: "swap" });
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const viewport: Viewport = { themeColor: "#1d4ed8", width: "device-width", initialScale: 1 };
 
 export const metadata: Metadata = {
@@ -57,15 +54,17 @@ export const metadata: Metadata = {
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { I18nProvider } from "@/components/I18nProvider";
-import NavControls from "@/components/NavControls";
-import NewYearPopup from "@/components/NewYearPopup";
+// Below-the-fold / overlay UI: keep out of the critical bundle so guide
+// and blog LCP is not competing with floating controls and the popup.
+const NavControls = dynamic(() => import("@/components/NavControls"));
+const NewYearPopup = dynamic(() => import("@/components/NewYearPopup"));
 import { AutoBreadcrumbs } from "@/components/Breadcrumbs";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="hi-IN"
-      className={`${geistSans.variable} ${geistMono.variable} ${notoDevanagari.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${notoDevanagari.variable} h-full antialiased`}
     >
       <head>
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6815277662449747" crossOrigin="anonymous"></script>
