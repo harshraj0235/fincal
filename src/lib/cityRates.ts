@@ -4,11 +4,11 @@
 // pages recompute from these. Method is labelled on-page: IBJA benchmark is
 // the all-India base; a city's dukaan bhav = base + 3% GST (+ making charges
 // on jewellery), and the local sarafa association/jeweller may differ slightly.
-export const RATE_DATE_LABEL = '31 दिसंबर 2026 (IBJA PM बंद भाव)';
-export const RATE_UPDATED_ISO = '2026-12-31';
-export const IBJA_GOLD_24K_10G = 123272; // ₹ per 10g, IBJA 31 Dec 2026 PM
-export const IBJA_GOLD_22K_10G = 112917; // ₹ per 10g, IBJA 31 Dec 2026 PM
-export const IBJA_SILVER_999_KG = 146462; // ₹ per kg, IBJA 31 Dec 2026 PM
+export const RATE_DATE_LABEL = '1 जनवरी 2027 (IBJA PM बंद भाव)';
+export const RATE_UPDATED_ISO = '2027-01-01';
+export const IBJA_GOLD_24K_10G = 123841; // ₹ per 10g, IBJA 1 Jan 2027 PM
+export const IBJA_GOLD_22K_10G = 113438; // ₹ per 10g, IBJA 1 Jan 2027 PM
+export const IBJA_SILVER_999_KG = 147825; // ₹ per kg, IBJA 1 Jan 2027 PM
 export const GST_PERCENT = 3;
 
 export interface CityRate {
