@@ -1376,5 +1376,404 @@
   "summary_answer": "PhonePe IPO की कोई पक्की date या price band अभी घोषित नहीं है। रिपोर्टों में संभावित listing late January–February 2027 से लेकर March 2027 तक बताई गई है। Issue करीब 5.07 करोड़ shares का पूरा offer for sale होगा, यानी पैसा बेचने वाले shareholders को जाएगा।",
   "title": "PhonePe IPO कब आएगा? Date और price band तय है क्या?",
   "updated_at": "2027-01-01"
+ },
+ {
+  "as_of": "2027-01-02",
+  "body_markdown": "शनिवार को बाज़ार बंद रहता है, इसलिए आज नया application नहीं लगेगा। लेकिन जिन लोगों को allotment मिला है, उनके लिए सोमवार की तैयारी आज ही काम की है — demat में shares दिख रहे हैं या नहीं, यह check कर लें।\n\n## अगले 12 दिन का IPO calendar\n\n| तारीख़ | क्या होगा | IPO |\n|---|---|---|\n| 2 जनवरी (शनिवार) | कुछ नहीं — कोई open, allotment या listing नहीं | — |\n| 4 जनवरी (सोमवार) | Listing | Conceptia Technologies (SME), Oswal Cables, Shriram Food Industry, Transline Technologies |\n| 6 जनवरी | Anchor bidding | Nexa Defence |\n| 7–11 जनवरी | Bidding open | Nexa Defence (₹119–125, lot 1,000) |\n| 12 जनवरी | Allotment (संभावित) | Nexa Defence |\n| 14 जनवरी | Listing (संभावित) | Nexa Defence, NSE Emerge |\n\n## 4 जनवरी वाली 4 listing एक नज़र में\n\n| IPO | Issue price | Lot | Subscription |\n|---|---|---|---|\n| Conceptia Technologies | ₹81 | 1,600 shares (minimum 2 lot) | करीब 1,037 गुना |\n| Oswal Cables | ₹106 | 141 shares | करीब 5.9–6.1 गुना |\n| Shriram Food Industry | ₹57 | 260 shares | करीब 12.5 गुना |\n| Transline Technologies | ₹265 | 56 shares | करीब 12.2 गुना |\n\nSubscription के आंकड़े trackers में थोड़े अलग दिखते हैं, क्योंकि गिनती का समय अलग होता है। इसलिए ऊपर range या करीब का आंकड़ा दिया है।\n\nजिन्हें allotment नहीं मिला, उनका UPI mandate release या refund 1 जनवरी से process में है। अगर पैसा अभी भी blocked दिखे, तो पहले अपने bank app में mandate status देखें, फिर registrar से संपर्क करें। [Allotment नहीं मिला तो refund कब आएगा](/ipo/ipo-allotment-nahi-mila-refund-upi-mandate-unblock-kab/) — यह guide काम आएगी। Listing के दिन का समय समझने के लिए [4 जनवरी listing का GMP संकेत](/ipo/4-january-ipo-listing-gmp-conceptia-52/) भी पढ़ें।\n\n> यह जानकारी सिर्फ़ शिक्षा के लिए है, निवेश सलाह नहीं। Apply करने से पहले कंपनी का RHP पढ़ें और अपने सलाहकार से राय लें। GMP अनौपचारिक grey market का संकेत है, listing gain का वादा नहीं।",
+  "faqs": [
+   {
+    "q": "आज 2 जनवरी को कोई IPO open है?",
+    "a": "नहीं। आज शनिवार है, कोई IPO bidding, allotment या listing नहीं है।"
+   },
+   {
+    "q": "अगला IPO कब खुलेगा?",
+    "a": "Nexa Defence SME IPO 7 जनवरी 2027 से खुलेगा, 11 जनवरी तक चलेगा।"
+   },
+   {
+    "q": "4 जनवरी को कौन से IPO list होंगे?",
+    "a": "Conceptia Technologies, Oswal Cables, Shriram Food Industry और Transline Technologies।"
+   },
+   {
+    "q": "Refund अभी नहीं आया तो क्या करें?",
+    "a": "पहले bank में UPI mandate status देखें। फिर भी blocked हो तो registrar से संपर्क करें।"
+   }
+  ],
+  "image": "/ipo/aaj-2-january-2027-ipo-calendar-koi-open-nahi/opengraph-image",
+  "image_alt": "2 जनवरी IPO calendar कोई IPO open नहीं",
+  "meta_description": "आज 2 जनवरी 2027, शनिवार को कोई IPO open नहीं है। 4 जनवरी को 4 IPO list होंगे और अगला IPO Nexa Defence 7 जनवरी से खुलेगा, price band ₹119–125।",
+  "primary_keyword": "aaj ipo open hai kya 2 january 2027 calendar",
+  "published_at": "2027-01-02",
+  "related": [
+   {
+    "label": "4 जनवरी listing GMP संकेत",
+    "href": "/ipo/4-january-ipo-listing-gmp-conceptia-52/"
+   },
+   {
+    "label": "Nexa Defence कंपनी कैसी है",
+    "href": "/ipo/nexa-defence-ipo-company-kaam-revenue-profit/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "aaj-2-january-2027-ipo-calendar-koi-open-nahi",
+  "sources": [
+   {
+    "publisher": "NSE",
+    "title": "NSE IPO / allotment status portal",
+    "url": "https://data.nseindia.com/investor-ipo"
+   },
+   {
+    "publisher": "IPOHUB",
+    "title": "IPO Calendar January 2027, updated 1 Jan 2027",
+    "url": "https://ipohub.in/ipo-calendar/?ipc_view=list&ipo_month=2027-01"
+   }
+  ],
+  "summary_answer": "आज शनिवार 2 जनवरी 2027 को कोई IPO bidding के लिए open नहीं है, न allotment है, न listing। अगला बड़ा दिन सोमवार 4 जनवरी है, जब 4 IPO list होंगे। उसके बाद Nexa Defence SME IPO 7 जनवरी से खुलेगा।",
+  "title": "आज 2 जनवरी IPO calendar: कोई IPO open है क्या?",
+  "updated_at": "2027-01-02"
+ },
+ {
+  "as_of": "2027-01-02",
+  "body_markdown": "एक ही दिन, चार listing, लेकिन grey market का mood चारों के लिए एक जैसा नहीं है। छोटा SME issue Conceptia सबसे आगे दिख रहा है, जबकि तीनों mainboard IPO लगभग issue price के आसपास के संकेत पर हैं।\n\n## 2 जनवरी सुबह का GMP संकेत (unofficial)\n\n| IPO | Issue price | GMP संकेत | संकेत से बना भाव | Subscription |\n|---|---|---|---|---|\n| Conceptia Technologies | ₹81 | करीब ₹52 | करीब ₹133 | करीब 1,037 गुना |\n| Oswal Cables | ₹106 | करीब ₹2–3 | करीब ₹108–109 | करीब 5.9–6.1 गुना |\n| Transline Technologies | ₹265 | करीब ₹0–2 | करीब ₹265–267 | करीब 12.2 गुना |\n| Shriram Food Industry | ₹57 | ₹0 | करीब ₹57 | करीब 12.5 गुना |\n\nअलग-अलग trackers पर GMP में ₹1–2 का फ़र्क़ दिखता है, इसलिए ऊपर range दी है। GMP किसी exchange या SEBI का आंकड़ा नहीं है। यह अनौपचारिक grey market की बातचीत है और listing तक बदल सकती है।\n\n## Subscription ज़्यादा, फिर GMP flat क्यों?\n\nShriram Food और Transline दोनों करीब 12 गुना subscribe हुए, फिर भी GMP flat है। इसकी एक वजह issue का आकार है — ये बड़े issue हैं, shares ज़्यादा लोगों को मिले हैं, इसलिए listing पर बेचने वाले भी ज़्यादा हो सकते हैं। Conceptia सिर्फ़ ₹21.07 करोड़ का छोटा issue है और 1,037 गुना subscribe हुआ, इसलिए shares बहुत कम लोगों को मिले। कम supply का संकेत GMP में दिखता है, लेकिन यही बात listing के बाद तेज़ उतार-चढ़ाव भी ला सकती है।\n\nयाद रखें, SME listing में opening price issue price से 90% से ज़्यादा ऊपर नहीं जा सकता — यह exchange का operating range है। [GMP क्या होता है](/ipo/ipo-gmp-kya-hota-hai-dekhkar-apply-karein-kya/) पहले समझ लें, फिर कोई फ़ैसला लें। Listing के दिन [pre-open session कैसे काम करता है](/ipo/ipo-listing-day-preopen-9-baje-10-baje-kya-hota-hai/), यह भी जानना ज़रूरी है।\n\n> यह जानकारी सिर्फ़ शिक्षा के लिए है, निवेश सलाह नहीं। Apply करने से पहले कंपनी का RHP पढ़ें और अपने सलाहकार से राय लें। GMP अनौपचारिक grey market का संकेत है, listing gain का वादा नहीं।",
+  "faqs": [
+   {
+    "q": "Conceptia IPO का GMP कितना है?",
+    "a": "2 जनवरी सुबह करीब ₹52 का unofficial संकेत था, ₹81 के issue price पर। यह बदल सकता है।"
+   },
+   {
+    "q": "GMP से listing price पक्का होता है क्या?",
+    "a": "नहीं। GMP अनौपचारिक है, असली listing price pre-open session के orders से तय होता है।"
+   },
+   {
+    "q": "Shriram Food का GMP flat क्यों है?",
+    "a": "Trackers पर ₹0 संकेत है। Subscription करीब 12.5 गुना था, लेकिन GMP demand-supply के संकेत पर चलता है, गारंटी नहीं देता।"
+   },
+   {
+    "q": "SME IPO कितना ऊपर खुल सकता है?",
+    "a": "Opening price के लिए operating range issue price से 90% ऊपर तक है।"
+   }
+  ],
+  "image": "/ipo/4-january-ipo-listing-gmp-conceptia-52/opengraph-image",
+  "image_alt": "4 जनवरी IPO listing GMP Conceptia 52 रुपये",
+  "meta_description": "4 जनवरी listing से पहले 2 जनवरी सुबह का unofficial GMP: Conceptia ₹52, Oswal Cables करीब ₹2–3, Transline करीब ₹0–2, Shriram Food ₹0। GMP listing का वादा नहीं।",
+  "primary_keyword": "ipo gmp today 4 january listing conceptia oswal",
+  "published_at": "2027-01-02",
+  "related": [
+   {
+    "label": "आज का IPO calendar",
+    "href": "/ipo/aaj-2-january-2027-ipo-calendar-koi-open-nahi/"
+   },
+   {
+    "label": "Listing day pre-open guide",
+    "href": "/ipo/ipo-listing-day-preopen-9-baje-10-baje-kya-hota-hai/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "4-january-ipo-listing-gmp-conceptia-52",
+  "sources": [
+   {
+    "publisher": "NSE",
+    "title": "NSE IPO / allotment status portal",
+    "url": "https://data.nseindia.com/investor-ipo"
+   },
+   {
+    "publisher": "IPO GMP Status",
+    "title": "IPOs this week GMP, updated 2 Jan 2027",
+    "url": "https://ipogmpstatus.com/ipos-this-week-2026-12-28"
+   }
+  ],
+  "summary_answer": "2 जनवरी सुबह के unofficial grey market संकेत में Conceptia Technologies का GMP करीब ₹52 है, यानी ₹81 के issue price से करीब 64% ऊपर का संकेत। बाकी तीन mainboard IPO का GMP लगभग flat है — Oswal करीब ₹2–3, Transline करीब ₹0–2 और Shriram Food ₹0। यह संकेत listing price नहीं है।",
+  "title": "4 जनवरी IPO listing GMP: Conceptia ₹52, बाकी flat क्यों?",
+  "updated_at": "2027-01-02"
+ },
+ {
+  "as_of": "2027-01-02",
+  "body_markdown": "नाम से लगता है कि कंपनी हथियार बनाती होगी, लेकिन असल काम उससे अलग है। यह उन machines और test equipment को बनाती है जिनसे aircraft और defence systems की जांच और servicing होती है। ग्राहकों में Air Force stations, Army, Navy, Coast Guard और defence research संगठन बताए गए हैं।\n\n## Issue की मुख्य बातें\n\n| बात | जानकारी |\n|---|---|\n| Bidding | 7–11 जनवरी 2027, anchor bidding 6 जनवरी |\n| Price band | ₹119–125 प्रति share |\n| Lot size | 1,000 shares, minimum 2 lot |\n| Minimum रकम | ₹2,50,000 (ऊपरी भाव पर) |\n| Issue size | ₹42.05 करोड़, पूरा fresh issue, OFS नहीं |\n| Listing | NSE Emerge (SME), संभावित 14 जनवरी |\n| Registrar | Bigshare Services |\n\nFresh issue का मतलब है पैसा कंपनी को मिलेगा। RHP के मुताबिक करीब ₹27.70 करोड़ working capital में और ₹2.50 करोड़ machinery में लगेगा, बाकी general corporate purposes के लिए रहेगा।\n\n## कमाई का record\n\n| साल | Revenue | Profit (PAT) |\n|---|---|---|\n| FY24 | ₹18.94 करोड़ | ₹0.76 करोड़ |\n| FY25 | ₹26.45 करोड़ | ₹1.04 करोड़ |\n| FY26 | ₹53.24 करोड़ | ₹4.97 करोड़ |\n| अप्रैल–सितंबर 2026 | ₹28.94 करोड़ | ₹4.58 करोड़ |\n\nयहाँ एक बात ध्यान से पढ़ें — कंपनी मार्च 2025 में बनी थी। पुराने सालों के आंकड़े promoter की proprietorship firm Nexa Mumbai से जुड़े हैं, जिसका business बाद में कंपनी में आया। इसलिए सिर्फ़ growth का प्रतिशत देखकर फ़ैसला न लें।\n\n## जोखिम कहाँ है?\n\nसबसे बड़ा ग्राहक अप्रैल–सितंबर 2026 की कमाई का करीब 51.65% देता था और top 10 ग्राहक करीब 97.63%। यानी कुछ ग्राहकों पर निर्भरता बहुत ज़्यादा है। उसी अवधि में receivables बढ़कर ₹19.03 करोड़ हुए और operating cash flow negative ₹7.09 करोड़ रहा — profit दिखा, लेकिन cash आने में देर है। September 2026 में order book ₹51.73 करोड़ बताया गया, जिसका बड़ा हिस्सा tender से आता है।\n\nSME IPO में minimum रकम बड़ी होती है, इसलिए [SEBI के नए SME नियम](/ipo/sebi-sme-ipo-naye-niyam-1-lakh-minimum-kab-se/) भी समझ लें। यह post सिर्फ़ जानकारी है, apply करने की सलाह नहीं।\n\n> यह जानकारी सिर्फ़ शिक्षा के लिए है, निवेश सलाह नहीं। Apply करने से पहले कंपनी का RHP पढ़ें और अपने सलाहकार से राय लें। GMP अनौपचारिक grey market का संकेत है, listing gain का वादा नहीं।",
+  "faqs": [
+   {
+    "q": "Nexa Defence क्या बनाती है?",
+    "a": "Defence और aerospace के लिए ground support equipment, test rigs, test benches और test equipment।"
+   },
+   {
+    "q": "Minimum कितनी रकम लगेगी?",
+    "a": "2 lot यानी 2,000 shares। ऊपरी भाव ₹125 पर ₹2,50,000।"
+   },
+   {
+    "q": "FY26 profit कितना था?",
+    "a": "Revenue ₹53.24 करोड़ पर profit करीब ₹4.97 करोड़। पुराने आंकड़े promoter की firm से जुड़े हैं।"
+   },
+   {
+    "q": "सबसे बड़ा जोखिम क्या है?",
+    "a": "कुछ ग्राहकों पर ज़्यादा निर्भरता और receivables बढ़ने से cash flow पर दबाव।"
+   }
+  ],
+  "image": "/ipo/nexa-defence-ipo-company-kaam-revenue-profit/opengraph-image",
+  "image_alt": "Nexa Defence IPO revenue 53 crore profit",
+  "meta_description": "Nexa Defence IPO 7–11 जनवरी, ₹119–125, minimum ₹2.5 लाख। FY26 revenue ₹53.24 करोड़, profit ₹4.97 करोड़। कंपनी defence के लिए ground support equipment बनाती है।",
+  "primary_keyword": "nexa defence ipo company business revenue profit",
+  "published_at": "2027-01-02",
+  "related": [
+   {
+    "label": "SEBI SME IPO नए नियम",
+    "href": "/ipo/sebi-sme-ipo-naye-niyam-1-lakh-minimum-kab-se/"
+   },
+   {
+    "label": "आज का IPO calendar",
+    "href": "/ipo/aaj-2-january-2027-ipo-calendar-koi-open-nahi/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "nexa-defence-ipo-company-kaam-revenue-profit",
+  "sources": [
+   {
+    "publisher": "NSE Emerge",
+    "title": "Nexa Defence DRHP filed on NSE Emerge",
+    "url": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_23092026182916_DRHP_Nexa_Defence_22-09-2026.pdf"
+   },
+   {
+    "publisher": "Chittorgarh",
+    "title": "Nexa Defence IPO opens Jan 7 2027",
+    "url": "https://www.chittorgarh.com/news-detail/ipo/confirmed-ipo/nexa-defence-ipo/33702/"
+   }
+  ],
+  "summary_answer": "Nexa Defence defence और aerospace के लिए ground support equipment, test rigs और test equipment बनाती है। FY26 में revenue ₹53.24 करोड़ और profit ₹4.97 करोड़ रहा। IPO 7–11 जनवरी खुलेगा, price band ₹119–125 और minimum application ₹2,50,000 है।",
+  "title": "Nexa Defence IPO: कंपनी क्या करती है, profit कितना?",
+  "updated_at": "2027-01-02"
+ },
+ {
+  "as_of": "2027-01-02",
+  "body_markdown": "SME IPO में छोटा निवेशक इसलिए भी दूर रहता था क्योंकि पहली सीढ़ी ही ₹2 लाख से ऊपर की थी। SEBI ने वही सीढ़ी आधी कर दी है, लेकिन तारीख़ समझना ज़रूरी है — घोषणा और लागू होना दो अलग बातें हैं।\n\n## क्या बदला, क्या अभी नहीं\n\n| नियम | अभी | नया नियम |\n|---|---|---|\n| Minimum application | ₹2 लाख से ऊपर (2 lot) | ₹1 लाख (4 lot × ₹25,000) |\n| Operating profit शर्त | 3 में से 2 साल ₹1 करोड़ | 3 साल का औसत ₹3 करोड़ |\n| Minimum subscription | — | Issue का 90% |\n| OFS सीमा | — | Issue का अधिकतम 20% |\n| Underwriting | 100% अनिवार्य | अनिवार्य नहीं |\n| Mainboard migration | पुराना ढांचा | ₹1,000–4,000 करोड़ market cap पर voluntary, उससे ऊपर mandatory |\n\nProfit शर्त न पूरी करने वाली कंपनी भी आ सकेगी, लेकिन तब net issue का कम से कम 75% QIBs को देना होगा। न दे पाए तो पूरा पैसा लौटाना होगा।\n\n## Nexa Defence पर असर क्यों नहीं?\n\nNexa का RHP पुराने नियमों के तहत बना है और bidding 7 जनवरी से है। नए नियम Gazette publication के 30वें दिन से लागू होंगे, इसलिए इस issue में lot 1,000 shares और minimum 2 lot यानी ₹2,50,000 ही रहेगा। कोई भी post या video अगर कहे कि Nexa में ₹1 लाख से apply होगा, तो वह ग़लत है।\n\nआम आदमी के लिए मतलब simple है — आगे चलकर SME IPO में entry सस्ती होगी, लेकिन कंपनियों के लिए profit की शर्त सख़्त हुई है। [Nexa Defence की कंपनी जानकारी](/ipo/nexa-defence-ipo-company-kaam-revenue-profit/) पढ़कर आप खुद तुलना कर सकते हैं कि पुराने और नए ढांचे में फ़र्क़ कहाँ पड़ता है।\n\n> यह जानकारी सिर्फ़ शिक्षा के लिए है, निवेश सलाह नहीं। Apply करने से पहले कंपनी का RHP पढ़ें और अपने सलाहकार से राय लें। GMP अनौपचारिक grey market का संकेत है, listing gain का वादा नहीं।",
+  "faqs": [
+   {
+    "q": "SME IPO minimum ₹1 लाख कब से होगा?",
+    "a": "Notification Gazette में छपने के 30वें दिन से नियम लागू होंगे। सटीक तारीख़ Gazette पर निर्भर है।"
+   },
+   {
+    "q": "Nexa Defence में ₹1 लाख से apply होगा क्या?",
+    "a": "नहीं। Nexa में minimum 2 lot यानी ₹2,50,000 ही रहेगा।"
+   },
+   {
+    "q": "Profit की नई शर्त क्या है?",
+    "a": "पिछले 3 साल का औसत operating profit कम से कम ₹3 करोड़, या फिर 75% QIB वाला रास्ता।"
+   },
+   {
+    "q": "OFS की सीमा कितनी है?",
+    "a": "SME IPO में OFS issue के 20% से ज़्यादा नहीं होगा।"
+   }
+  ],
+  "image": "/ipo/sebi-sme-ipo-naye-niyam-1-lakh-minimum-kab-se/opengraph-image",
+  "image_alt": "SEBI SME IPO minimum 1 lakh naya niyam",
+  "meta_description": "SEBI ने SME IPO minimum ₹2 लाख से घटाकर ₹1 लाख किया, notification 30 दिसंबर का है। नियम Gazette के 30वें दिन से लागू होंगे, इसलिए Nexa Defence में अभी ₹2.5 लाख लगेगा।",
+  "primary_keyword": "sebi sme ipo naye niyam 1 lakh minimum kab se",
+  "published_at": "2027-01-02",
+  "related": [
+   {
+    "label": "Nexa Defence कंपनी जानकारी",
+    "href": "/ipo/nexa-defence-ipo-company-kaam-revenue-profit/"
+   },
+   {
+    "label": "आज का IPO calendar",
+    "href": "/ipo/aaj-2-january-2027-ipo-calendar-koi-open-nahi/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "sebi-sme-ipo-naye-niyam-1-lakh-minimum-kab-se",
+  "sources": [
+   {
+    "publisher": "SEBI",
+    "title": "SEBI investor education: SME IPO minimum application",
+    "url": "https://investor.sebi.gov.in/ssis/investing-directly-01.html"
+   },
+   {
+    "publisher": "Economic Times",
+    "title": "SEBI overhauls SME IPO framework, 31 Dec 2026",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms"
+   }
+  ],
+  "summary_answer": "SEBI ने SME IPO का minimum application ₹2 लाख से घटाकर ₹1 लाख कर दिया है — 4 lot, हर lot कम से कम ₹25,000 का। लेकिन 30 दिसंबर के notification के नियम Gazette में छपने के 30वें दिन से लागू होंगे। इसलिए 7 जनवरी वाले Nexa Defence IPO में minimum अभी ₹2,50,000 ही रहेगा।",
+  "title": "SEBI SME IPO नियम: ₹1 लाख minimum कब से लागू होगा?",
+  "updated_at": "2027-01-02"
+ },
+ {
+  "as_of": "2027-01-02",
+  "body_markdown": "साल की शुरुआत में mainboard IPO की pipeline में दो नए नाम जुड़े हैं। एक सोने की chain बनाने वाली कंपनी है, दूसरी infrastructure का काम करती है। दोनों को SEBI की observations मिल चुकी हैं, यानी अब वे RHP file करके date घोषित कर सकती हैं।\n\n## दोनों issue एक साथ\n\n| कंपनी | Fresh issue | OFS | कुल |\n|---|---|---|---|\n| Royal Chain | ₹850 करोड़ तक | ₹150 करोड़ तक | ₹1,000 करोड़ |\n| Shreejikrupa Project | ₹410 करोड़ तक | ₹90 करोड़ तक | ₹500 करोड़ |\n\nदोनों ने draft papers अक्टूबर 2026 की शुरुआत में file किए थे और observations 30 दिसंबर 2026 से 1 जनवरी 2027 के बीच मिले। Shares BSE और NSE पर list होने प्रस्तावित हैं।\n\n## OFS वाला हिस्सा समझें\n\nFresh issue का पैसा कंपनी के पास जाता है। OFS में पुराने shareholders अपने shares बेचते हैं, वह पैसा कंपनी को नहीं मिलता। Royal Chain में OFS कुल का 15% है और Shreejikrupa में 18% — यानी ज़्यादातर पैसा कंपनी के काम आएगा। Royal Chain fresh रकम का हिस्सा कर्ज़ चुकाने में लगाएगी, ऐसा draft papers में बताया गया है।\n\n## अभी क्या नहीं पता?\n\nPrice band, lot size और bidding की date — तीनों अभी घोषित नहीं हैं। SEBI approval का मतलब यह भी नहीं कि IPO तुरंत आएगा; कंपनी बाज़ार देखकर समय चुनती है। जब तक RHP न आए, किसी भी date के दावे पर भरोसा न करें। [जनवरी 2027 upcoming IPO](/ipo/january-2027-upcoming-ipo-kaun-se-aayenge/) वाली list में सिर्फ़ Nexa Defence की date पक्की है।\n\n> यह जानकारी सिर्फ़ शिक्षा के लिए है, निवेश सलाह नहीं। Apply करने से पहले कंपनी का RHP पढ़ें और अपने सलाहकार से राय लें। GMP अनौपचारिक grey market का संकेत है, listing gain का वादा नहीं।",
+  "faqs": [
+   {
+    "q": "Royal Chain IPO कितने का है?",
+    "a": "कुल ₹1,000 करोड़ तक — ₹850 करोड़ fresh issue और ₹150 करोड़ OFS।"
+   },
+   {
+    "q": "Shreejikrupa IPO की date क्या है?",
+    "a": "अभी घोषित नहीं है। SEBI observations मिले हैं, RHP के बाद date आएगी।"
+   },
+   {
+    "q": "Price band कब पता चलेगा?",
+    "a": "RHP file होने पर, bidding शुरू होने से पहले।"
+   },
+   {
+    "q": "SEBI approval का मतलब क्या है?",
+    "a": "कंपनी अब IPO ला सकती है, लेकिन समय कंपनी खुद तय करेगी।"
+   }
+  ],
+  "image": "/ipo/royal-chain-shreejikrupa-ipo-sebi-approval-1500-crore/opengraph-image",
+  "image_alt": "Royal Chain Shreejikrupa IPO 1500 crore SEBI",
+  "meta_description": "Royal Chain ₹1,000 करोड़ और Shreejikrupa Project ₹500 करोड़ IPO को SEBI observations मिले। अभी date और price band घोषित नहीं है, RHP के बाद ही पता चलेगा।",
+  "primary_keyword": "royal chain shreejikrupa ipo sebi approval date",
+  "published_at": "2027-01-02",
+  "related": [
+   {
+    "label": "जनवरी 2027 upcoming IPO",
+    "href": "/ipo/january-2027-upcoming-ipo-kaun-se-aayenge/"
+   },
+   {
+    "label": "आज का IPO calendar",
+    "href": "/ipo/aaj-2-january-2027-ipo-calendar-koi-open-nahi/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "royal-chain-shreejikrupa-ipo-sebi-approval-1500-crore",
+  "sources": [
+   {
+    "publisher": "SEBI",
+    "title": "SEBI public issue filings",
+    "url": "https://www.sebi.gov.in"
+   },
+   {
+    "publisher": "Business Standard",
+    "title": "Royal Chain, Shreejikrupa Project secure SEBI approval, 1 Jan 2027",
+    "url": "https://www.business-standard.com/amp/markets/news/royal-chain-shreejikrupa-project-secures-sebi-s-approval-for-ipo-127010100795_1.html"
+   }
+  ],
+  "summary_answer": "SEBI ने Royal Chain और Shreejikrupa Project के IPO को observations दे दिए हैं, कुल आकार ₹1,500 करोड़। Royal Chain ₹850 करोड़ fresh और ₹150 करोड़ OFS लाएगी, Shreejikrupa ₹410 करोड़ fresh और ₹90 करोड़ OFS। दोनों की date और price band अभी घोषित नहीं है।",
+  "title": "Royal Chain, Shreejikrupa IPO को SEBI मंज़ूरी, date कब?",
+  "updated_at": "2027-01-02"
+ },
+ {
+  "as_of": "2027-01-02",
+  "body_markdown": "जिसे allotment मिला है, वह listing की सुबह सबसे पहले यही देखता है कि भाव क्या खुला। लेकिन वह भाव अपने आप नहीं बनता — एक घंटे की प्रक्रिया से बनता है, और उस प्रक्रिया को समझने से घबराहट कम होती है।\n\n## Listing day की समय-सारणी\n\n| समय | क्या होता है |\n|---|---|\n| 9:00–9:35 | Limit order डाल, बदल या cancel कर सकते हैं |\n| 9:35–9:45 | Session किसी भी पल बंद हो सकता है, समय random है |\n| 9:45–9:55 | Orders match होते हैं, opening price तय होता है |\n| 9:55–10:00 | छोटा विराम |\n| 10:00 से | Normal trading शुरू |\n\nPre-open में market order नहीं चलता, सिर्फ़ limit order चलता है। यानी आपको भाव खुद लिखना होगा।\n\n## 4 जनवरी के 4 IPO पर range\n\n| IPO | Issue price | Opening range का संकेत |\n|---|---|---|\n| Conceptia Technologies (SME) | ₹81 | ₹64.80 से ₹153.90 तक (20% नीचे – 90% ऊपर) |\n| Oswal Cables | ₹106 | Mainboard operating range लागू |\n| Shriram Food Industry | ₹57 | Mainboard operating range लागू |\n| Transline Technologies | ₹265 | Mainboard operating range लागू |\n\nSME में cap की वजह से Conceptia का opening price ₹153.90 से ऊपर नहीं जा सकता, चाहे demand कितनी भी हो। यह गणना issue price पर 90% जोड़कर की गई है।\n\nएक और काम की बात — shares listing से एक दिन पहले demat में आ जाने चाहिए। 4 जनवरी की listing के लिए weekend से पहले demat check कर लें। अगर shares न दिखें, तो broker से संपर्क करें, listing की सुबह का इंतज़ार न करें। [आज का calendar](/ipo/aaj-2-january-2027-ipo-calendar-koi-open-nahi/) और [GMP संकेत](/ipo/4-january-ipo-listing-gmp-conceptia-52/) साथ में पढ़ें।\n\n> यह जानकारी सिर्फ़ शिक्षा के लिए है, निवेश सलाह नहीं। Apply करने से पहले कंपनी का RHP पढ़ें और अपने सलाहकार से राय लें। GMP अनौपचारिक grey market का संकेत है, listing gain का वादा नहीं।",
+  "faqs": [
+   {
+    "q": "Listing day trading कब शुरू होती है?",
+    "a": "Normal trading सुबह 10:00 बजे। उससे पहले 9:00–9:45 pre-open session चलता है।"
+   },
+   {
+    "q": "Pre-open में market order लगेगा क्या?",
+    "a": "नहीं, सिर्फ़ limit order चलता है।"
+   },
+   {
+    "q": "Conceptia अधिकतम कितने पर खुल सकता है?",
+    "a": "SME cap के हिसाब से ₹81 का 90% ऊपर यानी ₹153.90 तक।"
+   },
+   {
+    "q": "Shares demat में कब आते हैं?",
+    "a": "Listing से पहले वाले दिन तक आ जाने चाहिए। न दिखें तो broker से पूछें।"
+   }
+  ],
+  "image": "/ipo/ipo-listing-day-preopen-9-baje-10-baje-kya-hota-hai/opengraph-image",
+  "image_alt": "IPO listing day pre-open 9 se 10 baje",
+  "meta_description": "4 जनवरी को 4 IPO list होंगे। Listing day पर 9:00–9:45 pre-open session में opening price तय होता है, normal trading 10 बजे शुरू होती है। SME में cap 90% ऊपर तक है।",
+  "primary_keyword": "ipo listing day pre open session 9 baje 10 baje",
+  "published_at": "2027-01-02",
+  "related": [
+   {
+    "label": "4 जनवरी listing GMP संकेत",
+    "href": "/ipo/4-january-ipo-listing-gmp-conceptia-52/"
+   },
+   {
+    "label": "आज का IPO calendar",
+    "href": "/ipo/aaj-2-january-2027-ipo-calendar-koi-open-nahi/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "ipo-listing-day-preopen-9-baje-10-baje-kya-hota-hai",
+  "sources": [
+   {
+    "publisher": "NSE",
+    "title": "NSE IPO / allotment status portal",
+    "url": "https://data.nseindia.com/investor-ipo"
+   },
+   {
+    "publisher": "Paytm Money",
+    "title": "IPO listing day: special pre-open session explained",
+    "url": "https://www.paytmmoney.com/blog/ipo-listing-day-listing-price/"
+   }
+  ],
+  "summary_answer": "Listing वाले दिन share 9:15 पर नहीं खुलता। सुबह 9:00 से 9:45 तक special pre-open session चलता है, जिसमें limit orders से opening price तय होता है। Normal trading 10:00 बजे शुरू होती है। 4 जनवरी को यही प्रक्रिया 4 IPO पर लागू होगी।",
+  "title": "IPO listing day: सुबह 9 से 10 बजे क्या होता है?",
+  "updated_at": "2027-01-02"
+ },
+ {
+  "as_of": "2027-01-02",
+  "body_markdown": "कुछ कंपनियाँ IPO की तैयारी करके भी बाज़ार में नहीं उतरतीं। Chartered Speed उसी का उदाहरण है — 2018 में पहली कोशिश, फिर 2025 में दूसरी, और अब 31 दिसंबर 2026 को तीसरी बार draft papers file हुए हैं।\n\n## इस बार का issue\n\n| बात | जानकारी |\n|---|---|\n| Fresh issue | ₹450 करोड़ तक |\n| OFS | ₹150 करोड़ तक (promoters बेचेंगे) |\n| Pre-IPO placement | ₹90 करोड़ तक संभव, हो तो fresh issue घटेगा |\n| Fresh रकम का उपयोग | ₹350 करोड़ कर्ज़ चुकाने में, बाकी general purposes |\n| Listing | BSE और NSE प्रस्तावित |\n| Registrar | MUFG Intime India |\n\n## कंपनी का आकार\n\nसितंबर 2026 तक कंपनी के पास 2,175 से ज़्यादा buses का fleet बताया गया है। काम दो तरह का है — सरकारी संस्थाओं के लंबे contract, और ticket बिक्री से कमाई। Revenue FY24 के ₹347.3 करोड़ से बढ़कर FY26 में ₹755 करोड़ हुआ, profit ₹89.5 करोड़ रहा। जून 2026 तिमाही में revenue ₹198.9 करोड़ और profit ₹15.5 करोड़ था।\n\n## तीसरी कोशिश से क्या सीखें?\n\nDraft papers file होना और IPO खुलना दो अलग चरण हैं। SEBI review में समय लगता है, फिर observations आते हैं, तब RHP और price band आता है। पिछली बार आकार ₹855 करोड़ प्रस्तावित था, अब ₹600 करोड़ है — यानी शर्तें बदलती रहती हैं। इसलिए आज की जानकारी को अंतिम न मानें। [Royal Chain और Shreejikrupa को मिली SEBI मंज़ूरी](/ipo/royal-chain-shreejikrupa-ipo-sebi-approval-1500-crore/) से तुलना करें तो समझ आएगा कि pipeline के हर चरण का मतलब अलग होता है।\n\n> यह जानकारी सिर्फ़ शिक्षा के लिए है, निवेश सलाह नहीं। Apply करने से पहले कंपनी का RHP पढ़ें और अपने सलाहकार से राय लें। GMP अनौपचारिक grey market का संकेत है, listing gain का वादा नहीं।",
+  "faqs": [
+   {
+    "q": "Chartered Speed IPO कितने का है?",
+    "a": "₹600 करोड़ तक — ₹450 करोड़ fresh issue और ₹150 करोड़ OFS।"
+   },
+   {
+    "q": "IPO की date कब है?",
+    "a": "अभी घोषित नहीं। Draft papers SEBI review में हैं।"
+   },
+   {
+    "q": "कंपनी क्या करती है?",
+    "a": "Passenger mobility — 2,175 से ज़्यादा buses का fleet, सरकारी contract और ticket model।"
+   },
+   {
+    "q": "Fresh रकम कहाँ जाएगी?",
+    "a": "₹350 करोड़ कर्ज़ चुकाने में प्रस्तावित है, बाकी general corporate purposes में।"
+   }
+  ],
+  "image": "/ipo/chartered-speed-ipo-600-crore-teesri-koshish/opengraph-image",
+  "image_alt": "Chartered Speed IPO 600 crore teesri koshish",
+  "meta_description": "Chartered Speed ने ₹600 करोड़ IPO के draft papers फिर file किए — ₹450 करोड़ fresh, ₹150 करोड़ OFS। FY26 revenue ₹755 करोड़, profit ₹89.5 करोड़। Date अभी नहीं है।",
+  "primary_keyword": "chartered speed ipo 600 crore drhp date",
+  "published_at": "2027-01-02",
+  "related": [
+   {
+    "label": "Royal Chain Shreejikrupa SEBI मंज़ूरी",
+    "href": "/ipo/royal-chain-shreejikrupa-ipo-sebi-approval-1500-crore/"
+   },
+   {
+    "label": "जनवरी 2027 upcoming IPO",
+    "href": "/ipo/january-2027-upcoming-ipo-kaun-se-aayenge/"
+   },
+   {
+    "label": "SIP कैलकुलेटर",
+    "href": "/calculators/sip-calculator/"
+   }
+  ],
+  "slug": "chartered-speed-ipo-600-crore-teesri-koshish",
+  "sources": [
+   {
+    "publisher": "SEBI",
+    "title": "SEBI public issue filings",
+    "url": "https://www.sebi.gov.in"
+   },
+   {
+    "publisher": "Business Standard",
+    "title": "Chartered Speed files draft papers for ₹600 crore IPO, 1 Jan 2027",
+    "url": "https://www.business-standard.com/markets/ipo/chartered-speed-files-draft-papers-for-600-crore-initial-offering-127010100728_1.html"
+   }
+  ],
+  "summary_answer": "Bus operator Chartered Speed ने तीसरी बार IPO के draft papers SEBI में file किए हैं। इस बार आकार ₹600 करोड़ है — ₹450 करोड़ fresh issue और ₹150 करोड़ OFS। FY26 में revenue ₹755 करोड़ और profit ₹89.5 करोड़ रहा। Price band और date अभी घोषित नहीं है।",
+  "title": "Chartered Speed IPO ₹600 करोड़, तीसरी कोशिश क्यों?",
+  "updated_at": "2027-01-02"
  }
 ]
