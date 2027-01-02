@@ -72,6 +72,10 @@ export interface Calculator {
   reviewerName?: string;
   lastUpdated?: string;
   methodology?: string;
+  exampleTable?: { label: string; value: string }[];
+  sourceName?: string;
+  sourceUrl?: string;
+  seoUpgraded2027?: boolean;
 }
 
 export interface CalculatorCategory {
@@ -1163,6 +1167,7 @@ const rawCalculatorCategories: CalculatorCategory[] = [
 // Tool SEO upgrades 2027-01-01 batch 1: top-10 priority tools (worked example, formula, FAQ).
 const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
   "income-tax-calculator": {
+    "seoUpgraded2027": true,
     "seoTitle": "Income Tax Calculator FY 2026-27 | Salary Tax Kitna? MoneyCal",
     "hinglishTitle": "₹15 लाख salary par income tax kitna lagega?",
     "description": "FY 2026-27 new regime mein ₹15,00,000 salary par tax ₹97,500 banta hai. Apni salary daalkar bina login slab-wise tax aur rebate turant jaanein, bilkul free.",
@@ -1222,6 +1227,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "gst-calculator": {
+    "seoUpgraded2027": true,
     "seoTitle": "GST Calculator 2027 | ₹10,000 Par GST Kitna? MoneyCal",
     "hinglishTitle": "₹10,000 par 18% GST kitna lagega?",
     "description": "₹10,000 ki keemat par 18% GST ₹1,800 aur kul bill ₹11,800 banta hai. GST jodna ho ya bill se nikalna ho, bina login rate daalkar turant hisaab jaanein.",
@@ -1281,6 +1287,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "emi-calculator": {
+    "seoUpgraded2027": true,
     "seoTitle": "EMI Calculator 2027 | ₹10 Lakh Loan EMI Kitni? MoneyCal",
     "hinglishTitle": "₹10 lakh loan ki EMI kitni banegi?",
     "description": "₹10,00,000 loan, 10% byaj assumption aur 5 saal par EMI ₹21,247 banti hai. Loan, byaj aur samay daalkar bina login kul byaj turant jaanein, bilkul free.",
@@ -1340,6 +1347,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "sip-calculator": {
+    "seoUpgraded2027": true,
     "seoTitle": "SIP Calculator 2027 | ₹5,000 SIP Se Kitna Banega? MoneyCal",
     "hinglishTitle": "₹5,000 ki SIP se 10 saal mein kitna banega?",
     "description": "₹5,000 mahina SIP, 10 saal aur 12% return assumption par lagbhag ₹11,61,695 ban sakta hai. Bina login apni SIP ka andaza turant jaanein, bilkul free mein.",
@@ -1399,6 +1407,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "fd-calculator": {
+    "seoUpgraded2027": true,
     "seoTitle": "FD Calculator 2027 | ₹1 Lakh FD Par Kitna Milega? MoneyCal",
     "hinglishTitle": "₹1 lakh ki FD par 5 saal mein kitna milega?",
     "description": "₹1,00,000 ki FD, 7% byaj assumption aur 5 saal par lagbhag ₹1,41,478 mil sakta hai. Bina login apni FD ki maturity aur byaj turant jaanein, bilkul free.",
@@ -1458,6 +1467,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "ppf-calculator": {
+    "seoUpgraded2027": true,
     "id": "ppf-calculator",
     "seoTitle": "PPF Calculator 2027: 7.1% पर ₹1.5 लाख से ₹40.68 लाख",
     "hinglishTitle": "PPF me har saal 1.5 lakh jama karne par 15 saal me kitna milega?",
@@ -1506,6 +1516,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "hra-exemption-calculator": {
+    "seoUpgraded2027": true,
     "id": "hra-exemption-calculator",
     "seoTitle": "HRA Exemption Calculator 2027: Tax-Free HRA जानें",
     "hinglishTitle": "Mere HRA ka kitna hissa tax-free hoga aur kitna taxable rahega?",
@@ -1554,6 +1565,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "salary-calculator": {
+    "seoUpgraded2027": true,
     "id": "salary-calculator",
     "seoTitle": "Salary Calculator 2027: ₹12 LPA CTC से In-Hand जानें",
     "hinglishTitle": "12 lakh CTC par har mahine bank account me kitni salary aayegi?",
@@ -1602,6 +1614,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "credit-card-emi-calculator": {
+    "seoUpgraded2027": true,
     "id": "credit-card-emi-calculator",
     "seoTitle": "Credit Card EMI Calculator 2027: GST सहित असली लागत",
     "hinglishTitle": "Credit card ki kharid EMI par karne se kul kitna extra dena padega?",
@@ -1650,6 +1663,7 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "lastUpdated": "2027-01-01"
   },
   "gold-loan-emi-calculator": {
+    "seoUpgraded2027": true,
     "id": "gold-loan-emi-calculator",
     "seoTitle": "Gold Loan EMI Calculator 2027: LTV 85/80/75% हिसाब",
     "hinglishTitle": "Mere sone par kitna gold loan milega aur EMI kitni banegi?",
@@ -1696,6 +1710,853 @@ const TOOL_SEO_OVERRIDES_2027: Record<string, Partial<Calculator>> = {
     "primaryKeyword": "gold loan EMI calculator",
     "authorName": "Harsh Raj",
     "lastUpdated": "2027-01-01"
+  },
+  // Tool SEO upgrades 2027-01-02 batch 2: next 10 priority tools.
+  "home-loan-calculator": {
+      "seoTitle": "Home Loan EMI Calculator 2027 | ₹50 Lakh EMI Kitni? Hindi",
+      "hinglishTitle": "₹50 लाख home loan ki EMI kitni banegi?",
+      "description": "₹50,00,000 home loan, 8.5% byaj assumption aur 20 saal par EMI ₹43,391 banti hai. Apna loan daalkar kul byaj aur tenure ka asar Hindi mein jaanein.",
+      "keywords": [
+          "home loan emi calculator",
+          "50 lakh home loan emi",
+          "home loan calculator hindi",
+          "housing loan emi 2027",
+          "home loan kul byaj"
+      ],
+      "primaryKeyword": "home loan emi calculator",
+      "introduction": "घर का loan लेते समय सबसे पहला सवाल EMI का होता है, लेकिन असली फैसला कुल ब्याज देखकर होना चाहिए। उदाहरण लें: loan ₹50,00,000, ब्याज दर 8.5% सालाना (यह सिर्फ मान्यता है, असली दर बैंक और credit score से तय होगी) और समय 20 साल यानी 240 किस्तें। Formula है EMI = P x r x (1+r)^n / ((1+r)^n - 1), जहां P loan रकम, r महीने की दर यानी 8.5/12/100 और n कुल किस्तें हैं। इस हिसाब से EMI करीब ₹43,391 महीना बनती है। 240 किस्तों में कुल भुगतान करीब ₹1,04,13,879 होगा, यानी मूलधन के ऊपर करीब ₹54,13,879 ब्याज जाएगा — loan से भी ज़्यादा।\n\nसमय बदलने का असर साफ दिखता है। वही loan 15 साल में चुकाएं तो EMI बढ़कर करीब ₹49,237 होगी, लेकिन कुल ब्याज घटकर करीब ₹38,62,656 रह जाएगा, यानी करीब ₹15.5 लाख की बचत। 25 साल खींचने पर EMI करीब ₹40,261 तक गिरेगी, पर कुल ब्याज करीब ₹70,78,406 हो जाएगा। इसलिए EMI budget में आराम से आए, उतना ही छोटा tenure चुनें। Stamp duty, registration, processing fee और insurance EMI में शामिल नहीं होते, ये खर्च अलग से जोड़कर घर का पूरा budget बनाएं। Floating rate पर दर बदलने से EMI या tenure भी बदल सकता है, इसलिए sanction letter की दर और reset शर्तें ज़रूर पढ़ें।",
+      "howToSteps": [
+          {
+              "step": "Loan रकम डालें",
+              "description": "मकान की कीमत नहीं, बैंक से मिलने वाली loan रकम भरें, जैसे ₹50,00,000।"
+          },
+          {
+              "step": "ब्याज दर भरें",
+              "description": "Bank की दी हुई सालाना दर डालें। उदाहरण में 8.5% सिर्फ मान्यता है।"
+          },
+          {
+              "step": "समय चुनें",
+              "description": "15, 20 और 25 साल तीनों पर EMI और कुल ब्याज तुलना करें।"
+          },
+          {
+              "step": "कुल ब्याज देखें",
+              "description": "सिर्फ EMI नहीं, कुल भुगतान देखकर tenure तय करें।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "₹50 लाख home loan की 20 साल में EMI कितनी होगी?",
+              "answer": "8.5% सालाना ब्याज की मान्यता पर EMI करीब ₹43,391 महीना होगी और कुल ब्याज करीब ₹54,13,879 जाएगा।"
+          },
+          {
+              "question": "Home loan 15 साल में चुकाने से कितनी बचत होगी?",
+              "answer": "EMI करीब ₹49,237 होगी, लेकिन कुल ब्याज करीब ₹38,62,656 रह जाएगा — 20 साल के मुकाबले करीब ₹15.5 लाख कम।"
+          },
+          {
+              "question": "Home loan EMI का formula क्या है?",
+              "answer": "EMI = P x r x (1+r)^n / ((1+r)^n - 1), जहां P loan, r महीने की ब्याज दर और n कुल किस्तें हैं।"
+          },
+          {
+              "question": "क्या stamp duty EMI में शामिल होती है?",
+              "answer": "नहीं। Stamp duty, registration, processing fee और insurance अलग खर्च हैं, इन्हें down payment के साथ जोड़कर budget बनाएं।"
+          },
+          {
+              "question": "Floating rate बदलने पर EMI बढ़ेगी क्या?",
+              "answer": "दर बढ़ने पर बैंक EMI बढ़ा सकता है या tenure लंबा कर सकता है। चुनाव और सूचना के नियम sanction letter और RBI निर्देशों में देखें।"
+          }
+      ],
+      "methodology": "EMI = P x r x (1+r)^n / ((1+r)^n - 1), r = सालाना दर/12/100, n = साल x 12। उदाहरण: ₹50,00,000, 8.5% मान्यता, 240 महीने। Fee, stamp duty और insurance शामिल नहीं।",
+      "exampleTable": [
+          {
+              "label": "Loan रकम",
+              "value": "₹50,00,000"
+          },
+          {
+              "label": "ब्याज दर (मान्यता)",
+              "value": "8.5% सालाना"
+          },
+          {
+              "label": "समय",
+              "value": "20 साल (240 किस्तें)"
+          },
+          {
+              "label": "महीने की EMI",
+              "value": "₹43,391"
+          },
+          {
+              "label": "कुल ब्याज",
+              "value": "₹54,13,879"
+          },
+          {
+              "label": "कुल भुगतान",
+              "value": "₹1,04,13,879"
+          }
+      ],
+      "sourceName": "RBI — floating rate loan नियम",
+      "sourceUrl": "https://www.rbi.org.in",
+      "relatedCalculators": [
+          "emi-calculator",
+          "loan-prepayment-calculator",
+          "personal-loan-calculator",
+          "car-loan-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
+  },
+  "personal-loan-calculator": {
+      "seoTitle": "Personal Loan EMI Calculator 2027 | ₹5 Lakh EMI Hindi",
+      "hinglishTitle": "₹5 लाख personal loan ki EMI kitni hogi?",
+      "description": "₹5,00,000 personal loan, 12% byaj assumption aur 5 saal par EMI ₹11,122 banti hai. Apni rakam daalkar kul byaj Hindi mein turant jaanein, bina login.",
+      "keywords": [
+          "personal loan emi calculator",
+          "5 lakh personal loan emi",
+          "personal loan calculator hindi",
+          "personal loan byaj 2027"
+      ],
+      "primaryKeyword": "personal loan emi calculator",
+      "introduction": "Personal loan बिना गिरवी के मिलता है, इसलिए इसकी ब्याज दर home loan से ऊंची होती है और छोटा tenure ज़्यादा मायने रखता है। उदाहरण: loan ₹5,00,000, ब्याज 12% सालाना (मान्यता, असली दर बैंक, आय और credit score पर निर्भर करेगी) और समय 5 साल यानी 60 किस्तें। EMI formula वही reducing balance वाला है: EMI = P x r x (1+r)^n / ((1+r)^n - 1)। इससे EMI करीब ₹11,122 महीना बनती है, कुल भुगतान करीब ₹6,67,333 और कुल ब्याज करीब ₹1,67,333 होगा।\n\nवही loan 3 साल में चुकाएं तो EMI करीब ₹16,607 होगी, लेकिन कुल ब्याज घटकर करीब ₹97,858 रह जाएगा — करीब ₹69,475 की बचत। तुलना के लिए ₹10,00,000 loan 11% मान्यता पर 5 साल में EMI करीब ₹21,742 और कुल ब्याज करीब ₹3,04,545 बनता है। Processing fee, insurance और late fee EMI के बाहर होते हैं, इसलिए bank से कुल खर्च लिखित में लें। EMI सैलरी के हिसाब से इतनी रखें कि बाकी ज़रूरी खर्च और बचत न रुकें, और ऊंची दर वाले कर्ज़ को पहले बंद करने की योजना बनाएं।",
+      "howToSteps": [
+          {
+              "step": "Loan रकम डालें",
+              "description": "जितना personal loan चाहिए वह भरें, जैसे ₹5,00,000।"
+          },
+          {
+              "step": "ब्याज दर भरें",
+              "description": "Bank की असली दर डालें, उदाहरण में 12% सिर्फ मान्यता है।"
+          },
+          {
+              "step": "समय चुनें",
+              "description": "3 और 5 साल दोनों पर EMI व कुल ब्याज तुलना करें।"
+          },
+          {
+              "step": "Fee जोड़ें",
+              "description": "Processing fee समेत कुल खर्च देखकर फैसला लें।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "₹5 लाख personal loan की 5 साल में EMI कितनी होगी?",
+              "answer": "12% ब्याज की मान्यता पर EMI करीब ₹11,122 महीना होगी और कुल ब्याज करीब ₹1,67,333 जाएगा।"
+          },
+          {
+              "question": "Personal loan 3 साल में चुकाना सस्ता क्यों है?",
+              "answer": "EMI करीब ₹16,607 होगी, पर कुल ब्याज करीब ₹97,858 रहेगा — 5 साल से करीब ₹69,475 कम।"
+          },
+          {
+              "question": "Personal loan की दर home loan से ज़्यादा क्यों होती है?",
+              "answer": "इसमें घर जैसी गिरवी नहीं होती, इसलिए बैंक का जोखिम ज़्यादा होता है और दर ऊंची रखी जाती है।"
+          },
+          {
+              "question": "क्या processing fee EMI में शामिल है?",
+              "answer": "नहीं, processing fee और अन्य charges अलग होते हैं। कुल लागत के लिए इन्हें ब्याज के साथ जोड़ें।"
+          },
+          {
+              "question": "EMI कितनी रखनी चाहिए?",
+              "answer": "इतनी कि ज़रूरी खर्च और बचत के बाद भी हर महीने आराम से चुक सके। अपनी आय के हिसाब से tenure चुनें।"
+          }
+      ],
+      "methodology": "EMI = P x r x (1+r)^n / ((1+r)^n - 1), r = सालाना दर/12/100। उदाहरण: ₹5,00,000, 12% मान्यता, 60 महीने। Fee शामिल नहीं।",
+      "exampleTable": [
+          {
+              "label": "Loan रकम",
+              "value": "₹5,00,000"
+          },
+          {
+              "label": "ब्याज दर (मान्यता)",
+              "value": "12% सालाना"
+          },
+          {
+              "label": "समय",
+              "value": "5 साल (60 किस्तें)"
+          },
+          {
+              "label": "महीने की EMI",
+              "value": "₹11,122"
+          },
+          {
+              "label": "कुल ब्याज",
+              "value": "₹1,67,333"
+          },
+          {
+              "label": "कुल भुगतान",
+              "value": "₹6,67,333"
+          }
+      ],
+      "sourceName": "RBI — loan नियम और शिकायत",
+      "sourceUrl": "https://www.rbi.org.in",
+      "relatedCalculators": [
+          "emi-calculator",
+          "home-loan-calculator",
+          "credit-card-emi-calculator",
+          "loan-prepayment-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
+  },
+  "car-loan-calculator": {
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true,
+      "methodology": "Loan रकम = on-road price - down payment। EMI = P x r x (1+r)^n / ((1+r)^n - 1), r = सालाना दर/12/100। उदाहरण: ₹8,00,000 loan, 9% मान्यता, 60 महीने, EMI करीब ₹16,607।",
+      "exampleTable": [
+          {
+              "label": "Car on-road price",
+              "value": "₹10,00,000"
+          },
+          {
+              "label": "Down payment",
+              "value": "₹2,00,000"
+          },
+          {
+              "label": "Loan रकम",
+              "value": "₹8,00,000"
+          },
+          {
+              "label": "ब्याज दर (मान्यता)",
+              "value": "9% सालाना"
+          },
+          {
+              "label": "महीने की EMI (5 साल)",
+              "value": "₹16,607"
+          },
+          {
+              "label": "कुल ब्याज",
+              "value": "करीब ₹1,96,000"
+          }
+      ],
+      "sourceName": "RBI — loan नियम",
+      "sourceUrl": "https://www.rbi.org.in"
+  },
+  "rd-calculator": {
+      "seoTitle": "RD Calculator 2027 | ₹10,000 Mahina RD Par Kitna? Hindi",
+      "hinglishTitle": "₹10,000 mahina RD se 5 saal mein kitna banega?",
+      "description": "₹10,000 mahina RD, 7% byaj assumption aur 5 saal par maturity करीब ₹7,19,328 banti hai. Apni kist daalkar RD byaj Hindi mein jaanein.",
+      "keywords": [
+          "rd calculator",
+          "recurring deposit calculator hindi",
+          "10000 mahina rd maturity",
+          "rd byaj calculator 2027"
+      ],
+      "primaryKeyword": "rd calculator",
+      "introduction": "RD यानी Recurring Deposit उन लोगों के लिए है जो हर महीने तय रकम बचाकर एक लक्ष्य के लिए पैसा जोड़ना चाहते हैं। उदाहरण: हर महीने ₹10,000, ब्याज 7% सालाना (मान्यता, असली दर बैंक और समय से बदलती है) और समय 5 साल यानी 60 किस्तें। कुल जमा ₹6,00,000 होगा। ज़्यादातर बैंक RD पर तिमाही चक्रवृद्धि ब्याज लगाते हैं — हर किस्त जितने समय खाते में रहती है, उतने समय का ब्याज मिलता है। इस हिसाब से maturity करीब ₹7,19,328 बनती है, यानी ब्याज करीब ₹1,19,328।\n\nतुलना देखें तो ₹5,000 महीना उसी दर और समय पर करीब ₹3,59,664 देगा, और ₹10,000 महीना सिर्फ 3 साल में करीब ₹4,01,373 बनेगा, जिसमें ब्याज करीब ₹41,373 होगा। RD का ब्याज आपकी tax slab के हिसाब से कर योग्य होता है और समय से पहले बंद करने पर बैंक कम दर दे सकता है। किस्त देर से भरने पर penalty भी लग सकती है, इसलिए auto-debit की तारीख सैलरी के बाद रखें। Post Office RD की दर सरकार समय-समय पर तय करती है, खाता खोलने से पहले ताज़ा दर ज़रूर जांचें।",
+      "howToSteps": [
+          {
+              "step": "महीने की किस्त डालें",
+              "description": "जैसे ₹10,000 महीना भरें।"
+          },
+          {
+              "step": "ब्याज दर भरें",
+              "description": "Bank या Post Office की असली दर डालें, उदाहरण में 7% मान्यता है।"
+          },
+          {
+              "step": "समय चुनें",
+              "description": "3 और 5 साल की maturity तुलना करें।"
+          },
+          {
+              "step": "कुल जमा व ब्याज देखें",
+              "description": "Maturity में से कुल जमा घटाकर ब्याज समझें।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "₹10,000 महीना RD से 5 साल में कितना बनेगा?",
+              "answer": "7% ब्याज की मान्यता और तिमाही चक्रवृद्धि पर maturity करीब ₹7,19,328 होगी, जिसमें ब्याज करीब ₹1,19,328 है।"
+          },
+          {
+              "question": "RD में ब्याज कैसे लगता है?",
+              "answer": "ज़्यादातर बैंक तिमाही चक्रवृद्धि लगाते हैं। हर किस्त जितने समय रहती है, उतने समय का ब्याज मिलता है।"
+          },
+          {
+              "question": "क्या RD ब्याज पर tax लगता है?",
+              "answer": "हां, RD ब्याज आपकी income tax slab के हिसाब से कर योग्य होता है। TDS कटना tax खत्म होना नहीं है।"
+          },
+          {
+              "question": "RD समय से पहले बंद करने पर क्या होगा?",
+              "answer": "Bank आमतौर पर बीते समय की लागू कम दर और penalty शर्तें लगाता है। शर्तें खाता खोलते समय पढ़ें।"
+          },
+          {
+              "question": "₹5,000 महीना RD 5 साल में कितना देगी?",
+              "answer": "7% मान्यता पर करीब ₹3,59,664 maturity बनेगी, कुल जमा ₹3,00,000 होगा।"
+          }
+      ],
+      "methodology": "Maturity = हर किस्त का तिमाही चक्रवृद्धि मूल्य जोड़कर। Formula: M = R x [(1+i)^n - 1] / [1 - (1+i)^(-1/3)], i = दर/400, n = तिमाही संख्या। उदाहरण 7% मान्यता।",
+      "exampleTable": [
+          {
+              "label": "महीने की किस्त",
+              "value": "₹10,000"
+          },
+          {
+              "label": "ब्याज दर (मान्यता)",
+              "value": "7% सालाना"
+          },
+          {
+              "label": "समय",
+              "value": "5 साल (60 किस्तें)"
+          },
+          {
+              "label": "कुल जमा",
+              "value": "₹6,00,000"
+          },
+          {
+              "label": "कुल ब्याज",
+              "value": "करीब ₹1,19,328"
+          },
+          {
+              "label": "Maturity रकम",
+              "value": "करीब ₹7,19,328"
+          }
+      ],
+      "sourceName": "India Post — Post Office RD",
+      "sourceUrl": "https://www.indiapost.gov.in",
+      "relatedCalculators": [
+          "fd-calculator",
+          "sip-calculator",
+          "ppf-calculator",
+          "compound-interest-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
+  },
+  "nps-calculator": {
+      "seoTitle": "NPS Calculator 2027 | ₹10,000 Mahina Pension Kitni? Hindi",
+      "hinglishTitle": "₹10,000 mahina NPS se pension kitni milegi?",
+      "description": "Age 30 se ₹10,000 mahina NPS, 10% return assumption par 60 saal tak corpus करीब ₹2.28 crore. Lump sum aur pension ka hisaab Hindi mein jaanein.",
+      "keywords": [
+          "nps calculator india",
+          "nps pension calculator hindi",
+          "10000 mahina nps corpus",
+          "nps withdrawal 80 percent 2027"
+      ],
+      "primaryKeyword": "nps calculator",
+      "introduction": "NPS यानी National Pension System में हर महीने जमा रकम market से जुड़े fund में लगती है, इसलिए return तय नहीं होता। उदाहरण: उम्र 30 साल से 60 साल तक हर महीने ₹10,000, return 10% सालाना की मान्यता। कुल जमा ₹36,00,000 होगा और corpus करीब ₹2,27,93,253 बन सकता है। यह अनुमान है, गारंटी नहीं — असली corpus fund के प्रदर्शन पर निर्भर करेगा।\n\nनिकासी के नियम PFRDA तय करता है। गैर-सरकारी subscriber के लिए सामान्य निकासी पर corpus के आकार के हिसाब से lump sum और annuity का हिस्सा तय होता है; बड़े corpus पर 80% तक lump sum और कम से कम 20% annuity का नियम लागू हो सकता है, लेकिन tax-free हिस्सा और शर्तें अलग से जांचनी चाहिए। उदाहरण में 20% annuity यानी करीब ₹45,58,651 पर 6% annuity दर की मान्यता से pension करीब ₹22,793 महीना बनती है। 40% annuity चुनें तो pension करीब ₹45,587 महीना होगी, पर हाथ में lump sum कम मिलेगा। Annuity दर खरीद के समय insurer तय करता है, इसलिए pension का यह अंक सिर्फ योजना के लिए है।",
+      "howToSteps": [
+          {
+              "step": "उम्र और किस्त डालें",
+              "description": "वर्तमान उम्र और महीने की जमा रकम भरें, जैसे 30 साल और ₹10,000।"
+          },
+          {
+              "step": "Return मान्यता चुनें",
+              "description": "8%, 10% जैसे अलग return पर corpus तुलना करें।"
+          },
+          {
+              "step": "Annuity हिस्सा तय करें",
+              "description": "20% और 40% annuity पर pension का अंतर देखें।"
+          },
+          {
+              "step": "Lump sum देखें",
+              "description": "Tax नियम जांचकर निकासी की योजना बनाएं।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "₹10,000 महीना NPS से 60 साल तक कितना corpus बनेगा?",
+              "answer": "उम्र 30 से 10% return की मान्यता पर corpus करीब ₹2,27,93,253 बन सकता है। यह अनुमान है, गारंटी नहीं।"
+          },
+          {
+              "question": "NPS pension कैसे तय होती है?",
+              "answer": "Corpus के annuity हिस्से से insurer की annuity खरीदी जाती है। Pension = annuity रकम x annuity दर / 12 के करीब होती है।"
+          },
+          {
+              "question": "क्या NPS से 80% lump sum मिल सकता है?",
+              "answer": "गैर-सरकारी subscriber के बड़े corpus पर नियमों के तहत 80% तक lump sum संभव है, शर्तें और tax हिस्सा PFRDA नियमों से जांचें।"
+          },
+          {
+              "question": "Return 9% रह जाए तो corpus कितना होगा?",
+              "answer": "उसी उदाहरण में 9% मान्यता पर corpus करीब ₹1,84,44,741 बनेगा, इसलिए return मान्यता बदलकर देखना ज़रूरी है।"
+          },
+          {
+              "question": "NPS return की गारंटी है क्या?",
+              "answer": "नहीं। NPS market-linked है, corpus fund प्रदर्शन से घट-बढ़ सकता है।"
+          }
+      ],
+      "methodology": "Corpus = P x [((1+i)^n - 1)/i] x (1+i), i = return/12/100, n = महीने। Pension करीब = corpus x annuity% x annuity दर% / 1200। Return और annuity दर मान्यताएं हैं।",
+      "exampleTable": [
+          {
+              "label": "महीने की जमा",
+              "value": "₹10,000"
+          },
+          {
+              "label": "समय",
+              "value": "30 साल (उम्र 30 से 60)"
+          },
+          {
+              "label": "Return मान्यता",
+              "value": "10% सालाना"
+          },
+          {
+              "label": "कुल जमा",
+              "value": "₹36,00,000"
+          },
+          {
+              "label": "अनुमानित corpus",
+              "value": "करीब ₹2,27,93,253"
+          },
+          {
+              "label": "20% annuity पर pension",
+              "value": "करीब ₹22,793 महीना"
+          }
+      ],
+      "sourceName": "PFRDA — NPS नियम",
+      "sourceUrl": "https://www.pfrda.org.in",
+      "relatedCalculators": [
+          "retirement-calculator",
+          "epf-calculator",
+          "ppf-calculator",
+          "pension-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
+  },
+  "gratuity-calculator": {
+      "seoTitle": "Gratuity Calculator 2027 | 10 Saal Mein Kitni? Hindi",
+      "hinglishTitle": "10 saal ki naukri par gratuity kitni milegi?",
+      "description": "Basic+DA ₹60,000 aur 10 saal service par gratuity करीब ₹3,46,154 banti hai. 15/26 formula se apni gratuity Hindi mein jaanein.",
+      "keywords": [
+          "gratuity calculator india",
+          "gratuity formula 15/26 hindi",
+          "10 saal gratuity kitni",
+          "gratuity eligibility 5 saal"
+      ],
+      "primaryKeyword": "gratuity calculator",
+      "introduction": "Gratuity नौकरी छोड़ने या retire होने पर मिलने वाली एकमुश्त रकम है, जो लंबे समय की सेवा के बदले दी जाती है। आम formula है: Gratuity = आखिरी Basic + DA x 15/26 x सेवा के साल। यहां 15 का मतलब हर साल के लिए 15 दिन का वेतन और 26 महीने के कामकाजी दिन हैं। उदाहरण: आखिरी Basic + DA ₹60,000 महीना और सेवा 10 साल। हिसाब होगा 60,000 x 15/26 x 10 = करीब ₹3,46,154।\n\nतुलना के लिए वही वेतन पर 5 साल सेवा में gratuity करीब ₹1,73,077 और Basic + DA ₹40,000 पर 10 साल में करीब ₹2,30,769 बनेगी। आम तौर पर स्थायी कर्मचारी को 5 साल लगातार सेवा चाहिए, जबकि fixed-term कर्मचारी के लिए नए labour code में 1 साल बाद अनुपातिक gratuity का प्रावधान है। अंतिम साल में 6 महीने से ज़्यादा सेवा हो तो वह साल पूरा गिना जा सकता है। Tax छूट की सीमा और शर्तें आयकर नियमों से तय होती हैं, इसलिए रकम मिलते समय Form 16 और employer का हिसाब ज़रूर मिलाएं। यह calculator अनुमान देता है, अंतिम रकम employer के record और लागू कानून से तय होगी।",
+      "howToSteps": [
+          {
+              "step": "Basic + DA डालें",
+              "description": "आखिरी payslip से Basic और DA जोड़कर भरें, जैसे ₹60,000।"
+          },
+          {
+              "step": "सेवा के साल भरें",
+              "description": "पूरे साल और अंतिम साल के महीने ध्यान से डालें।"
+          },
+          {
+              "step": "Eligibility जांचें",
+              "description": "5 साल सेवा या fixed-term नियम लागू है या नहीं देखें।"
+          },
+          {
+              "step": "Tax हिस्सा समझें",
+              "description": "छूट सीमा से ऊपर की रकम पर tax नियम जांचें।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Basic+DA ₹60,000 पर 10 साल की gratuity कितनी होगी?",
+              "answer": "Formula 60,000 x 15/26 x 10 से करीब ₹3,46,154 बनेगी।"
+          },
+          {
+              "question": "Gratuity के लिए कितने साल नौकरी ज़रूरी है?",
+              "answer": "आम तौर पर स्थायी कर्मचारी को 5 साल लगातार सेवा चाहिए। Fixed-term कर्मचारी के लिए 1 साल बाद अनुपातिक प्रावधान है।"
+          },
+          {
+              "question": "15/26 का मतलब क्या है?",
+              "answer": "हर सेवा साल के लिए 15 दिन का वेतन, जहां महीना 26 कामकाजी दिन माना जाता है।"
+          },
+          {
+              "question": "7 साल 8 महीने सेवा कैसे गिनी जाएगी?",
+              "answer": "अंतिम भाग 6 महीने से ज़्यादा हो तो आम तौर पर एक पूरा साल जोड़कर 8 साल गिने जा सकते हैं।"
+          },
+          {
+              "question": "क्या gratuity पर tax लगता है?",
+              "answer": "निर्धारित सीमा तक छूट मिलती है, उससे ऊपर की रकम कर योग्य हो सकती है। अपने मामले के नियम जांचें।"
+          }
+      ],
+      "methodology": "Gratuity = (Basic + DA) x 15/26 x गिने गए सेवा साल। उदाहरण: ₹60,000 x 15/26 x 10 = ₹3,46,154। Eligibility और tax शर्तें लागू कानून से तय होंगी।",
+      "exampleTable": [
+          {
+              "label": "आखिरी Basic + DA",
+              "value": "₹60,000 महीना"
+          },
+          {
+              "label": "सेवा",
+              "value": "10 साल"
+          },
+          {
+              "label": "Formula",
+              "value": "Basic+DA x 15/26 x साल"
+          },
+          {
+              "label": "Gratuity रकम",
+              "value": "करीब ₹3,46,154"
+          },
+          {
+              "label": "5 साल पर वही वेतन",
+              "value": "करीब ₹1,73,077"
+          }
+      ],
+      "sourceName": "Ministry of Labour — gratuity नियम",
+      "sourceUrl": "https://labour.gov.in",
+      "relatedCalculators": [
+          "ctc-calculator",
+          "salary-calculator",
+          "epf-calculator",
+          "retirement-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
+  },
+  "epf-calculator": {
+      "seoTitle": "EPF Calculator 2027 | PF Mein Kitna Jama Hoga? Hindi",
+      "hinglishTitle": "Basic ₹30,000 par PF mein har mahina kitna jayega?",
+      "description": "Basic+DA ₹30,000 par aapka PF ₹3,600 mahina katta hai. Employer hissa, EPS katauti aur 8.25% byaj par corpus ka hisaab Hindi mein jaanein.",
+      "keywords": [
+          "epf calculator india",
+          "pf calculator hindi",
+          "epf interest rate 8.25",
+          "employer pf contribution eps"
+      ],
+      "primaryKeyword": "epf calculator",
+      "introduction": "EPF यानी Employees' Provident Fund में कर्मचारी के Basic + DA का 12% हर महीने कटता है और employer भी 12% देता है। लेकिन employer का पूरा 12% आपके PF खाते में नहीं जाता — उसका 8.33% हिस्सा EPS pension योजना में जाता है, जिस पर wage ceiling की सीमा लागू होती है, और बाकी हिस्सा EPF में आता है। उदाहरण: Basic + DA ₹30,000 महीना। आपका हिस्सा ₹3,600 होगा। Employer के ₹3,600 में से EPS हिस्सा सीमा के हिसाब से करीब ₹2,083 तक जा सकता है, तो EPF में employer से करीब ₹1,517 आएगा। यानी हर महीने PF खाते में कुल करीब ₹5,117 जमा होगा।\n\nब्याज दर EPFO हर साल घोषित करता है; हाल की घोषित दर 8.25% सालाना रही है, आगे की दर बदल सकती है। अगर वेतन न बढ़े और यही जमा 20 साल चले, तो 8.25% मान्यता पर corpus करीब ₹31,30,774 बन सकता है, जिसमें जमा करीब ₹12,28,080 होगा। वेतन हर साल 5% बढ़ने की मान्यता पर corpus करीब ₹51,16,355 तक जा सकता है। असली रकम wage ceiling, PF किस वेतन पर कटता है और ब्याज दरों पर निर्भर करेगी, इसलिए UAN passbook से अपना असली balance ज़रूर मिलाएं।",
+      "howToSteps": [
+          {
+              "step": "Basic + DA डालें",
+              "description": "Payslip से PF wage भरें, जैसे ₹30,000।"
+          },
+          {
+              "step": "वर्तमान balance डालें",
+              "description": "UAN passbook का ताज़ा balance भरें।"
+          },
+          {
+              "step": "वेतन बढ़ोतरी चुनें",
+              "description": "सालाना increment की मान्यता बदलकर corpus देखें।"
+          },
+          {
+              "step": "ब्याज दर जांचें",
+              "description": "EPFO की घोषित ताज़ा दर डालें, उदाहरण में 8.25% है।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Basic ₹30,000 पर PF कितना कटेगा?",
+              "answer": "आपका 12% हिस्सा ₹3,600 महीना कटेगा। Employer हिस्सा EPS सीमा के बाद EPF में करीब ₹1,517 आएगा, कुल जमा करीब ₹5,117 महीना।"
+          },
+          {
+              "question": "Employer का पूरा 12% PF में क्यों नहीं जाता?",
+              "answer": "Employer के हिस्से से 8.33% EPS pension में जाता है, जिस पर wage ceiling लागू होती है। बाकी EPF खाते में आता है।"
+          },
+          {
+              "question": "EPF ब्याज दर कितनी है?",
+              "answer": "EPFO हर साल दर घोषित करता है। हाल की घोषित दर 8.25% रही है, ताज़ा दर EPFO से जांचें।"
+          },
+          {
+              "question": "20 साल में PF corpus कितना बन सकता है?",
+              "answer": "उदाहरण में वेतन न बढ़ने पर करीब ₹31,30,774 और 5% सालाना बढ़ोतरी पर करीब ₹51,16,355 का अनुमान है।"
+          },
+          {
+              "question": "अपना PF balance कहां देखें?",
+              "answer": "UAN portal या passbook में employee और employer दोनों हिस्से अलग-अलग दिखते हैं।"
+          }
+      ],
+      "methodology": "कर्मचारी हिस्सा = 12% x (Basic+DA)। Employer EPF = 12% x (Basic+DA) - EPS हिस्सा (8.33%, ceiling सीमा तक)। ब्याज मासिक balance पर लगकर सालाना जमा होता है; उदाहरण दर 8.25% मान्यता।",
+      "exampleTable": [
+          {
+              "label": "Basic + DA",
+              "value": "₹30,000 महीना"
+          },
+          {
+              "label": "आपका PF हिस्सा",
+              "value": "₹3,600 महीना"
+          },
+          {
+              "label": "Employer से EPF में",
+              "value": "करीब ₹1,517 महीना"
+          },
+          {
+              "label": "कुल मासिक जमा",
+              "value": "करीब ₹5,117"
+          },
+          {
+              "label": "20 साल corpus (वेतन स्थिर)",
+              "value": "करीब ₹31,30,774"
+          },
+          {
+              "label": "20 साल corpus (5% बढ़ोतरी)",
+              "value": "करीब ₹51,16,355"
+          }
+      ],
+      "sourceName": "EPFO — PF नियम और ब्याज दर",
+      "sourceUrl": "https://www.epfindia.gov.in",
+      "relatedCalculators": [
+          "nps-calculator",
+          "ppf-calculator",
+          "gratuity-calculator",
+          "retirement-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
+  },
+  "ctc-calculator": {
+      "seoTitle": "CTC Calculator 2027 | ₹12 Lakh CTC In-Hand Kitna? Hindi",
+      "hinglishTitle": "₹12 lakh CTC par mahina in-hand salary kitni hogi?",
+      "description": "₹12,00,000 CTC, basic 50% aur PF full basic par in-hand करीब ₹85,396 mahina banta hai. Offer letter ka breakup Hindi mein samjhein.",
+      "keywords": [
+          "ctc to in hand salary calculator",
+          "12 lakh ctc in hand kitna",
+          "ctc calculator hindi",
+          "take home salary 2027"
+      ],
+      "primaryKeyword": "ctc calculator",
+      "introduction": "CTC वह रकम है जो company आप पर साल भर में खर्च करती है, वह नहीं जो हर महीने bank में आती है। उदाहरण: CTC ₹12,00,000, Basic CTC का 50% यानी ₹6,00,000 सालाना, PF पूरे Basic पर और gratuity CTC के अंदर। Employer PF ₹72,000 और gratuity provision करीब ₹28,846 घटाने पर gross salary करीब ₹10,99,154 बनती है। फिर आपका PF ₹72,000 और professional tax करीब ₹2,400 सालाना घटाएं। नए tax regime में standard deduction के बाद taxable income करीब ₹10,24,154 रहती है और लागू rebate के कारण इस उदाहरण में income tax शून्य माना गया है। तब सालाना in-hand करीब ₹10,24,754 और महीने का in-hand करीब ₹85,396 होगा।\n\nअगर PF wage ceiling पर कटे तो in-hand बढ़ेगा, लेकिन PF खाते में जमा घटेगा — दोनों रास्तों का असर calculator में बदलकर देखें। Variable pay, bonus, insurance premium और अन्य भत्ते हर offer में अलग होते हैं, इसलिए सिर्फ CTC नहीं, पूरा breakup मांगकर तुलना करें। Formula याद रखें: In-hand = CTC - employer PF - gratuity - employee PF - professional tax - income tax।",
+      "howToSteps": [
+          {
+              "step": "CTC डालें",
+              "description": "Offer letter की सालाना CTC भरें, जैसे ₹12,00,000।"
+          },
+          {
+              "step": "Basic प्रतिशत चुनें",
+              "description": "Breakup में Basic कितने प्रतिशत है वह डालें।"
+          },
+          {
+              "step": "PF नियम चुनें",
+              "description": "PF पूरे Basic पर है या ceiling पर, यह तय करें।"
+          },
+          {
+              "step": "Tax regime देखें",
+              "description": "नया और पुराना regime दोनों में in-hand तुलना करें।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "₹12 लाख CTC पर in-hand कितना होगा?",
+              "answer": "Basic 50%, PF पूरे Basic पर और gratuity CTC में होने पर in-hand करीब ₹85,396 महीना बनता है। Breakup बदलते ही रकम बदलेगी।"
+          },
+          {
+              "question": "CTC और in-hand में अंतर क्यों होता है?",
+              "answer": "CTC में employer PF, gratuity और अन्य लाभ शामिल होते हैं। In-hand PF, tax और कटौती के बाद bank में आने वाली रकम है।"
+          },
+          {
+              "question": "PF ceiling पर कटने से in-hand क्यों बढ़ता है?",
+              "answer": "PF कटौती कम होती है, इसलिए हाथ में रकम बढ़ती है, लेकिन retirement खाते में जमा भी कम होता है।"
+          },
+          {
+              "question": "इस उदाहरण में income tax शून्य क्यों है?",
+              "answer": "नए regime में standard deduction के बाद taxable income rebate सीमा के अंदर रहती है, इसलिए tax शून्य माना गया है।"
+          },
+          {
+              "question": "Offer compare करते समय क्या देखें?",
+              "answer": "Fixed और variable हिस्सा, PF नियम, gratuity, bonus शर्तें और gross salary का पूरा breakup देखें।"
+          }
+      ],
+      "methodology": "In-hand = CTC - employer PF - gratuity - employee PF - professional tax - income tax। उदाहरण: Basic 50%, PF पूरे Basic का 12% दोनों तरफ, gratuity Basic का 15/26/12 हिस्सा, professional tax ₹2,400 सालाना, नया regime tax शून्य।",
+      "exampleTable": [
+          {
+              "label": "CTC",
+              "value": "₹12,00,000 सालाना"
+          },
+          {
+              "label": "Basic (50%)",
+              "value": "₹6,00,000"
+          },
+          {
+              "label": "Employer PF + gratuity",
+              "value": "₹72,000 + ₹28,846"
+          },
+          {
+              "label": "Gross salary",
+              "value": "करीब ₹10,99,154"
+          },
+          {
+              "label": "आपका PF + professional tax",
+              "value": "₹72,000 + ₹2,400"
+          },
+          {
+              "label": "महीने का in-hand",
+              "value": "करीब ₹85,396"
+          }
+      ],
+      "sourceName": "Income Tax Department — tax नियम",
+      "sourceUrl": "https://www.incometax.gov.in",
+      "relatedCalculators": [
+          "salary-calculator",
+          "income-tax-calculator",
+          "epf-calculator",
+          "gratuity-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
+  },
+  "tds-calculator": {
+      "seoTitle": "TDS Calculator FY 2026-27 | Kitna TDS katega? Hindi",
+      "hinglishTitle": "₹1 lakh professional fees par TDS kitna katega?",
+      "description": "FY 2026-27 mein ₹1,00,000 professional fees par 10% TDS ₹10,000 katega. Rent, contractor aur byaj par TDS dar Hindi mein jaanein.",
+      "keywords": [
+          "tds calculator india",
+          "tds rate chart 2026-27 hindi",
+          "professional fees tds 10 percent",
+          "rent par tds kitna"
+      ],
+      "primaryKeyword": "tds calculator",
+      "introduction": "TDS यानी Tax Deducted at Source वह tax है जो भुगतान करने वाला रकम देने से पहले काटकर सरकार को जमा करता है। FY 2026-27 में दरें भुगतान के प्रकार पर निर्भर करती हैं और नए आयकर अधिनियम में section नंबर बदले हैं, इसलिए चालान या certificate पर नया संदर्भ जांचें। उदाहरण: professional fees ₹1,00,000 सालाना, जो ₹50,000 की सीमा से ऊपर है, इस पर 10% दर से TDS ₹10,000 कटेगा और हाथ में ₹90,000 आएंगे।\n\nतुलना के लिए contractor को ₹1,00,000 भुगतान पर व्यक्ति/HUF payee के लिए 1% यानी ₹1,000 और अन्य payee के लिए 2% यानी ₹2,000 TDS बन सकता है, सीमा शर्तें लागू होंगी। Building rent ₹60,000 महीना पर business payer के लिए 10% यानी ₹6,000 महीना TDS का उदाहरण बनता है, जबकि machinery rent पर दर 2% है। Bank ब्याज पर 10% TDS सीमा से ऊपर लागू होता है, senior citizen के लिए सीमा ऊंची है। TDS कटना अंतिम tax नहीं है — साल के अंत में कुल आय पर tax निकालकर TDS का credit Form 26AS/AIS से मिलाएं, ज़्यादा कटा हो तो refund का दावा return में होता है। PAN न देने पर ऊंची दर लग सकती है।",
+      "howToSteps": [
+          {
+              "step": "भुगतान प्रकार चुनें",
+              "description": "Professional fees, rent, contractor या ब्याज चुनें।"
+          },
+          {
+              "step": "रकम डालें",
+              "description": "सालाना या मासिक रकम सीमा के हिसाब से भरें।"
+          },
+          {
+              "step": "Payee प्रकार बताएं",
+              "description": "व्यक्ति/HUF या company होने से दर बदल सकती है।"
+          },
+          {
+              "step": "कटा TDS मिलाएं",
+              "description": "Form 26AS/AIS में credit जांचें।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "₹1 लाख professional fees पर TDS कितना कटेगा?",
+              "answer": "FY 2026-27 में सीमा से ऊपर professional fees पर 10% दर से ₹10,000 TDS कटेगा।"
+          },
+          {
+              "question": "Contractor भुगतान पर TDS दर क्या है?",
+              "answer": "व्यक्ति/HUF payee पर 1% और अन्य payee पर 2% दर है, भुगतान सीमा शर्तें लागू होती हैं।"
+          },
+          {
+              "question": "Rent पर TDS कितना लगता है?",
+              "answer": "Building rent पर business payer के लिए 10% और machinery rent पर 2% दर का प्रावधान है, मासिक सीमा जांचें।"
+          },
+          {
+              "question": "TDS कटने के बाद भी return क्यों भरें?",
+              "answer": "कुल आय पर असली tax निकालने, TDS credit लेने और ज़्यादा कटौती का refund पाने के लिए return ज़रूरी है।"
+          },
+          {
+              "question": "PAN न देने पर क्या होगा?",
+              "answer": "PAN उपलब्ध न हो तो ऊंची दर से TDS कट सकता है, इसलिए भुगतान से पहले PAN दें।"
+          }
+      ],
+      "methodology": "TDS = भुगतान रकम x लागू दर%, जब रकम उस भुगतान प्रकार की सीमा से ऊपर हो। उदाहरण: professional fees ₹1,00,000 x 10% = ₹10,000। दरें FY 2026-27 के प्रावधानों पर आधारित हैं, भुगतान से पहले ताज़ा chart जांचें।",
+      "exampleTable": [
+          {
+              "label": "Professional fees",
+              "value": "₹1,00,000"
+          },
+          {
+              "label": "TDS दर",
+              "value": "10%"
+          },
+          {
+              "label": "कटा TDS",
+              "value": "₹10,000"
+          },
+          {
+              "label": "हाथ में रकम",
+              "value": "₹90,000"
+          },
+          {
+              "label": "Contractor (व्यक्ति) तुलना",
+              "value": "1% = ₹1,000"
+          },
+          {
+              "label": "Building rent ₹60,000/महीना",
+              "value": "10% = ₹6,000 महीना"
+          }
+      ],
+      "sourceName": "Income Tax Department — TDS दरें",
+      "sourceUrl": "https://www.incometax.gov.in",
+      "relatedCalculators": [
+          "income-tax-calculator",
+          "advance-tax-calculator",
+          "salary-calculator",
+          "gst-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
+  },
+  "advance-tax-calculator": {
+      "seoTitle": "Advance Tax Calculator 2026-27 | Kist Kitni? Hindi",
+      "hinglishTitle": "Advance tax ki har kist mein kitna bharna hoga?",
+      "description": "Saal ka tax ₹1,00,000 ho to advance tax kistein ₹15,000, ₹30,000, ₹30,000 aur ₹25,000 hongi. Dates aur byaj niyam Hindi mein jaanein.",
+      "keywords": [
+          "advance tax calculator india",
+          "advance tax due dates 2026-27",
+          "advance tax kist hindi",
+          "15 march advance tax"
+      ],
+      "primaryKeyword": "advance tax calculator",
+      "introduction": "Advance tax वह tax है जो साल खत्म होने का इंतज़ार किए बिना किस्तों में भरा जाता है, खासकर जब TDS के बाद भी ₹10,000 या उससे ज़्यादा tax बनता हो। FY 2026-27 में किस्तें cumulative हैं: 15 जून 2026 तक कुल tax का 15%, 15 सितंबर तक 45%, 15 दिसंबर तक 75% और 15 मार्च 2027 तक 100% जमा होना चाहिए। उदाहरण: साल का अनुमानित tax TDS घटाकर ₹1,00,000 है। तब पहली किस्त ₹15,000, दूसरी में और ₹30,000 देकर कुल ₹45,000, तीसरी में और ₹30,000 देकर कुल ₹75,000 और आखिरी में ₹25,000 देकर पूरा ₹1,00,000 होगा।\n\nPresumptive scheme वाले taxpayer के लिए एकमुश्त 15 मार्च की व्यवस्था लागू हो सकती है। किस्त कम या देर से भरने पर ब्याज लग सकता है, इसलिए आय बदलते ही अनुमान ताज़ा करें — capital gain, freelance आय या ब्याज बढ़ने पर आखिरी किस्त में अंतर पूरा करना पड़ सकता है। भुगतान e-Pay Tax से सही tax year और PAN के साथ करें और challan संभालकर रखें, ताकि return में credit आसानी से मिले। Senior citizen के लिए शर्तों के साथ छूट का प्रावधान भी जांचें।",
+      "howToSteps": [
+          {
+              "step": "साल का tax अनुमान लगाएं",
+              "description": "कुल आय पर tax निकालकर TDS घटाएं, जैसे बचा tax ₹1,00,000।"
+          },
+          {
+              "step": "पहली किस्त देखें",
+              "description": "15 जून तक 15% यानी ₹15,000 का लक्ष्य रखें।"
+          },
+          {
+              "step": "Cumulative लक्ष्य जांचें",
+              "description": "सितंबर तक 45%, दिसंबर तक 75% कुल जमा होना चाहिए।"
+          },
+          {
+              "step": "15 मार्च तक पूरा करें",
+              "description": "आखिरी किस्त में बचा पूरा tax भरें और challan रखें।"
+          }
+      ],
+      "faqs": [
+          {
+              "question": "₹1 लाख tax पर advance tax किस्तें कितनी होंगी?",
+              "answer": "किस्तें ₹15,000, फिर ₹30,000, फिर ₹30,000 और आखिरी ₹25,000 होंगी, कुल ₹1,00,000।"
+          },
+          {
+              "question": "Advance tax की आखिरी तारीख क्या है?",
+              "answer": "FY 2026-27 के लिए 100% tax 15 मार्च 2027 तक जमा होना चाहिए।"
+          },
+          {
+              "question": "Cumulative किस्त का मतलब क्या है?",
+              "answer": "हर तारीख तक कुल जमा रकम का प्रतिशत तय है, सिर्फ उस तिमाही की रकम नहीं।"
+          },
+          {
+              "question": "किस्त देर से भरने पर क्या होगा?",
+              "answer": "कम या देर भुगतान पर नियमों के तहत ब्याज लग सकता है, इसलिए अनुमान समय पर ताज़ा करें।"
+          },
+          {
+              "question": "Advance tax किसे भरना होता है?",
+              "answer": "आम तौर पर जिसे TDS के बाद ₹10,000 या उससे ज़्यादा tax देना हो। Senior citizen छूट शर्तें जांचें।"
+          }
+      ],
+      "methodology": "किस्त लक्ष्य: जून 15%, सितंबर 45%, दिसंबर 75%, मार्च 100% (cumulative)। हर किस्त = उस तारीख का लक्ष्य - पहले जमा रकम। उदाहरण कुल tax ₹1,00,000, TDS घटाने के बाद।",
+      "exampleTable": [
+          {
+              "label": "साल का बचा tax",
+              "value": "₹1,00,000"
+          },
+          {
+              "label": "15 जून 2026 तक (15%)",
+              "value": "₹15,000"
+          },
+          {
+              "label": "15 सितंबर 2026 तक (45%)",
+              "value": "कुल ₹45,000"
+          },
+          {
+              "label": "15 दिसंबर 2026 तक (75%)",
+              "value": "कुल ₹75,000"
+          },
+          {
+              "label": "15 मार्च 2027 तक (100%)",
+              "value": "कुल ₹1,00,000"
+          }
+      ],
+      "sourceName": "Income Tax Department — advance tax",
+      "sourceUrl": "https://www.incometax.gov.in",
+      "relatedCalculators": [
+          "income-tax-calculator",
+          "tds-calculator",
+          "gst-calculator",
+          "salary-calculator"
+      ],
+      "authorName": "Harsh Raj",
+      "lastUpdated": "2027-01-02",
+      "seoUpgraded2027": true
   }
 };
 for (const cat of rawCalculatorCategories) for (const c of cat.calculators) { const o = TOOL_SEO_OVERRIDES_2027[c.id]; if (o) Object.assign(c, o); }

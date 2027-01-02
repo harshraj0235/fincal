@@ -201,6 +201,45 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
       <div id="calculator" className="scroll-mt-24">
         <ClientCalculatorDispatcher calculatorId={resolvedParams.id} />
       </div>
+      {calculator.seoUpgraded2027 && calculator.introduction && (
+        <section aria-labelledby="hindi-guide" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+          <h2 id="hindi-guide" className="text-2xl font-bold text-gray-900 mb-2">{calculator.hinglishTitle || calculator.name}</h2>
+          <p className="text-sm text-gray-500 mb-4">लेखक: <Link href="/author/harsh-raj/" className="text-blue-700 underline">Harsh Raj</Link>{calculator.lastUpdated ? ` · अपडेट: ${calculator.lastUpdated}` : ''}</p>
+          {calculator.introduction.split(/\n\n+/).map((para, i) => (
+            <p key={i} className="text-base leading-relaxed text-gray-800 mb-4">{para}</p>
+          ))}
+          {calculator.exampleTable && calculator.exampleTable.length > 0 && (
+            <div className="overflow-x-auto rounded-xl border border-gray-200 mb-6">
+              <table className="w-full text-left text-base">
+                <caption className="text-left font-semibold text-gray-900 p-3">उदाहरण का हिसाब</caption>
+                <tbody>
+                  {calculator.exampleTable.map((row, i) => (
+                    <tr key={row.label} className={i === calculator.exampleTable!.length - 1 ? 'bg-blue-50 font-bold text-blue-900' : 'border-t border-gray-100'}>
+                      <th scope="row" className="p-3 font-medium text-gray-700">{row.label}</th>
+                      <td className="p-3 text-right whitespace-nowrap">{row.value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          {calculator.methodology && <p className="text-sm leading-relaxed text-gray-600 mb-4">गणना विधि: {calculator.methodology}</p>}
+          {calculator.sourceUrl && (
+            <p className="text-sm mb-6">आधिकारिक स्रोत: <a href={calculator.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-blue-700 underline">{calculator.sourceName || calculator.sourceUrl}</a></p>
+          )}
+          {calculator.faqs && calculator.faqs.length > 0 && (
+            <div>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">आम सवाल</h3>
+              {calculator.faqs.map((faq) => (
+                <details key={faq.question} className="border-b border-gray-200 py-3">
+                  <summary className="font-semibold text-gray-900 cursor-pointer">{faq.question}</summary>
+                  <p className="text-base leading-relaxed text-gray-700 mt-2">{faq.answer}</p>
+                </details>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
       {CLUSTER[calculator.id] && (
         <section aria-labelledby="worked-examples" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
           <h2 id="worked-examples" className="text-xl font-bold text-gray-900 mb-2">Worked examples</h2>
