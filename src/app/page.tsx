@@ -92,7 +92,7 @@ const ORG_SCHEMA = {
   url: 'https://moneycal.in',
   logo: 'https://moneycal.in/apple-icon',
   description: 'Free financial calculators, Hindi finance news, sarkari jobs and schemes for India',
-  sameAs: ['https://t.me/moneycalx','https://x.com/moneycalindia','https://youtube.com/@moneycalindia','https://instagram.com/moneycalindia','https://in.pinterest.com/moneycalin/','https://moneycal.quora.com/','https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j'],
+  sameAs: ['https://t.me/moneycalx','https://x.com/moneycalindia','https://youtube.com/@moneycalindia','https://www.instagram.com/moneycal.in/','https://in.pinterest.com/moneycalin/','https://moneycal.quora.com/','https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j'],
   contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', url: 'https://moneycal.in/contact-us' },
 };
 

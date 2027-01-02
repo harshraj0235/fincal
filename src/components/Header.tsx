@@ -359,7 +359,7 @@ export const Header: React.FC<HeaderProps> = () => {
           <span aria-hidden="true" className="mx-1 h-4 w-px shrink-0 self-center bg-gray-200 dark:bg-gray-700" />
           {[
             ['YouTube', 'https://youtube.com/@moneycalindia'],
-            ['Instagram', 'https://instagram.com/moneycalindia'],
+            ['Instagram', 'https://www.instagram.com/moneycal.in/'],
             ['Pinterest', 'https://in.pinterest.com/moneycalin/'],
             ['Quora', 'https://moneycal.quora.com/'],
             ['X', 'https://x.com/moneycalindia'],

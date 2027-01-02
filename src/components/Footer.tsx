@@ -118,7 +118,7 @@ export const Footer: React.FC = () => {
 
   const socialLinks = [
     { name: 'WhatsApp', icon: MessageCircle, href: 'https://whatsapp.com/channel/0029Va4h1t39Gv7TgnHsR31j' },
-    { name: 'Instagram', icon: Camera, href: 'https://instagram.com/moneycalindia' },
+    { name: 'Instagram', icon: Camera, href: 'https://www.instagram.com/moneycal.in/' },
     { name: 'YouTube', icon: Play, href: 'https://youtube.com/@moneycalindia' },
     { name: 'Pinterest', icon: Pin, href: 'https://in.pinterest.com/moneycalin/' },
     { name: 'Quora', icon: Globe, href: 'https://moneycal.quora.com/' },
