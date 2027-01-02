@@ -44,8 +44,12 @@ const jobCards: JobCard[] = jobs.map((j) => ({
 
 const kindBoxes = JOB_KINDS.map((k) => ({
   ...k,
-  items: jobCards.filter((j) => j.kind === k.key).slice(0, 10),
+  items: jobCards.filter((j) => j.kind === k.key).slice(0, 15),
 }));
+// Screenshot-style order: Results | Latest Jobs, then Admit Card | Answer Key
+const orderedBoxes = ['result','latest','admit','answer'].map((k)=>kindBoxes.find((b)=>b.key===k)!).filter(Boolean);
+const shortcutColors = ['bg-red-700','bg-orange-600','bg-fuchsia-700','bg-green-700','bg-blue-700','bg-rose-900'];
+const shortcuts = jobCards.slice(0,6);
 
 export default function JobsPage() {
   const faqSchema = {
@@ -93,25 +97,26 @@ export default function JobsPage() {
         aur salary samajhne ke liye saath me calculator bhi milta hai.
       </p>
 
-      <nav aria-label="Job update categories" className="mt-6 grid grid-cols-2 overflow-hidden rounded-2xl text-center text-sm font-black text-white sm:grid-cols-4">
-        {kindBoxes.map((b) => (
-          <a key={b.key} href={`#${b.key}`} className={`${b.head} px-3 py-3 hover:brightness-110`}>
-            {b.label} <span className="block text-xs font-bold opacity-90">{b.hindi} · {b.items.length ? 'ताज़ा अपडेट' : 'जल्द'}</span>
-          </a>
+      <h2 className="mt-6 text-center text-xl font-black text-blue-800 underline">MoneyCal Top Updates</h2>
+      <nav aria-label="Top job updates" className="mt-3 grid grid-cols-2 gap-1.5 sm:grid-cols-3">
+        {shortcuts.map((j,i)=>(
+          <Link key={j.slug} href={`/jobs/${j.slug}/`} className={`${shortcutColors[i%shortcutColors.length]} flex min-h-16 items-center justify-center rounded-md px-2 py-2 text-center text-[13px] font-black leading-tight text-white hover:brightness-110`}>
+            <span>{j.title}{j.posts ? ` (${j.posts} Posts)` : ''}</span>
+          </Link>
         ))}
       </nav>
 
-      <section aria-label="Result, Admit Card, Latest Jobs, Answer Key" className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        {kindBoxes.map((b) => (
-          <div key={b.key} id={b.key} className="overflow-hidden rounded-2xl border border-slate-300 bg-white">
-            <h2 className={`${b.head} px-4 py-2.5 text-center text-base font-black text-white`}>{b.label} — {b.hindi}</h2>
+      <section aria-label="Result, Latest Jobs, Admit Card, Answer Key" className="mt-5 grid gap-3 md:grid-cols-2">
+        {orderedBoxes.map((b) => (
+          <div key={b.key} id={b.key} className="overflow-hidden border-2 border-slate-800 bg-white">
+            <h2 className={`${b.head} px-4 py-2 text-center text-lg font-black text-white`}>{b.label} <span className="text-sm font-bold">({b.hindi})</span></h2>
             {b.items.length ? (
-              <ul className="divide-y divide-slate-200 text-sm">
+              <ul className="list-disc space-y-1 py-3 pl-8 pr-3 text-[15px]">
                 {b.items.map((j) => (
-                  <li key={j.slug} className="px-3 py-2.5 leading-snug odd:bg-slate-50">
-                    <span className="mr-1.5 font-bold text-slate-500">{j.dateLabel}</span>
+                  <li key={j.slug} className="leading-snug">
                     <Link href={`/jobs/${j.slug}/`} className="font-bold text-blue-900 hover:underline">{j.title}</Link>
-                    {j.lastDate && <span className="mt-0.5 block text-xs font-bold text-red-700">Last Date: {j.lastDate}</span>}
+                    <span className="ml-1 text-xs font-bold text-slate-500">{j.dateLabel}</span>
+                    {j.lastDate && <span className="block text-xs font-bold text-red-700">Last Date: {j.lastDate}</span>}
                   </li>
                 ))}
               </ul>
