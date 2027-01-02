@@ -48,7 +48,7 @@ export default async function TechnologySlugPage({ params }: { params: Promise<{
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'NewsArticle', image: [image], thumbnailUrl: image, inLanguage: 'hi-IN', headline: post.title,
+        '@type': 'NewsArticle', image: [{ '@type': 'ImageObject', url: image, width: 1200, height: 675 }], thumbnailUrl: image, inLanguage: 'hi-IN', headline: post.title,
         description: post.meta_description, datePublished: post.published_at,
         dateModified: post.updated_at, mainEntityOfPage: url,
         articleSection: 'Technology', isAccessibleForFree: true,

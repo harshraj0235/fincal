@@ -67,7 +67,7 @@ export default async function RatePostPage({ params }: { params: Promise<{ slug:
       {
         // Dated rate posts are news explainers (they sit in the news
         // sitemap), so NewsArticle — same as guide posts.
-        '@type': 'NewsArticle', image: [image], thumbnailUrl: image, inLanguage: 'hi-IN', headline: post.title,
+        '@type': 'NewsArticle', image: [{ '@type': 'ImageObject', url: image, width: 1200, height: 675 }], thumbnailUrl: image, inLanguage: 'hi-IN', headline: post.title,
         description: post.meta_description, datePublished: post.published_at,
         dateModified: post.updated_at, mainEntityOfPage: url,
         articleSection: 'Rates', isAccessibleForFree: true,

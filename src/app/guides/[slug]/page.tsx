@@ -148,7 +148,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     '@graph': [
       {
         '@type': guide.kind === 'news-explainer' ? 'NewsArticle' : 'Article',
-        image: [image],
+        image: [{ '@type': 'ImageObject', url: image, width: 1200, height: 675 }],
         inLanguage: guide.language || 'en-IN',
         headline: guide.title,
         description: guide.meta_description,

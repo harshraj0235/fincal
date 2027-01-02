@@ -82,7 +82,7 @@ export default async function IpoSlugPage({ params }: { params: Promise<{ slug: 
       '@context': 'https://schema.org',
       '@graph': [
         {
-          '@type': 'NewsArticle', image: [image], thumbnailUrl: image, inLanguage: 'hi-IN',
+          '@type': 'NewsArticle', image: [{ '@type': 'ImageObject', url: image, width: 1200, height: 675 }], thumbnailUrl: image, inLanguage: 'hi-IN',
           headline: `${ipo.name} IPO: price band, lot size, dates`.slice(0, 65),
           description: `${ipo.name} ${ipo.type} IPO Hindi jankari: price band ${ipo.priceBand}, lot ${ipo.lotSize}, allotment ${ipo.allotmentDate}.`,
           datePublished: '2026-12-27', dateModified: '2027-01-01', mainEntityOfPage: url,
@@ -143,7 +143,7 @@ export default async function IpoSlugPage({ params }: { params: Promise<{ slug: 
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'NewsArticle', image: [image], thumbnailUrl: image, inLanguage: 'hi-IN', headline: post.title,
+        '@type': 'NewsArticle', image: [{ '@type': 'ImageObject', url: image, width: 1200, height: 675 }], thumbnailUrl: image, inLanguage: 'hi-IN', headline: post.title,
         description: post.meta_description, datePublished: post.published_at,
         dateModified: post.updated_at, mainEntityOfPage: url,
         articleSection: 'IPO', isAccessibleForFree: true,

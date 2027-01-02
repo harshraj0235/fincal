@@ -23,7 +23,7 @@ const RATES = [
 ];
 
 
-const HUB_SCHEMA = {
+const hubSchema = () => { const posts=[...ratePosts].sort((a,b)=>+new Date(b.published_at)-+new Date(a.published_at)).slice(0,20); return {
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'CollectionPage', name: 'Aaj ke Rates — Gold, Silver, FD, PPF', url: 'https://moneycal.in/rates/', inLanguage: 'hi-IN', isPartOf: { '@type': 'WebSite', name: 'MoneyCal', url: 'https://moneycal.in/' } },
@@ -31,13 +31,14 @@ const HUB_SCHEMA = {
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://moneycal.in/' },
       { '@type': 'ListItem', position: 2, name: 'Rates', item: 'https://moneycal.in/rates/' },
     ] },
+    { '@type': 'ItemList', itemListOrder: 'https://schema.org/ItemListOrderDescending', numberOfItems: posts.length, itemListElement: posts.map((post, i) => ({ '@type': 'ListItem', position: i + 1, name: post.title, url: `https://moneycal.in/rates/${post.slug}/` })) },
   ],
-};
+}; };
 
 export default function RatesPage() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-10">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(HUB_SCHEMA) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubSchema()) }} />
       <p className="text-xs font-black uppercase tracking-widest text-red-600">MoneyCal Rates · Roz ke bhav</p>
       <h1 className="mt-2 text-3xl font-black text-slate-900 sm:text-4xl">Aaj ke Rates — Gold, Silver, FD, PPF</h1>
       <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">

@@ -63,7 +63,7 @@ export default async function LearnArticlePage({ params }: { params: Promise<{ s
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Article', image: [image], inLanguage: 'hi-IN', headline: article.title,
+        '@type': 'Article', image: [{ '@type': 'ImageObject', url: image, width: 1200, height: 675 }], inLanguage: 'hi-IN', headline: article.title,
         description: article.meta_description, datePublished: article.published_at,
         dateModified: article.updated_at, mainEntityOfPage: url,
         articleSection: article.category,

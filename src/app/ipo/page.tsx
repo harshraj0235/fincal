@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 
-const HUB_SCHEMA = {
+const hubSchema = (posts: typeof ipoPosts) => ({
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'CollectionPage', name: 'IPO Khabar Hindi Me — Aaj ke IPO, GMP, Allotment', url: 'https://moneycal.in/ipo/', inLanguage: 'hi-IN', isPartOf: { '@type': 'WebSite', name: 'MoneyCal', url: 'https://moneycal.in/' } },
@@ -19,14 +19,15 @@ const HUB_SCHEMA = {
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://moneycal.in/' },
       { '@type': 'ListItem', position: 2, name: 'IPO', item: 'https://moneycal.in/ipo/' },
     ] },
+    { '@type': 'ItemList', itemListOrder: 'https://schema.org/ItemListOrderDescending', numberOfItems: Math.min(posts.length, 20), itemListElement: posts.slice(0, 20).map((post, i) => ({ '@type': 'ListItem', position: i + 1, name: post.title, url: `https://moneycal.in/ipo/${post.slug}/` })) },
   ],
-};
+});
 
 export default function IpoHubPage() {
   const posts = [...ipoPosts].sort((a, b) => +new Date(b.published_at) - +new Date(a.published_at));
   return (
     <main className="mx-auto max-w-6xl px-4 py-10" lang="hi-IN">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(HUB_SCHEMA) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubSchema(posts)) }} />
       <p className="text-xs font-black uppercase tracking-widest text-blue-700">MoneyCal IPO · Roz ki IPO khabar</p>
       <h1 className="mt-2 text-3xl font-black text-slate-900 sm:text-4xl">IPO — आज के IPO, GMP और Allotment</h1>
       <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
