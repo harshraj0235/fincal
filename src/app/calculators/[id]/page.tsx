@@ -106,6 +106,11 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "All",
     "description": calculator.description,
+    "url": `https://moneycal.in/calculators/${resolvedParams.id}/`,
+    "image": `https://moneycal.in/calculators/${resolvedParams.id}/opengraph-image`,
+    "inLanguage": "hi-IN",
+    "author": { "@type": "Person", "name": "Harsh Raj", "url": "https://moneycal.in/author/harsh-raj/" },
+    "publisher": { "@type": "Organization", "name": "MoneyCal.in", "url": "https://moneycal.in" },
     "offers": {
       "@type": "Offer",
       "price": "0",
