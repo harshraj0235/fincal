@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import { jobs, getJob } from '@/data/jobs';
 import { ResponsiveAd } from '@/components/BannerAd';
 
@@ -168,16 +170,8 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
       </div>
 
       {job.body_markdown && (
-        <section aria-label="Job details in Hindi" className="mt-10 space-y-4 leading-relaxed text-slate-700">
-          {job.body_markdown.split(/\n\n+/).map((para, i) =>
-            para.startsWith('## ') ? (
-              <h2 key={i} className="pt-4 text-2xl font-black text-slate-900">{para.replace(/^##\s+/, '')}</h2>
-            ) : para.startsWith('- ') ? (
-              <ul key={i} className="list-disc space-y-2 pl-6">{para.split('\n').map((li) => <li key={li}>{li.replace(/^-\s+/, '')}</li>)}</ul>
-            ) : (
-              <p key={i}>{para}</p>
-            ),
-          )}
+        <section aria-label="Job details in Hindi" className="mt-10 space-y-4 leading-relaxed text-slate-700 [&_a]:font-semibold [&_a]:text-blue-700 [&_a]:underline [&_h2]:pt-4 [&_h2]:text-2xl [&_h2]:font-black [&_h2]:text-slate-900 [&_h3]:pt-3 [&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-slate-900 [&_li]:ml-6 [&_ol]:list-decimal [&_table]:w-full [&_table]:border-collapse [&_td]:border [&_td]:p-2 [&_th]:border [&_th]:bg-slate-100 [&_th]:p-2 [&_ul]:list-disc">
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>{job.body_markdown}</ReactMarkdown>
         </section>
       )}
 

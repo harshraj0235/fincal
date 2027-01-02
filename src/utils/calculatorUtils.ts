@@ -437,6 +437,9 @@ export const calculateHomeLoanTaxSavings = (
   interestBenefit: number;
   principalBenefit: number;
   totalAnnualSaving: number;
+  interestDeduction: number;
+  principalDeduction: number;
+  totalTaxSaved: number;
 } => {
   // Section 24b limit is ₹2,00,000 for self-occupied
   const interestDeduction = Math.min(annualInterest, 200000);
@@ -446,9 +449,13 @@ export const calculateHomeLoanTaxSavings = (
   const principalDeduction = Math.min(annualPrincipal, 150000);
   const principalBenefit = principalDeduction * taxSlab;
 
+  const totalAnnualSaving = interestBenefit + principalBenefit;
   return {
     interestBenefit,
     principalBenefit,
-    totalAnnualSaving: interestBenefit + principalBenefit
+    totalAnnualSaving,
+    interestDeduction,
+    principalDeduction,
+    totalTaxSaved: totalAnnualSaving
   };
 };

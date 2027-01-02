@@ -20,6 +20,22 @@ const statusLabel: Record<string, string> = {
   future: 'आगामी योजना',
 };
 
+
+const renderInline = (text: unknown): React.ReactNode => {
+  const value = String(text ?? '');
+  const parts = value.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!match) return part;
+    const [, label, href] = match;
+    return href.startsWith('/') ? (
+      <Link key={i} href={href}>{label}</Link>
+    ) : (
+      <a key={i} href={href} target="_blank" rel="noopener noreferrer">{label}</a>
+    );
+  });
+};
+
 const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> = ({ initialScheme, related }) => {
   const { slug } = useParams<{ slug: string }>() || {};
   const navigate = useRouter();
@@ -275,14 +291,14 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
             case 'subheading':
               return <h3 id={`section-${idx}`} key={idx} className="mt-6 scroll-mt-24 text-xl font-semibold text-slate-900">{section.content}</h3>;
             case 'paragraph':
-              return <p key={idx}>{section.content}</p>;
+              return <p key={idx}>{renderInline(section.content)}</p>;
             case 'highlight':
               return (
                 <div key={idx} className="rounded-2xl border border-blue-100 bg-blue-50/60 p-5">
-                  <p className="font-bold text-slate-900">{section.content}</p>
+                  <p className="font-bold text-slate-900">{renderInline(section.content)}</p>
                   {section.items && (
                     <ul className="mt-3 list-disc space-y-1.5 pl-5">
-                      {section.items.map((item: any, i: number) => <li key={i}>{item}</li>)}
+                      {section.items.map((item: any, i: number) => <li key={i}>{renderInline(item)}</li>)}
                     </ul>
                   )}
                 </div>
@@ -290,7 +306,7 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
             case 'list':
               return (
                 <ul key={idx} className="list-disc space-y-1.5 pl-6">
-                  {section.items?.map((item: any, i: number) => <li key={i}>{item}</li>)}
+                  {section.items?.map((item: any, i: number) => <li key={i}>{renderInline(item)}</li>)}
                 </ul>
               );
             case 'image':
@@ -304,7 +320,7 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
             case 'quote':
               return (
                 <blockquote key={idx} className="rounded-r-lg border-l-4 border-blue-600 bg-slate-50 p-4 italic">
-                  “{section.content}”
+                  “{renderInline(section.content)}”
                   {section.author && <footer className="mt-2 text-sm font-semibold not-italic text-blue-700">— {section.author}</footer>}
                 </blockquote>
               );
@@ -315,7 +331,7 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
                     <thead>
                       <tr>
                         {section.tableData?.headers.map((header: any, i: number) => (
-                          <th key={i} className="border bg-slate-100 p-2 text-left font-semibold">{header}</th>
+                          <th key={i} className="border bg-slate-100 p-2 text-left font-semibold">{renderInline(header)}</th>
                         ))}
                       </tr>
                     </thead>
@@ -323,7 +339,7 @@ const GovernmentSchemePost: React.FC<{ initialScheme?: any; related?: any[] }> =
                       {section.tableData?.rows.map((row: any, i: number) => (
                         <tr key={i} className="odd:bg-white even:bg-slate-50">
                           {row.map((cell: any, j: number) => (
-                            <td key={j} className="border p-2">{cell}</td>
+                            <td key={j} className="border p-2">{renderInline(cell)}</td>
                           ))}
                         </tr>
                       ))}
