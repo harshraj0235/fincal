@@ -276,3 +276,10 @@
 | 2027-01-02T03:40:48.000Z | /guides/maharashtra-bank-zero-balance-salary-glitch-1-january-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2027-01-02T03:40:48.000Z | /guides/eway-bill-14-digit-1-january-dukaan-software-hindi-guide/ | Harsh Raj | editor-approval | pass |
 | 2027-01-02T03:40:48.000Z | /guides/mudra-kishor-5-lakh-emi-36-60-mahine-hisaab-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-02T09:39:24.000Z | /guides/tanishq-joyalukkas-22k-bhav-11600-11590-2-january-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-02T09:39:24.000Z | /guides/chandi-somvaar-152150-upar-ya-148230-neeche-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-02T09:39:24.000Z | /guides/da-68-percent-teen-mahine-arrears-level-wise-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-02T09:39:24.000Z | /guides/8th-pay-18-mahine-arrears-30-percent-dava-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-02T09:39:24.000Z | /guides/pm-kisan-npci-mapping-no-2000-kyun-rukta-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-02T09:39:24.000Z | /guides/pnb-mclr-920-home-loan-emi-kitni-badhegi-hindi-guide/ | Harsh Raj | editor-approval | pass |
+| 2027-01-02T09:39:24.000Z | /guides/gst-collection-216-lakh-crore-january-filing-date-hindi-guide/ | Harsh Raj | editor-approval | pass |
