@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { jobs } from '@/data/jobs';
 import JobsList, { type JobCard } from './JobsList';
+import { JOB_KINDS, jobKind, lastDateOf } from '@/lib/jobKind';
 
 // Title ≤60 chars with the layout's " | MoneyCal.in" suffix; description ≤160.
 const TITLE = 'Sarkari Naukri 2027 — Govt Jobs, Last Date';
@@ -34,9 +35,16 @@ const jobCards: JobCard[] = jobs.map((j) => ({
   title: j.title.slice(0, 110),
   org: (j.organisation || '').slice(0, 40),
   cat: j.category || 'Other',
+  kind: jobKind(j.title),
   posts: j.total_posts ? String(j.total_posts) : '',
   qual: (j.qualification || '').slice(0, 60),
-  dateLabel: new Date(j.published_at).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
+  dateLabel: new Date(j.published_at).toLocaleDateString('hi-IN', { day: 'numeric', month: 'short' }),
+  lastDate: lastDateOf(j.important_dates),
+}));
+
+const kindBoxes = JOB_KINDS.map((k) => ({
+  ...k,
+  items: jobCards.filter((j) => j.kind === k.key).slice(0, 10),
 }));
 
 export default function JobsPage() {
@@ -84,6 +92,35 @@ export default function JobsPage() {
         age limit, salary, fees aur last date ke saath. Har post official notification par based hota hai,
         aur salary samajhne ke liye saath me calculator bhi milta hai.
       </p>
+
+      <nav aria-label="Job update categories" className="mt-6 grid grid-cols-2 overflow-hidden rounded-2xl text-center text-sm font-black text-white sm:grid-cols-4">
+        {kindBoxes.map((b) => (
+          <a key={b.key} href={`#${b.key}`} className={`${b.head} px-3 py-3 hover:brightness-110`}>
+            {b.label} <span className="block text-xs font-bold opacity-90">{b.hindi} · {b.items.length ? 'ताज़ा अपडेट' : 'जल्द'}</span>
+          </a>
+        ))}
+      </nav>
+
+      <section aria-label="Result, Admit Card, Latest Jobs, Answer Key" className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        {kindBoxes.map((b) => (
+          <div key={b.key} id={b.key} className="overflow-hidden rounded-2xl border border-slate-300 bg-white">
+            <h2 className={`${b.head} px-4 py-2.5 text-center text-base font-black text-white`}>{b.label} — {b.hindi}</h2>
+            {b.items.length ? (
+              <ul className="divide-y divide-slate-200 text-sm">
+                {b.items.map((j) => (
+                  <li key={j.slug} className="px-3 py-2.5 leading-snug odd:bg-slate-50">
+                    <span className="mr-1.5 font-bold text-slate-500">{j.dateLabel}</span>
+                    <Link href={`/jobs/${j.slug}/`} className="font-bold text-blue-900 hover:underline">{j.title}</Link>
+                    {j.lastDate && <span className="mt-0.5 block text-xs font-bold text-red-700">Last Date: {j.lastDate}</span>}
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="px-4 py-5 text-sm text-slate-600">अभी कोई {b.hindi} अपडेट नहीं है। Official घोषणा आते ही यहाँ सबसे पहले दिखेगा।</p>
+            )}
+          </div>
+        ))}
+      </section>
 
       <section aria-label="Job categories" className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CATEGORIES.map((c) => (
