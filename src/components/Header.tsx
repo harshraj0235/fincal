@@ -36,6 +36,7 @@ import {
   MessageCircle
 } from 'lucide-react';
 import { SearchBar } from './SearchBar';
+import { CALCULATOR_COUNT_LABEL } from '@/lib/siteFacts';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { useTranslation } from 'react-i18next';
 
@@ -578,7 +579,7 @@ export const Header: React.FC<HeaderProps> = () => {
                               onClick={() => setIsMobileMenuOpen(false)}
                               className="block px-3 py-2 rounded-lg text-sm font-semibold text-blue-600 hover:bg-blue-50 transition-colors"
                             >
-                              All 200+ Tools →
+                              All {CALCULATOR_COUNT_LABEL} Tools →
                             </Link>
                           </div>
                         </div>

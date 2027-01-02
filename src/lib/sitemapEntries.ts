@@ -4,7 +4,7 @@
 // duplicated across sections. Submit only /sitemap.xml in Search Console.
 // Legacy /blog, /news and /discover (~1,643 thin/future-dated pages) are
 // deliberately excluded and noindexed: /guides is the indexable news surface.
-export const SITEMAP_SECTIONS = ['pages','calculators','guides','jobs','schemes','rates','learn'] as const;
+export const SITEMAP_SECTIONS = ['pages','calculators','guides','jobs','schemes','rates','learn','technology','ipo'] as const;
 export type SitemapSection = typeof SITEMAP_SECTIONS[number];
 
 export function sitemapSectionFor(url: string): SitemapSection {
@@ -12,7 +12,9 @@ export function sitemapSectionFor(url: string): SitemapSection {
   if (p.startsWith('/guides')) return 'guides';
   if (p.startsWith('/jobs')) return 'jobs';
   if (p.startsWith('/government-schemes') || p.startsWith('/schemes') || p.startsWith('/savings-schemes')) return 'schemes';
-  if (p.startsWith('/rates') || p.startsWith('/gold-rate') || p.startsWith('/silver-rate') || p.startsWith('/ipo') || p.startsWith('/technology')) return 'rates';
+  if (p.startsWith('/technology')) return 'technology';
+  if (p.startsWith('/ipo')) return 'ipo';
+  if (p.startsWith('/rates') || p.startsWith('/gold-rate') || p.startsWith('/silver-rate')) return 'rates';
   if (p.startsWith('/learn')) return 'learn';
   if (/^\/(calculators|tools|finance-tools|tax-tools|gst-tools|loan-tools|bank-tools|insurance-tools|gold-tools|corporate-finance|invoicing-tools|invoice-generator-business|income-tax|salary|loans|mutual-funds|retirement)(\/|$)/.test(p)) return 'calculators';
   return 'pages';

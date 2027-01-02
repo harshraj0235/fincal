@@ -12,9 +12,10 @@ import {
 import { Metadata } from 'next';
 import { guides } from '@/data/guides';
 import { ResponsiveAd } from '@/components/BannerAd';
+import { CALCULATOR_COUNT_LABEL, RATES_LINE } from '@/lib/siteFacts';
 
-const PAGE_TITLE = 'SIP, EMI, Income Tax Calculator 2027 — 200+ Free, Bina Login';
-const PAGE_DESCRIPTION = 'EMI kitni, SIP se kitna, tax kitna — 200+ free money calculators bina login, turant hisaab. Roz Hindi finance khabar, sarkari naukri 2027, yojana aur sone-chandi ke bhav.';
+const PAGE_TITLE = `SIP, EMI, Income Tax Calculator 2027 — ${CALCULATOR_COUNT_LABEL} Free, Bina Login`;
+const PAGE_DESCRIPTION = `EMI kitni, SIP se kitna, tax kitna — ${CALCULATOR_COUNT_LABEL} free money calculators bina login, turant hisaab. Roz Hindi finance khabar, sarkari naukri 2027, yojana aur sone-chandi ke bhav.`;
 const PAGE_KEYWORDS = 'SIP calculator, EMI calculator, income tax calculator 2026-27, mutual fund calculator, gold rate today, silver rate today, IPO GMP 2027, PPF calculator, NPS calculator, home loan EMI calculator, car loan EMI calculator, FD calculator, RD calculator, gratuity calculator, HRA calculator, lumpsum calculator, CAGR calculator, step up SIP calculator, retirement planning calculator, SWP calculator, loan prepayment calculator, TDS calculator, GST calculator, financial calculator India, MoneyCal, free financial tools India, sarkari yojana, government schemes 2027, financial literacy India, AI financial assistant, sarkari naukri, एसआईपी कैलकुलेटर, ईएमआई कैलकुलेटर, इनकम टैक्स कैलकुलेटर, गोल्ड रेट आज, म्यूचुअल फंड कैलकुलेटर, होम लोन कैलकुलेटर';
 
 export const metadata: Metadata = {
@@ -25,11 +26,11 @@ export const metadata: Metadata = {
 };
 
 const FAQ_ITEMS = [
-  { question: 'MoneyCal क्या है?', answer: 'MoneyCal भारत के लिए एक free financial calculator platform है। यहाँ 160+ calculators (SIP, EMI, Income Tax, PPF, NPS, FD, etc.), daily Hindi finance guides, sarkari jobs, government schemes और AI assistant — सब कुछ एक ही जगह मिलता है। पूरी तरह free, no login required।' },
+  { question: 'MoneyCal क्या है?', answer: `MoneyCal भारत के लिए एक free financial calculator platform है। यहाँ ${CALCULATOR_COUNT_LABEL} calculators (SIP, EMI, Income Tax, PPF, NPS, FD, etc.), daily Hindi finance guides, sarkari jobs, government schemes और AI assistant — सब कुछ एक ही जगह मिलता है। पूरी तरह free, no login required।` },
   { question: 'SIP Calculator कैसे use करें?', answer: 'Monthly investment amount, expected return rate और investment period डालें। Calculator total invested amount, estimated returns और final corpus दिखाएगा। Step-up SIP option भी available है।' },
   { question: 'EMI Calculator से Home Loan की EMI कैसे calculate करें?', answer: 'Loan Amount, Interest Rate (annual) और Loan Tenure enter करें। Calculator instantly monthly EMI, total interest payable और total payment दिखाएगा। Home, Car, Personal — किसी भी loan के लिए काम करता है।' },
   { question: 'Income Tax Calculator 2026-27 कैसे काम करता है?', answer: 'Annual salary, HRA, other income और deductions enter करें। Calculator Old vs New Tax Regime दोनों compare करके बताएगा कौन सा regime बेहतर है। FY 2026-27 slabs के according updated है।' },
-  { question: 'क्या MoneyCal पूरी तरह free है?', answer: 'हाँ, MoneyCal 100% free है! सभी 160+ calculators, guides, jobs और schemes बिना registration या payment के use कर सकते हैं।' },
+  { question: 'क्या MoneyCal पूरी तरह free है?', answer: `हाँ, MoneyCal 100% free है! सभी ${CALCULATOR_COUNT_LABEL} calculators, guides, jobs और schemes बिना registration या payment के use कर सकते हैं।` },
   { question: 'Gold Rate Today कैसे check करें?', answer: 'Gold Rate page पर 22K और 24K rates, major cities के rates, historical charts और gold investment calculator मिलेगा। Silver rates भी available हैं।' },
   { question: 'Sarkari Jobs की जानकारी कहाँ मिलेगी?', answer: 'MoneyCal Jobs section में SSC, Banking, Railway, UPSC जैसी भर्तियों की eligibility, last date, salary और official apply link मिलेगा — salary calculator के साथ।' },
   { question: 'Government Schemes 2027 की जानकारी कहाँ मिलेगी?', answer: 'Schemes section में PM Kisan, Ayushman Bharat, Sukanya Samriddhi, Atal Pension, Mudra Loan समेत 50+ schemes की eligibility, application process और benefits मिलेंगे।' },
@@ -51,7 +52,7 @@ const POPULAR_CALCULATORS = [
 ];
 
 const SECTIONS = [
-  { name: 'Calculators', hindi: 'हिसाब-किताब', desc: 'SIP, EMI, tax, PPF, salary — 160+ free tools, seconds में जवाब', href: '/calculators/', icon: Calculator, accent: 'bg-blue-700' },
+  { name: 'Calculators', hindi: 'हिसाब-किताब', desc: `SIP, EMI, tax, PPF, salary — ${CALCULATOR_COUNT_LABEL} free tools, seconds में जवाब`, href: '/calculators/', icon: Calculator, accent: 'bg-blue-700' },
   { name: 'Guides', hindi: 'पैसा ख़बर', desc: 'रोज़ Hindi finance news — sources के साथ, बिना jargon', href: '/guides/', icon: Newspaper, accent: 'bg-blue-600' },
   { name: 'Technology / AI', hindi: 'AI ख़बर', desc: 'AI, tech business aur finance se judi technology khabar roz Hindi me', href: '/technology/', icon: Cpu, accent: 'bg-indigo-700' },
   { name: 'Sarkari Jobs', hindi: 'नौकरी', desc: 'SSC, Banking, Railway भर्तियाँ + salary calculator', href: '/jobs/', icon: Briefcase, accent: 'bg-emerald-700' },
@@ -61,7 +62,7 @@ const SECTIONS = [
 ];
 
 const RATES_STRIP = [
-  { label: 'PPF', value: '7.1%', note: 'Oct–Dec 2026', href: '/calculators/ppf-calculator' },
+  { label: 'PPF', value: '7.1%', note: 'Jan–Mar 2027', href: '/calculators/ppf-calculator' },
   { label: 'EPF', value: '8.25%', note: 'FY 2025-26', href: '/rates/' },
   { label: 'RBI Repo', value: '6.00%', note: '4 Dec 2026', href: '/guides/' },
   { label: 'GST', value: '5/18/40%', note: 'GST 2.0 slabs', href: '/gst-tools/gst-calculator' },
@@ -332,7 +333,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-6 flex items-end justify-between gap-4">
             <div>
-              <p className="text-[11px] font-black uppercase tracking-[0.2em] text-amber-300">200+ Free Tools · No Login</p>
+              <p className="text-[11px] font-black uppercase tracking-[0.2em] text-amber-300">{CALCULATOR_COUNT_LABEL} Free Tools · No Login</p>
               <h2 className="text-2xl font-black text-white sm:text-[32px]">हिसाब-किताब, seconds में</h2>
             </div>
             <Link href="/calculators" className="mb-1 shrink-0 rounded-full bg-amber-300 px-4 py-2 text-xs font-black text-slate-950 transition hover:bg-amber-200">
@@ -397,7 +398,7 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-4 text-xs text-slate-400">
-            Rates checked 28 Dec 2026: PPF 7.1% (Oct–Dec 2026), EPF 8.25% (FY 2025-26), GST 5%/18%/40% (22 Sep 2025 से), RBI repo 6.00%.
+            {RATES_LINE}
             Calculator results estimates हैं, financial advice नहीं।
           </p>
         </div>
@@ -467,7 +468,7 @@ export default function Home() {
               { icon: CheckCircle2, title: 'Tested formulas', desc: 'Tax, loan, SIP और salary formulas official figures से checked हैं।', color: 'text-emerald-600', bg: 'bg-emerald-50' },
               { icon: Shield, title: 'Privacy first', desc: 'Calculation browser में होता है। No sign-up, numbers store नहीं होते।', color: 'text-blue-600', bg: 'bg-blue-50' },
               { icon: BadgeIndianRupee, title: 'Sources के साथ', desc: 'हर guide में official sources, date और disclaimer — trust के साथ।', color: 'text-purple-600', bg: 'bg-purple-50' },
-              { icon: Heart, title: 'Free forever', desc: 'No registration, no premium, no hidden charges. 200+ tools हमेशा free।', color: 'text-rose-600', bg: 'bg-rose-50' },
+              { icon: Heart, title: 'Free forever', desc: `No registration, no premium, no hidden charges. ${CALCULATOR_COUNT_LABEL} tools हमेशा free।`, color: 'text-rose-600', bg: 'bg-rose-50' },
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-slate-100 bg-blue-50/60 p-5 text-center">
                 <div className={`inline-flex h-12 w-12 items-center justify-center rounded-2xl ${item.bg}`}>

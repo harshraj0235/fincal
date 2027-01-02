@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ratePosts } from '@/data/rates';
 import HubFilterList, { type HubCard } from '@/components/HubFilterList';
+import { CALCULATOR_COUNT_LABEL } from '@/lib/siteFacts';
 
 export const metadata: Metadata = {
   title: 'Aaj ke Rates — Gold Rate, Silver Rate, FD Rates, PPF Interest',
@@ -80,7 +81,7 @@ export default function RatesPage() {
         <p className="mt-2 max-w-2xl text-slate-300">Gold-Silver ETF, FD rate changes aur RBI decisions par daily Hindi guides padho.</p>
         <div className="mt-5 flex flex-wrap gap-3">
           <Link href="/guides/" className="rounded-full bg-lime-300 px-5 py-2.5 font-bold text-slate-950">Daily Finance Khabar</Link>
-          <Link href="/calculators/" className="rounded-full border border-slate-600 px-5 py-2.5 font-bold">200+ Calculators</Link>
+          <Link href="/calculators/" className="rounded-full border border-slate-600 px-5 py-2.5 font-bold">{CALCULATOR_COUNT_LABEL} Calculators</Link>
         </div>
       </section>
       <p className="mt-8 text-sm text-slate-500">Rates indicative hain aur samay ke saath badalte hain. Kharidne/invest karne se pehle bank/jeweller se final rate confirm karein.</p>

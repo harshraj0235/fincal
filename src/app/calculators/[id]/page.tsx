@@ -5,6 +5,7 @@ import ClientCalculatorDispatcher from './ClientCalculatorDispatcher';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { amountText, LOAN_KINDS, loanSlug, type LoanKind } from '@/lib/finance/loanScenarios';
+import withOwnH1 from '@/data/calculatorsWithOwnH1.json';
 
 // Calculators that belong to a topic cluster link to its hub (and, for loans, to that loan type's EMI pages).
 const CLUSTER: Record<string, { href: string; label: string; loan?: LoanKind }> = {
@@ -197,6 +198,20 @@ export default async function CalculatorPage({ params }: { params: Promise<{ id:
           <Link href="/jobs/" className="px-3 py-1.5 rounded-full border border-blue-300 text-blue-800 font-medium">Sarkari naukri dekhein</Link>
         </nav>
       </div>
+      {!(withOwnH1 as string[]).includes(calculator.id) && (
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="mb-8 text-center max-w-4xl mx-auto">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-700 to-teal-600">
+                {calculator.hinglishTitle || calculator.name.replace(/\s+/g, ' ').trim()}
+              </span>
+            </h1>
+            {calculator.introduction && (
+              <p className="text-base sm:text-lg text-gray-600 leading-relaxed font-medium">{calculator.introduction}</p>
+            )}
+          </div>
+        </div>
+      )}
       {/* Client Component mounting the actual React tool */}
       <div id="calculator" className="scroll-mt-24">
         <ClientCalculatorDispatcher calculatorId={resolvedParams.id} />

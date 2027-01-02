@@ -1,10 +1,11 @@
 import React from 'react';
 import { Metadata } from 'next';
 import CalculatorsHubClient from './CalculatorsHubClient';
+import { CALCULATOR_COUNT_LABEL } from '@/lib/siteFacts';
 
 // Title ≤60 chars with the layout's " | MoneyCal.in" suffix; description ≤160.
 const TITLE = 'Free Finance Calculators 2027 — EMI, SIP, Tax';
-const DESCRIPTION = 'EMI, SIP, income tax, salary — 200+ free finance calculators 2027 ek hi jagah. Search karein, turant hisaab payein, bina login.';
+const DESCRIPTION = `EMI, SIP, income tax, salary — ${CALCULATOR_COUNT_LABEL} free finance calculators 2027 ek hi jagah. Search karein, turant hisaab payein, bina login.`;
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -15,14 +16,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: TITLE,
-    description: '200+ free finance calculators ek hi jagah. Search karein, turant hisaab payein.',
+    description: `${CALCULATOR_COUNT_LABEL} free finance calculators ek hi jagah. Search karein, turant hisaab payein.`,
     url: 'https://moneycal.in/calculators/',
     siteName: 'MoneyCal',
     locale: 'hi_IN',
     type: 'website',
     images: [{ url: 'https://moneycal.in/opengraph-image', width: 1200, height: 675, alt: 'MoneyCal finance calculators' }],
   },
-  twitter: { card: 'summary_large_image', title: 'Free Finance Calculators 2027 | MoneyCal', description: '200+ free finance calculators, bina login.', images: ['https://moneycal.in/opengraph-image'] },
+  twitter: { card: 'summary_large_image', title: 'Free Finance Calculators 2027 | MoneyCal', description: `${CALCULATOR_COUNT_LABEL} free finance calculators, bina login.`, images: ['https://moneycal.in/opengraph-image'] },
 };
 
 const POPULAR: [string, string][] = [

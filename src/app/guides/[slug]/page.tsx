@@ -82,11 +82,67 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const image = `${url}opengraph-image`;
   const imageAlt = guide.image_alt || guide.title;
   const faqs = guide.faqs && guide.faqs.length ? guide.faqs.map((f: any) => ({ q: f.q || f.question, a: f.a || f.answer })) : [{ q: guide.title, a: guide.summary_answer }];
-  const related = guide.related && guide.related.length ? guide.related : [
+  // Patch 03 (corrected): explicit related first, then topic-mapped calculators
+  // appended with href dedupe, cap 6. Mapping alone would be dead code because
+  // every guide already carries explicit related data.
+  const CALCULATOR_MAP: [RegExp, { label: string; href: string }[]][] = [
+    [/mudra|business-loan|udyam|pmegp/, [
+      { label: 'EMI calculator', href: '/calculators/emi-calculator/' },
+      { label: 'Business loan calculator', href: '/calculators/business-loan-calculator/' },
+      { label: 'GST calculator', href: '/gst-tools/gst-calculator/' },
+    ]],
+    [/\bda\b|da-|8th-pay|fitment|pension|salary|vetan|arrear/, [
+      { label: 'DA Tracker', href: '/da-tracker/' },
+      { label: 'Salary hike calculator', href: '/calculators/salary-hike-calculator/' },
+      { label: 'DA arrears calculator', href: '/calculators/da-arrears-calculator/' },
+      { label: 'Income tax calculator', href: '/calculators/income-tax-calculator/' },
+    ]],
+    [/sona|sone|gold|hallmark/, [
+      { label: 'Gram-to-tola converter', href: '/calculators/gram-to-tola-converter/' },
+      { label: 'Gold loan EMI', href: '/calculators/gold-loan-emi-calculator/' },
+      { label: 'SIP calculator', href: '/calculators/sip-calculator/' },
+    ]],
+    [/chandi|silver/, [
+      { label: 'Gram-to-tola converter', href: '/calculators/gram-to-tola-converter/' },
+      { label: 'SIP calculator', href: '/calculators/sip-calculator/' },
+      { label: 'EMI calculator', href: '/calculators/emi-calculator/' },
+    ]],
+    [/pm-kisan|kisan/, [
+      { label: 'PM Kisan Status Tracker', href: '/pm-kisan-status/' },
+      { label: 'SIP calculator', href: '/calculators/sip-calculator/' },
+      { label: 'FD calculator', href: '/calculators/fd-calculator/' },
+    ]],
+    [/ladli|yojana/, [
+      { label: 'PM Kisan Status Tracker', href: '/pm-kisan-status/' },
+      { label: 'Sarkari Yojana', href: '/schemes/' },
+      { label: 'FD calculator', href: '/calculators/fd-calculator/' },
+    ]],
+    [/sip|mutual-fund|nps|ppf/, [
+      { label: 'SIP calculator', href: '/calculators/sip-calculator/' },
+      { label: 'PPF calculator', href: '/calculators/ppf-calculator/' },
+      { label: 'Income tax calculator', href: '/calculators/income-tax-calculator/' },
+    ]],
+    [/tax|itr|gst/, [
+      { label: 'Income tax calculator', href: '/calculators/income-tax-calculator/' },
+      { label: 'GST calculator', href: '/gst-tools/gst-calculator/' },
+      { label: 'EMI calculator', href: '/calculators/emi-calculator/' },
+    ]],
+    [/loan|emi|credit-card|bank|upi|rbi/, [
+      { label: 'EMI calculator', href: '/calculators/emi-calculator/' },
+      { label: 'Home loan calculator', href: '/calculators/home-loan-calculator/' },
+      { label: 'FD calculator', href: '/calculators/fd-calculator/' },
+    ]],
+  ];
+  const topicKey = `${guide.slug} ${guide.title}`.toLowerCase();
+  const mapped = CALCULATOR_MAP.find(([re]) => re.test(topicKey))?.[1] ?? [
     { label: 'EMI calculator', href: '/calculators/emi-calculator/' },
     { label: 'SIP calculator', href: '/calculators/sip-calculator/' },
     { label: 'Income tax calculator', href: '/calculators/income-tax-calculator/' },
   ];
+  const seenHref = new Set<string>();
+  const related = [...(guide.related ?? []), ...mapped]
+    .filter((r) => (seenHref.has(r.href) ? false : (seenHref.add(r.href), true)))
+    .slice(0, 6);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -168,7 +224,18 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <section className="mt-12">
         <h2 className="text-2xl font-semibold text-slate-900">इस topic पर और पढ़ें — संबंधित guides</h2>
         <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-          {[...guides].filter((g) => g.slug !== guide.slug).map((g)=>({g,score:g.slug.split('-').filter(t=>t.length>3 && guide.slug.includes(t)).length})).sort((a,b)=>b.score-a.score || +new Date(b.g.published_at)-+new Date(a.g.published_at)).slice(0,4).map(({g}) => (
+          {(() => {
+            const STOP = new Set(['hindi','guide','2026','2027','kaise','karein','kya','kab','mein','liye','wala','wali']);
+            const cat = (s: string) => /pm-kisan|kisan|ladli|yojana/.test(s) ? 'kisan' : /8th-pay|da-|fitment|pension|salary|vetan|arrear|cpi/.test(s) ? 'da' : /sona|sone|chandi|gold|silver|hallmark/.test(s) ? 'sona' : /mudra|gst|business|udyam|pmegp|msme/.test(s) ? 'business' : /bank|upi|rbi|loan|emi|credit-card|ppf|sip|tax|itr/.test(s) ? 'bank' : 'anya';
+            const myCat = cat(guide.slug);
+            const tokens = new Set(guide.slug.split('-').filter((x) => x.length > 3 && !STOP.has(x)));
+            const scored = [...guides].filter((g) => g.slug !== guide.slug)
+              .map((g) => ({ g, score: g.slug.split('-').filter((x) => tokens.has(x)).length }))
+              .sort((a, b) => b.score - a.score || +new Date(b.g.published_at) - +new Date(a.g.published_at));
+            const strong = scored.filter((x) => x.score >= 2).slice(0, 4);
+            const fill = scored.filter((x) => cat(x.g.slug) === myCat && !strong.includes(x));
+            return [...strong, ...fill].slice(0, 4);
+          })().map(({g}) => (
             <li key={g.slug}><Link href={`/guides/${g.slug}/`} className="block rounded-2xl border bg-white p-4 hover:shadow">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={`/images/guides/${g.slug}.svg`} alt={g.image_alt || g.title} width={1200} height={675} loading="lazy" decoding="async" className="aspect-[16/9] w-full rounded-xl object-cover" />

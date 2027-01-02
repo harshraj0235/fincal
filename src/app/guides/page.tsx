@@ -4,12 +4,12 @@ import { guides } from '@/data/guides';
 import GuidesList, { type GuideCard } from './GuidesList';
 
 const TITLE = 'पैसा ख़बर Hindi में: RBI, Tax, SIP, Bank नियम';
-const DESCRIPTION = 'रोज़ की finance ख़बर simple Hindi में — 1 जनवरी 2027 से bank, UPI, credit card और tax नियम, 31 दिसंबर की आखिरी तारीखें, SIP, PPF, EMI और sarkari yojana guides, official sources और free calculator के साथ।';
+const DESCRIPTION = 'रोज़ की finance ख़बर simple Hindi में — bank, UPI, credit card और tax नियम, SIP, PPF, EMI और sarkari yojana guides, official sources और free calculator के साथ।';
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: 'paisa khabar hindi, finance news hindi, 1 january 2027 naye niyam, bank niyam hindi, upi sms alert 500, rbi fraud compensation 25000, itr last date 31 december 2026, credit card changes january 2027, ppf rate january 2027, sip news hindi, hindi finance guide, moneycal guides',
+  keywords: 'paisa khabar hindi, finance news hindi, bank niyam hindi, upi sms alert, rbi fraud compensation, itr last date, credit card changes, ppf rate, sip news hindi, hindi finance guide, moneycal guides',
   alternates: { canonical: 'https://moneycal.in/guides/' },
   openGraph: {
     title: TITLE,
@@ -24,7 +24,8 @@ export const metadata: Metadata = {
   ...(guides.length === 0 ? { robots: { index: false, follow: true } } : {}),
 };
 
-// High-demand year-end cluster: internal links so deadline guides rank together.
+// Date-specific cluster: auto-expires so stale deadline banners never show (Patch 04).
+const DEADLINE_EXPIRES_AT = '2027-01-01';
 const DEADLINE_CLUSTER: [string, string][] = [
   ['31 दिसंबर: देरी से ITR भरने का आखिरी मौका', '/guides/itr-belated-revised-31-december-2026-hindi-guide/'],
   ['ITR सुधार जनवरी से ₹1,000/₹5,000 fee', '/guides/revised-itr-fee-january-2027-hindi-guide/'],
@@ -62,12 +63,19 @@ function categorize(slug: string, title: string): string {
   return 'anya';
 }
 
+const excerpt = (s: string, n = 90) => {
+  if (!s || s.length <= n) return s || '';
+  const cut = s.slice(0, n);
+  const at = cut.lastIndexOf(' ');
+  return (at > 0 ? cut.slice(0, at) : cut).trimEnd() + '…';
+};
+
 const sortedGuides: GuideCard[] = [...guides]
   .sort((a, b) => +new Date(b.published_at) - +new Date(a.published_at))
   .map((g) => ({
     slug: g.slug,
     title: g.title,
-    desc: g.meta_description.slice(0, 90),
+    desc: excerpt(g.meta_description),
     date: g.published_at,
     dateLabel: fmtDate(g.published_at),
     cat: categorize(g.slug, g.title),
@@ -107,6 +115,7 @@ export default function GuidesIndexPage() {
         हर guide में facts checked की तारीख दी है; नियम लागू है या प्रस्ताव है, यह साफ लिखा है।
       </p>
 
+      {new Date() <= new Date(DEADLINE_EXPIRES_AT + 'T23:59:59+05:30') && (
       <section aria-label="Saal ke aakhir ki zaroori taarikhen" className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-5">
         <h2 className="text-lg font-black text-slate-950">31 दिसंबर – 1 जनवरी: ये तारीखें miss मत करो</h2>
         <div className="mt-3 flex flex-wrap gap-2">
@@ -117,6 +126,7 @@ export default function GuidesIndexPage() {
           ))}
         </div>
       </section>
+      )}
 
       {guides.length === 0 ? (
         <p className="mt-8 text-slate-500">New guides are being reviewed. Meanwhile, try our <Link href="/calculators/" className="text-blue-700 underline">calculators</Link>.</p>

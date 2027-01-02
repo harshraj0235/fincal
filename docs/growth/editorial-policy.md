@@ -13,3 +13,17 @@ This is the policy the growth engine enforces. The public editorial policy page 
 9. **Volume.** At most 2 drafts per 2-hour cycle. Quality gates decide what is publishable, not the schedule.
 
 Checklist used at review: `.claude/skills/moneycal-cto/references/editorial-checklist.md`.
+
+## Primary-source checklist by topic (Patch 05, 2 Jan 2027)
+At least one primary source per guide, retrieval date shown; news only as corroboration.
+- Gold/silver: IBJA (ibja.co) first; city jeweller rates labelled as local indication.
+- DA / 8th Pay: Labour Bureau AICPI release, DoPT/Finance Ministry orders, PIB.
+- RBI/banking/UPI: RBI press release/notification, NPCI for UPI rules.
+- Mudra/MSME: MUDRA, JanSamarth, MSME Ministry, SIDBI.
+- Schemes/PM Kisan: PIB, ministry portal (pmkisan.gov.in), state government order.
+- Tax/GST: CBDT, CBIC/GST Council notification.
+- IPO/markets: SEBI, NSE, BSE filings; GMP always labelled unofficial, no buy/sell advice.
+- Jobs/results: official recruiting body notification only for dates/vacancies.
+Cannibalisation rule: one topic = one canonical hub (gold rate, silver rate, DA tracker,
+PM Kisan status); dated news guides link up to the hub; no bulk redirects without
+Search Console impression data (28 days) and editor approval.

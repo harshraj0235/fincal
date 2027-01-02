@@ -1,6 +1,7 @@
 "use client";
 import React from 'react';
 import Link from 'next/link';
+import { CALCULATOR_COUNT_LABEL } from "@/lib/siteFacts";
 import { IndianRupee, ArrowUp, Mail, Globe, Shield, Star, Clock, MessageCircle, Camera, Play, Pin, AtSign, Send } from "lucide-react";
 
 export const Footer: React.FC = () => {
@@ -148,7 +149,7 @@ export const Footer: React.FC = () => {
               </Link>
 
               <p className="text-gray-500 text-sm leading-relaxed mb-6">
-                Paisa + Naukri, ek hi jagah: 200+ calculators, daily Hindi finance khabar, sarkari jobs, yojana aur roz ke rates — India ke liye, bina login.
+                Paisa + Naukri, ek hi jagah: {CALCULATOR_COUNT_LABEL} calculators, daily Hindi finance khabar, sarkari jobs, yojana aur roz ke rates — India ke liye, bina login.
               </p>
 
               {/* Trust badges */}
@@ -219,7 +220,7 @@ export const Footer: React.FC = () => {
         {/* ── Trust Stats Bar ─────────────────────────────────────────── */}
         <div className="trust-bar border-t border-gray-100 pt-8 mb-8">
           <div className="trust-bar-item">
-            <span className="number">200+</span>
+            <span className="number">{CALCULATOR_COUNT_LABEL}</span>
             <span className="label">Free Calculators</span>
           </div>
           <div className="trust-bar-item">
