@@ -13,6 +13,7 @@ import { Metadata } from 'next';
 import { guides } from '@/data/guides';
 import { ResponsiveAd } from '@/components/BannerAd';
 import { CALCULATOR_COUNT_LABEL, RATES_LINE } from '@/lib/siteFacts';
+import { TRENDING_PICKS, TRENDING_UPDATED } from '@/lib/trendingPicks';
 
 const PAGE_TITLE = `SIP, EMI, Income Tax Calculator 2027 — ${CALCULATOR_COUNT_LABEL} Free, Bina Login`;
 const PAGE_DESCRIPTION = `EMI kitni, SIP se kitna, tax kitna — ${CALCULATOR_COUNT_LABEL} free money calculators bina login, turant hisaab. Roz Hindi finance khabar, sarkari naukri 2027, yojana aur sone-chandi ke bhav.`;
@@ -185,6 +186,43 @@ export default function Home() {
         </div>
       </section>
 
+
+      {/* ── AAJ TRENDING (viral picks, roz 3 PM update) ── */}
+      <section className="px-4 pt-6" aria-label="Aaj trending">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-4 flex items-end justify-between gap-4">
+            <div>
+              <p className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-[0.25em] text-red-600">
+                <Flame className="h-4 w-4" aria-hidden="true" /> Trending · {TRENDING_UPDATED}
+              </p>
+              <h2 className="mt-1 text-2xl font-black leading-tight text-slate-950 sm:text-[32px]">आज Trending — सबसे चर्चित</h2>
+            </div>
+            <Link href="/trending/" className="mb-1 shrink-0 rounded-full bg-red-600 px-4 py-2 text-xs font-bold text-white transition hover:bg-red-700">
+              Sab Trending →
+            </Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {TRENDING_PICKS.map((p, i) => (
+              <article key={p.href}>
+                <Link
+                  href={p.href}
+                  className={`group block h-full rounded-2xl p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg ${
+                    i === 0
+                      ? 'bg-gradient-to-br from-red-600 via-orange-600 to-amber-500 text-white'
+                      : 'border border-orange-100 bg-white hover:border-orange-300'
+                  }`}
+                >
+                  <p className={`text-[10px] font-black uppercase tracking-[0.2em] ${i === 0 ? 'text-amber-100' : 'text-red-600'}`}>
+                    #{i + 1} · {p.tag}
+                  </p>
+                  <h3 className={`mt-2 font-black leading-snug ${i === 0 ? 'text-lg' : 'text-[15px] text-slate-950'}`}>{p.title}</h3>
+                  <p className={`mt-1.5 line-clamp-2 text-[13px] leading-relaxed ${i === 0 ? 'text-orange-50' : 'text-slate-600'}`}>{p.hindi}</p>
+                </Link>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* ── QUICK TILES (C2 fintech) ── */}
       <section className="px-4 pt-6" aria-label="Quick calculators">

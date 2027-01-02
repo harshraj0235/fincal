@@ -13,6 +13,7 @@ import {
   Calculator,
   Wrench,
   TrendingUp,
+  Flame,
   Gamepad2,
   Newspaper,
   GraduationCap,
@@ -201,6 +202,16 @@ export const Header: React.FC<HeaderProps> = () => {
                 MoneyCal
               </span>
             </div>
+          </Link>
+
+          {/* Trending pill — logo ke paas (Harsh, 3 Jan 2027) */}
+          <Link
+            href="/trending/"
+            aria-label="Aaj trending — sona bhav, DA, PM Kisan aur viral tools"
+            className="flex shrink-0 items-center gap-1 rounded-full bg-gradient-to-r from-red-600 to-orange-500 px-2.5 py-1.5 text-[12px] font-black text-white shadow-sm transition hover:from-red-700 hover:to-orange-600 sm:px-3 sm:text-[13px]"
+          >
+            <Flame className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Trending</span>
           </Link>
 
           {/* Desktop Navigation */}
